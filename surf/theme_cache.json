@@ -195,6 +195,13 @@
     "代码": "FCOM",
     "名称": "Fidelity MSCI Communication Ser"
   },
+  "FDIS": {
+    "is_trend_carrier": true,
+    "reason": "按产业聚合，与IYC同主题",
+    "theme": "可选消费",
+    "代码": "FDIS",
+    "名称": "Fidelity MSCI Consumer Discretionary Index ETF"
+  },
   "FDN": {
     "is_trend_carrier": true,
     "reason": "按产业聚合，成分同属互联网",
@@ -264,6 +271,13 @@
     "theme": "半导体",
     "代码": "FTXL",
     "名称": "First Trust Nasdaq Semiconducto"
+  },
+  "FTXN": {
+    "is_trend_carrier": true,
+    "reason": "油气勘探与生产，与IEO/XOP同主题",
+    "theme": "油气勘探",
+    "代码": "FTXN",
+    "名称": "First Trust Nasdaq Oil & Gas ETF"
   },
   "FTXR": {
     "is_trend_carrier": true,
@@ -398,12 +412,33 @@
     "代码": "IDEF",
     "名称": "iShares Defense Industrials and"
   },
+  "IDNA": {
+    "is_trend_carrier": true,
+    "reason": "基因组/免疫/biotech，按产业聚合，与IBB/XBI同主题",
+    "theme": "生物科技",
+    "代码": "IDNA",
+    "名称": "iShares Genomics Immunology and Infectious Disease ETF"
+  },
+  "IDRV": {
+    "is_trend_carrier": true,
+    "reason": "电动车与自动驾驶产业链，按产业聚合",
+    "theme": "新能源车",
+    "代码": "IDRV",
+    "名称": "iShares Self-Driving EV and Tech ETF"
+  },
   "IDU": {
     "is_trend_carrier": true,
     "reason": "按产业聚合，成分同属公用事业",
     "theme": "公用事业",
     "代码": "IDU",
     "名称": "iShares U.S. Utilities ETF"
+  },
+  "IEO": {
+    "is_trend_carrier": true,
+    "reason": "油气勘探生产，与FTXN/XOP同主题",
+    "theme": "油气勘探",
+    "代码": "IEO",
+    "名称": "iShares U.S. Oil & Gas Exploration & Production ETF"
   },
   "IEZ": {
     "is_trend_carrier": true,
@@ -524,6 +559,13 @@
     "代码": "IXN",
     "名称": "iShares Global Tech ETF"
   },
+  "IYC": {
+    "is_trend_carrier": true,
+    "reason": "按产业聚合，与FDIS同主题",
+    "theme": "可选消费",
+    "代码": "IYC",
+    "名称": "iShares U.S. Consumer Discretionary ETF"
+  },
   "IYE": {
     "is_trend_carrier": true,
     "reason": "能源整体",
@@ -537,6 +579,13 @@
     "theme": "金融",
     "代码": "IYF",
     "名称": "iShares U.S. Financial ETF"
+  },
+  "IYG": {
+    "is_trend_carrier": true,
+    "reason": "按产业聚合，与IYF/XLF同主题",
+    "theme": "金融",
+    "代码": "IYG",
+    "名称": "iShares U.S. Financial Services ETF"
   },
   "IYH": {
     "is_trend_carrier": true,
@@ -755,6 +804,13 @@
     "代码": "PICK",
     "名称": "iShares MSCI Global Select Meta"
   },
+  "POWR": {
+    "is_trend_carrier": true,
+    "reason": "电力基础设施与电气设备，与智能电网/电网设备同主题",
+    "theme": "电网设备",
+    "代码": "POWR",
+    "名称": "iShares U.S. Power Infrastructure ETF"
+  },
   "PPA": {
     "is_trend_carrier": true,
     "reason": "按产业聚合，成分同属国防航天",
@@ -964,6 +1020,13 @@
     "theme": "基准·SPY",
     "代码": "SPY",
     "名称": "标普500"
+  },
+  "SRVR": {
+    "is_trend_carrier": true,
+    "reason": "数据中心与通信基础设施REIT，驱动力是算力基建需求，按产业聚合",
+    "theme": "数据中心REIT",
+    "代码": "SRVR",
+    "名称": "Pacer Data & Infrastructure Real Estate ETF"
   },
   "TAN": {
     "is_trend_carrier": true,
@@ -1272,6 +1335,20 @@
     "theme": "电气化",
     "代码": "ZAP",
     "名称": "Global X U.S. Electrification E"
+  },
+  "sh510140": {
+    "is_trend_carrier": false,
+    "reason": "上证综指宽基，不带行业暴露",
+    "theme": null,
+    "代码": "sh510140",
+    "名称": "上证综指ETF华夏"
+  },
+  "sh510150": {
+    "is_trend_carrier": true,
+    "reason": "A股消费综合，按产业聚合",
+    "theme": "消费",
+    "代码": "sh510150",
+    "名称": "消费ETF招商"
   },
   "sh510230": {
     "is_trend_carrier": true,
@@ -1714,6 +1791,13 @@
     "代码": "sh513930",
     "名称": "恒生生物科技ETF华泰柏瑞"
   },
+  "sh513970": {
+    "is_trend_carrier": true,
+    "reason": "港股消费，按产业聚合",
+    "theme": "消费·港股",
+    "代码": "sh513970",
+    "名称": "恒生消费ETF景顺"
+  },
   "sh513980": {
     "is_trend_carrier": true,
     "reason": "港股科技综合，四只成分高度重叠，合为一个主题",
@@ -2056,6 +2140,13 @@
     "theme": "农业",
     "代码": "sh516810",
     "名称": "农业ETF华夏"
+  },
+  "sh516820": {
+    "is_trend_carrier": true,
+    "reason": "A股医药，与生物科技/医药指数成分重叠，合为一个主题",
+    "theme": "医药·A股",
+    "代码": "sh516820",
+    "名称": "医疗创新ETF平安"
   },
   "sh516860": {
     "is_trend_carrier": true,
@@ -2596,6 +2687,13 @@
     "代码": "sh589130",
     "名称": "科创芯片ETF易方达"
   },
+  "sh589160": {
+    "is_trend_carrier": true,
+    "reason": "科创板芯片，按产业聚合，归入半导体大主题",
+    "theme": "半导体",
+    "代码": "sh589160",
+    "名称": "科创芯片ETF广发"
+  },
   "sh589190": {
     "is_trend_carrier": true,
     "reason": "半导体整体，成分覆盖设计+制造+封测",
@@ -2630,6 +2728,20 @@
     "theme": "农业",
     "代码": "sz159033",
     "名称": "粮食ETF国泰"
+  },
+  "sz159039": {
+    "is_trend_carrier": true,
+    "reason": "机器人产业链，与南方/广发两只同主题",
+    "theme": "机器人",
+    "代码": "sz159039",
+    "名称": "机器人ETF华安"
+  },
+  "sz159050": {
+    "is_trend_carrier": true,
+    "reason": "机器人产业链，与南方/华安两只同主题",
+    "theme": "机器人",
+    "代码": "sz159050",
+    "名称": "机器人ETF广发"
   },
   "sz159101": {
     "is_trend_carrier": true,
@@ -2778,6 +2890,13 @@
     "代码": "sz159241",
     "名称": "航空航天ETF天弘"
   },
+  "sz159258": {
+    "is_trend_carrier": true,
+    "reason": "机器人产业链，与另外两只机器人ETF成分重叠，同一主题",
+    "theme": "机器人",
+    "代码": "sz159258",
+    "名称": "机器人ETF南方"
+  },
   "sz159259": {
     "is_trend_carrier": false,
     "reason": "按估值/增长风格因子选股，成分跨行业",
@@ -2854,6 +2973,13 @@
     "theme": "医药·港股",
     "代码": "sz159303",
     "名称": "恒生医疗ETF大成"
+  },
+  "sz159305": {
+    "is_trend_carrier": true,
+    "reason": "储能产业链，与锂电池主题不同（下游系统vs上游材料）",
+    "theme": "储能",
+    "代码": "sz159305",
+    "名称": "储能电池ETF广发"
   },
   "sz159307": {
     "is_trend_carrier": false,
@@ -3030,6 +3156,13 @@
     "代码": "sz159570",
     "名称": "港股通创新药ETF汇添富"
   },
+  "sz159581": {
+    "is_trend_carrier": false,
+    "reason": "按股息率选股，跨行业聚合，属收益型产品",
+    "theme": null,
+    "代码": "sz159581",
+    "名称": "红利ETF万家"
+  },
   "sz159582": {
     "is_trend_carrier": true,
     "reason": "半导体整体，成分覆盖设计+制造+封测",
@@ -3100,12 +3233,33 @@
     "代码": "sz159625",
     "名称": "绿色电力ETF嘉实"
   },
+  "sz159629": {
+    "is_trend_carrier": false,
+    "reason": "中证1000宽基指数，不带行业暴露",
+    "theme": null,
+    "代码": "sz159629",
+    "名称": "1000ETF"
+  },
+  "sz159633": {
+    "is_trend_carrier": false,
+    "reason": "中证1000宽基指数，不带行业暴露",
+    "theme": null,
+    "代码": "sz159633",
+    "名称": "ZZ1000"
+  },
   "sz159636": {
     "is_trend_carrier": true,
     "reason": "港股科技综合，四只成分高度重叠，合为一个主题",
     "theme": "科技·港股",
     "代码": "sz159636",
     "名称": "港股通科技30ETF工银"
+  },
+  "sz159638": {
+    "is_trend_carrier": true,
+    "reason": "按产业聚合，成分属航空航天制造",
+    "theme": "航天航空",
+    "代码": "sz159638",
+    "名称": "航空航天ETF嘉实"
   },
   "sz159652": {
     "is_trend_carrier": true,
@@ -3205,6 +3359,13 @@
     "代码": "sz159715",
     "名称": "稀土ETF易方达"
   },
+  "sz159718": {
+    "is_trend_carrier": true,
+    "reason": "港股医药，与创新药/医疗/生物科技指数成分高度重叠，合为一个",
+    "theme": "医药·港股",
+    "代码": "sz159718",
+    "名称": "港股医药ETF平安"
+  },
   "sz159731": {
     "is_trend_carrier": true,
     "reason": "按产业聚合，成分同属石油石化",
@@ -3239,6 +3400,13 @@
     "theme": "医药·A股",
     "代码": "sz159748",
     "名称": "创新药ETF富国"
+  },
+  "sz159750": {
+    "is_trend_carrier": true,
+    "reason": "港股科技综合，成分跨半导体/互联网/硬件，属市场内科技整体",
+    "theme": "科技·港股",
+    "代码": "sz159750",
+    "名称": "港股科技50ETF招商"
   },
   "sz159755": {
     "is_trend_carrier": true,
@@ -3337,6 +3505,13 @@
     "theme": "医药·A股",
     "代码": "sz159828",
     "名称": "医疗ETF国泰"
+  },
+  "sz159837": {
+    "is_trend_carrier": true,
+    "reason": "A股生物科技，与医药/化学制药指数成分重叠，合为一个主题",
+    "theme": "医药·A股",
+    "代码": "sz159837",
+    "名称": "生物科技ETF易方达"
   },
   "sz159839": {
     "is_trend_carrier": true,
@@ -3463,6 +3638,13 @@
     "theme": "医药·港股",
     "代码": "sz159892",
     "名称": "恒生医药ETF华夏"
+  },
+  "sz159905": {
+    "is_trend_carrier": false,
+    "reason": "按股息率/低波动选股，成分跨行业，驱动力是利率与risk-off，不是产业变化",
+    "theme": null,
+    "代码": "sz159905",
+    "名称": "红利ETF工银"
   },
   "sz159928": {
     "is_trend_carrier": true,

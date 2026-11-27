@@ -1,6 +1,6 @@
 slug: cn-hymson-688559
 variant: opus4.8
-updated: '2026-07-19T09:55:51.723055+00:00'
+updated: '2026-10-31T15:25:08.276744+00:00'
 materials:
 - id: mat-4d69cc
   filename: 2026-07-18_海目星2026q1官方财报-营收13-17亿-144-净利2521万扭亏-经营现金流-1447.md
@@ -441,3 +441,92 @@ materials:
     stale_at: '2026-08-18T09:55:51.701032+00:00'
     expire_at: '2026-10-17T09:55:51.701032+00:00'
     triggered_by: 05-critic
+- id: mat-52693c
+  filename: 2026_688559_semi_2026-08-30_海目星.PDF
+  source_type: quarterly-report
+  added: '2026-10-31T15:18:05.757467+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — 海目星
+  mineru_state: not_needed
+  rings:
+  - financial-arc
+- id: mat-4ab4d4
+  filename: 2026_688559_quarterly_2026-10-30_海目星.PDF
+  source_type: quarterly-report
+  added: '2026-10-31T15:18:06.137928+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — 海目星
+  mineru_state: not_needed
+  rings:
+  - financial-arc
+- id: mat-c67dc7
+  filename: 2026-09-28_688559_announce_zf_海目星：关于2026年度向特定对象发行A股股票摊薄即期回报填补措施及相关承诺的公.PDF
+  source_type: announcement
+  added: '2026-10-31T15:18:17.234429+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — 海目星
+  mineru_state: not_needed
+  rings:
+  - financial-arc
+- id: mat-605bf7
+  filename: 2026-09-28_688559_announce_zf_海目星：2026年度向特定对象发行A股股票募集资金使用可行性分析报告.PDF
+  source_type: announcement
+  added: '2026-10-31T15:18:17.490980+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — 海目星
+  mineru_state: not_needed
+  rings:
+  - financial-arc
+- id: mat-d2c36e
+  filename: 2026-09-28_688559_announce_zf_海目星：2026年度向特定对象发行A股股票预案.PDF
+  source_type: announcement
+  added: '2026-10-31T15:18:17.873590+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — 海目星
+  mineru_state: not_needed
+  rings:
+  - financial-arc
+- id: mat-36c139
+  filename: 2026-09-28_688559_announce_kzz_广东华商律师事务所关于海目星激光科技集团股份有限公司是否存在财务造假、资金占用等.PDF
+  source_type: announcement
+  added: '2026-10-31T15:18:18.220640+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — 海目星
+  mineru_state: not_needed
+  rings:
+  - financial-arc
+- id: mat-a8f3ca
+  filename: 2026-09-18_688559_announce_kzz_中信证券股份有限公司关于海目星激光科技集团股份有限公司2026年半年度持续督导跟.PDF
+  source_type: announcement
+  added: '2026-10-31T15:18:22.882200+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — 海目星
+  mineru_state: not_needed
+  rings:
+  - financial-arc
+- id: mat-55ec12
+  filename: 2026-09-16_688559_announce_kzz_海目星2026年第二次临时股东会会议资料.PDF
+  source_type: announcement
+  added: '2026-10-31T15:18:23.216799+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — 海目星
+  mineru_state: not_needed
+  rings:
+  - financial-arc
+- id: mat-326f6d
+  filename: 2026-10-31_海目星2026H2市场消息汇总-200亿在手订单-接单毛利30-定增22.63亿-股价腰斩.md
+  source_type: web-search
+  added: '2026-10-31T15:24:12.057147+00:00'
+  processed: true
+  notes: 2026H2市场消息汇总(IR纪要/定增反应/一致预期/同业走势)
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K2
+  - K3
+  - K5
+  - K6
+  rings:
+  - bull-bear
+  - consensus
+  - mgmt-capital-alloc

@@ -1,0 +1,26 @@
+as_of_regime_version: 5
+regime_composite: 美再紧缩·Fed 9-17 重启加息至 3.75-4.00%、10Y 实际利率 2.63%、CAPE 39.4、脆弱度 high（五层缓冲破四层，仅
+  VIX 未破）——对无盈利长久期成长股是折现率与风险偏好双逆风
+depends_on_states:
+- conclusion: rates_us
+  state: 重启加息(3.75-4.00%)·长端高位震荡·期限溢价 0.94 新高
+  role: load_bearing
+- conclusion: liquidity_us
+  state: 由松转紧第一阶段·SOFR-IORB 转正·净流动性首降
+  role: load_bearing
+- conclusion: fragility
+  state: high（信用+资金面+债 vol 已破，VIX 17 为最后缓冲）
+  role: confirming
+- conclusion: quadrant
+  state: 过热（向滞胀边缘倾斜·油价供给冲击）
+  role: background
+discount_rate:
+  risk_free: 2.63
+  applied_wacc: 12.0
+  rate_sensitivity: 无风险腿 ±50bp → 终值折现 4 年影响约 ±9% 股权价值；本 case 未跑完整 DCF，用 EV/S 情景法
+  source_input: 10Y 实际利率 TIPS 2026-10-29 = 2.63%
+slug: us-cbrs
+variant: opus5.5
+stamped_at: '2026-11-13T13:46:02.014540+00:00'
+stale: false
+stale_reason: null

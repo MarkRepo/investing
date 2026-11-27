@@ -1,0 +1,118 @@
+# roadmap.yaml — 研究路线图 (由 workflow 01 生成)
+slug: cn-pv-anti-involution
+created: 2026-11-06
+primer_scope: "primer 该覆盖：产业链五段（硅料/硅片/电池/组件/辅材）分工与 2021-22→2023-24→2026 毛利池反转；改良西门子 vs 颗粒硅工艺与能耗；产能 vs 库存口径；TOPCon/BC/HJT 路线；反内卷工具箱强度阶梯（自律→价格法→规范条件→强制国标→收储/并购）；136 号文与出口退税对需求的改变"
+learning_track:
+  l3_debates:
+    - question: "本轮与 2025-07 那轮（3.47→5.2→3.2 万完整回吐）的本质区别是否真的存在？多方说'强制国标=第一次有执行抓手'，空方说'省级执法历来运动式开局豁免式收尾'"
+      source_hint: "2025-07 至 2026-07 复盘文 + 硅业分会 + InfoLink 能耗标准逐厂测算"
+    - question: "期货贴水现货约 20%、成交仅 2-3 家：4.3 万是真实出清价还是少数样本挂牌价？谁对——现货还是期货？"
+      source_hint: "广期所多晶硅期货主力/持仓 + 硅业分会周报成交笔数 + 期现基差评论"
+    - question: "能耗标准是'堵复产'还是反向'激励在产企业开满'（开工率越高单耗越低）？标准可能促供给而非减供给"
+      source_hint: "InfoLink/Mysteel 能耗-开工率关系测算 + 头部企业表态"
+    - question: "利润池会停在硅料，还是被下游'随行就市'拒收导致全链僵亏？硅片/电池涨幅为何跟不上硅料"
+      source_hint: "InfoLink/集邦全链周价序列 + TCL中环/钧达三季报毛利"
+    - question: "市场定价（ETF 250 日低位、通威 PB 1.6/大全 PB 0.9）已隐含'反内卷不兑现'，还是已部分计入 2027 转正？"
+      source_hint: "同花顺/东财一致预期 + PB 历史分位 + 吨产能市值"
+  l4_hunting:
+    - question: "2027-01-01 能耗国标生效后，内蒙/新疆/四川/云南/宁夏等硅料大省是否出台停限产/整改清单或技改备案豁免？已停产老旧产线在价格回升时能否复产？"
+      addresses: [K1]
+      search_keywords: [多晶硅 能耗限额 整改, 硅料 停产 复产 能耗, 工信厅 多晶硅 节能监察]
+      source_hint: "省工信厅/发改委官网 + 硅业分会 + InfoLink 逐厂"
+    - question: "多晶硅库存何时见顶？10 月开工 35%、产量 10.5 万 vs 需求 8.8 万，11-12 月能否转入去库，2027H1 能否回落 ≤45 万吨？"
+      addresses: [K2]
+      search_keywords: [多晶硅 库存 万吨 11月, 硅业分会 多晶硅 减产, 多晶硅 开工率 排产]
+      source_hint: "硅业分会周报 + SMM/Mysteel 月度平衡表"
+    - question: "杭州会议'4.3 万底线 + 互相举报'是否会被认定为横向价格协议？市场监管总局 2026-07 盐城价格合规指导之后有无新表态？"
+      addresses: [K3]
+      search_keywords: [光伏 价格合规 市场监管总局, 多晶硅 价格底线 反垄断, 光伏 成本核算 通则]
+      source_hint: "市场监管总局官网/新华网 + 律所反垄断评论"
+    - question: "硅料涨 30% 时硅片/电池/组件各涨多少？硅料企业 Q3 单吨毛利 vs 硅片/电池单瓦毛利，利润池是否已上移？"
+      addresses: [K4]
+      search_keywords: [硅片 电池片 价格 传导, 光伏 产业链 利润 分配 2026, 硅料 毛利 单吨 三季度]
+      source_hint: "InfoLink 价值链盈利重分配 + 各龙头三季报"
+    - question: "硅料龙头 2027E 一致预期 EPS × 合理 PE/PB 与现价对比：'1-2 年 5 倍'需要硅料价格到多少？现价隐含的硅料价格是多少？"
+      addresses: [K5]
+      search_keywords: [多晶硅 龙头 估值 吨产能市值, 通威股份 目标价 2027, 协鑫科技 新特能源 估值]
+      source_hint: "卖方深度/同花顺 F10 一致预期 + 历史 PB 分位"
+material_priority:
+  tier1:
+    - title: "能耗强制国标执法观察：各省对不达标多晶硅产能的停限产/整改通知"
+      type: policy
+      source: "省工信厅/发改委 + 硅业分会 + InfoLink"
+      why: "K1 命门1；已收国标文本+InfoLink 逐厂测算，执法端仍需持续跟踪"
+      addresses: [K1]
+    - title: "多晶硅行业周度库存与开工率序列（2026-07 至 2026-11）"
+      type: data
+      source: "硅业分会周报 / SMM / Mysteel"
+      why: "K2 供需硬指标"
+      addresses: [K2]
+    - title: "市场监管总局 2026-01 约谈原文 + 2026-07 盐城价格合规指导 + 后续表态"
+      type: policy
+      source: "市场监管总局/新华网"
+      why: "K3 命门2（低置信度，优先砸料）"
+      addresses: [K3]
+    - title: "全链价格传导数据 + 价值链利润重分配（InfoLink）"
+      type: industry-research
+      source: "InfoLink / 集邦"
+      why: "K4 命门3"
+      addresses: [K4]
+    - title: "硅料四强+电池/组件龙头 2027E 一致预期、PB、吨产能市值"
+      type: data
+      source: "同花顺 F10 / 东财 / financial_data"
+      why: "K5 环②定价锚（consensus 必收类目）"
+      addresses: [K5]
+  tier2:
+    - title: "2027E 分环节毛利敏感性：硅料价格 4/5/6/7 万元/吨对应龙头 EPS（卖方模型）"
+      type: sell-side-note
+      source: "卖方深度公开转载 / 财经媒体"
+      why: "K5 + K4：把'5 倍'拆成硅料价格假设；01 新增"
+      addresses: [K4, K5]
+    - title: "通威收购青海丽豪进展（重组预案/草案/审核/估值）"
+      type: policy
+      source: "上交所公告 / 财经媒体"
+      why: "K1/K5：市场化并购出清路径 + 管理层资本配置；01 新增"
+      addresses: [K1, K5]
+    - title: "管理层与资本配置史：通威/大全/协鑫 逆周期扩产·回购·分红·并购"
+      type: annual-report
+      ticker: SSE_600438
+      source: "年报（已收 2025 年报 + 2026Q3）"
+      why: "mgmt-capital-alloc 必收类目"
+      addresses: [K5]
+    - title: "需求侧：136 号文机制电价竞价结果 + 出口退税取消后外需"
+      type: data
+      source: "国家能源局 / InfoLink 出口"
+      why: "K2 需求端"
+      addresses: [K2]
+    - title: "多晶硅期货期现基差与持仓结构（广期所）"
+      type: data
+      source: "广期所 / 期货公司研报"
+      why: "L3-2 期现分歧；K2/K3 市场不信任度量；01 新增"
+      addresses: [K2, K3]
+  tier3:
+    - title: "历史镜鉴：光伏 2012 双反出清、2016 钢煤供给侧改革、2025-07 反内卷失败复盘"
+      type: industry-research
+      source: "复盘文/研报"
+      why: "historical-mirror 必收类目 → 环⑤"
+      addresses: [K1, K3]
+    - title: "技术路线与产能结构：TOPCon/BC/HJT 占比、颗粒硅渗透率"
+      type: industry-research
+      source: "CPIA 路线图 / 研报"
+      why: "primer 背景 + K1 颗粒硅合规优势"
+      addresses: [K1]
+key_risks_to_monitor:
+  - "第二次反垄断出手（叫停价格底线）→ 现货 <3.8 万即判失败"
+  - "能耗标准延期/降标/技改备案普遍豁免"
+  - "库存 2027Q1 突破 60 万吨"
+  - "通威高负债（74%、存续债 176 亿）→ 再融资/定增稀释"
+  - "期货贴水扩大、现货有价无市"
+analogies_to_study:
+  - case: "中国钢铁/煤炭 2016 供给侧改革"
+    logic: "政策强制去产能 + 能耗/环保标准做执行抓手 → 价格与龙头利润 V 形修复"
+    limits: "钢煤国企主导、地方财政利益可协调、产能老旧；光伏民企主导、产能新、地方 GDP 绑定、无需求端配合"
+  - case: "光伏 2011-2013 双反后出清（尚德/赛维破产）"
+    logic: "价格跌破现金成本后靠破产完成出清，龙头最终份额集中"
+    limits: "当年出清靠市场化破产 + 海外需求复苏；本轮叠加强制国标和反垄断约束"
+  - case: "2025-07 反内卷第一轮（3.47→5.2→3.2 万/吨完整回吐）"
+    logic: "同一行业同一政策工具，最近的失败样本"
+    limits: "当时无强制能耗国标、收储平台路线被反垄断击穿；本轮工具换成国标+并购"

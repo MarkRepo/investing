@@ -1,0 +1,494 @@
+slug: us-cbrs
+display_name: 'Cerebras Systems (NASDAQ: CBRS) 晶圆级AI推理'
+type: company
+created: '2026-11-13T13:02:48.908133+00:00'
+status: active
+stage: done
+canonical: true
+parent_topic: null
+monitoring_tier: dormant
+concepts: []
+scope:
+  geo: US
+  question: 'Cerebras Systems（Nasdaq: CBRS）2026-05 上市的晶圆级 AI 芯片+推理云公司，deep/US。研究切片：不含一级
+    pre-IPO 视角、不覆盖其上游晶圆代工/设备商本身。先验赌注：市场把 CBRS 当''英伟达推理替代品''给硬件倍数（IPO $185 → 首日 $386
+    → 现 ~$95，市值 ~$21B），但 Q3 已现结构反转——硬件收入同比 -11%、云与推理服务 +272%% 接棒，RPO $26.1B 远超 TTM
+    收入 $680M。核心命门：$26.1B RPO 的可兑性（对手方集中度/信用/可取消性）与推理云的真实毛利（自建数据中心+电力成本能否撑住）。赌注：短期看空（估值锚错配+客户集中度未定价），若
+    RPO 逐季转收入且云毛利转正的结构性证据出现则翻多。目标价赌注区间 $60-140。'
+  depth: deep
+  terminal: 买/卖/持有 + 期望收益(EV) + 目标价/介入纪律
+  ticker: US_CBRS
+  market: US
+  short_name: Cerebras
+  search_terms:
+  - Cerebras 晶圆级
+  - AI推理 算力
+  - CBRS 财报
+  - WSE 晶圆级引擎
+outputs_state:
+  00_primer:
+    version: 2
+    last_updated: '2026-11-13T14:47:24.637789+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids: null
+    last_error: null
+    critic_passed: true
+  c_investment_case:
+    version: 4
+    last_updated: '2026-11-13T14:59:09.310496+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-0bd26a
+    - mat-197127
+    - mat-21b26e
+    - mat-3bbb41
+    - mat-3c773c
+    - mat-475898
+    - mat-4b6a23
+    - mat-523683
+    - mat-63ff55
+    - mat-722df8
+    - mat-878964
+    - mat-88c7ee
+    - mat-b33103
+    - mat-be0d3e
+    - mat-c0894c
+    - mat-c9d31c
+    - mat-ca8d13
+    - mat-d7895c
+    - mat-de8c6b
+    - mat-e7693e
+    - mat-e8e1a3
+    - mat-ef6a48
+    last_error: null
+  07_decision_kit:
+    version: 4
+    last_updated: '2026-11-13T14:59:09.281970+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids: null
+    last_error: null
+  08_living_feed:
+    version: 2
+    last_updated: '2026-11-13T14:56:02.508663+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids: null
+    last_error: null
+  05-critic-review:
+    version: 1
+    last_updated: '2026-11-13T14:59:09.295464+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids: null
+    last_error: null
+parent_materials: []
+next_actions:
+- 研究已完成（verdict=approve）。结论：中性、无 edge、不建仓；$80 以下才考虑试探仓。
+- 若要跟踪：说「监控 us-cbrs」进 06-daily-monitor（7-14 天增量扫，盯 Q4 财报/减持/融资/OpenAI 芯片/Culper 回应）
+user_todos:
+- task: 下载 Cerebras 2026 Q3 财报 10-Q 与新闻稿全文（对手方集中度、RPO 拆分、GAAP/Core 桥接表）
+  priority: P0
+  info_tier: public
+  addresses:
+  - K1
+  - K2
+  source_hint: SEC EDGAR / investors.cerebras.ai
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-de11a4
+  coverage_note: 10-Q 原文已抽：RPO 26.1B/OpenAI MRA 条款/客户集中度/分部毛利/capex/权证冲减收入
+  last_fetch_note: 10-Q 原文已抽：RPO 26.1B/OpenAI MRA 条款/客户集中度/分部毛利/capex/权证冲减收入
+- task: 下载 2026 Q2、Q1 财报与电话会记录（分部毛利、回租系统说明、2027 三倍指引原文）
+  priority: P0
+  info_tier: public
+  addresses:
+  - K1
+  - K3
+  source_hint: SEC EDGAR / 电话会 transcript
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-0bd26a
+  coverage_note: Q2/Q1 8-K 业绩稿已抓；电话会 transcript 部分（Yahoo 转写）已入库
+  last_fetch_note: Q2/Q1 8-K 业绩稿已抓；电话会 transcript 部分（Yahoo 转写）已入库
+- task: 梳理 OpenAI–Cerebras 交易公开条款（$10B+/750MW/三年/2028；$1B 借款与权证条款）与后续修订
+  priority: P0
+  info_tier: public
+  addresses:
+  - K1
+  source_hint: Bloomberg/FT/CNBC/Next Platform/OpenAI 官方
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  coverage_note: 10-Q 原文 + Bloomberg/FT/Next Platform 已覆盖
+  last_fetch_note: 10-Q 原文 + Bloomberg/FT/Next Platform 已覆盖
+- task: 客户合同清单：OpenAI / G42 / Microsoft / Amazon / Oracle / Bilt / Meta / Mistral，逐家规模与起量时间
+  priority: P0
+  info_tier: half_public
+  addresses:
+  - K1
+  - K2
+  source_hint: 财报披露 + 新闻稿 + 电话会
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  coverage_note: 10-Q 客户表 + 8-K + CNBC 已覆盖 Microsoft/Amazon/Oracle/Bilt
+  last_fetch_note: 10-Q 客户表 + 8-K + CNBC 已覆盖 Microsoft/Amazon/Oracle/Bilt
+- task: 卖方一致预期与目标价分布（收入/EPS/目标价，含 11 月下调后的最新值）
+  priority: P0
+  info_tier: public
+  addresses:
+  - K2
+  source_hint: MarketBeat/MarketScreener/LSEG 汇总
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  coverage_note: MarketBeat/MarketScreener/Yahoo 已入库
+  last_fetch_note: MarketBeat/MarketScreener/Yahoo 已入库
+- task: 管理层与资本配置史：Feldman 的 SeaMicro 经历、历次承诺兑现记录、权证给客户的决策与稀释代价
+  priority: P0
+  info_tier: half_public
+  addresses:
+  - K4
+  source_hint: S-1 履历 + 访谈 + 卖方人物覆盖
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  coverage_note: S-1 原文 + Form 4 + Form 144 已入库；仍需 case 阶段定性判读
+  last_fetch_note: S-1 原文 + Form 4 + Form 144 已入库；仍需 case 阶段定性判读
+- task: 历史镜鉴：Graphcore/SambaNova/Groq/Tenstorrent 等 AI 芯片挑战者的商业结局与估值轨迹
+  priority: P1
+  info_tier: public
+  addresses:
+  - K5
+  source_hint: 媒体深度 + 收购公告
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  coverage_note: 已入库 chipstrat/supervised 两篇；内容偏薄，标部分满足
+  last_fetch_note: 已入库 chipstrat/supervised 两篇；内容偏薄，标部分满足
+- task: 台积电 5nm 产能分配与晶圆价格、WSE 单片成本结构（含 defect tolerance 的独立验证）
+  priority: P1
+  info_tier: hard
+  addresses:
+  - K3
+  source_hint: 半导体供应链访谈/研报
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  coverage_note: 已入库价格类材料；产能分配无一手源
+  last_fetch_note: 已入库价格类材料；产能分配无一手源
+- task: 700MW 数据中心容量的落地节奏、电力成本与 PPA、自建 vs 回租占比
+  priority: P0
+  info_tier: half_public
+  addresses:
+  - K3
+  source_hint: 财报/新闻稿/Reuters/当地政府公告
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  coverage_note: Reuters/官方/CNBC 口径已入库；PPA 与自建比例未披露
+  last_fetch_note: Reuters/官方/CNBC 口径已入库；PPA 与自建比例未披露
+- task: 推理芯片竞争格局最新（NVIDIA Rubin+Dynamo、Groq 被 acquihire、OpenAI-Broadcom Titan、TPU
+    外供、Etched）
+  priority: P0
+  info_tier: public
+  addresses:
+  - K5
+  source_hint: 媒体 + 厂商发布会 + The Next Platform 类深度
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  coverage_note: 已入库 CNBC/Next Platform/Groq 融资/GRoq acquihire
+  last_fetch_note: 已入库 CNBC/Next Platform/Groq 融资/GRoq acquihire
+- task: 推理 token 价格与单位成本的量化走势（$/MTok 曲线、Gartner 90% 降本预测的拆解）
+  priority: P1
+  info_tier: public
+  addresses:
+  - K3
+  - K5
+  source_hint: Gartner/AI 定价站/云厂商价目表
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  coverage_note: Gartner 90% 预测 + 定价站已入库
+  last_fetch_note: Gartner 90% 预测 + 定价站已入库
+- task: 锁定期后内部人减持明细（Form 144 / Form 4）与股本稀释、SBC 规模
+  priority: P1
+  info_tier: public
+  addresses:
+  - K4
+  source_hint: SEC Form 4/144
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  coverage_note: Form 4/144 + stocktitan + 财报中 SBC 已入库
+  last_fetch_note: Form 4/144 + stocktitan + 财报中 SBC 已入库
+- task: 出口管制与地缘：wafer-scale/大内存芯片是否被纳入对华管制；G42 关联的合规状态
+  priority: P2
+  info_tier: half_public
+  addresses:
+  - K1
+  source_hint: BIS 规则文本 + 律所简报
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  coverage_note: Morgan Lewis / BIS 解读已入库；未见点名 wafer-scale
+  last_fetch_note: Morgan Lewis / BIS 解读已入库；未见点名 wafer-scale
+- task: 抓 OpenAI 自身财务与算力承诺的可持续性分析（承诺总额 vs ARR vs 融资），量化 K1 对手方风险
+  priority: P0
+  info_tier: half_public
+  addresses:
+  - K1
+  source_hint: sacra.com/c/openai + futuresearch + FT/Bloomberg
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-e7693e
+  coverage_note: 已有 mat-e7693e/mat-de8c6b/mat-a50ca9 交叉核对（ARR 双口径 $500亿/$680亿、承诺倍数
+    13-28x、融资缩水 63%）
+  last_fetch_note: 已有 mat-e7693e/mat-de8c6b/mat-a50ca9 交叉核对（ARR 双口径 $500亿/$680亿、承诺倍数
+    13-28x、融资缩水 63%）
+- task: 建立"MW → 收入/资本开支/电力成本"的换算模型，反推 2027 三倍指引的产能假设（K3 命门）
+  priority: P0
+  info_tier: half_public
+  addresses:
+  - K3
+  source_hint: tomtunguz watts-in-store + dell'oro + 公司披露 MW
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-ef6a48
+  coverage_note: 已入库 mat-ef6a48（38GW→81GW 天花板）与 mat-3c773c，但两材料口径差 3 倍（$31B/GW vs
+    $100B/GW/年）已标为不可混用；精确换算模型数据缺失
+  last_fetch_note: 已入库 mat-ef6a48（38GW→81GW 天花板）与 mat-3c773c，但两材料口径差 3 倍（$31B/GW vs
+    $100B/GW/年）已标为不可混用；精确换算模型数据缺失
+- task: 逐家比对卖方 2027 分部模型（硬件/云拆分、Core vs GAAP 处理、倍数选择），形成 consensus 对照表
+  priority: P0
+  info_tier: half_public
+  addresses:
+  - K2
+  - K4
+  source_hint: Seeking Alpha / MarketBeat / StockAnalysis 汇总
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  coverage_note: mat-88c7ee 含 EV/2027 反推全表 + S&P 硬件 2026 -19% 假设；但无一家披露估值方法，已在 case
+    诚实标注
+  last_fetch_note: mat-88c7ee 含 EV/2027 反推全表 + S&P 硬件 2026 -19% 假设；但无一家披露估值方法，已在 case
+    诚实标注
+- task: 历史镜鉴实证：Graphcore 估值轨迹与出售对价、Solyndra 订单崩塌、NVIDIA 2018-19 库存周期复盘
+  priority: P1
+  info_tier: public
+  addresses:
+  - K5
+  source_hint: 深度报道与复盘文章
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  coverage_note: 已入库 WSJ/Graphcore/Sifted 三份：软银收购 >$6亿 vs 峰值 $28亿（约 -78%）；NVIDIA 2018-19
+    与 Solyndra 靠训练知识，已在 case 标注
+  last_fetch_note: 已入库 WSJ/Graphcore/Sifted 三份：软银收购 >$6亿 vs 峰值 $28亿（约 -78%）；NVIDIA
+    2018-19 与 Solyndra 靠训练知识，已在 case 标注
+- task: 做空论点与空头持仓核对（short interest、已公开空头报告），判断看空逻辑是否已被定价
+  priority: P1
+  info_tier: half_public
+  addresses:
+  - K2
+  - K5
+  source_hint: FINRA short interest + 空头报告
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  coverage_note: 已完成：Culper Research 2026-10-28 公开做空（芯片寿命 1.5-2.5年、PariPoser 材料指控），已补为盲点
+    5
+  last_fetch_note: 已完成：Culper Research 2026-10-28 公开做空（芯片寿命 1.5-2.5年、PariPoser 材料指控），已补为盲点
+    5
+- task: 03 抽取完成：35 份 findings 已落盘（材料 68 份，processed 37）
+  priority: P0
+  info_tier: public
+  addresses:
+  - K1
+  source_hint: ''
+  status: done
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+- task: 04 合成完成：primer v1 + c_investment_case v1 + 07_decision_kit + thesis_v1 + decomposition_v1
+  priority: P0
+  info_tier: public
+  addresses:
+  - K1
+  source_hint: ''
+  status: done
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+- task: 补同业 EV/S 集：逐家拉 NVIDIA/AVGO/AMD/CRWV/NBIS 的净现金与 EV/S（当前只有 P/S，口径差 39%）
+  priority: P0
+  info_tier: public
+  addresses:
+  - K3
+  source_hint: market_data 扩展字段或逐家财报
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  coverage_note: 已完成：yfinance 逐家拉净现金自算，NVDA 12.8x/AVGO 18.9x/AMD 19.4x/CRWV 9.1x/NBIS
+    23.6x/CBRS 24.9x(前瞻 6.8x)；按增速归一 CBRS 0.26≈CRWV 0.25，已写入环②
+  last_fetch_note: 已完成：yfinance 逐家拉净现金自算，NVDA 12.8x/AVGO 18.9x/AMD 19.4x/CRWV 9.1x/NBIS
+    23.6x/CBRS 24.9x(前瞻 6.8x)；按增速归一 CBRS 0.26≈CRWV 0.25，已写入环②
+- task: 把 Groq 并购对价（约 $200 亿）作为估值下限纳入情景表——CBRS 当前 EV $19.8B 已接近该量级
+  priority: P1
+  info_tier: half_public
+  addresses:
+  - K5
+  source_hint: Groq 交易公开报道
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  coverage_note: 并购地板价已纳入情景讨论
+  last_fetch_note: 已完成：Groq 对价约 $200 亿 ≈ CBRS 当前 EV $19.9B 的 99%；若以 1.0x/1.5x/2.0x
+    对价被收购，对应每股 $113/$154/$195。已写入环⑤并购托底段
+- task: 重做概率分布命名：把"深度空"（2028 收入仍 $1.7B，对 2026 是 +79%）改名为"增速失速"
+  priority: P1
+  info_tier: public
+  addresses:
+  - K2
+  source_hint: 本 case 内部
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  coverage_note: 命名已修正
+  last_fetch_note: 已完成：深度空改名为"增速失速"（2028 收入仍 $1.7B = 对 2026 +79%），并说明"空"的是倍数不是收入
+suggested_drilldowns: []
+monitoring:
+  enabled: false
+  cadence: daily
+critic:
+  verdict: approve
+  summary: 补料后复评：同业 EV/S 已一手补齐，估值锚不再单点承重；补齐的数据反证了作者的看空 delta（仅 -7%），结论已修正为中性无 edge。
+  at: '2026-11-13T14:59:35.572768+00:00'
+  thesis_version: 3
+  next_stage: done
+decomposition:
+  current_version: 1
+  last_updated: '2026-11-13T14:06:00.451016+00:00'
+  history:
+  - version: 0
+    stage_set_at: 00-research-pending
+    set_at: '2026-11-13T13:10:01.138755+00:00'
+    summary: 命门1=$26.1B RPO 的可兑现比例与对手方结构(低); 命门2=云业务真实单位经济能否站上 50% 毛利(中); 命门3=晶圆级延迟优势的可商品化速度(中)
+    convergence_status: open
+  - version: 1
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-11-13T14:06:00.451200+00:00'
+    summary: 命门1=RPO 净值侵蚀速度(中高); 命门2=云毛利改善真伪/折旧时间差(中高); 命门3a=供给侧依赖GPU(中高); 命门3b=OpenAI自研(中高)
+    convergence_status: converged
+    changelog: 命门1重写(从能兑现多少→每月被吃掉多少,低→中高);命门2压缩为折旧子问题;命门3拆分供给侧/需求侧;新增命门2折旧时间差;primer新增2条(5a
+      prefill/decode, 9a三条路线)
+thesis:
+  current_version: 4
+  last_updated: '2026-11-13T15:00:03.848628+00:00'
+  history:
+  - version: 0
+    stage_set_at: 01-roadmap-pending
+    set_at: '2026-11-13T13:08:57.613402+00:00'
+    summary: 晶圆级推理技术真实，但 $26.1B RPO 的"significant amount"来自 OpenAI 一家（750MW 合同承诺+$1B
+      客户借款+N 类权证）；Q3 硬件 GAAP 收入 -29%、毛利 -84%，增长换成重资产低毛利云。$96($21B) 把未证明的订单簿当现金流——中性偏空、不建仓；backlog
+      真实分散 + 云核心毛利站稳 50% 才翻多。 把未证明的订单簿当现金流——中性偏空、不建仓，backlog 真实分散+云核心毛利站稳 50% 才翻多。
+    prescan_status: partial
+    prescan_failure_reason: prescan 校准率 82%（14/17，含 0 条已覆盖跳过），低于满分但高于失败阈值 50%
+  - version: 1
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-11-13T14:05:07.097692+00:00'
+    summary: 晶圆级推理技术真实，但 $261 亿 RPO 正被「交付延迟按天缩短合同期」静默侵蚀（10-Q 自认交付违约、服务信用 10/1 起累积），折旧尚未压入成本、表外另有
+      $85 亿租约。现价 $97.75 定价的是「打折的三倍」而非「三倍在缩水」——中性偏空不建仓，$82 以下设条件买入框。
+  - version: 2
+    stage_set_at: 05-critic-review
+    set_at: '2026-11-13T14:44:58.453076+00:00'
+    summary: 晶圆级推理技术真实，但 $261 亿 RPO 正被「交付延迟按天缩短合同期」静默侵蚀；折旧未压入成本、表外另有 $85 亿租约，叠加做空方对芯片
+      1.5-2.5 年寿命的指控。按概率加权 2027 收入 $2.32B / 2028 $2.92B（增速仅 26%）、给 6.5x 2028 EV/S，E[PV]=$68
+      vs 现价 $97.75。不建仓，$63 以下设条件买入框。
+  - version: 3
+    stage_set_at: 05-critic-review
+    set_at: '2026-11-13T14:54:29.561005+00:00'
+    summary: 技术真实、增长真实，但我的中性情景加权算出 2028 每股 $108.8，与股价 $108.02 几乎相同——我对 2028 的判断与市场一致，没有
+      edge。不建仓只是因为要求 12% 年化回报（折现后 $86.7），不是看空。$80 以下才考虑试探仓；下行非对称（RPO 按天下修、折旧未压入、芯片寿命指控）是唯一真实理由。
+  - version: 4
+    stage_set_at: 05-critic-review
+    set_at: '2026-11-13T15:00:03.848837+00:00'
+    summary: 评审后的最终结论：中性、无 edge。市场给的 6.8x 前瞻 EV/S 按增速归一后与 CoreWeave 的 neocloud 价位几乎相同（0.26
+      vs 0.25），我对 2028 的加权判断（每股 $108.8）与股价 $108.02 一致——我没有信息优势。不建仓只因要求 12% 年化回报。$80
+      以下才考虑试探仓，不做空（有并购托底）。
+stage_history:
+- stage: 01-roadmap-pending
+  entered_at: '2026-11-13T13:10:19.233970+00:00'
+  exited_at: '2026-11-13T13:28:02.114403+00:00'
+  gap_snapshot:
+    uncovered_ks:
+    - K1
+    - K2
+    - K3
+    - K4
+    - K5
+    uncovered_ring_inputs:
+    - biz-moat-unit-econ
+    - mgmt-capital-alloc
+    - consensus
+    - bull-bear
+    - historical-mirror
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 03-extracting
+  entered_at: '2026-11-13T13:28:02.114403+00:00'
+  exited_at: '2026-11-13T13:44:20.957169+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 5
+    empty_pending_decision: 0
+- stage: 04-synthesizing
+  entered_at: '2026-11-13T13:44:20.957169+00:00'
+  exited_at: '2026-11-13T14:10:01.004982+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 5
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-11-13T14:10:01.004982+00:00'
+  exited_at: null
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0

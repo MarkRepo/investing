@@ -1,16 +1,22 @@
-as_of_regime_version: 3
-regime_composite: 临床期无收入biotech=超长久期资产,对贴现率+风险偏好双敏感;当前regime下spec小盘biotech估值受流动性/risk-on程度支配
+as_of_regime_version: 4
+regime_composite: 临床期biotech=超长久期资产,rate/liquidity beta双高;regime v4(加息式熊陡、10Y实际利率2.43%新高、9/16加息)压估值乘数,决定建仓节奏(分批、试探档)而非方向——方向由2027
+  VANQUISH读出二元决定;已完成融资故对融资窗口关闭不敏感
 depends_on_states:
 - conclusion: rates_us
-  state: 实际利率高位/降息路径未定
+  state: 高位·官方/市场/长端同向再上·再通胀式熊陡(2s10s+34bp)·10Y实际利率2.43创周期新高
   role: load_bearing
-- conclusion: risk_appetite
-  state: risk-on程度决定spec biotech估值
-  role: load_bearing
-discount_rate: null
+- conclusion: liquidity_us
+  state: 偏松但缓冲抽干·RRP近零·MOVE解压=没有减震器的宽松
+  role: confirming
+discount_rate:
+  method: 读出时情景期望值.7按1年门槛回报折现
+  risk_free: 10Y实际利率2.43%(regime v4)
+  applied_wacc: 0.15
+  rate_sensitivity: 门槛10%/15%/20%→.4/.6/.9（±5pp仅±$2,远小于临床二元）
+  source_input: global-macro-rates-liquidity regime v4
 slug: us-viking-vktx
 variant: opus4.8
-stamped_at: '2026-07-22T07:37:40.889496+00:00'
+stamped_at: '2026-09-30T12:19:20.484215+00:00'
 stale: true
-stale_reason: 依赖的『实际利率高位/降息路径未定』已变『高位·官方/市场/长端同向再上·再通胀式熊陡(2s10s+34bp)·10Y实际利率2.43创周期新高』(regime
-  v3→v4)
+stale_reason: 依赖的『高位·官方/市场/长端同向再上·再通胀式熊陡(2s10s+34bp)·10Y实际利率2.43创周期新高』已变『重启加息(3.75-4.00%)·官方市场双鹰加码·长端10月尖峰(5.31)后高位震荡·5y5y锚定=Fed信誉完好』(regime
+  v4→v5)

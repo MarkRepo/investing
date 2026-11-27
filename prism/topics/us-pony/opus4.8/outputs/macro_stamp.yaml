@@ -1,0 +1,21 @@
+as_of_regime_version: 5
+regime_composite: 美再紧缩+流动性由松转紧+fragility high：对亏损期长久期成长股（PONY）为逆风；人民币偏强与中国宽货币为局部顺风
+depends_on_states:
+- conclusion: liquidity_us
+  state: 由松转紧第一阶段·净流动性首降
+  role: load_bearing
+- conclusion: rates_us
+  state: 重启加息3.75-4.00%·长端高位震荡
+  role: load_bearing
+- conclusion: fragility
+  state: high·股票vol为最后未破缓冲
+  role: confirming
+- conclusion: fx_cny
+  state: 人民币真强(资金流驱动)
+  role: confirming
+discount_rate: null
+slug: us-pony
+variant: opus4.8
+stamped_at: '2026-11-25T01:07:42.048631+00:00'
+stale: false
+stale_reason: null

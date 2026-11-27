@@ -1,17 +1,20 @@
-as_of_regime_version: 3
-regime_composite: pre-revenue 超长久期 biotech：贴现率与风险偏好双高敏感；估值=管线rNPV，利率上行/risk-off直接杀估值。现价已derate
-  38%部分已反映紧缩。
+as_of_regime_version: 5
+regime_composite: v5 再紧缩体制延续且再强化：Fed 2026-09 重启加息(3.75-4.00%)；10Y 名义 5.10%、10Y 实际利率 2.86%（11-12，较 10-29 的 2.63% 再上 23bp，10-05 峰 2.95% 后曾回吐、现二次走高）；pre-revenue 超长久期 biotech 仍受贴现率+风险偏好双杀。GPCR 年内 -71%→现 -69%，11/13 收 $20.00。
 depends_on_states:
 - conclusion: rates_us
-  state: 关注实际利率方向（下行利好长久期biotech）
+  state: 重启加息+10Y实际利率2.86%(11-12)二次走高，逼近10-05周期峰2.95
   role: load_bearing
 - conclusion: risk_appetite
-  state: biotech风险偏好（risk-on利好）
-  role: load_bearing
-discount_rate: null
+  state: biotech风险偏好偏弱(MOVE~100,HY走阔,VIX未跟)；11/9 FDA GLP-1 全类 NAION 警告压制减肥药板块情绪
+  role: confirming
+discount_rate:
+  risk_free: 5.1
+  applied_wacc: 11.5
+  rate_sensitivity: 股权成本±50bp→资产倍数约±6%→E[顶线每ADS]约±$1.0（年化约±3pp）
+  source_input: 10Y实际利率2.86%(DFII10,11-12)+盈亏平衡~2.24%+高β风险溢价~6.4%
+  revision_note: v3 用 11.0%（实际利率 2.63%）；本次因 10Y 实际利率二次走高至 2.86% 上调至 11.5%
 slug: us-structure-gpcr
 variant: opus4.8
-stamped_at: '2026-07-22T08:35:24.843285+00:00'
-stale: true
-stale_reason: 依赖的『关注实际利率方向（下行利好长久期biotech）』已变『高位·官方/市场/长端同向再上·再通胀式熊陡(2s10s+34bp)·10Y实际利率2.43创周期新高』(regime
-  v3→v4)
+stamped_at: '2026-11-15T19:40:00.000000+00:00'
+stale: false
+stale_reason: null

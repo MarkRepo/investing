@@ -29,7 +29,8 @@
   {%- endmacro %}
   <nav class="top">
     {# 研究 是 /prism 整段的 brand 根；仪表盘与宏观层子树各有独立 nav 入口，故从研究的高亮里排除，避免同时点亮 #}
-    {{ _navlink('/prism', '研究', 'brand', excludes=['/prism/dashboard', '/prism/global-macro-rates-liquidity', '/prism/notes']) }}
+    {{ _navlink('/prism', '研究', 'brand', excludes=['/prism/dashboard', '/prism/global-macro-rates-liquidity', '/prism/notes', '/prism/radar']) }}
+    {{ _navlink('/prism/radar', '雷达') }}
     {{ _navlink('/prism/dashboard', '仪表盘') }}
     {{ _navlink('/prism/global-macro-rates-liquidity/opus4.8', '宏观层') }}
     {{ _navlink('/financials', '财务') }}

@@ -3,113 +3,138 @@ variant: opus4.8
 topic_type: company
 display_name: Viking Therapeutics (VKTX)
 ticker: US_VKTX
-generated: 2026-07-22T00:00:00Z
-version: 2
-data_freshness: 2026-Q1 + 2026-07-22（05-critic 兜底 web-search）
-prior_version_note: v1 判标准档买入/EV+98%；v2 经 base rate 检验降为观望/极小仓/EV+8%
+generated: 2026-11-24T00:00:00Z
+version: 4
+data_freshness: 2026-Q3 财报+电话会(10-28) + ObesityWeek(11-15) + 竞品/价格(LLY/NVO Q3、诺和2027降价) + 行情 2026-11-23 收盘
+prior_version_note: v1 标准档买入/EV+98% → v2 观望/EV+8% → v3 小仓 accumulate/EV+47% → v4（2026-11-24 重新评估+独立 chain-critic）持有试探仓：临床概率不变，成功档价值被价格通缩/retatrutide/维持标签推迟/上市推迟压低约20%，读出期望 $46.7→$37.7
 
 buy_box:
-  strong_buy_max: 25
-  accumulate_min: 25
-  accumulate_max: 32
-  hold_min: 32
-  hold_max: 48
-  current_price: 37.95
-  price_as_of: 2026-07-21
-  current_zone: hold   # v1=accumulate；v2 下修——现价高于 Goldman 风险调整低锚 $30、多头无 edge
+  strong_buy_max: 20      # 隐含"有竞争力"概率≤31%；须与XBI同步下跌且无kill触发
+  accumulate_min: 20
+  accumulate_max: 28      # = 折现期望 $32.3 / 1.14（与v3同一安全边际口径）
+  hold_min: 28
+  hold_max: 32            # ≈ 15%门槛1.1年折现期望值，edge耗尽
+  current_price: 27.69
+  price_as_of: 2026-11-23
+  current_zone: hold      # 11/23收$27.69贴$28上沿、11/24盘中~$29已入持有区→按持有处理（保守口径）
 
 position_framework:
-  position_tier: 试探/观望
-  sizing_rationale: EV 从 v1 +98% 重算至 +8%（$10B 结局概率被 base rate 打回 9-15% vs 市场隐含 38%、稀释打进 base/muddle、bear 打深）；+8% EV 配 40% 的 -76% 尾 = 赔率不足；现价高于可信低锚 $30 → 现价观望不买，≤$30 才转小仓投机
-  initial_max_pct: 1.5   # 现价观望为主，0-1.5%；已持有则减到极小核心期权仓
-  full_max_pct: 3        # 仅在 ≤$30 赔率转正后逐步到此上限
-  add_ladder_prices: [30, 25]
-  max_cluster_pct: 10    # v1=12，v2 收紧
+  position_tier: 试探
+  sizing_rationale: 扣15%门槛超额仅+11~17%（v3 +28%），已贴近"成功值再压15%即归零"的敏感区；二元（33%概率亏48-87%）；读出~2027-Q4约12-13个月；regime v5加息+大盘修正 → 持有现有试探仓，不追；≤$28收盘小额加，≤$20且与板块同步才升标准档
+  initial_max_pct: 2
+  full_max_pct: 3
+  add_ladder_prices: [26, 23]
+  max_cluster_pct: 10
 
 valuation_models:
-  - name: rnpv_independent
-    label: rNPV 独立开发（皮下峰值销售×份额×成功概率×折现−未来烧钱）
-    bull_fair_value: [90, 130]      # 需未风险调整 ~$21.6B 峰值 [mat-30b367]
-    base_fair_value: [40, 60]
-    bear_fair_value: [8, 18]
-  - name: sellside_risk_adjusted
-    label: 卖方风险调整锚（Goldman $2.8B 峰值→PT $30，低于现价）[mat-689a68]
-    bull_fair_value: [null, null]
-    base_fair_value: [30, 30]
-    bear_fair_value: [null, null]
+  - name: scenario_value_at_readout
+    label: 读出时情景价值（~2027-Q4）；期望$37.7，15%门槛1.1年折现$32.3；峰值×2.05x（上市~2029年中）
+    bull_fair_value: [57.6, 101.8]   # 强档独立$57.6 / 被收购$101.8，混合$70.9
+    base_fair_value: [35.4, 35.4]
+    bear_fair_value: [3.5, 14.5]
+  - name: sellside_consensus
+    label: 卖方目标（Yahoo 19家：均值$95/中位$95/低$34/高$125；Canaccord $118(10-31)、UBS $94(10-15)、Truist $85(10-07)）
+    bull_fair_value: [118, 125]
+    base_fair_value: [85, 95]
+    bear_fair_value: [34, 34]
   - name: ma_comps_metsera
-    label: 并购可比（Metsera ~$100亿；$10B 结局 base rate 仅 9-15%，买家池 2-3 家）
-    bull_fair_value: [120, 172]
-    base_fair_value: [70, 86]
-    bear_fair_value: [40, null]
-  - name: cash_floor_sotp
-    label: 现金地板+管线残值 SOTP（读出前烧尽+稀释后下行保护线走薄）
+    label: 并购可比（竞拍$120-150亿÷132.6M≈$90-113/股）——仅作强成功档附加期权，被收购概率30%
+    bull_fair_value: [90, 113]
+    base_fair_value: [null, null]
+    bear_fair_value: [null, null]
+  - name: cash_floor
+    label: 现金地板（今天 $9.6亿/127.5M≈$7.5，扣可转债≈$5.5；读出时扣可转债后≈$0）
     bull_fair_value: [null, null]
-    base_fair_value: [12, 20]
-    bear_fair_value: [8, 12]
+    base_fair_value: [5.5, 7.5]
+    bear_fair_value: [0, 3.5]
 
 scenarios:
-  - name: bull
-    desc: 78周强 + 真 $12-18B 竞拍收购
-    prob: 0.11
-    target: 120
-    return_pct: 216
-  - name: base_up
-    desc: 三期达标 + $10B 并购 或 强独立 rNPV
-    prob: 0.18
-    target: 70
-    return_pct: 84
-  - name: muddle
-    desc: 达标但稀释15-25% + 无溢价并购 + 竞争挤压
-    prob: 0.31
-    target: 38
-    return_pct: 0
-  - name: bear
-    desc: 三期miss/安全信号/读出前深度稀释
-    prob: 0.40
-    target: 9
-    return_pct: -76
-expected_return_pct: 8.5   # v1=98；负偏双峰，40% 概率 -76%
+  - name: strong
+    desc: VANQUISH-1 ≥18%安慰剂调整、干净；维持方案后续补充申请；含30%被收购可能
+    prob: 0.30
+    target: 70.9
+    return_pct: 156
+  - name: competitive
+    desc: 15-18%、耐受可接受，第5-6个进入者独立/合作商业化
+    prob: 0.37
+    target: 35.4
+    return_pct: 28
+  - name: mediocre
+    desc: 统计学达标但<15%或停药率/安全性拖累
+    prob: 0.20
+    target: 14.5
+    return_pct: -48
+  - name: fail
+    desc: 主终点miss或安全信号；读出时现金≈可转债，剩残值
+    prob: 0.13
+    target: 3.5
+    return_pct: -87
+expected_return_pct: 36   # 到读出（~1.1年）未折现，基于$27.69；扣15%门槛后超额+17%（$29时+11%）；成功两档再压15%→超额+3%
 
 kill_criteria:
-  - id: vanquish_miss
-    description: VANQUISH-1/2 78周减重<15%(安慰剂调整)或停药率>20%或安全信号→兑现Bear(-76%)
+  - id: vanquish1_miss
+    description: VANQUISH-1 17.5mg 78周安慰剂调整<15%，或AE停药>10%，或安全信号→清仓或减至残值仓
     status: pending
-    check_at: 2027
-  - id: deep_dilution
-    description: 读出前>15%折价大额增发或runway警告→Muddle兑现、进一步压EV(近乎必然事件、非尾部)
+    check_at: 2027-Q4
+  - id: vanquish2_miss
+    description: VANQUISH-2（肥胖+T2D）安慰剂调整<10%→下调一档
     status: pending
-    check_at: 2026-Q4
+    check_at: 2027-H2~2028-Q1
+  - id: pre_readout_raise
+    description: 读出前再有>$1.5亿股权融资或ATM持续大额使用→仓位砍半（截至Q3未触发）
+    status: pending
+    check_at: ongoing→2027-Q4
+  - id: burn_overrun
+    description: （v4新增）任一季度经营现金流出>$1.8亿，或2027年现金消耗指引>$6.5亿→读出前融资概率上升，重算现金地板
+    status: pending
+    check_at: 2027-02
   - id: oral_liability
-    description: 口服三期显著落后orforglipron/aleniglipron且耐受无优势→命门3转实锤负债
-    status: pending
-    check_at: 2027
+    description: 口服三期2027-Q1前未启动→命门3转负。2026-10 SUNRISE-1/2 已启动（剂量收窄至27.5/35/55mg）→解除
+    status: expired
+    check_at: 2026-10
+  - id: deep_dilution
+    description: （v2设）读出前>15%折价大额增发。2026-09-24字面触发但含义相反→结项
+    status: expired
+    check_at: 2026-09-24
 
-flip_up_triggers:   # v2 新增——观望转买入的上行信号
+flip_up_triggers:
   - id: buyer_named
-    description: 诺和/默沙东具名实质尽调或要约→反转观望转买入(右尾兑现、踏空风险)
+    description: 具名买家实质尽调或要约→升标准档（诺和/辉瑞已用早期资产补缺口，概率下降）
     status: pending
     check_at: ongoing
   - id: price_to_floor
-    description: 股价跌至≤$30(Goldman风险调整锚)→赔率转正、转小仓投机
+    description: v4阈值≤$20且与XBI同步下跌、无kill触发→升标准档。注：11/20收$24.77字面触发v3的≤$25，但v3框已在10/28电话会后失效，不按v3升档
     status: pending
     check_at: ongoing
+  - id: maintenance_in_initial_nda
+    description: 维持方案（隔周/每月）确认进入首个NDA→差异化坐实，升回accumulate（CEO 10/28称更可能作补充申请）
+    status: pending
+    check_at: 2027
+  - id: sellside_rnpv
+    description: 逐家卖方rNPV显示独立成功价值明显高于本case $57.6→重算价值桥
+    status: pending
+    check_at: P0深挖
 
 signposts:
-  - date: 2026-Q4
-    event: 口服三期是否如期启动(已滑期)+维持研究数据 + ATM动用/增发节奏(惜发→急发=WMBT-3兑现最早信号)
-    bull_signal: 按期启动+维持数据好+无急发稀释
-    bear_signal: 再滑期+停药反弹严重+急发折价增发
+  - date: 2026-12_2027-01
+    event: Piper(12/1-3)/JPM(1/11-14)会议口径：VANQUISH topline具体季度、维持方案监管路径
+    bull_signal: topline明确在2027-Q3/Q4初、维持方案可进首个NDA
+    bear_signal: topline滑向2028、维持方案只作补充
     triggered: null
-  - date: 2026-H2_2027
-    event: 并购传闻/具名买家(诺和最可能)尽调——观望立场的最大上行风险
-    bull_signal: 诺和/默沙东具名尽调或实质要约
-    bear_signal: 主要买家明确退出
+  - date: 2027-02
+    event: Q4财报：2027现金消耗指引、VK3019 SAD、VANQUISH延伸期启动
+    bull_signal: 消耗≤$5亿/年、ATM未用
+    bear_signal: 消耗>$6.5亿/年或读出前融资
     triggered: null
-  - date: 2027
-    event: VANQUISH-1/2 皮下三期 topline(核心临床开关)
-    bull_signal: 78周减重≥15%安慰剂调整+清洁安全/停药率
-    bear_signal: 减重miss或AE停药率高或安全信号
+  - date: 2027-Q1
+    event: retatrutide递交FDA；诺和降价落地后的净价；CagriSema定价
+    bull_signal: 净价企稳、incretin市场量增覆盖价跌
+    bear_signal: 净价继续下滑、后进入者放量慢（Foundayo式）
+    triggered: null
+  - date: 2027-Q4
+    event: VANQUISH-1 皮下三期78周topline（核心开关，时点为推断）
+    bull_signal: 17.5mg ≥18%安慰剂调整且AE停药低
+    bear_signal: <15%或停药率>10%或安全信号
     triggered: null
 
 cluster_tags: [glp1-obesity, clinical-biotech, ma-target, oral-glp1]
@@ -121,22 +146,25 @@ chain_links:
   r5_has_kill_signpost: true
 
 honest_gaps:
+  - ring: 4
+    kind: training-estimate
+    note: 78周档位概率（统计达标~87%、≥15%条件~77%、强档30%）基于~180人维持研究小样本+替尔泊肽SURMOUNT对标推断
   - ring: 2
     kind: data-missing
-    note: 逐家券商 rNPV/PoS model 逐项拆解在付费墙后未取(仅有 Goldman 风险调整峰值$2.8B/PT$30 + 乐观$21.6B 两端锚);需用户一手研报
+    note: 逐家券商rNPV未取；成功档价值来自4.3a价值桥（峰值销售与2.05x倍数为训练知识估算，价格通缩-10%为判断）；edge对此高度敏感
+  - ring: 5
+    kind: data-missing
+    note: VANQUISH-1/2 topline精确季度未披露（公司口径"2027完成"，分析师称"下半年偏后"），2027-Q4为推断
   - ring: 1
     kind: data-missing
-    note: SEC 2025 proxy(vktx-20250408)正文精确持股%与comp逐项需一手fetch;insider口径冲突2.79%vs5.30%待裁决
-  - ring: 4
-    kind: inference
-    note: "$10B结局base rate 9-15%为跨案例统计推断(非VKTX专项);乐观峰值$21.6B来自三手源confidence0.5"
+    note: Q3 10-Q的ATM使用与精确经营现金流未一手核对（现金消耗由现金余额倒推）
 
 market_implied:
-  metric: implied_prob_of_10b_outcome
-  value: 0.38
+  metric: implied_prob_competitive_78wk
+  value: 0.54   # $27.69、15%门槛1.1年；$29时0.58
 
 my_vs_market_delta:
-  metric: implied_prob_of_10b_outcome
-  my_value: 0.12          # v1=0.52；base rate 拆解后 9-15% 取中枢
-  delta: "-26pct"          # v1=+14pct(long)；v2 反向
-  direction: neutral       # 多头edge反向；但不做空(临床base rate高、右尾轧空风险)
+  metric: implied_prob_competitive_78wk
+  my_value: 0.67
+  delta: "+13pct"
+  direction: long

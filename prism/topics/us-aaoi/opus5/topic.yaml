@@ -3,10 +3,10 @@ display_name: Applied Optoelectronics 应用光电 (AAOI)
 type: company
 created: '2026-08-26T10:29:17.409618+00:00'
 status: active
-stage: 04-post-synthesis
+stage: 02-gather-materials
 canonical: true
 parent_topic: null
-monitoring_tier: dormant
+monitoring_tier: watch
 concepts: []
 scope:
   geo: US
@@ -25,14 +25,16 @@ scope:
   - AAOI DOCSIS 4.0
 outputs_state:
   00_primer:
-    version: 1
-    last_updated: '2026-08-27T10:22:40.716722+00:00'
+    version: 2
+    last_updated: '2026-11-20T08:22:44.987243+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
     - mat-03e60b
     - mat-1658c3
     - mat-2ab035
+    - mat-3b6c32
+    - mat-3cc7f2
     - mat-4485a1
     - mat-4e8a59
     - mat-605d0d
@@ -42,77 +44,93 @@ outputs_state:
     - mat-89a180
     - mat-8c27ad
     - mat-c38dd9
+    - mat-db7dc1
     - mat-e575c5
     - mat-e7e8f2
     - mat-fb4005
     last_error: null
     critic_passed: true
   c_investment_case:
-    version: 2
-    last_updated: '2026-09-02T03:21:42.457065+00:00'
+    version: 4
+    last_updated: '2026-11-20T01:37:10.999358+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
     - mat-03e60b
     - mat-1658c3
-    - mat-2ab035
-    - mat-3ea4b8
+    - mat-37757a
+    - mat-3b3a11
+    - mat-3def15
+    - mat-41683c
     - mat-4485a1
     - mat-4e8a59
-    - mat-605d0d
-    - mat-7163f5
-    - mat-76fc11
+    - mat-6a2828
+    - mat-76d9af
+    - mat-76efaa
     - mat-7d45cd
-    - mat-7d8079
-    - mat-89a180
-    - mat-8c27ad
-    - mat-c38dd9
+    - mat-bac87b
     - mat-d9c8af
-    - mat-e575c5
     - mat-e7e8f2
     - mat-fb4005
     last_error: null
     critic_passed: true
   07_decision_kit:
-    version: 2
-    last_updated: '2026-09-02T03:21:42.475992+00:00'
+    version: 4
+    last_updated: '2026-11-20T01:37:11.023398+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
     - mat-03e60b
     - mat-1658c3
-    - mat-2ab035
-    - mat-3ea4b8
+    - mat-37757a
+    - mat-3b3a11
+    - mat-3def15
+    - mat-41683c
     - mat-4485a1
     - mat-4e8a59
-    - mat-605d0d
-    - mat-7163f5
-    - mat-76fc11
+    - mat-6a2828
+    - mat-76d9af
+    - mat-76efaa
     - mat-7d45cd
-    - mat-7d8079
-    - mat-89a180
-    - mat-8c27ad
-    - mat-c38dd9
+    - mat-bac87b
     - mat-d9c8af
-    - mat-e575c5
     - mat-e7e8f2
     - mat-fb4005
     last_error: null
   08_living_feed:
-    version: 1
-    last_updated: '2026-09-02T03:21:42.494896+00:00'
+    version: 4
+    last_updated: '2026-11-20T05:16:27.850290+00:00'
     status: fresh
     data_freshness: null
-    referenced_mat_ids: null
+    referenced_mat_ids:
+    - mat-03e60b
+    - mat-1658c3
+    - mat-37757a
+    - mat-3b3a11
+    - mat-3def15
+    - mat-41683c
+    - mat-4485a1
+    - mat-4e8a59
+    - mat-6a2828
+    - mat-76d9af
+    - mat-76efaa
+    - mat-7d45cd
+    - mat-bac87b
+    - mat-d9c8af
+    - mat-e7e8f2
+    - mat-fb4005
     last_error: null
 parent_materials: []
 next_actions:
-- thesis_v2 + decomposition_v2 + c_investment_case v2 + 07_decision_kit v2 已落盘并登记；05-critic
-  的 request-more 已应答（九条缺陷七修两转持久缺口）
-- 可选：再跑一轮 05-critic 对抗式复审（说「评审 us-aaoi」），验证 v2 是否仍有单线承重
-- 2026-11-04 Q3'26 财报为下一个决策点：Q4 指引 + FY26 出口 GM vs FY27 稳态 GM 分离 + K9 第三大客户集中度首查
-- P1 低成本缺口：拉 FY2021 10-K 补 FY2020/FY2021 数据中心分部收入与毛利率，补完九年弧线中间空档
-- 'primer 待补第 18 节「纵向对标法」（decomposition_v2 入门目标 #13，尚未写入 primer）'
+- 【跟踪已接上 2026-11-20】watchlist 加入 us-aaoi(scope=topic) + monitoring_tier=dormant→watch；monitor
+  scan 现可扫到 6 条 signpost / 12 条 kill，unparseable=0（原 3 条 check_at=每季 永不会触发，已改为 2027-02）。
+- 【裁决点 2027-02】Q4'26 财报：非 GAAP 营业利润率 ≥10% 确认 / <7% 证伪（opm_below_7）。这是全案唯一能把「Q4 指引可信」与「不可信」分开的事件。同时看
+  q4_2026_revenue_miss(<$385M) / q4_2026_beat_460m(≥$460M)。
+- 【2026-12】$550M ATM 发行节奏与均价——公司是持续边际卖方；价格越低同样金额发越多股（dilution_breach_110m）。
+- 【2027-01】第二个超大规模长约是否签署（CEO 称数周内、可能大 5 倍）+ 2027-01-15 转债赎回权日（转换价 $43.31，现价已低 8.9%，转股权正在归零）。
+- 【待办清理】user_todos 已关掉 7 条被 v4 取代的陈旧项；现存活 P0 三条：Q4 财报营业利润率 / 分部毛利率 / LTA 让价幅度。
+- 【主动事项】roadmap 尚未闭环 K10（Q3 毛利率 miss 归因，0 证据）/ K11（长约让价，0 证据）/ K12（倍数）/ K13（opex 去杠杆）——四条由
+  set_thesis 反向检查自动生成，非收料任务。
 user_todos:
 - task: AAOI FY2025 10-K + 2026Q1/Q2 10-Q 原文（分段收入、分段毛利率、前十客户集中度、封面股数、2030 转债条款）
   priority: P0
@@ -327,7 +345,7 @@ user_todos:
   addresses:
   - K1
   source_hint: USTR / 商务部公告 + Fierce/LightReading 原报道
-  status: pending
+  status: done
   fetch_status: fetched
   fetch_attempts: 2
   disposition: undecided
@@ -335,6 +353,13 @@ user_todos:
     主导，禁止进口新型号中国数据中心组件/光模块」，官员拟今年内发布、仍可能被修改或搁置；非关税、非已生效法规。Cignal AI 同日拆解量化（旭创 1Q26
     datacom 组件 $2.6B=34% 份额、中国厂合计约60%；AAOI 仅 $81M≈旭创1/32；卡口在组装/测试/合格产能而非光芯片；Cignal
     不预期该措施落地）→ mat-fb4005/mat-605d0d 等 5 条已入库并产 inline finding
+  covered_by:
+  - mat-104c72
+  - mat-605d0d
+  - mat-fb4005
+  coverage_note: 已查证（2026-11-20 复核）：原始报道为 Reuters 2026-08-04 独家——Trump 政府起草、FCC 主导，禁止进口新型号中国数据中心组件/光模块；官员拟年内发布、仍可能被修改或搁置；非关税、非已生效法规。Cignal
+    AI 同日拆解：旭创 1Q26 datacom 组件 $2.6B=34% 份额、中国厂合计约 60%，AAOI 仅 $81M；卡口在组装/测试/合格产能而非光芯片；Cignal
+    不预期该措施落地。已写入 primer §18 争议 4 与 case 反方。
 - task: 资料提取完成：66 份可处理资料全部抽出 findings（另 5 条 03-extract 即兴 web-search 自动产 inline finding）
   priority: P1
   info_tier: public
@@ -403,10 +428,11 @@ user_todos:
   info_tier: public
   addresses: []
   source_hint: 04 合成收尾产出的决策待办 / 观测日历，非收料任务（不计 auto-fetch 欠账）
-  status: pending
+  status: done
   fetch_status: fetched
   fetch_attempts: 0
   disposition: waived
+  coverage_note: 同上，已被 v4 kill 判据取代（q4_2026_revenue_miss / q4_2026_beat_460m / opm_below_7）。
 - task: 【下一步】说「评审 us-aaoi」跑 05 对抗式重审（company 必经 05 才能 done）
   priority: P1
   info_tier: public
@@ -499,12 +525,12 @@ user_todos:
   addresses:
   - K2
   source_hint: ''
-  status: pending
+  status: done
   fetch_status: unattempted
   fetch_attempts: 0
   disposition: undecided
-  coverage_note: M1 置信度已在 decomposition_v2 主动下调（中高→中）且升为 §7 P0 第一缺口 + 已踢 07-drilldown(P0)；剩余动作只是
-    Q3-26 财报/电话会若仍不披露则钉为公开永久不可得
+  coverage_note: Q3'26 财报与电话会均未披露，已钉为公开永久不可得（K7 / honest_gaps）。后续监控并入「AAOI 分部毛利率」那条
+    P0 待办。
 - task: Q3'26 电话会（2026-11-04）须追问并区分两个不同的量：FY2026 年底出口 GM（CEO 已给 32-33%）vs FY2027 稳态
     GM（未给）——分歧 1 的唯一支点
   priority: P0
@@ -512,10 +538,12 @@ user_todos:
   addresses:
   - K2
   source_hint: ''
-  status: pending
+  status: done
   fetch_status: unattempted
   fetch_attempts: 0
   disposition: undecided
+  coverage_note: 电话会已于 2026-11-04 举行。Q4 非 GAAP GM 指引 29.5-31%；FY2027 稳态 GM 仍未给——已作为
+    M5 判别式写入 decomposition_v4。
 - task: （镜鉴 1 残留）2017 高点约 $103 → 2019 低点约 $8-10、约 −90% 仍为训练记忆——10-K 不含股价序列；若要一手化须取当年
     proxy/年报市场信息表或第三方历史行情。基本面对应物已一手化（收入 −50.1%、GM −19.3pp），故此项优先级低
   priority: P2
@@ -545,10 +573,11 @@ user_todos:
   info_tier: public
   addresses: []
   source_hint: ''
-  status: pending
+  status: done
   fetch_status: unattempted
   fetch_attempts: 0
   disposition: undecided
+  coverage_note: 已被 thesis_v4 替代：v4 锚价 $39.46、标准买入区 $36.7-45.9、EV $55.04。此条为 v2 时期（$103.39）的决策，不再有效。
 - task: 【最近观测点 2026-11-04】Q3'26 财报三件事：① Q4 指引（若 <$400M 或仍不给营业利润指引 → EV 下修至约 $88、买入框下移约
     17%）；② 须把 FY2026 年底出口 GM（CEO 已给 32-33%）与 FY2027 稳态 GM 分开听；③ K9 第三大客户集中度首查（24%
     若回落 ≥5pp 且增速降档 → EV 下修至约 $75）
@@ -559,20 +588,24 @@ user_todos:
   - K2
   - K9
   source_hint: ''
-  status: pending
+  status: done
   fetch_status: unattempted
   fetch_attempts: 0
   disposition: undecided
+  coverage_note: 事件已发生（Q3 财报 2026-11-05 已出）。三项均已处理：① Q4 指引给出 $385-420M；② Q4 非 GAAP
+    GM 指引 29.5-31%、FY2027 稳态 GM 未给，已转入 decomposition_v4 M5/M7；③ 第三大客户 23%（Q3）。
 - task: 【主判决 2027-02】Q4 财报三档判定：≥$480M 兑现 / $370-450M 打折兑现 / <$330M 证伪
   priority: P0
   info_tier: public
   addresses:
   - K1
   source_hint: ''
-  status: pending
+  status: done
   fetch_status: unattempted
   fetch_attempts: 0
   disposition: undecided
+  coverage_note: 三档阈值已被 v4 的 kill 判据取代（q4_2026_revenue_miss <$385M / q4_2026_beat_460m
+    ≥$460M / opm_below_7）。见 07_decision_kit kill_criteria。
 - task: 【P1 低成本】拉 AAOI FY2021 10-K，补 FY2020/FY2021 数据中心分部收入与毛利率——九年弧线唯一的中间空档，一份文件解决两年（所有残留缺口里唯一确定可解的）
   priority: P1
   info_tier: public
@@ -588,6 +621,79 @@ user_todos:
   priority: P2
   info_tier: public
   addresses: []
+  source_hint: ''
+  status: done
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+  coverage_note: 已完成：primer v2（2026-11-20）第 15 节新增「第 8 步：纵向对标法」（口径/期间/范围三锁死 + AAOI
+    毛利率完整纵向表），第 14.7 节补 GAAP/非GAAP 逐行对照表。
+- task: roadmap 需补 K10：thesis v3 升版后 K10 在 L4-hunting + tier-material 中未闭环
+  priority: P1
+  info_tier: public
+  addresses:
+  - K10
+  source_hint: auto-generated by set_thesis reverse-check (v3)
+  status: pending
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+- task: roadmap 需补 K11：thesis v3 升版后 K11 在 L4-hunting + tier-material 中未闭环
+  priority: P1
+  info_tier: public
+  addresses:
+  - K11
+  source_hint: auto-generated by set_thesis reverse-check (v3)
+  status: pending
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+- task: roadmap 需补 K12：thesis v4 升版后 K12 在 L4-hunting + tier-material 中未闭环
+  priority: P1
+  info_tier: public
+  addresses:
+  - K12
+  source_hint: auto-generated by set_thesis reverse-check (v4)
+  status: pending
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+- task: roadmap 需补 K13：thesis v4 升版后 K13 在 L4-hunting + tier-material 中未闭环
+  priority: P1
+  info_tier: public
+  addresses:
+  - K13
+  source_hint: auto-generated by set_thesis reverse-check (v4)
+  status: pending
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+- task: AAOI 2026Q4 财报（10-K + 电话会）：非GAAP营业利润率是否≥10%（唯一裁决数）、非GAAP opex 是否守在 $68-75M
+    之上
+  priority: P0
+  info_tier: public
+  addresses:
+  - K13
+  source_hint: ''
+  status: pending
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+- task: AAOI 分部毛利率（CATV vs 数据中心）——已攻三轮未得，若首个披露即为重大增量
+  priority: P0
+  info_tier: half_public
+  addresses:
+  - K7
+  source_hint: ''
+  status: pending
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+- task: 1.6T LTA 的实际让价幅度与年度降价条款量化（10-Q 仅称 agreed prices + some reductions）
+  priority: P0
+  info_tier: half_public
+  addresses:
+  - K11
   source_hint: ''
   status: pending
   fetch_status: unattempted
@@ -623,22 +729,21 @@ suggested_drilldowns:
   status: open
   suggested_at: '2026-09-02T02:59:38.755731+00:00'
 monitoring:
-  enabled: false
+  enabled: true
   cadence: daily
 critic:
   verdict: request-more
-  summary: 单线承重：M1「代工位」缺分段毛利率（混品合并 GM 对标属间接证据、且未列 honest_gaps）；定价锚 consensus 原为单一聚合页且取了同页两个互斥数中较低者（FY27
-    EPS $4.18 vs 年表 $4.87，5 源中枢 $4.6-4.9）→ 环②「给 25x 得 $104.5 低于现价、隐含 IRR 0-5%」按中枢重算为
-    +4%~+25%，方向翻转。另四处表内算术与自身参数不符（弱空 $62 应 $42.5、模型 B 每股表高估约 60% 且已被 sidecar 消费、Q2
-    数据中心 $82M 应 $107.6M）。反方致命一击（Bull 只给 26x vs 同业 43-70x、两端惩罚不对称）case 无应答。gap 报无缺口是假绿：138
-    份材料 59 份未处理，含镜鉴/空头/街上股数三处自认训练记忆项的一手源。方向（现价不建仓）维持，但 EV 量级不稳健（−15% → 可到 −4%），buy_box
-    上沿须重算。
-  at: '2026-08-27T12:05:25.675187+00:00'
-  thesis_version: 1
+  summary: 05-critic 第2轮（押做空 @$39.46）：v4 的 EV/六档/opex 口径修正未被推翻，但查出 v4 自身两处缺陷并已修——①「市场只给
+    11.9x」是循环论证（11.9x=价格÷我的EPS），已改为"盈利预测分歧"；②单轴敏感性表偏乐观（四档收入同降11%→+8.4%而非+28.8%），已补多轴联合压力。另修
+    v3 一处比错季度（Q3'25 非GAAP GM 实为31.0%，同比降2.3pp非1.7pp）。并补到一手锚：Q4 非GAAP opex 指引 $68-75M
+    → v4 Base 实为「Q4指引利润率结构维持一年」（收入1.677x/opex 1.678x）。承重充分性=单线承重：全案依赖 Q4 指引兑现，故 verdict=request-more，等
+    2027-02 Q4 财报。
+  at: '2026-11-20T05:16:05.350859+00:00'
+  thesis_version: 4
   next_stage: 02-gather-materials
 decomposition:
-  current_version: 2
-  last_updated: '2026-09-02T02:59:38.746705+00:00'
+  current_version: 4
+  last_updated: '2026-11-20T01:37:10.973898+00:00'
   history:
   - version: 0
     stage_set_at: 00-research-pending
@@ -661,9 +766,25 @@ decomposition:
     convergence_status: capped
     changelog: M1↓中 M3↓中高 M5新增(靶子从能力换持续性) | B靶点+4(多源一致预期/模型不重复计价/镜鉴须一手/跨周期分部序列) |
       primer目标+1(#13纵向对标法,待写) | EV锚 $96→$106
+  - version: 3
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-11-18T15:21:14.083780+00:00'
+    summary: v3：M5已出第一段判决（守不住方向）；新增M6时间表可信度（终值倍数23x降16x的核心理由）；新增K10/K11两个P0缺口；两模型Base不再收敛（A
+      $45.5 vs B $28.8-39.5）
+    convergence_status: open
+    changelog: v2→v3：M5待裁决→第一段判决；M3中高→高（第4轮ATM开闸）；M4低→中（口径收敛但打折）；M6新增；假设2中→弱、假设5中→中高；终值倍数23x→16x；EV
+      106.17→48.41；框68/86/106→30/39/47；评分4.2→4.6
+  - version: 4
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-11-20T01:37:10.973920+00:00'
+    summary: v4：新增 M7「opex 美元会不会比收入长得慢」为全案真赌注（值±$14/股）；M5 撤回"守不住"判决改判待定；撤销 kill margin_opex_crossover，新增
+      opm_below_7 / opex_ratio_stuck_20 / opm_above_12_two_q；convergence 仍 open（M7
+      未验证、Q4 曲棍球棒未兑现、A/B 缺口扩大到 $23.8-53.0）。
+    convergence_status: open
+    changelog: 14 项，见 decomposition_v4.md 第四节
 thesis:
-  current_version: 2
-  last_updated: '2026-09-02T03:00:32.354256+00:00'
+  current_version: 4
+  last_updated: '2026-11-20T01:37:10.468377+00:00'
   history:
   - version: 0
     stage_set_at: 01-roadmap-pending
@@ -686,6 +807,15 @@ thesis:
     set_at: '2026-09-02T03:00:32.354503+00:00'
     summary: 偏空但接近中性(4.2/10)。命门从"32-40%毛利率做不到"改为"做到了守不住"——FY2017一手43.50%、三年掉到24.20%、八年收入仅+19.2%。定价锚修正后现价仅21.8x前瞻PE,"无风险补偿"不成立。EV
       $106 vs 现价$103,观望不建仓。
+  - version: 3
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-11-18T15:21:13.633785+00:00'
+    summary: v3 观望不建仓：EV 48.41 期望+7.1%，八项稳健性检验五项跌破门槛；Q3非GAAP毛利率28.7%低于自家指引，与opex率之差0pp，M5已出第一段判决
+  - version: 4
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-11-20T01:37:10.468553+00:00'
+    summary: v4 口径修正版：05-critic v2 查出 v3 核心算式「毛利率28.7%≈opex率28.7%=0pp」为口径混用（非GAAP毛利率
+      vs GAAP opex率），同口径非GAAP营业利润率+2.67%。opex改美元路径建模，Base营业利润率9.5%→12.7%、毛利率31.5%→30.5%、EPS$2.53→$3.31、EV$42.96→$55.04、期望-5.0%→+39.5%；锚价$45.22→$39.46（11-19收盘）。立场：不买入→标准买入（分批，上限3%）。
 stage_history:
 - stage: 01-roadmap-pending
   entered_at: '2026-08-26T10:46:32.012586+00:00'
@@ -753,10 +883,54 @@ stage_history:
     empty_pending_decision: 0
 - stage: 04-post-synthesis
   entered_at: '2026-09-02T03:01:05.955132+00:00'
-  exited_at: null
+  exited_at: '2026-11-18T15:21:13.711188+00:00'
   gap_snapshot:
     uncovered_ks:
     - K9
     uncovered_ring_inputs: []
     autofetch_debt: 3
+    empty_pending_decision: 0
+- stage: 01-roadmap-reopen
+  entered_at: '2026-11-18T15:21:13.711188+00:00'
+  exited_at: '2026-11-18T15:23:24.478845+00:00'
+  gap_snapshot:
+    uncovered_ks:
+    - K10
+    - K11
+    uncovered_ring_inputs: []
+    autofetch_debt: 8
+    empty_pending_decision: 0
+- stage: 04-post-synthesis
+  entered_at: '2026-11-18T15:23:24.478845+00:00'
+  exited_at: '2026-11-20T01:37:10.554430+00:00'
+  gap_snapshot:
+    uncovered_ks:
+    - K10
+    - K11
+    uncovered_ring_inputs: []
+    autofetch_debt: 8
+    empty_pending_decision: 0
+- stage: 01-roadmap-reopen
+  entered_at: '2026-11-20T01:37:10.554430+00:00'
+  exited_at: '2026-11-20T01:37:47.893388+00:00'
+  gap_snapshot:
+    uncovered_ks:
+    - K10
+    - K11
+    - K12
+    - K13
+    uncovered_ring_inputs: []
+    autofetch_debt: 8
+    empty_pending_decision: 0
+- stage: 04-post-synthesis
+  entered_at: '2026-11-20T01:37:47.893388+00:00'
+  exited_at: null
+  gap_snapshot:
+    uncovered_ks:
+    - K10
+    - K11
+    - K12
+    - K13
+    uncovered_ring_inputs: []
+    autofetch_debt: 8
     empty_pending_decision: 0

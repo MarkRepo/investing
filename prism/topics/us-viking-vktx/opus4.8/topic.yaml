@@ -3,7 +3,7 @@ display_name: Viking Therapeutics (VKTX)
 type: company
 created: '2026-07-21T22:36:00.615983+00:00'
 status: active
-stage: 04-post-synthesis
+stage: 05-critic-review
 canonical: true
 parent_topic: global-glp1-oral-small-molecule
 monitoring_tier: dormant
@@ -23,14 +23,15 @@ scope:
   - VANQUISH 三期
 outputs_state:
   00_primer:
-    version: 1
-    last_updated: '2026-07-22T07:40:44.901303+00:00'
+    version: 2
+    last_updated: '2026-09-30T12:26:59.330264+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
     - mat-0281c5
     - mat-0ca4c4
     - mat-17967a
+    - mat-1d1dc5
     - mat-1db451
     - mat-1fbdca
     - mat-4c75ab
@@ -39,15 +40,19 @@ outputs_state:
     - mat-66d570
     - mat-6737dd
     - mat-696f8c
+    - mat-6d1f1c
     - mat-6dacd0
     - mat-864930
     - mat-892218
     - mat-a5af1d
+    - mat-b07c6d
     - mat-b3a2cc
+    - mat-c18d68
+    - mat-ebb470
     last_error: null
   c_investment_case:
-    version: 2
-    last_updated: '2026-07-22T09:23:39.263573+00:00'
+    version: 4
+    last_updated: '2026-11-24T14:46:56.060948+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
@@ -55,8 +60,11 @@ outputs_state:
     - mat-0281c5
     - mat-062e3d
     - mat-06f26d
+    - mat-07f10c
     - mat-0ca4c4
+    - mat-13ae3c
     - mat-17967a
+    - mat-1d1dc5
     - mat-1db451
     - mat-1fbdca
     - mat-210cca
@@ -65,6 +73,7 @@ outputs_state:
     - mat-2917b4
     - mat-2920e9
     - mat-2b62d9
+    - mat-2d33ad
     - mat-3020e6
     - mat-30b367
     - mat-312c41
@@ -72,18 +81,24 @@ outputs_state:
     - mat-395f13
     - mat-40e89e
     - mat-43335b
+    - mat-47f424
     - mat-4c75ab
     - mat-51d247
     - mat-5ab013
+    - mat-5c370e
     - mat-5fabb4
     - mat-5fd6ad
     - mat-6007dc
     - mat-628245
+    - mat-64cd42
     - mat-66d570
     - mat-6737dd
     - mat-689a68
     - mat-696f8c
+    - mat-6ac759
+    - mat-6ac808
     - mat-6d036c
+    - mat-6d1f1c
     - mat-6dacd0
     - mat-7214e0
     - mat-802979
@@ -101,24 +116,34 @@ outputs_state:
     - mat-a78709
     - mat-a7e9c0
     - mat-ab7249
+    - mat-accf2c
     - mat-af5671
+    - mat-b07c6d
     - mat-b09be2
+    - mat-b1051c
+    - mat-b2fc5d
     - mat-b3a2cc
+    - mat-b50571
     - mat-b9f518
     - mat-bdc7aa
+    - mat-c18d68
     - mat-ca8e69
+    - mat-ce06fb
     - mat-d2e306
     - mat-d52849
     - mat-d69600
     - mat-dac01c
     - mat-dc6400
+    - mat-e4ca35
     - mat-eabc5e
     - mat-eb2cb7
+    - mat-ebb470
     - mat-ebf284
+    - mat-f9641f
     last_error: null
   07_decision_kit:
-    version: 2
-    last_updated: '2026-07-22T09:23:39.282127+00:00'
+    version: 4
+    last_updated: '2026-11-24T14:46:56.076518+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
@@ -126,8 +151,11 @@ outputs_state:
     - mat-0281c5
     - mat-062e3d
     - mat-06f26d
+    - mat-07f10c
     - mat-0ca4c4
+    - mat-13ae3c
     - mat-17967a
+    - mat-1d1dc5
     - mat-1db451
     - mat-1fbdca
     - mat-210cca
@@ -136,6 +164,7 @@ outputs_state:
     - mat-2917b4
     - mat-2920e9
     - mat-2b62d9
+    - mat-2d33ad
     - mat-3020e6
     - mat-30b367
     - mat-312c41
@@ -143,18 +172,24 @@ outputs_state:
     - mat-395f13
     - mat-40e89e
     - mat-43335b
+    - mat-47f424
     - mat-4c75ab
     - mat-51d247
     - mat-5ab013
+    - mat-5c370e
     - mat-5fabb4
     - mat-5fd6ad
     - mat-6007dc
     - mat-628245
+    - mat-64cd42
     - mat-66d570
     - mat-6737dd
     - mat-689a68
     - mat-696f8c
+    - mat-6ac759
+    - mat-6ac808
     - mat-6d036c
+    - mat-6d1f1c
     - mat-6dacd0
     - mat-7214e0
     - mat-802979
@@ -172,24 +207,34 @@ outputs_state:
     - mat-a78709
     - mat-a7e9c0
     - mat-ab7249
+    - mat-accf2c
     - mat-af5671
+    - mat-b07c6d
     - mat-b09be2
+    - mat-b1051c
+    - mat-b2fc5d
     - mat-b3a2cc
+    - mat-b50571
     - mat-b9f518
     - mat-bdc7aa
+    - mat-c18d68
     - mat-ca8e69
+    - mat-ce06fb
     - mat-d2e306
     - mat-d52849
     - mat-d69600
     - mat-dac01c
     - mat-dc6400
+    - mat-e4ca35
     - mat-eabc5e
     - mat-eb2cb7
+    - mat-ebb470
     - mat-ebf284
+    - mat-f9641f
     last_error: null
   08_living_feed:
-    version: 5
-    last_updated: '2026-08-05T21:04:34.454839+00:00'
+    version: 9
+    last_updated: '2026-11-24T14:46:56.091439+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids: null
@@ -240,9 +285,11 @@ parent_materials:
   - K4
   note: AstraZeneca 加码obesity(买家格局)
 next_actions:
-- 'critic 标 stale: c_investment_case, 07_decision_kit'
-- 主 agent 即将在本对话续跑 04（见 workflow 05 Step 7.5）
-- critic 评审：05-critic 兜底 web-search 已闭合承重腿缺口且实锤反方：(A)52%"$10B结局概率"被base rate证伪——P(Ph3~0.6)×P($10B|成功~0.15-0.25)≈9-15%,作者混淆临床成功vs$10B结局;(B)买家池收窄2-3家、辉瑞刚饱和,但价格锚被辉瑞收Metsera(~$100亿)坐实;(C)卖方极度分化Goldman风险调整$2.8B/目标$30(低于现价)vs乐观$21.6B。→重写环②/④/⑥:拆52为两概率、纳入$30低锚、稀释打进base/muddle、bear打深。
+- 2026-11-24 重新评估：case v4 持有试探仓；建仓 $20-28 / 持有 $28-32 / >$32 减；加仓 $26/$23
+- Piper(12/1-3)/JPM(1/11-14)：核 VANQUISH topline 季度 + 维持方案是否进首个 NDA
+- 2027-02 Q4 财报：2027 现金消耗指引（kill burn_overrun >$6.5亿）、ATM 是否使用
+- P0 深挖：逐家卖方 rNPV（估值锚偏薄，edge 对成功档价值高度敏感）
+- macro_stamp 仍挂 regime v4 stale，待宏观层 v5 重盖
 user_todos:
 - task: VKTX 2025 10-K(2026-02) + 2026Q1 10-Q(2026-04)——现金流/股数/增发史/管线披露/OpEx轨迹
   priority: P0
@@ -470,18 +517,45 @@ suggested_drilldowns:
   priority: P0
   status: open
   suggested_at: '2026-07-22T08:28:05.054947+00:00'
+- question: VK2735 皮下 78 周竞争力定位：对标替尔泊肽 SURMOUNT-1(72周~20.9%安慰剂调整)/SURMOUNT-2(T2D ~11-12%)，VANQUISH-1/-2
+    各自"够好"阈值与市场隐含预期
+  rationale: 第2轮critic:kill-1阈值未分人群,且"统计达标 vs 竞争力达标"需拆两概率
+  source: critic_weak_k
+  related:
+  - K1
+  priority: P0
+  status: open
+  suggested_at: '2026-09-30T11:57:22.328560+00:00'
+- question: VANQUISH topline 精确时点(末例患者给药日+78周+数据清理)与延伸期维持剂量的FDA对话进展
+  rationale: 第2轮critic:12个月窗口与读出窗口错位,决定仓位节奏
+  source: critic_weak_k
+  related:
+  - K1
+  priority: P1
+  status: open
+  suggested_at: '2026-09-30T11:57:22.328560+00:00'
+- question: 逐家卖方 rNPV/峰值销售模型拆解(Oppenheimer/MS/HCW/Truist/Goldman)：成功档每股价值 $45/$80
+    是否站得住
+  rationale: chain-critic 判终局证据薄：估值锚为训练知识价值桥,edge 对成功档价值高度敏感($70/$35 时超额仅+9%)
+  source: critic_weak_k
+  related:
+  - K4
+  priority: P0
+  status: open
+  suggested_at: '2026-09-30T12:27:12.472190+00:00'
 monitoring:
   enabled: false
   cadence: daily
 critic:
   verdict: request-rewrite
-  summary: 05-critic 兜底 web-search 已闭合承重腿缺口且实锤反方：(A)52%"$10B结局概率"被base rate证伪——P(Ph3~0.6)×P($10B|成功~0.15-0.25)≈9-15%,作者混淆临床成功vs$10B结局;(B)买家池收窄2-3家、辉瑞刚饱和,但价格锚被辉瑞收Metsera(~$100亿)坐实;(C)卖方极度分化Goldman风险调整$2.8B/目标$30(低于现价)vs乐观$21.6B。→重写环②/④/⑥:拆52为两概率、纳入$30低锚、稀释打进base/muddle、bear打深。
-  at: '2026-07-22T08:51:33.584323+00:00'
+  summary: 第2轮(2026-09-30,最新消息复评):case v2观望/EV+8%三条承重结论被新事实改写——①P(临床)58%套通用base rate,被9/22维持数据(33周-21.7%,诱导AE停药1%)+卖方PoS90%击穿;②Bear40%挂靠的读出前深度稀释已在$35兑现(募$5.75亿,现金撑过2027读出);③Goldman$30锚过期,flip-up-2(≤$30)已触发、现价$31.81落自家accumulate区。→重写环②④⑤⑥:主轴改P(达标)×P(竞争力)×独立价值+并购期权、删稀释双计、pro
+    forma股本/现金、kill-2结项、VANQUISH-2单列阈值、宏观加息约束节奏。方向初判hold→小仓accumulate。
+  at: '2026-09-30T11:57:11.705482+00:00'
   thesis_version: 1
   next_stage: 04-synthesizing
 decomposition:
-  current_version: 1
-  last_updated: '2026-07-22T07:40:44.994584+00:00'
+  current_version: 2
+  last_updated: '2026-09-30T12:27:12.464856+00:00'
   history:
   - version: 0
     stage_set_at: 00-research-pending
@@ -494,9 +568,15 @@ decomposition:
     summary: 厚料确认v0三命门方向无翻转;命门1中(停药率护城河/78周零数据)、命门2中(Metsera锚坐实/买家饱和反向)、命门3低且符号细化为微负(口服edge不成立)。primer12条入门目标全保留
     convergence_status: converged
     changelog: 命门无增删无震荡;置信度更新(命门1/2维持中、命门3维持低但符号细化微负凭mat-6737dd/892218);primer入门目标12条全保留;delta小+双轴绿+无第二收料趟→converged
+  - version: 2
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-09-30T12:27:12.464864+00:00'
+    summary: 命门重排:①皮下78周档位(主轴,中高)②成功后商业价值(吸收口服,中低)③并购降为附加期权;稀释结项
+    convergence_status: open
+    changelog: 05-critic第2轮触发;并购从主轴降级(结构论证+7/22后零具名证据);稀释K3结项;命门1置信中→中高;决定性证据为2027读出+付费墙rNPV,非收料可解
 thesis:
-  current_version: 1
-  last_updated: '2026-07-22T07:40:44.953587+00:00'
+  current_version: 2
+  last_updated: '2026-09-30T12:27:12.428814+00:00'
   history:
   - version: 0
     stage_set_at: 01-roadmap-pending
@@ -508,6 +588,10 @@ thesis:
     set_at: '2026-07-22T07:40:44.953612+00:00'
     summary: 买入/持有(投机/期权驱动,6.5/10):.95/市值亿赌VK2735皮下pivotal(2027读出)成药+减重最干净后期资产并购拍卖期权(Metsera
       亿设锚)双重上行;口服净值微负故非all-in。EV~+98%但双峰,~1/4腰斩。base-60/bull-170/bear-20
+  - version: 2
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-09-30T12:27:12.429022+00:00'
+    summary: 小仓逐步买入(试探档,6.0/10):$31.81隐含VANQUISH-1 78周"有竞争力"概率~47%(r=15%)vs我判~67%;维持研究33周-21.7%/AE停药1%,$5.75亿融资清掉读出前稀释。EV到读出+47%(扣门槛+28%),二元,对成功档价值高度敏感。$25-35建,$28/$25加,>$41减
 stage_history:
 - stage: 01-roadmap-pending
   entered_at: '2026-07-21T22:48:14.844155+00:00'
@@ -554,6 +638,14 @@ stage_history:
     empty_pending_decision: 0
 - stage: 04-post-synthesis
   entered_at: '2026-07-22T09:20:50.842083+00:00'
+  exited_at: '2026-09-30T12:29:09.596059+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 3
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-09-30T12:29:09.596059+00:00'
   exited_at: null
   gap_snapshot:
     uncovered_ks: []

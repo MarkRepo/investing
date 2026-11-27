@@ -1,0 +1,1548 @@
+# radar 行业宇宙（Task 9 种子，2026-11-01）。只按名称生成，未看任何行情。
+# 排除：港股独占主题（互联网·港股/医药·港股/券商·港股等，用户不能交易港股）；
+#       宽基/风格聚合（QQQ/SPY、科技综合、消费、金融、工业、材料、必需消费、自然资源、通信服务等）——颗粒度太粗，不可能整体 5 倍。
+# etf=null 表示无纯载体 ETF，预筛时 priced_in 改由深评看龙头。改完跑 radar.validate_universe(radar.read_universe())。
+updated: '2026-10-31T16:17:12.393258+00:00'
+industries:
+- slug: cn-semi-equipment
+  name: 半导体设备
+  market: CN
+  archetypes:
+  - policy_geo
+  - s_curve
+  etf:
+    code: sh560780
+    market: CN
+  prism_topics:
+  - cn-advanced-mfg-hbm
+  surf_themes:
+  - cn:半导体设备
+- slug: cn-semi-materials
+  name: 半导体材料/电子特气
+  market: CN
+  archetypes:
+  - policy_geo
+  etf:
+    code: sh588010
+    market: CN
+  prism_topics: []
+  surf_themes:
+  - cn:新材料
+- slug: cn-chip-design
+  name: 芯片设计
+  market: CN
+  archetypes:
+  - policy_geo
+  - s_curve
+  etf:
+    code: sh588780
+    market: CN
+  prism_topics: []
+  surf_themes:
+  - cn:芯片设计
+- slug: cn-domestic-ai-chip
+  name: 国产AI芯片（昇腾/寒武纪/海光）
+  market: CN
+  archetypes:
+  - policy_geo
+  etf:
+    code: sh589030
+    market: CN
+  prism_topics:
+  - cn-domestic-ai-chip
+  - cn-cambricon-688256
+  - cn-hygon-688041
+  - cn-ai-compute
+  surf_themes:
+  - cn:芯片设计
+- slug: cn-advanced-packaging-hbm
+  name: 先进封装/国产HBM
+  market: CN
+  archetypes:
+  - policy_geo
+  - s_curve
+  etf:
+    code: sh512480
+    market: CN
+  prism_topics:
+  - cn-advanced-mfg-hbm
+  - cn-tfme-002156
+  - cn-jcet-600584
+  - global-advanced-packaging
+  surf_themes:
+  - cn:半导体
+- slug: cn-memory-chain
+  name: 国产存储（长鑫/长存链）
+  market: CN
+  archetypes:
+  - supply_demand
+  - policy_geo
+  etf:
+    code: sh512760
+    market: CN
+  prism_topics:
+  - cn-montage-688008
+  surf_themes:
+  - cn:半导体
+- slug: cn-sic-power-semi
+  name: 碳化硅/功率半导体
+  market: CN
+  archetypes:
+  - s_curve
+  etf: null
+  prism_topics: []
+  surf_themes: []
+- slug: cn-analog-chip
+  name: 模拟芯片
+  market: CN
+  archetypes:
+  - turnaround
+  etf: null
+  prism_topics: []
+  surf_themes: []
+- slug: cn-eda-ip
+  name: EDA/半导体IP
+  market: CN
+  archetypes:
+  - policy_geo
+  etf: null
+  prism_topics: []
+  surf_themes: []
+- slug: cn-passive-components
+  name: 被动元件（MLCC等）
+  market: CN
+  archetypes:
+  - supply_demand
+  etf: null
+  prism_topics: []
+  surf_themes:
+  - cn:电子
+- slug: cn-display-panel
+  name: 显示面板
+  market: CN
+  archetypes:
+  - supply_demand
+  etf: null
+  prism_topics: []
+  surf_themes:
+  - cn:电子
+- slug: cn-pcb-ccl
+  name: PCB/覆铜板（AI服务器）
+  market: CN
+  archetypes:
+  - s_curve
+  - supply_demand
+  etf:
+    code: sh515260
+    market: CN
+  prism_topics: []
+  surf_themes:
+  - cn:电子
+- slug: cn-optical-module
+  name: 光模块/CPO（A股）
+  market: CN
+  archetypes:
+  - s_curve
+  etf:
+    code: sh515880
+    market: CN
+  prism_topics: []
+  surf_themes:
+  - cn:通信
+- slug: cn-ai-server-cooling
+  name: AI服务器/液冷
+  market: CN
+  archetypes:
+  - s_curve
+  etf:
+    code: sh512930
+    market: CN
+  prism_topics: []
+  surf_themes:
+  - cn:人工智能
+- slug: cn-ai-application
+  name: AI应用/软件
+  market: CN
+  archetypes:
+  - s_curve
+  etf:
+    code: sh515230
+    market: CN
+  prism_topics: []
+  surf_themes:
+  - cn:软件
+- slug: cn-cloud-idc
+  name: 云计算/IDC
+  market: CN
+  archetypes:
+  - s_curve
+  etf:
+    code: sh516510
+    market: CN
+  prism_topics: []
+  surf_themes:
+  - cn:云计算
+- slug: cn-data-elements
+  name: 数据要素
+  market: CN
+  archetypes:
+  - policy_geo
+  etf:
+    code: sh515400
+    market: CN
+  prism_topics: []
+  surf_themes:
+  - cn:大数据
+- slug: cn-xinchuang
+  name: 信创/国产软硬件
+  market: CN
+  archetypes:
+  - policy_geo
+  etf:
+    code: sz159939
+    market: CN
+  prism_topics: []
+  surf_themes:
+  - cn:信息技术
+  - cn:计算机
+- slug: cn-consumer-electronics-ai
+  name: 消费电子/AI终端（AI眼镜）
+  market: CN
+  archetypes:
+  - s_curve
+  etf:
+    code: sh561100
+    market: CN
+  prism_topics: []
+  surf_themes:
+  - cn:消费电子
+- slug: cn-quantum
+  name: 量子科技（A股）
+  market: CN
+  archetypes:
+  - catalyst
+  etf: null
+  prism_topics: []
+  surf_themes: []
+- slug: cn-brain-computer
+  name: 脑机接口
+  market: CN
+  archetypes:
+  - s_curve
+  - catalyst
+  etf: null
+  prism_topics: []
+  surf_themes: []
+- slug: cn-industrial-machine-tool
+  name: 工业母机/数控
+  market: CN
+  archetypes:
+  - policy_geo
+  etf:
+    code: sz159663
+    market: CN
+  prism_topics: []
+  surf_themes:
+  - cn:工业母机
+- slug: cn-humanoid-robot
+  name: 人形机器人（A股链）
+  market: CN
+  archetypes:
+  - s_curve
+  etf:
+    code: sh562500
+    market: CN
+  prism_topics:
+  - global-humanoid-robot
+  surf_themes:
+  - cn:机器人
+- slug: cn-roller-screw
+  name: 行星滚柱丝杠
+  market: CN
+  archetypes:
+  - s_curve
+  etf: null
+  prism_topics:
+  - global-roller-screw
+  - global-humanoid-roller-screw
+  - cn-hengerda-300946
+  - cn-shuanglin-300100
+  - cn-wuzhou-xinchun-603667
+  surf_themes: []
+- slug: cn-robot-components
+  name: 机器人核心零部件（减速器/电机/传感器）
+  market: CN
+  archetypes:
+  - s_curve
+  etf: null
+  prism_topics:
+  - cn-hengli-hydraulic-601100
+  surf_themes:
+  - cn:机器人
+- slug: cn-autonomous-driving
+  name: 智能驾驶/Robotaxi（中国）
+  market: CN
+  archetypes:
+  - s_curve
+  etf: null
+  prism_topics:
+  - global-autonomous-driving
+  - global-huawei-adas-ecosystem
+  - cn-momenta
+  - cn-horizon-robotics
+  - global-ad-compute-chip
+  - cn-seres-huawei
+  surf_themes: []
+- slug: cn-satellite-internet
+  name: 卫星互联网/低轨星座
+  market: CN
+  archetypes:
+  - policy_geo
+  - s_curve
+  etf:
+    code: sh563230
+    market: CN
+  prism_topics:
+  - cn-commercial-space
+  - cn-satcom-payloads
+  - cn-chengchang-tech
+  - cn-guobo-electronics
+  surf_themes:
+  - cn:卫星
+- slug: cn-commercial-rocket
+  name: 商业航天/可复用火箭
+  market: CN
+  archetypes:
+  - policy_geo
+  - catalyst
+  etf:
+    code: sh563380
+    market: CN
+  prism_topics:
+  - cn-commercial-aerospace
+  - cn-reusable-rocket
+  - cn-commercial-aerospace-upstream
+  - cn-aerospace-components
+  surf_themes:
+  - cn:航天航空
+- slug: cn-low-altitude
+  name: 低空经济/eVTOL
+  market: CN
+  archetypes:
+  - policy_geo
+  - s_curve
+  etf:
+    code: sz159378
+    market: CN
+  prism_topics: []
+  surf_themes:
+  - cn:通用航空
+- slug: cn-military
+  name: 军工（国防信息化/导弹）
+  market: CN
+  archetypes:
+  - policy_geo
+  etf:
+    code: sh512660
+    market: CN
+  prism_topics: []
+  surf_themes:
+  - cn:军工
+- slug: cn-gas-turbine-aeroengine
+  name: 燃气轮机/航空发动机
+  market: CN
+  archetypes:
+  - supply_demand
+  - policy_geo
+  etf: null
+  prism_topics: []
+  surf_themes: []
+- slug: cn-shipbuilding
+  name: 船舶制造
+  market: CN
+  archetypes:
+  - supply_demand
+  etf:
+    code: sh560710
+    market: CN
+  prism_topics: []
+  surf_themes:
+  - cn:船舶
+- slug: cn-shipping
+  name: 航运（油运/集运）
+  market: CN
+  archetypes:
+  - supply_demand
+  etf: null
+  prism_topics: []
+  surf_themes: []
+- slug: cn-construction-machinery
+  name: 工程机械
+  market: CN
+  archetypes:
+  - supply_demand
+  etf:
+    code: sh515970
+    market: CN
+  prism_topics: []
+  surf_themes:
+  - cn:工程机械
+- slug: cn-grid-equipment
+  name: 电网设备/特高压
+  market: CN
+  archetypes:
+  - policy_geo
+  - supply_demand
+  etf:
+    code: sh561380
+    market: CN
+  prism_topics:
+  - global-hvdc-transmission
+  surf_themes:
+  - cn:电网设备
+- slug: cn-power-equipment-export
+  name: 变压器/电力设备出海
+  market: CN
+  archetypes:
+  - supply_demand
+  etf:
+    code: sh560390
+    market: CN
+  prism_topics:
+  - global-datacenter-power-equip
+  surf_themes:
+  - cn:电网设备
+- slug: cn-energy-storage
+  name: 储能
+  market: CN
+  archetypes:
+  - s_curve
+  etf:
+    code: sz159566
+    market: CN
+  prism_topics: []
+  surf_themes:
+  - cn:储能
+- slug: cn-solid-state-battery
+  name: 固态电池
+  market: CN
+  archetypes:
+  - s_curve
+  - catalyst
+  etf:
+    code: sh561910
+    market: CN
+  prism_topics:
+  - global-solid-state-battery
+  - global-ssb-electrolyte
+  - global-ssb-equipment
+  - cn-dangsheng-tech-300073
+  - cn-leadex-300450
+  - cn-hymson-688559
+  - cn-yuanli-heng-688499
+  surf_themes:
+  - cn:锂电池
+- slug: cn-lithium
+  name: 锂资源
+  market: CN
+  archetypes:
+  - supply_demand
+  - turnaround
+  etf:
+    code: sh561160
+    market: CN
+  prism_topics:
+  - cn-ganfeng-lithium-002460
+  surf_themes:
+  - cn:锂电池
+- slug: cn-sodium-battery
+  name: 钠离子电池
+  market: CN
+  archetypes:
+  - s_curve
+  etf: null
+  prism_topics: []
+  surf_themes: []
+- slug: cn-pv-anti-involution
+  name: 光伏（反内卷/供给侧）
+  market: CN
+  archetypes:
+  - turnaround
+  - policy_geo
+  etf:
+    code: sh515790
+    market: CN
+  prism_topics: []
+  surf_themes:
+  - cn:光伏
+- slug: cn-nuclear-power
+  name: 核电
+  market: CN
+  archetypes:
+  - policy_geo
+  etf: null
+  prism_topics: []
+  surf_themes: []
+- slug: cn-fusion
+  name: 可控核聚变
+  market: CN
+  archetypes:
+  - catalyst
+  - policy_geo
+  etf: null
+  prism_topics: []
+  surf_themes: []
+- slug: cn-green-power
+  name: 绿电/电力运营
+  market: CN
+  archetypes:
+  - policy_geo
+  etf:
+    code: sh561170
+    market: CN
+  prism_topics: []
+  surf_themes:
+  - cn:绿色电力
+  - cn:电力
+- slug: cn-hydrogen
+  name: 氢能
+  market: CN
+  archetypes:
+  - s_curve
+  etf: null
+  prism_topics: []
+  surf_themes: []
+- slug: cn-nev
+  name: 新能源车整车
+  market: CN
+  archetypes:
+  - s_curve
+  etf:
+    code: sh515030
+    market: CN
+  prism_topics:
+  - cn-seres-huawei
+  surf_themes:
+  - cn:新能源车
+- slug: cn-auto-parts
+  name: 汽车零部件
+  market: CN
+  archetypes:
+  - s_curve
+  etf: null
+  prism_topics: []
+  surf_themes: []
+- slug: cn-copper
+  name: 铜（A股）
+  market: CN
+  archetypes:
+  - supply_demand
+  etf:
+    code: sh512400
+    market: CN
+  prism_topics: []
+  surf_themes:
+  - cn:有色金属
+- slug: cn-aluminum
+  name: 电解铝
+  market: CN
+  archetypes:
+  - supply_demand
+  etf:
+    code: sh512940
+    market: CN
+  prism_topics: []
+  surf_themes:
+  - cn:有色金属
+- slug: cn-rare-earth
+  name: 稀土/磁材
+  market: CN
+  archetypes:
+  - policy_geo
+  - supply_demand
+  etf:
+    code: sh516150
+    market: CN
+  prism_topics: []
+  surf_themes:
+  - cn:稀土
+- slug: cn-minor-metals
+  name: 小金属（钨/锑/钴）
+  market: CN
+  archetypes:
+  - supply_demand
+  - policy_geo
+  etf:
+    code: sh561330
+    market: CN
+  prism_topics: []
+  surf_themes:
+  - cn:矿业
+- slug: cn-gold
+  name: 黄金（A股矿企）
+  market: CN
+  archetypes:
+  - supply_demand
+  etf: null
+  prism_topics: []
+  surf_themes: []
+- slug: cn-silver
+  name: 白银/锡（A股）
+  market: CN
+  archetypes:
+  - supply_demand
+  etf: null
+  prism_topics:
+  - cn-xingye-silver-tin
+  surf_themes: []
+- slug: cn-coal
+  name: 煤炭
+  market: CN
+  archetypes:
+  - supply_demand
+  etf:
+    code: sh515220
+    market: CN
+  prism_topics: []
+  surf_themes:
+  - cn:煤炭
+- slug: cn-oil-petrochem
+  name: 石油石化
+  market: CN
+  archetypes:
+  - supply_demand
+  etf:
+    code: sh516570
+    market: CN
+  prism_topics: []
+  surf_themes:
+  - cn:石油石化
+  - cn:能源
+- slug: cn-chemicals
+  name: 化工（涨价品种）
+  market: CN
+  archetypes:
+  - supply_demand
+  etf:
+    code: sh516020
+    market: CN
+  prism_topics: []
+  surf_themes:
+  - cn:化工
+- slug: cn-potash-phosphate
+  name: 钾肥/磷化工
+  market: CN
+  archetypes:
+  - supply_demand
+  etf: null
+  prism_topics: []
+  surf_themes: []
+- slug: cn-steel
+  name: 钢铁（反内卷）
+  market: CN
+  archetypes:
+  - turnaround
+  - policy_geo
+  etf:
+    code: sh515210
+    market: CN
+  prism_topics: []
+  surf_themes:
+  - cn:钢铁
+- slug: cn-building-materials
+  name: 建材
+  market: CN
+  archetypes:
+  - turnaround
+  etf:
+    code: sz159745
+    market: CN
+  prism_topics: []
+  surf_themes:
+  - cn:建材
+- slug: cn-real-estate
+  name: 房地产制度重构
+  market: CN
+  archetypes:
+  - turnaround
+  - policy_geo
+  etf:
+    code: sh512200
+    market: CN
+  prism_topics: []
+  surf_themes:
+  - cn:房地产
+- slug: cn-hog-cycle
+  name: 生猪养殖
+  market: CN
+  archetypes:
+  - supply_demand
+  etf:
+    code: sz159865
+    market: CN
+  prism_topics: []
+  surf_themes:
+  - cn:养殖
+- slug: cn-seed-gmo
+  name: 种业/转基因
+  market: CN
+  archetypes:
+  - policy_geo
+  etf:
+    code: sh516810
+    market: CN
+  prism_topics: []
+  surf_themes:
+  - cn:农业
+- slug: cn-innovative-drug
+  name: 创新药（A股）
+  market: CN
+  archetypes:
+  - catalyst
+  etf:
+    code: sh512010
+    market: CN
+  prism_topics:
+  - cn-innovative-drug
+  - cn-hengrui-600276
+  - cn-baili-688506
+  - cn-rongchang-bio-688331
+  surf_themes:
+  - cn:医药·A股
+- slug: cn-adc
+  name: ADC 抗体偶联药物
+  market: CN
+  archetypes:
+  - catalyst
+  etf: null
+  prism_topics:
+  - cn-adc
+  - cn-wuxixdc-02268
+  surf_themes: []
+- slug: cn-bispecific
+  name: PD-1/VEGF 双抗
+  market: CN
+  archetypes:
+  - catalyst
+  etf: null
+  prism_topics:
+  - cn-pd1-vegf-bispecific
+  - cn-akeso-09926
+  - cn-3sbio-01530
+  surf_themes: []
+- slug: cn-glp1-supply-chain
+  name: 减重药产业链（多肽原料/CDMO）
+  market: CN
+  archetypes:
+  - s_curve
+  etf: null
+  prism_topics:
+  - global-glp1-obesity
+  surf_themes: []
+- slug: cn-cxo
+  name: CXO/CDMO
+  market: CN
+  archetypes:
+  - turnaround
+  - s_curve
+  etf: null
+  prism_topics: []
+  surf_themes: []
+- slug: cn-medical-devices
+  name: 医疗器械
+  market: CN
+  archetypes:
+  - turnaround
+  - policy_geo
+  etf:
+    code: sz159883
+    market: CN
+  prism_topics: []
+  surf_themes:
+  - cn:医疗器械
+- slug: cn-tcm
+  name: 中药
+  market: CN
+  archetypes:
+  - policy_geo
+  etf:
+    code: sh560080
+    market: CN
+  prism_topics: []
+  surf_themes:
+  - cn:中药
+- slug: cn-synthetic-bio
+  name: 合成生物
+  market: CN
+  archetypes:
+  - s_curve
+  etf: null
+  prism_topics: []
+  surf_themes: []
+- slug: cn-baijiu
+  name: 白酒（周期拐点）
+  market: CN
+  archetypes:
+  - turnaround
+  etf:
+    code: sh512690
+    market: CN
+  prism_topics:
+  - cn-premium-baijiu
+  - cn-kweichow-moutai-600519
+  - cn-luzhou-laojiao
+  surf_themes:
+  - cn:白酒
+- slug: cn-food-bev
+  name: 食品饮料
+  market: CN
+  archetypes:
+  - turnaround
+  etf:
+    code: sh515170
+    market: CN
+  prism_topics: []
+  surf_themes:
+  - cn:食品饮料
+- slug: cn-home-appliance
+  name: 家电出海
+  market: CN
+  archetypes:
+  - turnaround
+  etf:
+    code: sz159996
+    market: CN
+  prism_topics: []
+  surf_themes:
+  - cn:家电
+- slug: cn-ip-toys
+  name: 潮玩/IP 经济
+  market: CN
+  archetypes:
+  - s_curve
+  etf: null
+  prism_topics:
+  - cn-popmart
+  surf_themes: []
+- slug: cn-pet-economy
+  name: 宠物经济
+  market: CN
+  archetypes:
+  - s_curve
+  etf: null
+  prism_topics: []
+  surf_themes: []
+- slug: cn-medical-aesthetics
+  name: 医美/美妆
+  market: CN
+  archetypes:
+  - s_curve
+  etf: null
+  prism_topics: []
+  surf_themes: []
+- slug: cn-gaming
+  name: 游戏
+  market: CN
+  archetypes:
+  - s_curve
+  - catalyst
+  etf:
+    code: sh516010
+    market: CN
+  prism_topics: []
+  surf_themes:
+  - cn:游戏
+- slug: cn-media-ai-content
+  name: 影视传媒/AI内容
+  market: CN
+  archetypes:
+  - policy_geo
+  - s_curve
+  etf:
+    code: sh512980
+    market: CN
+  prism_topics: []
+  surf_themes:
+  - cn:传媒
+  - cn:影视
+- slug: cn-tourism
+  name: 旅游/出行
+  market: CN
+  archetypes:
+  - turnaround
+  etf:
+    code: sz159766
+    market: CN
+  prism_topics: []
+  surf_themes:
+  - cn:旅游
+- slug: cn-education
+  name: 教育
+  market: CN
+  archetypes:
+  - turnaround
+  - policy_geo
+  etf:
+    code: sh513360
+    market: CN
+  prism_topics: []
+  surf_themes:
+  - cn:教育
+- slug: cn-brokers
+  name: 券商
+  market: CN
+  archetypes:
+  - turnaround
+  etf:
+    code: sh512000
+    market: CN
+  prism_topics: []
+  surf_themes:
+  - cn:券商
+  - cn:非银金融
+- slug: cn-banks
+  name: 银行
+  market: CN
+  archetypes:
+  - turnaround
+  etf:
+    code: sh512800
+    market: CN
+  prism_topics: []
+  surf_themes:
+  - cn:银行
+- slug: cn-fintech-stablecoin
+  name: 金融科技/稳定币（A股）
+  market: CN
+  archetypes:
+  - policy_geo
+  - s_curve
+  etf:
+    code: sh516860
+    market: CN
+  prism_topics: []
+  surf_themes:
+  - cn:金融科技
+- slug: us-memory
+  name: 存储超级周期（美股）
+  market: US
+  archetypes:
+  - supply_demand
+  etf:
+    code: DRAM
+    market: US
+  prism_topics:
+  - us-micron-mu
+  - us-sandisk
+  surf_themes:
+  - us:存储芯片
+- slug: us-ai-semis
+  name: AI 半导体（美股）
+  market: US
+  archetypes:
+  - s_curve
+  etf:
+    code: PSI
+    market: US
+  prism_topics:
+  - us-nvidia
+  surf_themes:
+  - us:半导体
+- slug: us-semi-equipment
+  name: 半导体设备（美股）
+  market: US
+  archetypes:
+  - supply_demand
+  etf:
+    code: EUV
+    market: US
+  prism_topics: []
+  surf_themes:
+  - us:半导体设备
+- slug: us-optical-interconnect
+  name: 光互连/CPO（美股）
+  market: US
+  archetypes:
+  - s_curve
+  etf: null
+  prism_topics:
+  - lumentum
+  - us-aaoi
+  - us-axti
+  surf_themes: []
+- slug: us-ai-power
+  name: 数据中心电力/燃机
+  market: US
+  archetypes:
+  - supply_demand
+  etf:
+    code: AIPO
+    market: US
+  prism_topics:
+  - global-ai-energy-infrastructure
+  - global-ge-vernova
+  - global-datacenter-power-equip
+  surf_themes:
+  - us:AI电力基建
+- slug: us-smart-grid
+  name: 智能电网/电气化
+  market: US
+  archetypes:
+  - supply_demand
+  etf:
+    code: GRID
+    market: US
+  prism_topics:
+  - global-hvdc-transmission
+  surf_themes:
+  - us:智能电网
+  - us:电气化
+- slug: us-nuclear-uranium
+  name: 铀与核能/SMR
+  market: US
+  archetypes:
+  - supply_demand
+  - policy_geo
+  etf:
+    code: NLR
+    market: US
+  prism_topics:
+  - global-uranium-supply
+  - global-constellation-energy
+  surf_themes:
+  - us:铀与核能
+- slug: us-datacenter-reit
+  name: 数据中心 REIT
+  market: US
+  archetypes:
+  - supply_demand
+  etf:
+    code: DTCR
+    market: US
+  prism_topics: []
+  surf_themes:
+  - us:数据中心REIT
+- slug: us-software-ai-agent
+  name: AI 软件/Agent
+  market: US
+  archetypes:
+  - s_curve
+  - turnaround
+  etf:
+    code: IGV
+    market: US
+  prism_topics:
+  - us-crm
+  - us-palantir-pltr
+  surf_themes:
+  - us:软件
+  - us:云计算
+- slug: us-cybersecurity
+  name: 网络安全
+  market: US
+  archetypes:
+  - s_curve
+  etf:
+    code: CIBR
+    market: US
+  prism_topics: []
+  surf_themes:
+  - us:网络安全
+- slug: us-quantum
+  name: 量子计算
+  market: US
+  archetypes:
+  - catalyst
+  - s_curve
+  etf:
+    code: QTUM
+    market: US
+  prism_topics:
+  - global-quantum-computing
+  - us-ionq
+  surf_themes:
+  - us:量子计算
+- slug: us-data-infra
+  name: 数据基础设施
+  market: US
+  archetypes:
+  - s_curve
+  etf:
+    code: TRFK
+    market: US
+  prism_topics: []
+  surf_themes:
+  - us:数据革命
+- slug: us-internet-adtech
+  name: 互联网/广告技术
+  market: US
+  archetypes:
+  - s_curve
+  etf:
+    code: FDN
+    market: US
+  prism_topics:
+  - us-applovin
+  - us-google
+  - pinduoduo
+  surf_themes:
+  - us:互联网
+- slug: us-telecom
+  name: 电信
+  market: US
+  archetypes:
+  - turnaround
+  etf:
+    code: IYZ
+    market: US
+  prism_topics: []
+  surf_themes:
+  - us:电信
+  - us:通信服务
+- slug: us-space
+  name: 太空经济
+  market: US
+  archetypes:
+  - s_curve
+  - catalyst
+  etf:
+    code: UFO
+    market: US
+  prism_topics:
+  - us-spacex-spcx
+  surf_themes:
+  - us:太空
+- slug: us-defense
+  name: 美国国防
+  market: US
+  archetypes:
+  - policy_geo
+  etf:
+    code: ITA
+    market: US
+  prism_topics: []
+  surf_themes:
+  - us:国防航天
+- slug: us-defense-europe
+  name: 欧洲重整军备
+  market: US
+  archetypes:
+  - policy_geo
+  etf:
+    code: EUAD
+    market: US
+  prism_topics: []
+  surf_themes:
+  - us:国防·欧洲
+- slug: us-drones
+  name: 无人机/自主武器
+  market: US
+  archetypes:
+  - policy_geo
+  - s_curve
+  etf: null
+  prism_topics: []
+  surf_themes: []
+- slug: us-robotics
+  name: 机器人（美股）
+  market: US
+  archetypes:
+  - s_curve
+  etf:
+    code: BOTZ
+    market: US
+  prism_topics:
+  - global-humanoid-robot
+  surf_themes:
+  - us:机器人
+- slug: us-robotaxi
+  name: Robotaxi（美股）
+  market: US
+  archetypes:
+  - s_curve
+  etf: null
+  prism_topics:
+  - us-tesla
+  - us-google
+  surf_themes: []
+- slug: us-evtol
+  name: eVTOL（美股）
+  market: US
+  archetypes:
+  - catalyst
+  - s_curve
+  etf: null
+  prism_topics: []
+  surf_themes: []
+- slug: us-reindustrialization
+  name: 再工业化/制造回流
+  market: US
+  archetypes:
+  - policy_geo
+  etf:
+    code: AIRR
+    market: US
+  prism_topics: []
+  surf_themes:
+  - us:再工业化
+  - us:工业
+- slug: us-infrastructure
+  name: 美国基建
+  market: US
+  archetypes:
+  - policy_geo
+  etf:
+    code: PAVE
+    market: US
+  prism_topics: []
+  surf_themes:
+  - us:美国基建
+- slug: us-homebuilders
+  name: 住宅建造
+  market: US
+  archetypes:
+  - turnaround
+  etf:
+    code: ITB
+    market: US
+  prism_topics: []
+  surf_themes:
+  - us:住宅建造
+- slug: us-transport
+  name: 运输/物流
+  market: US
+  archetypes:
+  - turnaround
+  etf:
+    code: IYT
+    market: US
+  prism_topics: []
+  surf_themes:
+  - us:运输
+- slug: us-airlines
+  name: 航空运输
+  market: US
+  archetypes:
+  - turnaround
+  etf:
+    code: JETS
+    market: US
+  prism_topics: []
+  surf_themes:
+  - us:航空运输
+- slug: us-biotech-smallcap
+  name: 美股小盘生物科技
+  market: US
+  archetypes:
+  - catalyst
+  etf:
+    code: XBI
+    market: US
+  prism_topics:
+  - us-viking-vktx
+  - us-structure-gpcr
+  - us-moderna-mrna
+  surf_themes:
+  - us:生物科技
+- slug: us-glp1
+  name: GLP-1 减重药
+  market: US
+  archetypes:
+  - s_curve
+  - catalyst
+  etf: null
+  prism_topics:
+  - global-glp1-obesity
+  - global-glp1-oral-small-molecule
+  - global-glp1-highend-efficacy
+  - us-eli-lilly
+  - us-novo-nvo
+  - us-viking-vktx
+  surf_themes: []
+- slug: us-gene-editing
+  name: 基因编辑/基因治疗
+  market: US
+  archetypes:
+  - catalyst
+  etf:
+    code: ARKG
+    market: US
+  prism_topics:
+  - global-ai-drug-gene-edit
+  - global-in-vivo-gene-edit-rare-disease
+  surf_themes:
+  - us:基因治疗
+- slug: us-ai-healthcare
+  name: AI 医疗/AI 制药
+  market: US
+  archetypes:
+  - s_curve
+  etf: null
+  prism_topics:
+  - us-tempus
+  surf_themes: []
+- slug: us-medtech
+  name: 医疗器械（美股）
+  market: US
+  archetypes:
+  - s_curve
+  etf:
+    code: IHI
+    market: US
+  prism_topics: []
+  surf_themes:
+  - us:医疗器械
+- slug: us-healthcare-services
+  name: 医疗服务（美股）
+  market: US
+  archetypes:
+  - turnaround
+  etf:
+    code: IHF
+    market: US
+  prism_topics: []
+  surf_themes:
+  - us:医疗服务
+- slug: us-copper-miners
+  name: 铜矿（美股）
+  market: US
+  archetypes:
+  - supply_demand
+  etf:
+    code: COPX
+    market: US
+  prism_topics: []
+  surf_themes:
+  - us:铜矿
+- slug: us-gold-miners
+  name: 金矿（美股）
+  market: US
+  archetypes:
+  - supply_demand
+  etf:
+    code: GDX
+    market: US
+  prism_topics: []
+  surf_themes:
+  - us:金矿
+- slug: us-silver-miners
+  name: 银矿（美股）
+  market: US
+  archetypes:
+  - supply_demand
+  etf:
+    code: SIL
+    market: US
+  prism_topics: []
+  surf_themes:
+  - us:银矿
+- slug: us-rare-earth
+  name: 稀土与关键材料（美股）
+  market: US
+  archetypes:
+  - policy_geo
+  - supply_demand
+  etf:
+    code: REMX
+    market: US
+  prism_topics: []
+  surf_themes:
+  - us:稀土与关键材料
+- slug: us-lithium
+  name: 锂电（美股）
+  market: US
+  archetypes:
+  - supply_demand
+  - turnaround
+  etf:
+    code: LIT
+    market: US
+  prism_topics: []
+  surf_themes:
+  - us:锂电池
+- slug: us-metals-mining
+  name: 金属矿业/钢铁（美股）
+  market: US
+  archetypes:
+  - supply_demand
+  etf:
+    code: XME
+    market: US
+  prism_topics: []
+  surf_themes:
+  - us:金属矿业
+  - us:材料
+- slug: us-oil-gas-ep
+  name: 油气勘探
+  market: US
+  archetypes:
+  - supply_demand
+  etf:
+    code: XOP
+    market: US
+  prism_topics: []
+  surf_themes:
+  - us:油气勘探
+  - us:能源
+- slug: us-oilfield-services
+  name: 油服
+  market: US
+  archetypes:
+  - supply_demand
+  etf:
+    code: OIH
+    market: US
+  prism_topics: []
+  surf_themes:
+  - us:油服
+- slug: us-refining
+  name: 炼油/柴油裂解
+  market: US
+  archetypes:
+  - supply_demand
+  etf:
+    code: CRAK
+    market: US
+  prism_topics: []
+  surf_themes:
+  - us:炼油
+- slug: us-natgas-lng
+  name: 天然气/LNG
+  market: US
+  archetypes:
+  - supply_demand
+  etf:
+    code: FCG
+    market: US
+  prism_topics: []
+  surf_themes:
+  - us:天然气
+- slug: us-solar
+  name: 太阳能（美股）
+  market: US
+  archetypes:
+  - turnaround
+  - policy_geo
+  etf:
+    code: TAN
+    market: US
+  prism_topics: []
+  surf_themes:
+  - us:太阳能
+- slug: us-clean-energy
+  name: 清洁能源（美股）
+  market: US
+  archetypes:
+  - turnaround
+  etf:
+    code: ICLN
+    market: US
+  prism_topics: []
+  surf_themes:
+  - us:清洁能源
+- slug: us-utilities
+  name: 公用事业（电力需求）
+  market: US
+  archetypes:
+  - supply_demand
+  etf:
+    code: FUTY
+    market: US
+  prism_topics: []
+  surf_themes:
+  - us:公用事业
+- slug: us-agriculture
+  name: 农业/化肥（美股）
+  market: US
+  archetypes:
+  - supply_demand
+  etf:
+    code: MOO
+    market: US
+  prism_topics: []
+  surf_themes:
+  - us:农业
+- slug: us-crypto-fintech
+  name: 加密/金融科技
+  market: US
+  archetypes:
+  - policy_geo
+  - s_curve
+  etf:
+    code: ARKF
+    market: US
+  prism_topics:
+  - us-coinbase
+  - us-circle
+  - us-robinhood
+  surf_themes:
+  - us:金融科技
+- slug: us-regional-banks
+  name: 区域银行
+  market: US
+  archetypes:
+  - turnaround
+  etf:
+    code: KRE
+    market: US
+  prism_topics: []
+  surf_themes:
+  - us:区域银行
+  - us:银行
+- slug: us-alt-asset-mgr
+  name: 另类资管/私募信贷
+  market: US
+  archetypes:
+  - turnaround
+  etf:
+    code: GPZ
+    market: US
+  prism_topics: []
+  surf_themes:
+  - us:另类资管
+- slug: us-insurance
+  name: 保险（美股）
+  market: US
+  archetypes:
+  - turnaround
+  etf:
+    code: KIE
+    market: US
+  prism_topics: []
+  surf_themes:
+  - us:保险
+- slug: us-mortgage-reit
+  name: 抵押 REIT
+  market: US
+  archetypes:
+  - turnaround
+  etf:
+    code: REM
+    market: US
+  prism_topics: []
+  surf_themes:
+  - us:抵押REIT
+- slug: us-cannabis
+  name: 美国大麻（Schedule III）
+  market: US
+  archetypes:
+  - policy_geo
+  - catalyst
+  etf:
+    code: MSOS
+    market: US
+  prism_topics: []
+  surf_themes:
+  - us:大麻
+- slug: us-retail
+  name: 零售（美股）
+  market: US
+  archetypes:
+  - turnaround
+  etf:
+    code: XRT
+    market: US
+  prism_topics: []
+  surf_themes:
+  - us:零售
+  - us:可选消费

@@ -55,8 +55,8 @@ outputs_state:
     last_error: null
     critic_passed: true
   c_investment_case:
-    version: 1
-    last_updated: '2026-07-03T09:50:44.897700+00:00'
+    version: 2
+    last_updated: '2026-11-25T01:48:12.283150+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
@@ -81,8 +81,8 @@ outputs_state:
     - mat-f3c310
     last_error: null
   07_decision_kit:
-    version: 1
-    last_updated: '2026-07-03T09:53:53.237976+00:00'
+    version: 2
+    last_updated: '2026-11-25T01:48:12.283150+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
@@ -184,9 +184,9 @@ parent_materials:
   - K3
   note: PD-1靶点红海—靶点拥挤镜鉴(命门2)
 next_actions:
-- 29份资料已抽成findings+重建索引；gap:K1-K6全覆盖,mgmt-capital-alloc环①🔴已解除
-- 说「prism 推进 cn-baili-688506」走决策链合成(company路径 04-synthesize/_company_case)：00_primer领域入门
-  + c_investment_case成稿 + 07_decision_kit sidecar
+- v2重估已落盘(c_investment_case+07_decision_kit+macro_stamp更新至regime v5)
+- 关键验证点：2027-01-01医保执行后iza-bren单季销售(第一试金石)；2027 IZABRIGHT全球III期OS读出
+- 若股价跌入235以下可开试探档1-2%；跌破190且基本面未恶化需复核K-5
 user_todos:
 - task: FY2025年报+2026Q1季报核心财务(营收/归母净利/研发费用/现金/剔BD产品收入)
   priority: P0
@@ -383,8 +383,8 @@ decomposition:
     convergence_status: converged
     changelog: 命门2上调置信(凭mat-654ac1/f3c310/0eadec硬实证);命门1/3维持;primer加监管支付背景(§1.4);对照全历史无震荡;05critic未跑首轮标converged
 thesis:
-  current_version: 1
-  last_updated: '2026-07-03T09:50:44.863870+00:00'
+  current_version: 2
+  last_updated: '2026-11-25T01:48:12.283150+00:00'
   history:
   - version: 0
     stage_set_at: 00-init-from-parent
@@ -404,6 +404,10 @@ thesis:
     stage_set_at: 04-post-synthesis
     set_at: '2026-07-03T09:50:44.864053+00:00'
     summary: 生意arena最硬(全球首个获批双抗ADC+一平台多ADC,命门2硬实证),但340元/PS55.1x(全ADC宇宙最高)高于我方公允(42x≈259)约31%、贴52周高、催化已出、剔BD深亏,EV≈-11%(负)。回避/等回调(不建仓),已持有偏减,<260重估。4/10
+  - version: 2
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-11-25T01:48:12.283150+00:00'
+    summary: 生意更硬(BMS累计13亿美元=15.5%兑现+ESCC获批+首年进医保+两登柳叶刀)，但商业化首季仅约0.3亿、长期借款26→52亿、H股推到2027；股价340→249.78/市值1031亿。期望公允285元、EV+14.4%，4年年化3.4%未过4%门槛。持有不建仓，≤235(理想210-220)再上。4/10
 stage_history:
 - stage: 01-roadmap-pending
   entered_at: '2026-07-03T08:54:33.895769+00:00'
@@ -455,9 +459,3 @@ stage_history:
     - bull-bear
     autofetch_debt: 0
     empty_pending_decision: 0
-pending_thesis_review:
-  since: '2026-08-05T21:04:34.809050+00:00'
-  reason: 依赖的『企稳偏弱·区间震荡·中性偏友好转弱』已变『企稳偏强·逆周期因子越带·套利链失灵(利差走阔而人民币升)·外资参与度收缩(北向塌/南向负)』(regime
-    v3→v4)
-  proposal_id: 11d4964c05be
-  locator: fx_cny

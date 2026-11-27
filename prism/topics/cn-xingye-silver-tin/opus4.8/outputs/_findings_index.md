@@ -3,12 +3,13 @@
 > 主 agent 调度提示：写每批 output 前重读本文件，按 addresses(K# 脊柱) + rings(决策链输入合同) 判断 context 是否覆盖所需维度；
 > 记忆模糊的 mat_id 单独 Read `outputs/findings_{mat_id}.md` 补回。
 
-## 自有 findings（27 份）
+## 自有 findings（32 份）
 
 - `mat-08571d` | 2026-07-18_研报策略-2026年度沪锡展望-供需双驱-锡-牛或归.md | addresses=[K2] | rings=[-] | 中高（年度策略展望，含明确价格区间与2026-2030平衡表）/bull（"锡牛或归"，全年逢低做多为主基调） | 价格区间（价·命门2）：预计2026沪锡主力参考区间 26万-39万元/吨，均价约 27万-28.5万元/吨；另一口径沪锡指数运行区间 30-40万元/吨，沪锡加权26-35万元/吨。
 - `mat-0b5521` | 2026-07-18_兴业银锡斥2311万美元全控海外锡矿首季盈利增257-总资产196-9亿.md | addresses=[K1,K5] | rings=[mgmt-capital-alloc] | medium/neutral-news | 晚公告：兴业银锡拟通过海外新设子公司，以 2311.357 万美元现金对价，收购丰田通商、日铁矿业持有的 Atlas Tin SAS 25% 股权。
 - `mat-1b9e1e` | 2026-07-18_pdf-兴业银锡-000426-sz.md | addresses=[K5,K1,K4] | rings=[valuation-anchor,consensus,mgmt-capital-alloc] | high/sell-side-bullish | 国信证券 2025-05-16 深度报告《立足资源禀赋，全球化布局开展新篇章》，评级"优于大市（维持）"，分析师刘孟峦/马可远。
 - `mat-1ead00` | 2026-07-18_兴业银锡-预计2026年上半年净利润为21-4亿元-23-7亿元-同比增长168-95-197-86.md | addresses=[K5] | rings=[valuation-anchor,consensus] | high/neutral-company-guidance | 晚业绩预告：预计 2026 H1 归母净利润 21.4 亿元 ~23.7 亿元，同比增长 168.95%~197.86%。
+- `mat-235c7e` | 2026-10-30_000426_announce_kzz_关于子公司发生安全事故的进展暨采区复产的公告.PDF | addresses=[K1,K4] | rings=[biz-moat-unit-econ,mgmt-capital-alloc] | high/neutral | :30 银漫矿业井下三区 750 分层西主运 19-1 至 25-1 之间发生事故，1 人死亡；西乌旗应急局现场处理决定书(2026)257/260 号，采区及选矿尾矿系统相继停产。
 - `mat-3b4480` | 2026-07-18_小金属行业深度研究-锡牛-来袭-成本支撑叠加供需错配-看好锡价中枢系统性上移-新浪财经-新浪网.md | addresses=[K2,K3] | rings=[-] | 中高（卖方深度研究，逻辑完整，含成本曲线/储采比等硬数据；正文为摘要级）/bull（首次覆盖给予锡行业"推荐"评级，看好中枢系统性上移） | 储采比（供给刚性·K2）：按2025年数据，全球锡静态储采比仅 21年；矿山品位下降、开采成本上升，新增查明资源有限，供应缺乏弹性。
 - `mat-3f3de8` | 2026-07-14_000426_announce_yjygjxz_2026年半年度业绩预告_extracted.md | addresses=[K3,K5] | rings=[financial-arc] | high/财务部初步预测（未审计），提供区间 | H1 归母净利预告 21.40 亿 – 23.70 亿元，同比 +168.95% ~ +197.86%（上年同期 7.96 亿）。
 - `mat-4630ac` | 2026-07-18_公司公告-兴业银锡-2025年半年度报告.md | addresses=[K2,K3] | rings=[-] | 极低（snippet-only，网页正文为乱码行情占位符，无实质内容）/neutral | 无可抽取数据：该网页(新浪财经公告详情页)抓取结果仅含标题与一行行情占位乱码 `| --.--0.00 (0.000%) | :0.000 | ...`，正文半年报内容未被抓取。
@@ -16,9 +17,12 @@
 - `mat-5891d8` | 2026-05-27_000426_announce_kzz_关于以场外要约收购方式收购FarEastGoldLimited的公告_extracted.md | addresses=[K1,K4] | rings=[mgmt-capital-alloc,biz-moat-unit-econ] | high/公司口径，风险披露较充分 | 全资子公司兴业黄金（香港）作为要约方，2026/5/27 对 ASX 上市的 Far East Gold Limited（ASX: FEG）发起自愿性全面要约收购。
 - `mat-5d4695` | 2026-07-18_2026年中国光伏用银行业产业链-发展背景-需求量-价格走势及发展展望-全球光伏领域白银需求量约60.md | addresses=[K2] | rings=[-] | 中（智研咨询产业报告转载，正文较全，数据口径来自世界白银协会）/neutral（既述工业需求强劲，又强调"去银化"对长期需求的压制） | 白银价格暴涨（价·命门2）：2025Q4以来银价强势突破历史高点，截至2026-01-22 伦敦银现货最高涨至 95.41美元/盎司，较2025年12月末大增 33%；长江有色白银2# 22940元/…
 - `mat-5df37d` | 2026-07-18_观点汇总-锡-佤邦复产-高库存-需求预期-缅甸-新浪财经-新浪网.md | addresses=[K2] | rings=[-] | 高（多机构观点汇总，含完整供需平衡表数字、库存、成本分位、价格高点）/neutral（多空并陈，强调"强预期、弱现实、高库存"分化格局） | 价格高点（价·命门2）：2026-02 沪锡主力 2/25 单日 +7.62%、2/27 +6%，2/26 创阶段新高 42.5万元/吨，月末收 41.41万；LME锡 2/25 创新高 5.41万美…
+- `mat-5e0f8b` | 2026_000426_semi_2026-08-28_兴业银锡.PDF | addresses=[K1,K2,K3,K4] | rings=[biz-moat-unit-econ,financial-arc,mgmt-capital-alloc] | high/neutral | H1 营收 42.82 亿(+73.13%)，归母 22.63 亿，扣非约 18.16 亿（9M 扣非 20.84 − Q3 2.68）；非经常性主要是 3 月处置双源有色 60% 股权（投资收益约 …
+- `mat-67569a` | 2026_000426_quarterly_2026-10-27_兴业银锡.PDF | addresses=[K1,K2,K4] | rings=[biz-moat-unit-econ,financial-arc] | high/neutral | Q3 营收 11.57 亿(-28.87% YoY，环比 -46%)，归母 2.66 亿(-53.25%)，扣非 2.68 亿；公司归因银漫 7 月下旬停产（选尾 9/3 复产、井下采区期末未复产）。
 - `mat-67bc13` | 2026-07-18_兴业银锡-000426-香港上市申请遭发回-将在本季度内重新递表-zaker新闻.md | addresses=[K4,K5] | rings=[mgmt-capital-alloc] | medium/neutral-news-restated | 兴业银锡（000426.SZ，内蒙古赤峰）于 2026-07-16（周四）公告：接港交所通知，H 股发行上市申请已发回。
 - `mat-702ef6` | 2026-07-18_白银价格飞涨-一度陷入低谷的兴业银锡成功翻身-8月5日-兴业银锡-000426-财富号-东方财富网.md | addresses=[K4,K5] | rings=[mgmt-capital-alloc,historical-mirror,valuation-anchor] | high/retail-narrative-bullish | 时点：8 月 5 日兴业银锡股价 18.70 元（+0.54%），市值约 332 亿元；年初至今累计涨幅 68.17%，市值涨超 130 亿元（文章发布 2025-11-21）。
 - `mat-74ce34` | 2025_000426_annual_2026-04-21_兴业银锡.PDF | addresses=[K1,K2,K3,K4,K5] | rings=[mgmt-capital-alloc,biz-moat-unit-econ,consensus,valuation-anchor,financial-arc] | high/neutral | 分金属营收/成本/毛利率（2025A，采矿行业，单位元）— K3 核心表
+- `mat-7534b8` | 2026-08-18_000426_announce_kzz_关于对外投资收购威领股份控制权及向威领股份股东发起部分要约收购的公告.PDF | addresses=[K4] | rings=[mgmt-capital-alloc] | high/promotional | 拟通过全资子公司西藏山南锑金收购威领新能源(002667)控制权，并"改善威领资产负债结构"，总投资/支出预计不超过 18 亿元；董事会权限内，未提交股东会。
 - `mat-786786` | 2026_000426_quarterly_2026-04-29_兴业银锡_extracted.md | addresses=[K1,K2,K3,K4] | rings=[financial-arc,biz-moat-unit-econ,mgmt-capital-alloc] | high/公司自披露（未审计），管理层口径偏正面 | 营业收入 21.30 亿元，同比 +85.32%（上年同期 11.49 亿）。
 - `mat-7d7ae5` | 2026-07-18_兴业银锡港股上市申请材料遭港交所-打回头-独家保荐人中金被-贴堂-每经网.md | addresses=[K4,K5] | rings=[mgmt-capital-alloc,historical-mirror] | high/media-critical | 据港交所官网披露，6 月 22 日兴业银锡（SZ000426）向港交所主板递交的上市申请材料被发回，独家保荐人中金公司（CICC）被公开"点名"（贴堂）。
 - `mat-7dd499` | 2026-07-17_000426_announce_kzz_关于收购西藏阳光矿业投资有限公司100%股权进展暨完成工商变更登记的公告_extracted.md | addresses=[K1,K4] | rings=[mgmt-capital-alloc,biz-moat-unit-econ] | high/公司口径，程序性进展披露 | 二级子公司西藏鑫达矿业以自有及自筹资金人民币 1.64 亿元收购张晶、张莹持有的西藏阳光矿业投资有限公司 100% 股权（原议案 2026/5/6 第十届董事会第三十二次会议通过，2026/5/7 首…
@@ -32,3 +36,4 @@
 - `mat-e50af2` | 2026-07-16_000426_announce_kzz_关于发行H股股票并在香港联合交易所有限公司上市申请发回暨拟重新递交申请的提示性公_extracted.md | addresses=[K4] | rings=[mgmt-capital-alloc] | high/公司口径，主动淡化负面 | 港交所通知：公司 2026/5/25 递交的 H 股发行上市申请已被"发回"（returned）。
 - `mat-e5fb1b` | 2026-07-18_兴业矿业-000426.md | addresses=[K4] | rings=[mgmt-capital-alloc,historical-mirror] | medium/encyclopedic-neutral | 公司沿革：前身赤峰富龙热电（热电企业），2010-05 以资产置换转型矿业，2011 年重大资产重组后控股股东变更为兴业集团，借壳上市；2023-06-12 证券简称由"兴业矿业"改为"兴业银锡"以匹…
 - `mat-f5b19a` | 2026-07-13_000426_announce_kzz_关于全资子公司银漫矿业297万吨-年扩建工程项目取得建设用地批复的公告_extracted.md | addresses=[K1] | rings=[biz-moat-unit-econ] | high/公司口径，明确风险提示（工期/价格） | 全资子公司银漫矿业（白音查干东山矿区铜铅锡银锌矿）297 万吨/年扩建工程取得内蒙古自治区政府建设用地批复，已具备开工条件，将近日开展场平及井建施工。
+- `mat-f7b012` | 2026-10-31_兴业银锡2026H2市场消息汇总-银漫停产3月-H股未重递-一致预期39亿-银价回落.md | addresses=[K1,K2,K4] | rings=[consensus,bull-bear,mgmt-capital-alloc] | medium/mixed | 一致预期（同花顺 iFinD，财联社转述）：2026 归母均值约 39.07 亿，前三季完成 64.7%，Q4 需 13.79 亿（+305% YoY）。另有未具名机构维持"优于大市"、称 2026-…

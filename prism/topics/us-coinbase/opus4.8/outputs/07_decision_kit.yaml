@@ -3,108 +3,155 @@ variant: opus4.8
 topic_type: company
 display_name: Coinbase (COIN, NASDAQ)
 ticker: US_COIN
-generated: 2026-08-03T00:00:00Z
-data_freshness: 2026-07-31
-
+generated: '2026-11-25T00:00:00Z'
+data_freshness: '2026-11-24'
 buy_box:
-  strong_buy_max: 105
-  accumulate_min: 85
-  accumulate_max: 125
-  hold_min: 125
-  hold_max: 200
-  current_price: 146.26
-  price_as_of: 2026-07-31
-  current_zone: observe_fair
-  ev_breakeven_price: 145
-  note: Q2'26后按 SOTP 混合经营倍数~16.5x($1.6B正常化经营净利,S&S侵蚀下修) + 净现金$2.7B+BTC持仓$1.47B+战略股权$0.84B+Base/Deribit期权$4B，base~$125-140(中枢~$132)；现价 $146.26 高于 base ~10%、EV ~+1% → ≈公允/观望。概率加权目标价 ~$148≈现价。EV 盈亏平衡 ~$145，真安全边际 ≤$115-125(+12~25%)，强力买 ≤$105(+40%)。⚠️股数264M(全稀释~285M)±$10、正常化盈利$1.4-1.8B±$12，base 为区间。
-
+  strong_buy_max: 88
+  accumulate_min: 88
+  accumulate_max: 102
+  hold_min: 102
+  hold_max: 165
+  current_price: 102.35
+  price_as_of: '2026-11-24'
+  current_zone: observe_probe
+  ev_breakeven_price: 111
+  note: 'v8 重算(先复算后看价):基数下修——正常化经营净利 $1.6B→$1.4B(CLARITY 作废/稳定币供给收缩/take
+    rate 不可观测),倍数 16x→14x(10Y 4.91%、12月加息~88.5%、立法期权推迟),桥 $8.0B→$5.82B(净现金口径计短借、自持币按 BTC $59.7k
+    重估、CRCL 股权下修、Base/Deribit 期权 $3.5→$2.25B)。三模型 base $96/$113/$120→中枢 ~$110($100-120);概率加权 ~$111。现价 $102.35
+    EV ~+8.7%(18-24 月年化 4.3-5.7%),刚过"年化≥4% 跑赢现金",仅够 1% 试探。旧框(v7):≤$105 强买/105-125 吸纳/125-140 观察/≥190
+    减仓;新框:≤$88 强买/88-102 吸纳/102-140 观察/140-165 持有/≥165 减仓。新旧并列备查。'
 position_framework:
   position_tier: 试探
-  sizing_rationale: 估值方法=SOTP混合经营倍数(~16.5x·正常化经营净利$1.6B,Q2后因S&S连2季同比负下修)+资产负债表桥(净现金$2.7B+BTC$1.47B+战略股权$0.84B+Base/Deribit期权$4B)。base $135-145→$125-140(中枢~$132)。现价 $146.26 高于 base ~10%、EV ~+1% → 现价不建仓(≈公允/观望)。thesis 5/10(中性偏谨慎,方向未翻空,重构为纯周期高beta加密期权+份额赢家)。主力仓位等 ≤$105(EV+40%),逢低吸纳 ≤$115-125。K1红灯已翻(S&S非抗周期支柱)/K3未触底/K4 take rate独立未解/beta高。
-  initial_max_pct: null
+  sizing_rationale: base ~$110、概率加权 $111、EV +8.7% 刚过现金门槛;beta 3.35 与加密敞口合并计风险预算。现价建 1%
+    试探,主力等 ≤$95-100(EV +17%),强买 ≤$88(EV +27%)。公司 9-30 仍有 $2.0B 回购授权、本季在买,构成边际支撑但不构成估值证明。
+  initial_max_pct: 1
   full_max_pct: 5
-  add_ladder_prices: [85, 95, 105]
+  add_ladder_prices:
+  - 95
+  - 88
+  - 80
   max_cluster_pct: null
-
 valuation_models:
-  - name: sotp_operating_pe_plus_balance_sheet
-    label: SOTP 经营 PE ~16.5x($1.6B,S&S侵蚀下修) + 资产负债表桥(净现金$2.7B+BTC$1.47B+战略股权+Base/Deribit期权)（主模型·杠铃）
-    bull_fair_value: [300, 300]
-    base_fair_value: [132, 132]
-    bear_fair_value: [60, 60]
-  - name: ev_ebitda_blended_plus_bridge
-    label: EV/EBITDA 混合(base 13x·经营EBITDA$2.3B) + 净现金/金融资产桥
-    bull_fair_value: [322, 322]
-    base_fair_value: [131, 131]
-    bear_fair_value: [57, 57]
-  - name: ps_cross_section
-    label: P/S 同业横截面(base 6x≈现价·PS已隐含整体口径；COIN 6.38 ≈ CRCL 5.85)
-    bull_fair_value: [375, 375]
-    base_fair_value: [146, 146]
-    bear_fair_value: [76, 76]
-
+- name: sotp_operating_pe_plus_balance_sheet
+  label: SOTP 经营 PE 14x($1.4B) + 资产负债表全桥($5.82B)(主模型)
+  bull_fair_value:
+  - 185
+  - 185
+  base_fair_value:
+  - 96
+  - 96
+  bear_fair_value:
+  - 55
+  - 55
+- name: ev_ebitda_blended_plus_bridge
+  label: EV/EBITDA 混合 12.5x(经营EBITDA $2.1B) + 金融资产桥$3.57B(净现金2.12+自持币0.93+战略股权0.52)
+  bull_fair_value:
+  - 238
+  - 238
+  base_fair_value:
+  - 113
+  - 113
+  bear_fair_value:
+  - 53
+  - 53
+- name: ps_cross_section
+  label: P/S 同业横截面(base 5.5x × 收入 $5.8B)
+  bull_fair_value:
+  - 272
+  - 272
+  base_fair_value:
+  - 120
+  - 120
+  bear_fair_value:
+  - 72
+  - 72
 kill_criteria:
-  - id: k1_ss_floor_break
-    description: 【已触发·翻红灯】Q2'26 S&S $555M vs Q2'25 $632M=−12% Y/Y，Q1'26 亦 −13.6% Y/Y→连2季同比负，坐实 S&S 是斜坡非地板(根因降息压缩USDC利息)→已下修base、移除S&S抗周期支柱。解除条件=利率企稳后S&S重回正增长
-    status: triggered
-    check_at: 2026-07-30
-  - id: k2_yield_ban_closes_hole
-    description: GENIUS/CLARITY 最终细则把"分销方返奖/间接收益"并入禁令口径，补上 Coinbase-shaped hole
-    status: pending
-    check_at: 2026
-  - id: k4_take_rate_structural_erosion
-    description: consumer-only 费率(Consumer交易收入÷Consumer交易量,Q2'26约1.575%)连续2季下滑且非用户主动迁向Advanced/One可解释
-    status: pending
-    check_at: 2026-Q4
-  - id: cycle_double_dip
-    description: BTC 跌破关键支撑引发全市场交易量二次探底，Coinbase 交易量再降 >30%
-    status: pending
-    check_at: 2026-Q4
-
+- id: k1_ss_floor_break
+  description: 【黄灯·Q4 再考】Q3 26 S&S $570M(+3% Q/Q)首次回升。解除=Q4 S&S≥$570M 且 Q1 27 不低于 Q4;重新翻红=Q4
+    S&S<$550M(稳定币供给 30日 -$14.9B/USDC -4.4%、rewards 随币价 -50% 为主要压力)
+  status: pending
+  check_at: 2027-02
+- id: k2_yield_ban_closes_hole
+  description: 【偏多】OCC 10-21 终稿删第三方奖励推定 + 11-06 全国信托牌照生效(可托管/2027-01 后可为他方发行服务稳定币)。破=2027-01-18
+    生效后对 Coinbase USDC rewards 个案执法,或民主党版法案把分销方返奖并入禁令
+  status: pending
+  check_at: 2027-Q1
+- id: k4_take_rate_structural_erosion
+  description: consumer 现货费率(剔除预测市场)连 2 季下滑且非迁向 Advanced/One/杠杆产品可解释;11-18 已上线 10x 现货杠杆,可见度进一步下降
+  status: pending
+  check_at: 2027-02
+- id: cycle_double_dip
+  description: 【价格腿已触发】BTC 11-21 低 $55,149、11-24 $59,748,已破 $65k kill 线;成交量腿待 Q4 验证(BTC 跌破 $65k
+    且全市场现货成交额再降>30% 才算确认;11 月清算量高,现货额未必 -30%)
+  status: triggered_partial
+  check_at: 2027-02
+- id: k5_insider_selling
+  description: 【中性】10b5-1(Armstrong 11-16 起 8.17M/Ehrsam 3.87M/Choi 1.56M,13.6M≈Class A 6%,价格门槛未披露)。截至
+    11-24 Form 4 无 Armstrong/Ehrsam 卖出;公司本季在回购(9-30 剩 $2.0B 授权)。转负=持续大额成交且同期停止回购
+  status: pending
+  check_at: 2027-Q1
 signposts:
-  - date: 2026-10
-    event: Q3'26 财报（下一决胜点·K1红灯能否解除）
-    bull_signal: S&S 随利率企稳止跌回升、交易量触底、砍成本后经营杠杆兑现、Deribit/预测市场放量
-    bear_signal: S&S 连第4季降、交易量二次探底、Adj净利续亏扩大、consumer 费率下滑
-  - date: 2026
-    event: CLARITY Act 参议院最终文本 + GENIUS 实施细则终稿
-    bull_signal: 明确保住分销方 rewards 链条（Coinbase-shaped hole 幸存）
-    bear_signal: 把间接收益/分销方返奖并入禁令口径
-  - date: 2026
-    event: 美联储利率路径（regime v4 核心传导）
-    bull_signal: 降息提振风险偏好/币价、交易量回暖盖过稳定币息差压缩
-    bear_signal: 深度降息继续压缩稳定币息差且币价未回暖（Q2已现）
-  - date: 2026
-    event: BTC 价格/全市场交易量周期拐点
-    bull_signal: BTC 站稳更高位、全市场成交量回升
-    bear_signal: BTC 破位、成交量持续探底
-
-cluster_tags: [crypto, us-fintech, stablecoin, crypto-exchange]
-
+- date: 2026-11~12
+  event: 现货 BTC ETF 流出是否止住(11 月 ~-$35 亿;IBIT 11-19 单日 -$5.41 亿创纪录,连续 9/10 日流出)
+  bull_signal: 连续 3 日转净流入 → BTC 见底第一信号
+  bear_signal: 流出延续且 BTC 失守 $55k → 看 $40k 区间
+- date: '2026-12-09'
+  event: FOMC(市场计价加息 ~88.5%)
+  bull_signal: 按兵/鸽派措辞 → 高 beta 反弹
+  bear_signal: 加息落地+鹰派 → COIN beta 3.35 再承压
+- date: '2026-11-16~2027-10'
+  event: Armstrong 10b5-1 执行(Form 4;门槛未披露)
+  bull_signal: 无成交或仅小额 → 与"门槛很高"一致
+  bear_signal: 大额连续卖出
+- date: '2027-01-18'
+  event: GENIUS 合规生效 + OCC 稳定币规则
+  bull_signal: Coinbase 获准为他方发行/服务稳定币
+  bear_signal: 对 USDC rewards 个案执法
+- date: '2027-H1'
+  event: Coinbase 美国自营预测市场平台上线
+  bull_signal: 预测市场年化从 >$200M 继续翻倍
+  bear_signal: CFTC/州博彩诉讼阻断
+- date: '2027-02'
+  event: Q4 26 + FY26 财报
+  bull_signal: S&S≥$570M、交易收入≥$500M、Adj EBITDA 正、回购继续
+  bear_signal: S&S<$550M、交易二次探底、GAAP 亏损被误读
+- date: 2027-2028
+  event: 民主党市场结构法案(SEC 主导版);ICBA 诉 OCC 信托牌照
+  bull_signal: 两党折中版重启
+  bear_signal: 立法拖到 2029+/牌照规则被推翻
+cluster_tags:
+- crypto
+- us-fintech
+- stablecoin
+- crypto-exchange
 chain_links:
-  rings_present: [1, 2, 3, 4, 5, 6]
+  rings_present:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
   r4_anchors_r2: true
   r6_takes_r4_ev: true
   r5_has_kill_signpost: true
-
 honest_gaps:
-  - ring: 3
-    kind: data-missing
-    note: K3 加密周期拐点本质不可提前证实，只能观察 BTC/交易量 signpost
-  - ring: 2
-    kind: training-estimate
-    note: 衍生品与现货 take rate 无法完全分离，K4 改用 consumer-only 费率代理观测
-  - ring: 5
-    kind: data-missing
-    note: K2 收益禁令最终实施细则（NPRM）未定稿，Coinbase-shaped hole 能否幸存悬而未决
-
+- ring: 2
+  kind: data-missing
+  note: Q4 成交量/S&S 无公司披露,靠月内 ETF/稳定币/行情推断;自持币 9-30 账面 $2.225B 为一手,但 Q4 mark 为推算
+- ring: 3
+  kind: data-missing
+  note: consumer take rate 被预测市场/衍生品/杠杆产品掩盖,K4 更难观测
+- ring: 5
+  kind: data-missing
+  note: BTC 底部与 ETF 流出拐点不可提前证实;民主党版市场结构法案文本未出
 market_implied:
-  metric: normalized_midcycle_adj_ebitda_usd_bn
-  value: 2.8
-
+  metric: normalized_midcycle_operating_net_income_usd_bn
+  value: 1.68
 my_vs_market_delta:
-  metric: normalized_midcycle_adj_ebitda_usd_bn
-  my_value: 2.3
-  delta: "-18%"
-  direction: slightly_below
-  note: 真正的承重分歧轴在正常化盈利、不在倍数——双方都用~13x EV/EBITDA(共识维)，但市场13x隐含中周期EBITDA~$2.8B，我因Q2 S&S侵蚀+利率逆风下修到经营~$2.3B(低~18%)。经此下修 base~$132<现价$146(高~10%)、EV~+1%；股价跌8.3%快于锚跌3.3%→由 v5"略贵EV−4%"净改善~5pp到"≈公允"。概率加权目标价$148≈现价。不翻空仅因 franchise份额ATH+bull尾部不对称(≤$105才是厚安全边际)+资产负债表垫底。
+  metric: normalized_midcycle_operating_net_income_usd_bn
+  my_value: 1.4
+  delta: '-17%'
+  direction: below
+  note: 同口径(扣 $3.57B 金融资产、14x)市场隐含正常化净利 ~$1.68B;我 $1.4B。现价 $102.35 低于 base ~7%、高于模型 A 最简式 ~6%;EV
+    +8.7%,盈亏平衡 ~$111。

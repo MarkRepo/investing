@@ -55,87 +55,91 @@ outputs_state:
     last_error: null
     critic_passed: true
   c_investment_case:
-    version: 2
-    last_updated: '2026-07-15T13:55:50.517936+00:00'
+    version: 4
+    last_updated: '2026-11-25T08:44:37.638332+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
-    - mat-01b47e
-    - mat-035fad
-    - mat-037039
-    - mat-14a5a4
-    - mat-1aae1a
-    - mat-3824d5
-    - mat-398207
-    - mat-4783c9
-    - mat-47a4a0
+    - mat-035173
+    - mat-1db119
+    - mat-2355d8
+    - mat-25dd5e
+    - mat-30fec5
+    - mat-33a10f
+    - mat-3dbbd3
+    - mat-4252da
+    - mat-4a9ff7
+    - mat-527ad9
     - mat-5a387b
-    - mat-64ca13
-    - mat-69536e
-    - mat-6a8149
-    - mat-7780df
-    - mat-85c74c
-    - mat-895ab3
-    - mat-8dc9dc
-    - mat-ad9a41
-    - mat-b1a3bc
-    - mat-ba0222
+    - mat-7993d0
+    - mat-7c3ea4
+    - mat-7fe008
+    - mat-8077e3
+    - mat-8a5bb3
+    - mat-8bd3dd
+    - mat-a0ea75
+    - mat-a3a025
+    - mat-b22e00
+    - mat-b5519c
     - mat-bc352c
-    - mat-c3ac1f
-    - mat-c6503b
-    - mat-dd8b66
-    - mat-dda82b
-    - mat-e85217
+    - mat-cb8b3d
+    - mat-cc918e
+    - mat-d07d9c
+    - mat-dcb6e0
+    - mat-e45319
+    - mat-e55f5e
+    - mat-f30c69
     - mat-f3679c
-    - mat-feabed
     last_error: null
   07_decision_kit:
-    version: 2
-    last_updated: '2026-07-15T13:55:50.541789+00:00'
+    version: 4
+    last_updated: '2026-11-25T08:44:37.664232+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
-    - mat-01b47e
-    - mat-035fad
-    - mat-037039
-    - mat-14a5a4
-    - mat-1aae1a
-    - mat-3824d5
-    - mat-398207
-    - mat-4783c9
-    - mat-47a4a0
+    - mat-035173
+    - mat-1db119
+    - mat-2355d8
+    - mat-25dd5e
+    - mat-30fec5
+    - mat-33a10f
+    - mat-3dbbd3
+    - mat-4252da
+    - mat-4a9ff7
+    - mat-527ad9
     - mat-5a387b
-    - mat-64ca13
-    - mat-69536e
-    - mat-6a8149
-    - mat-7780df
-    - mat-85c74c
-    - mat-895ab3
-    - mat-8dc9dc
-    - mat-ad9a41
-    - mat-b1a3bc
-    - mat-ba0222
+    - mat-7993d0
+    - mat-7c3ea4
+    - mat-7fe008
+    - mat-8077e3
+    - mat-8a5bb3
+    - mat-8bd3dd
+    - mat-a0ea75
+    - mat-a3a025
+    - mat-b22e00
+    - mat-b5519c
     - mat-bc352c
-    - mat-c3ac1f
-    - mat-c6503b
-    - mat-dd8b66
-    - mat-dda82b
-    - mat-e85217
+    - mat-cb8b3d
+    - mat-cc918e
+    - mat-d07d9c
+    - mat-dcb6e0
+    - mat-e45319
+    - mat-e55f5e
+    - mat-f30c69
     - mat-f3679c
-    - mat-feabed
     last_error: null
   08_living_feed:
-    version: 2
-    last_updated: '2026-07-15T13:37:08.442732+00:00'
+    version: 3
+    last_updated: '2026-11-25T08:37:00.967247+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids: null
     last_error: null
 parent_materials: []
 next_actions:
-- v2 合成完成(Q3 FY26触发+内嵌critic 2轮收敛):case v2/decision_kit v2/thesis_v2/decomposition_v2;primer未改(领域背景未变)
-- critic 判终局证据薄→已挂P0深挖(normalized EPS可复核实证锚)+P1(SK Hynix实时倍数);EV+3%正负号悬于normalized~$45单点
-- 待05对抗式重审(强度4→5、EV-10%→+3%的修正、及"正EV来自时点后移非估值"的立场需steelman)
+- v4(05 request-rewrite后重写)完成:case v4/kit v4/thesis_v4;结论持有/观望,试探≤1%
+- 下一验证:~2026-12-17 FQ2指引(≥$67B&GM≥86.5%升档/<$64B退出)+2027-01 TrendForce 2Q27预测
+- 可再说「评审 us-micron-mu」复评v4
 user_todos:
 - task: 下载 Micron 最新年报 10-K (FY2025) + 最新季报 10-Q (Q2 FY2026)
   priority: P0
@@ -270,10 +274,15 @@ user_todos:
 monitoring:
   enabled: false
   cadence: daily
-critic: null
+critic:
+  verdict: request-rewrite
+  summary: v3 +6%边际全靠终值13.5x与毛利率50%两判断参数(换回历史锚即<4%);事件触发阈值熊情景也过、价格加仓条件滞后→左尾加码;FY27"锁定"高估(价格下限仅覆盖~1/8营收)。重写case+kit:降级持有/试探、重写可区分情景的触发、计入合同价格上限与一年MTM分布
+  at: '2026-11-25T08:37:00.950766+00:00'
+  thesis_version: 3
+  next_stage: 04-synthesizing
 decomposition:
-  current_version: 2
-  last_updated: '2026-07-15T13:55:50.584574+00:00'
+  current_version: 3
+  last_updated: '2026-11-25T07:35:29.251566+00:00'
   history:
   - version: 0
     stage_set_at: 00-research-pending
@@ -293,9 +302,15 @@ decomposition:
     summary: 三命门维持:①周期顶时点(Q3证伪"即将rollover"、后移2028+)②HBM护城河(#3但SCA锁需求)③供给拐点(CEO紧缺延2027后、置信升中偏强)
     convergence_status: converged
     changelog: 命门无增删;命门1方向修正(周期顶时点被Q3证伪、后移2028+,凭mat-895ab3);命门3置信中→中偏强(CEO+16SCA+mat-01b47e);primer入门目标无增删(低PE陷阱被印证);对照全历史无震荡
+  - version: 3
+    stage_set_at: 04-synthesizing
+    set_at: '2026-11-25T07:35:29.251576+00:00'
+    summary: 三命门维持:①下行起点/深度(FY27锁定,争议移到FY28)②HBM护城河(中,三星追上)③供给拐点(中偏弱:NAND已过剩/BNP提前打平/AI基建政治风险)
+    convergence_status: converged
+    changelog: 无砍无加;命门1形态改写(mat-4a9ff7/dcb6e0/33a10f);命门3置信度中偏强→中偏弱(mat-cc918e/8a5bb3/3dbbd3/25dd5e);命门2加空方证据(mat-d07d9c/7c3ea4);正常化EPS改为与路径成本自洽算式$30;对照全历史无震荡
 thesis:
-  current_version: 2
-  last_updated: '2026-07-15T13:55:50.554496+00:00'
+  current_version: 4
+  last_updated: '2026-11-25T08:44:37.677075+00:00'
   history:
   - version: 0
     stage_set_at: 01-roadmap-pending
@@ -311,6 +326,18 @@ thesis:
     stage_set_at: 04-post-synthesis
     set_at: '2026-07-15T13:55:50.554511+00:00'
     summary: 一流存储franchise;Q3 FY26(营收$41.46B/GM84.9%→指引86%/16份take-or-pay SCA锁需求至2027后)证伪v1周期顶时点判断、近端契约去险;normalized上修$55-70,$954现价EV由-10%转正+7%——从"别买"调整为"小仓试探可建、回调加",深周期纪律留给2028+尾部
+  - version: 3
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-11-25T07:35:02.968181+00:00'
+    summary: 一流存储公司处史上最高周期峰值;FY27被26份带价格下限SCA锁定,市场定价FY27后常态EPS立即降至~$38-43,我判FY28/29仍有~$150/$120后常态~$30;概率加权期望年化~+6%(+2~+10%),按≥4%规则勉强过线——标准档最小一份2%,事件触发加仓;强度5.5/10
+  - version: 3
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-11-25T07:35:29.225076+00:00'
+    summary: FY27被26份带价格下限SCA锁定;市场定价FY27后常态EPS立即降至~$38-43,我判FY28/29仍~$150/$120后常态~$30;期望年化~+6%(+2~+10%)勉强过4%门槛→标准档最小一份2%、事件触发加仓;强度5.5/10
+  - version: 4
+    stage_set_at: 05-critic-review
+    set_at: '2026-11-25T08:44:37.677083+00:00'
+    summary: 05评审后:FY27大概率兑现但"锁定"高估(价格下限~1/8营收、有上限);市场隐含常态~$43≈我的概率分布,期望年化~+0.7%<现金→持有/观望,空仓至多1%试探;领先指标确认基准才升标准档;强度5/10
 stage_history:
 - stage: 01-roadmap-pending
   entered_at: '2026-06-12T01:41:53.652767+00:00'
@@ -351,6 +378,14 @@ stage_history:
     empty_pending_decision: 0
 - stage: 05-critic-review
   entered_at: '2026-06-12T03:00:28.294773+00:00'
+  exited_at: '2026-11-25T08:44:37.704131+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-11-25T08:44:37.704131+00:00'
   exited_at: null
   gap_snapshot:
     uncovered_ks: []
@@ -358,29 +393,31 @@ stage_history:
     autofetch_debt: 0
     empty_pending_decision: 0
 suggested_drilldowns:
-- question: 给 Micron 穿越周期 normalized EPS 一个可复核实证锚：用历史 normalized GM 40%(mat-85c74c)反推下界
-    + SCA 锁定量×价格带给结构增量上界,推出"下限$X(若$35则EV转负、退回不建仓)→上限$Y"的推导链
-  rationale: critic 判终局证据薄:EV 从-10%翻正到+3%的正负号完全悬于 normalized~$45 这一 data-missing 单点估算;$35
-    即 EV 转负。这是 v2 唯一真正靠不住的地基,须从"拍脑袋"变"可复核区间"
+- question: 穿越周期毛利率(当前判50%)的可复核区间:拆2028-30三大厂+CXMT产能/bit供给 vs AI+通用需求,推下一轮谷底毛利率与周期均值
+  rationale: v3唯一承重判断参数;47%×12x→年化+1.6%,52%×15x→+10.4%,决定现价是否跑赢现金
   source: critic_weak_k
   related:
   - K5
-  - K2
+  - K3
   priority: P0
   status: open
-  suggested_at: '2026-07-15T14:08:16.725230+00:00'
-- question: 取 SK Hynix(韩股000660.KS)+三星实时估值倍数,补齐 HBM 龙头同业横截面对标(本次 market_data 未取到)
-  rationale: ring2 同业横截面缺 HBM 真正龙头一角;SK Hynix 倍数是比 STX/WDC(HDD)贴切得多的对标锚
+  suggested_at: '2026-11-25T07:35:44.357413+00:00'
+- question: 取BNP 2026-11-24 Micron降级报告原文:供需打平假设、CY28/29 EPS($86谷底)口径
+  rationale: 街口最空方谷底$86远高于我的正常化$30,只有二手视频转述
   source: critic_weak_k
   related:
-  - K1
+  - K2
   - K5
   priority: P1
   status: open
-  suggested_at: '2026-07-15T14:08:16.725230+00:00'
-pending_thesis_review:
-  since: '2026-07-15T13:37:04.943386+00:00'
-  reason: 依赖的『金融条件偏松·信用利差极窄·风险偏好亢奋但脆弱』已变『条件偏松·信用利差历史地板·资金面无压但临界(RRP小幅回补)·风险偏好亢奋但脆弱』(regime
-    v2→v3)
-  proposal_id: 17104a9beb39
-  locator: liquidity_us
+  suggested_at: '2026-11-25T07:35:44.357413+00:00'
+- question: 一年期按市值计情景分布+可区分情景的领先指标(DRAM现货vs合约价差/TrendForce下季预测/渠道库存周数)的历史领先性回测(2018/2022)
+  rationale: 05反方致命一击:现有触发器在熊情景也触发、合约价滞后股价2-3季
+  source: critic_weak_k
+  related:
+  - K2
+  - K5
+  priority: P0
+  status: open
+  suggested_at: '2026-11-25T08:37:00.971876+00:00'
+pending_thesis_review: null

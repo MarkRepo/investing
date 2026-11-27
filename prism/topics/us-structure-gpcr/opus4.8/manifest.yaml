@@ -1,6 +1,6 @@
 slug: us-structure-gpcr
 variant: opus4.8
-updated: '2026-07-22T10:11:51.391353+00:00'
+updated: '2026-11-15T12:44:08.381195+00:00'
 materials:
 - id: mat-03844d
   filename: 2026_GPCR_10-Q_2026-05-07.htm
@@ -592,3 +592,617 @@ materials:
     stale_at: '2026-08-21T10:11:51.345219+00:00'
     expire_at: '2026-10-20T10:11:51.345219+00:00'
     triggered_by: 04-synth
+- id: mat-f64997
+  filename: 2026-10-12_structure-therapeutics-reports-positive-clinical-d.md
+  source_type: web-search
+  added: '2026-10-12T10:00:19.097538+00:00'
+  processed: true
+  notes: query='Structure Therapeutics ACCESS OLE 72-week + ACCG-2671 SAD data Sep
+    2026'
+  mineru_state: not_needed
+  addresses:
+  - K1@2026-09-08-OLE
+  - K2@2026-09-08-OLE
+  confidence: 0.9
+  search_meta:
+    query: Structure Therapeutics ACCESS OLE 72-week + ACCG-2671 SAD data Sep 2026
+    url: https://ir.structuretx.com/news-releases/news-release-details/structure-therapeutics-reports-positive-clinical-data-across
+    domain: ir.structuretx.com
+    domain_tier: whitelist
+    searched_at: '2026-10-12T10:00:19.086512+00:00'
+    stale_at: '2026-11-11T10:00:19.086512+00:00'
+    expire_at: '2027-01-10T10:00:19.086512+00:00'
+    triggered_by: 05-critic
+- id: mat-c2427e
+  filename: 2026-10-12_structure-s-obesity-portfolio-impresses-on-glp-1-a.md
+  source_type: web-search
+  added: '2026-10-12T10:00:19.136698+00:00'
+  processed: true
+  notes: query='Structure Therapeutics ACCESS OLE 72-week + ACCG-2671 SAD data Sep
+    2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1@2026-09-08-OLE
+  - K2@2026-09-08-OLE
+  confidence: 0.7
+  search_meta:
+    query: Structure Therapeutics ACCESS OLE 72-week + ACCG-2671 SAD data Sep 2026
+    url: https://www.biospace.com/drug-development/structures-obesity-portfolio-impresses-on-glp-1-and-amylin-fronts-in-dual-data-drop
+    domain: biospace.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-12T10:00:19.125232+00:00'
+    stale_at: '2026-11-11T10:00:19.125232+00:00'
+    expire_at: '2027-01-10T10:00:19.125232+00:00'
+    triggered_by: 05-critic
+- id: mat-0b3947
+  filename: 2026-10-12_structure-therapeutics-falls-14-after-access-trial.md
+  source_type: web-search
+  added: '2026-10-12T10:00:19.177683+00:00'
+  processed: true
+  notes: query='Structure Therapeutics ACCESS OLE 72-week + ACCG-2671 SAD data Sep
+    2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1@2026-09-08-OLE
+  - K2@2026-09-08-OLE
+  confidence: 0.7
+  search_meta:
+    query: Structure Therapeutics ACCESS OLE 72-week + ACCG-2671 SAD data Sep 2026
+    url: https://www.gate.com/news/detail/structure-therapeutics-falls-14-after-access-trial-data-jefferies-sees-24121623
+    domain: gate.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-12T10:00:19.164703+00:00'
+    stale_at: '2026-11-11T10:00:19.164703+00:00'
+    expire_at: '2027-01-10T10:00:19.164703+00:00'
+    triggered_by: 05-critic
+- id: mat-4ad5ef
+  filename: 2026-10-12_structure-therapeutics-at-morgan-stanley-conferenc.md
+  source_type: web-search
+  added: '2026-10-12T10:00:19.280259+00:00'
+  processed: true
+  notes: query='Structure Therapeutics Morgan Stanley healthcare conference Sep 2026'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K3
+  confidence: 0.7
+  search_meta:
+    query: Structure Therapeutics Morgan Stanley healthcare conference Sep 2026
+    url: https://www.investing.com/news/transcripts/structure-therapeutics-at-morgan-stanley-conference-oral-pipeline-gains-ground-93CH-4904092
+    domain: investing.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-12T10:00:19.268029+00:00'
+    stale_at: '2026-11-11T10:00:19.268029+00:00'
+    expire_at: '2027-01-10T10:00:19.268029+00:00'
+    triggered_by: 05-critic
+- id: mat-edbf8e
+  filename: 2026-10-12_structure-therapeutics-reports-second-quarter-2026.md
+  source_type: web-search
+  added: '2026-10-12T10:00:19.336983+00:00'
+  processed: true
+  notes: query='Structure Therapeutics second quarter 2026 financial results'
+  mineru_state: not_needed
+  addresses:
+  - K5@2026Q2-earnings
+  confidence: 0.9
+  search_meta:
+    query: Structure Therapeutics second quarter 2026 financial results
+    url: https://ir.structuretx.com/news-releases/news-release-details/structure-therapeutics-reports-second-quarter-2026-financial
+    domain: ir.structuretx.com
+    domain_tier: whitelist
+    searched_at: '2026-10-12T10:00:19.324153+00:00'
+    stale_at: '2026-11-11T10:00:19.324153+00:00'
+    expire_at: '2027-01-10T10:00:19.324153+00:00'
+    triggered_by: 05-critic
+- id: mat-d02cbe
+  filename: 2026-10-12_why-did-structure-therapeutics-nasdaq-gpcr-stock-f.md
+  source_type: web-search
+  added: '2026-10-12T10:00:19.407326+00:00'
+  processed: true
+  notes: query='Structure Therapeutics GPCR stock decline Sep-Oct 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: Structure Therapeutics GPCR stock decline Sep-Oct 2026
+    url: https://kalkine.com/news/healthcare/why-did-structure-therapeutics-nasdaqgpcr-stock-fall-on-september-29
+    domain: kalkine.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-12T10:00:19.394318+00:00'
+    stale_at: '2026-11-11T10:00:19.394318+00:00'
+    expire_at: '2027-01-10T10:00:19.394318+00:00'
+    triggered_by: 05-critic
+- id: mat-2e126a
+  filename: 2026-10-12_structure-therapeutics-inc-gpcr-valuation-measures.md
+  source_type: web-search
+  added: '2026-10-12T10:00:19.453039+00:00'
+  processed: true
+  notes: query='Structure Therapeutics GPCR stock decline Sep-Oct 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: Structure Therapeutics GPCR stock decline Sep-Oct 2026
+    url: https://finance.yahoo.com/quote/GPCR/key-statistics
+    domain: finance.yahoo.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-12T10:00:19.439578+00:00'
+    stale_at: '2026-11-11T10:00:19.439578+00:00'
+    expire_at: '2027-01-10T10:00:19.439578+00:00'
+    triggered_by: 05-critic
+- id: mat-105091
+  filename: 2026-10-12_the-oral-glp-1-tracker-novo-s-oral-wegovy-hits-3m-.md
+  source_type: web-search
+  added: '2026-10-12T10:00:19.547370+00:00'
+  processed: true
+  notes: query='oral GLP-1 launch uptake and pricing 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K3
+  confidence: 0.7
+  search_meta:
+    query: oral GLP-1 launch uptake and pricing 2026
+    url: https://www.spherixglobalinsights.com/the-oral-glp-1-tracker-novos-oral-wegovy-hits-3m-prescription-milestone-as-lillys-foundayo-chugs-along-in-early-launch/
+    domain: spherixglobalinsights.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-12T10:00:19.533603+00:00'
+    stale_at: '2026-11-11T10:00:19.533603+00:00'
+    expire_at: '2027-01-10T10:00:19.533603+00:00'
+    triggered_by: 05-critic
+- id: mat-d1f9cf
+  filename: 2026-10-12_ada-novo-s-wegovy-pill-crosses-hefty-3m-prescripti.md
+  source_type: web-search
+  added: '2026-10-12T10:00:19.583749+00:00'
+  processed: true
+  notes: query='oral GLP-1 launch uptake and pricing 2026'
+  mineru_state: not_needed
+  addresses:
+  - K3
+  confidence: 0.9
+  search_meta:
+    query: oral GLP-1 launch uptake and pricing 2026
+    url: https://www.fiercepharma.com/pharma/ada-novos-wegovy-pill-reaches-new-glp-1-patients-impressive-3m-prescription-milestone
+    domain: fiercepharma.com
+    domain_tier: whitelist
+    searched_at: '2026-10-12T10:00:19.569090+00:00'
+    stale_at: '2026-11-11T10:00:19.569090+00:00'
+    expire_at: '2027-01-10T10:00:19.569090+00:00'
+    triggered_by: 05-critic
+- id: mat-e38e2b
+  filename: 2026-10-12_novo-defends-economics-of-wegovy-pill-as-lower-pri.md
+  source_type: web-search
+  added: '2026-10-12T10:00:19.620528+00:00'
+  processed: true
+  notes: query='oral GLP-1 launch uptake and pricing 2026'
+  mineru_state: not_needed
+  addresses:
+  - K3
+  confidence: 0.9
+  search_meta:
+    query: oral GLP-1 launch uptake and pricing 2026
+    url: https://www.cnbc.com/2026/08/05/novo-nordisk-stock-guidance-earnings-wegovy-ozempic-eli-lilly.html
+    domain: cnbc.com
+    domain_tier: whitelist
+    searched_at: '2026-10-12T10:00:19.606081+00:00'
+    stale_at: '2026-11-11T10:00:19.606081+00:00'
+    expire_at: '2027-01-10T10:00:19.606081+00:00'
+    triggered_by: 05-critic
+- id: mat-d54b48
+  filename: 2026-10-12_wegovy-maker-novo-nordisk-warns-price-cuts-painful.md
+  source_type: web-search
+  added: '2026-10-12T10:00:19.668226+00:00'
+  processed: true
+  notes: query='oral GLP-1 launch uptake and pricing 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K3
+  confidence: 0.7
+  search_meta:
+    query: oral GLP-1 launch uptake and pricing 2026
+    url: https://www.bbc.com/news/articles/c8e5zzrjllgo
+    domain: bbc.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-12T10:00:19.653565+00:00'
+    stale_at: '2026-11-11T10:00:19.653565+00:00'
+    expire_at: '2027-01-10T10:00:19.653565+00:00'
+    triggered_by: 05-critic
+- id: mat-4f2e74
+  filename: 2026-10-12_elecoglipron-an-oral-small-molecule-glp-1-ra-moves.md
+  source_type: web-search
+  added: '2026-10-12T10:00:19.717806+00:00'
+  processed: true
+  notes: query='oral GLP-1 launch uptake and pricing 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K3
+  confidence: 0.7
+  search_meta:
+    query: oral GLP-1 launch uptake and pricing 2026
+    url: https://www.astrazeneca.com/media-centre/press-releases/2026/elecoglipron-an-oral-small-molecule-glp-1-ra-moves-to-phase-iii-programme.html
+    domain: astrazeneca.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-12T10:00:19.702283+00:00'
+    stale_at: '2026-11-11T10:00:19.702283+00:00'
+    expire_at: '2027-01-10T10:00:19.702283+00:00'
+    triggered_by: 05-critic
+- id: mat-b187a0
+  filename: 2026-10-12_stockwatch-positive-obesity-pill-data-has-structur.md
+  source_type: web-search
+  added: '2026-10-12T10:05:57.942827+00:00'
+  processed: true
+  notes: query='aleniglipron sell-side peak sales estimates' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: aleniglipron sell-side peak sales estimates
+    url: https://www.genengnews.com/topics/translational-medicine/stockwatch-positive-obesity-pill-data-has-structure-investors-seeing-double
+    domain: genengnews.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-12T10:05:57.927270+00:00'
+    stale_at: '2026-11-11T10:05:57.927270+00:00'
+    expire_at: '2027-01-10T10:05:57.927270+00:00'
+    triggered_by: 05-critic
+- id: mat-616f80
+  filename: 2026-10-12_structure-therapeutics-stock-forecast---simply-wal.md
+  source_type: web-search
+  added: '2026-10-12T10:05:57.992058+00:00'
+  processed: true
+  notes: query='aleniglipron sell-side peak sales estimates' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: aleniglipron sell-side peak sales estimates
+    url: https://simplywall.st/stocks/us/pharmaceuticals-biotech/nasdaq-gpcr/structure-therapeutics/future
+    domain: simplywall.st
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-12T10:05:57.976523+00:00'
+    stale_at: '2026-11-11T10:05:57.976523+00:00'
+    expire_at: '2027-01-10T10:05:57.976523+00:00'
+    triggered_by: 05-critic
+- id: mat-0a4c4d
+  filename: 2026-10-12_part-d-medicare-coverage-for-foundayo-orforglipron.md
+  source_type: web-search
+  added: '2026-10-12T10:05:58.098564+00:00'
+  processed: true
+  notes: query='oral GLP-1 Medicare pricing 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K3
+  confidence: 0.7
+  search_meta:
+    query: oral GLP-1 Medicare pricing 2026
+    url: https://foundayo.lilly.com/medicare
+    domain: foundayo.lilly.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-12T10:05:58.082618+00:00'
+    stale_at: '2026-11-11T10:05:58.082618+00:00'
+    expire_at: '2027-01-10T10:05:58.082618+00:00'
+    triggered_by: 05-critic
+- id: mat-a106e5
+  filename: 2026-11-05_biohedge-gpcr-historical-financials-cash-1-342-7m-.md
+  source_type: web-search
+  added: '2026-11-05T15:47:38.119408+00:00'
+  processed: true
+  notes: query='Structure Therapeutics Q2 cash burn runway ATM remaining'
+  mineru_state: not_needed
+  addresses:
+  - K5
+  confidence: 0.85
+  search_meta:
+    query: Structure Therapeutics Q2 cash burn runway ATM remaining
+    url: https://www.biohedge.org/reports/gpcr-aleniglipron-obesity
+    domain: biohedge.org
+    domain_tier: other
+    searched_at: '2026-11-05T15:47:38.102227+00:00'
+    stale_at: '2026-12-05T15:47:38.102227+00:00'
+    expire_at: '2027-02-03T15:47:38.102227+00:00'
+    triggered_by: 04-synth
+- id: mat-770a5a
+  filename: 2026-11-05_structure-announces-obesityweek-2026-posters-nov-1.md
+  source_type: web-search
+  added: '2026-11-05T15:47:38.204822+00:00'
+  processed: true
+  notes: query='Structure Therapeutics Q4 2026 readouts ObesityWeek Jefferies'
+  mineru_state: not_needed
+  addresses:
+  - K1
+  confidence: 0.9
+  search_meta:
+    query: Structure Therapeutics Q4 2026 readouts ObesityWeek Jefferies
+    url: https://www.globenewswire.com/news-release/2026/10/19/3383889/0/en/structure-therapeutics-announces-multiple-upcoming-presentations-at-obesityweek-2026.html
+    domain: globenewswire.com
+    domain_tier: other
+    searched_at: '2026-11-05T15:47:38.187617+00:00'
+    stale_at: '2026-12-05T15:47:38.187617+00:00'
+    expire_at: '2027-02-03T15:47:38.187617+00:00'
+    triggered_by: 04-synth
+- id: mat-54ffeb
+  filename: 2026-11-05_sept-16-2026-morgan-stanley-conf-transcript-ceo-on.md
+  source_type: web-search
+  added: '2026-11-05T15:47:38.257152+00:00'
+  processed: true
+  notes: query='Structure Therapeutics Q4 2026 readouts ObesityWeek Jefferies' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  confidence: 0.75
+  search_meta:
+    query: Structure Therapeutics Q4 2026 readouts ObesityWeek Jefferies
+    url: https://earningscalls.dev/transcripts/structure-therapeutics-inc_gpcr_earnings_call_transcript_2026-09-16
+    domain: earningscalls.dev
+    domain_tier: other
+    searched_at: '2026-11-05T15:47:38.239608+00:00'
+    stale_at: '2026-12-05T15:47:38.239608+00:00'
+    expire_at: '2027-02-03T15:47:38.239608+00:00'
+    triggered_by: 04-synth
+- id: mat-eab854
+  filename: 2026-11-05_ainvest-structure-down-69-ytd-despite-phase-3-pill.md
+  source_type: web-search
+  added: '2026-11-05T15:47:38.375440+00:00'
+  processed: true
+  notes: query='GPCR stock decline October 2026 drivers' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K3
+  - K5
+  confidence: 0.6
+  search_meta:
+    query: GPCR stock decline October 2026 drivers
+    url: https://www.ainvest.com/news/structure-therapeutics-69-year-phase-3-ready-pill-1-3-billion-cushion-2610/
+    domain: ainvest.com
+    domain_tier: other
+    searched_at: '2026-11-05T15:47:38.356417+00:00'
+    stale_at: '2026-12-05T15:47:38.356417+00:00'
+    expire_at: '2027-02-03T15:47:38.356417+00:00'
+    triggered_by: 04-synth
+- id: mat-2fd3d3
+  filename: 2026-11-05_perplexity-stocktwits-daily-moves-oct-2026-founday.md
+  source_type: web-search
+  added: '2026-11-05T15:47:38.447283+00:00'
+  processed: true
+  notes: query='GPCR stock decline October 2026 drivers' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K3
+  - K5
+  confidence: 0.55
+  search_meta:
+    query: GPCR stock decline October 2026 drivers
+    url: https://www.perplexity.ai/finance/GPCR
+    domain: perplexity.ai
+    domain_tier: other
+    searched_at: '2026-11-05T15:47:38.424499+00:00'
+    stale_at: '2026-12-05T15:47:38.424499+00:00'
+    expire_at: '2027-02-03T15:47:38.424499+00:00'
+    triggered_by: 04-synth
+- id: mat-77bb75
+  filename: 2026-11-05_stockanalysis-gpcr-statistics-71-31m-shares-short-.md
+  source_type: web-search
+  added: '2026-11-05T15:47:38.504388+00:00'
+  processed: true
+  notes: query='GPCR stock decline October 2026 drivers' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K3
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: GPCR stock decline October 2026 drivers
+    url: https://stockanalysis.com/stocks/gpcr/statistics
+    domain: stockanalysis.com
+    domain_tier: other
+    searched_at: '2026-11-05T15:47:38.485717+00:00'
+    stale_at: '2026-12-05T15:47:38.485717+00:00'
+    expire_at: '2027-02-03T15:47:38.485717+00:00'
+    triggered_by: 04-synth
+- id: mat-f3a1e4
+  filename: 2026-11-05_fierce-pharma-oral-glp-1-tracker-oct-30-2026-found.md
+  source_type: web-search
+  added: '2026-11-05T15:47:38.657120+00:00'
+  processed: true
+  notes: query='Lilly Q3 2026 Foundayo sales oral GLP-1 scripts'
+  mineru_state: not_needed
+  addresses:
+  - K3
+  confidence: 0.9
+  search_meta:
+    query: Lilly Q3 2026 Foundayo sales oral GLP-1 scripts
+    url: https://www.fiercepharma.com/pharma/oral-glp-1-tracker-launch-trajectories-lilly-foundayo-novo-wegovy-pill
+    domain: fiercepharma.com
+    domain_tier: whitelist
+    searched_at: '2026-11-05T15:47:38.637827+00:00'
+    stale_at: '2026-12-05T15:47:38.637827+00:00'
+    expire_at: '2027-02-03T15:47:38.637827+00:00'
+    triggered_by: 04-synth
+- id: mat-4e95d4
+  filename: 2026-11-05_aardvark-lilly-q3-2026-foundayo-184m-on-500k-trx-4.md
+  source_type: web-search
+  added: '2026-11-05T15:47:38.715093+00:00'
+  processed: true
+  notes: query='Lilly Q3 2026 Foundayo sales oral GLP-1 scripts' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K3
+  confidence: 0.75
+  search_meta:
+    query: Lilly Q3 2026 Foundayo sales oral GLP-1 scripts
+    url: https://research.aardvarklabs.co/research/lly/earnings/2026-q3/lly-2026-q3-recap
+    domain: research.aardvarklabs.co
+    domain_tier: other
+    searched_at: '2026-11-05T15:47:38.694681+00:00'
+    stale_at: '2026-12-05T15:47:38.694681+00:00'
+    expire_at: '2027-02-03T15:47:38.694681+00:00'
+    triggered_by: 04-synth
+- id: mat-00783f
+  filename: 2026-11-05_fierce-lilly-medicare-bridge-75-of-bridge-entrants.md
+  source_type: web-search
+  added: '2026-11-05T15:47:38.774780+00:00'
+  processed: true
+  notes: query='Lilly Q3 2026 Foundayo sales oral GLP-1 scripts'
+  mineru_state: not_needed
+  addresses:
+  - K3
+  confidence: 0.85
+  search_meta:
+    query: Lilly Q3 2026 Foundayo sales oral GLP-1 scripts
+    url: https://www.fiercepharma.com/pharma/lilly-breaks-down-medicare-bridge-boon-glp-1-sales-drive-another-guidance-lift
+    domain: fiercepharma.com
+    domain_tier: whitelist
+    searched_at: '2026-11-05T15:47:38.754738+00:00'
+    stale_at: '2026-12-05T15:47:38.754738+00:00'
+    expire_at: '2027-02-03T15:47:38.754738+00:00'
+    triggered_by: 04-synth
+- id: mat-582960
+  filename: 2026_GPCR_10-Q_2026-11-09.htm
+  source_type: quarterly-report
+  added: '2026-11-15T11:15:26.649621+00:00'
+  processed: false
+  notes: 'Q3 2026 10-Q (2026-11-09): 现金$1,240.0M@9/30、Q3烧钱(净亏$144.8M/R&D$134.6M/G&A$21.8M)、股本214,088千股、ATM上限已取消'
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K5
+  rings:
+  - financial-arc
+  - valuation-anchor
+- id: mat-8eeef0
+  filename: 2026_GPCR_8-K_ex99-1_2026-11-09.htm
+  source_type: earnings-release
+  added: '2026-11-15T11:15:26.682219+00:00'
+  processed: false
+  notes: 'Q3 2026 业绩新闻稿(2026-11-09): 三期ACCOMPLISH-1 3600人/-2 1100人、顶线2H2028、Q4三项读数、ACCG-2671
+    SAD、现金跑道至2028底'
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K5
+  rings:
+  - biz-moat-unit-econ
+  - financial-arc
+- id: mat-4b4fb2
+  filename: 2026-11-15_ascletis-selects-oral-amylin-asc36-for-clinical-de.md
+  source_type: web-search
+  added: '2026-11-15T12:43:39.347448+00:00'
+  processed: true
+  notes: query='amylin obesity pipeline competitive landscape 2026 eloralintide petrelintide
+    oral amylin'
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K6
+  rings:
+  - biz-moat-unit-econ
+  - consensus
+  confidence: 0.9
+  search_meta:
+    query: amylin obesity pipeline competitive landscape 2026 eloralintide petrelintide
+      oral amylin
+    url: https://finance.yahoo.com/news/ascletis-selects-oral-amylin-receptor-231500060.html
+    domain: finance.yahoo.com
+    domain_tier: whitelist
+    searched_at: '2026-11-15T12:43:39.323970+00:00'
+    stale_at: '2026-12-15T12:43:39.323970+00:00'
+    expire_at: '2027-02-13T12:43:39.323970+00:00'
+    triggered_by: 05-critic
+- id: mat-f56aa4
+  filename: 2026-11-15_amylin-drug-development-landscape-pipeline-intelli.md
+  source_type: web-search
+  added: '2026-11-15T12:44:08.058391+00:00'
+  processed: true
+  notes: query='amylin obesity pipeline competitive landscape 2026 (rescued low-band)'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K6
+  rings:
+  - biz-moat-unit-econ
+  confidence: 0.62
+  search_meta:
+    query: amylin obesity pipeline competitive landscape 2026 (rescued low-band)
+    url: https://www.inflectionlabs.bio/reports/amylin-drug-development-landscape
+    domain: inflectionlabs.bio
+    domain_tier: other
+    searched_at: '2026-11-15T12:44:08.036337+00:00'
+    stale_at: '2026-12-15T12:44:08.036337+00:00'
+    expire_at: '2027-02-13T12:44:08.036337+00:00'
+    triggered_by: 05-critic
+- id: mat-f7cc18
+  filename: 2026-11-15_obesity-drug-pipeline-2026-companies-targets-trial.md
+  source_type: web-search
+  added: '2026-11-15T12:44:08.115516+00:00'
+  processed: true
+  notes: query='amylin obesity pipeline competitive landscape 2026 (rescued low-band)'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K6
+  rings:
+  - biz-moat-unit-econ
+  confidence: 0.6
+  search_meta:
+    query: amylin obesity pipeline competitive landscape 2026 (rescued low-band)
+    url: https://www.ozmosi.com/obesity-drug-pipeline
+    domain: ozmosi.com
+    domain_tier: other
+    searched_at: '2026-11-15T12:44:08.092283+00:00'
+    stale_at: '2026-12-15T12:44:08.092283+00:00'
+    expire_at: '2027-02-13T12:44:08.092283+00:00'
+    triggered_by: 05-critic
+- id: mat-a00e81
+  filename: 2026-11-15_cantor-fitzgerald-downgrades-zealand-on-petrelinti.md
+  source_type: web-search
+  added: '2026-11-15T12:44:08.172721+00:00'
+  processed: true
+  notes: query='amylin obesity pipeline competitive landscape 2026 (rescued low-band)'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K6
+  rings:
+  - biz-moat-unit-econ
+  confidence: 0.6
+  search_meta:
+    query: amylin obesity pipeline competitive landscape 2026 (rescued low-band)
+    url: https://www.investing.com/news/analyst-ratings/cantor-fitzgerald-cuts-zealand-pharma-stock-rating-on-petrelintide-data-93CH-4546638
+    domain: investing.com
+    domain_tier: other
+    searched_at: '2026-11-15T12:44:08.150173+00:00'
+    stale_at: '2026-12-15T12:44:08.150173+00:00'
+    expire_at: '2027-02-13T12:44:08.150173+00:00'
+    triggered_by: 05-critic
+- id: mat-7cfd86
+  filename: 2026-11-15_lilly-s-amylin-combo-raises-the-bar-for-obesity-dr.md
+  source_type: web-search
+  added: '2026-11-15T12:44:08.232859+00:00'
+  processed: true
+  notes: query='amylin obesity pipeline competitive landscape 2026 (rescued low-band)'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K6
+  rings:
+  - biz-moat-unit-econ
+  confidence: 0.6
+  search_meta:
+    query: amylin obesity pipeline competitive landscape 2026 (rescued low-band)
+    url: https://www.drugdiscoverynews.com/lilly-s-amylin-combo-raises-the-bar-and-the-stakes-for-obesity-drug-developers-17564
+    domain: drugdiscoverynews.com
+    domain_tier: other
+    searched_at: '2026-11-15T12:44:08.209952+00:00'
+    stale_at: '2026-12-15T12:44:08.209952+00:00'
+    expire_at: '2027-02-13T12:44:08.209952+00:00'
+    triggered_by: 05-critic

@@ -56,8 +56,8 @@ outputs_state:
     last_error: null
     critic_passed: true
   c_investment_case:
-    version: 2
-    last_updated: '2026-07-19T09:58:18.749467+00:00'
+    version: 5
+    last_updated: '2026-11-25T15:27:49.516122+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
@@ -90,8 +90,8 @@ outputs_state:
     - mat-f5b19a
     last_error: null
   07_decision_kit:
-    version: 2
-    last_updated: '2026-07-19T09:58:18.775722+00:00'
+    version: 5
+    last_updated: '2026-11-25T15:27:49.528338+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
@@ -125,7 +125,7 @@ outputs_state:
     last_error: null
   08_living_feed:
     version: 5
-    last_updated: '2026-08-05T21:04:34.564284+00:00'
+    last_updated: '2026-11-25T15:27:49.540205+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
@@ -159,8 +159,11 @@ outputs_state:
     last_error: null
 parent_materials: []
 next_actions:
-- v2 已消化 05-critic request-rewrite（环④edge/环⑤深跌/环②估值已重写）；可「评审 cn-xingye-silver-tin」复评，或等
-  H 股招股书 Q3 补一手 C1 后再评
+- 2026-12-09 FOMC：决定银价是$40还是$30的分水岭(市场一度给12月加息96.7%)
+- 2026-12-31 威领3.5亿捐赠协议生效截止(未满足条件则自动解除)
+- 2027-01 业绩预告：我估2026归母27.8亿 vs 一致预期39亿(待下修)
+- 2027-02 估值KILL持稳一季判定：银仍在$42下方则停止加仓、切深空情景
+- 2027-04 年报：分金属单位成本/分矿山产量/2027产量指引/威领并表与5亿担保是否公告
 user_todos:
 - task: 兴业银锡 2025年报 + 2026Q1季报（分金属产量/在建工程/毛利/成本拆分）
   priority: P0
@@ -387,11 +390,11 @@ monitoring:
   enabled: false
   cadence: daily
 critic:
-  verdict: request-rewrite
-  summary: c_investment_case 骨架完整、诚实度高、方向克制(现价EV≈0观望),但独立空头有效挑战一根承重梁:"$13/oz成本地板"零一手数据(共产品分摊反推)却被当环④抗跌edge+环⑤深跌-39%封顶依据,共生金属同跌时可能崩塌为会计幻象,case无应答。评分整体3.5。重写环④edge/环⑤深跌档+重审normalized中枢与PB溢价。(反方商誉减值论点因财务API显示bug误喂已作废;真实商誉占净资产1.9%)
-  at: '2026-07-19T05:56:10.518270+00:00'
-  thesis_version: 1
-  next_stage: 04-synthesizing
+  verdict: pass-after-revision
+  summary: v3 critic:核数约20项一致(漏长期应付款/租赁、负债率37%非40%、威领已投7.4亿未写);指出以10/30单日现货为中性是隐性锚定且被偏乐观产量对冲、深空未同步下调其他金属、PB2.1x交叉验证口径错配且非独立——已改为10月均价中性+产量扣安全折扣(银360/锡5000)+深空其他金属-20%+PB改为同业对照+联动补锡;结论中性不变,EV表述改为−8%~+8%
+  at: '2026-10-31T16:02:04.519406+00:00'
+  thesis_version: 3
+  next_stage: 06-monitor
 decomposition:
   current_version: 1
   last_updated: '2026-07-19T03:17:24.384406+00:00'
@@ -408,8 +411,8 @@ decomposition:
     convergence_status: converged
     changelog: 加:命门1拆两段(mat-f5b19a/mat-786786)+命门2成本地板对冲(mat-74ce34)+命门3资源量口径盲点(mat-7d7ae5)；改:命门1置信度分化、命门3升为估值折价；primer加#6时间贴现区分；砍:无；对照全历史无震荡
 thesis:
-  current_version: 2
-  last_updated: '2026-07-19T10:01:52.978604+00:00'
+  current_version: 5
+  last_updated: '2026-11-25T15:27:49.506935+00:00'
   history:
   - version: 0
     stage_set_at: 01-roadmap-pending
@@ -424,6 +427,20 @@ thesis:
     stage_set_at: 04-post-synthesis
     set_at: '2026-07-19T10:01:52.978766+00:00'
     summary: 方向看多但现价EV≈−7%负、观望等回调;赌宇邦近端放量+银漫二期期权,"成本地板抗跌"经05-critic撤为待一手C1证实假设,深跌放开−39%封顶。强度5.0/10
+  - version: 3
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-10-31T16:02:04.486525+00:00'
+    summary: 中性-观察(强度4.5):银从7月高点回落+银漫停产3月+锡连续下滑+威领18亿输血+H股爽约;10月均价基准加权25.0/10-30现货基准21.1,现价23.04,EV
+      −8%~+8%;≤21试探,≤18强买,区间随银锡价联动
+  - version: 4
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-11-25T14:33:06.991746+00:00'
+    summary: 回避(3.5):银锡双双跌破v3的KILL-价格线(银$39.6/锡$38.4k);2027E中性归母14.4亿(v3 25.7);加权公允值15.0
+      vs 现价17.77, EV−16%(现货基准13.4/−25%,11月均17.5/−2%,PE21x也仅17.0);不新建仓,持仓反弹20-23减;标准买入=商品止跌且现价≤0.90×FV(今日≈10.9)
+  - version: 5
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-11-25T15:27:49.506935+00:00'
+    summary: 中性偏空(4.0):v4经独立空头复核修正4处硬错(成本函数16.88+9.99v而非5.09+21.89v/银$55对应20.4非16.9/华锡23.5x而非21x/11月均锚加权18.7非17.5);加权公允值15.2、EV−14%,但11月均锚+5%、现货锚−23%,盈亏平衡银$47.2;不新建仓,不在破位处劝减,反弹20-21(≈银$55)再减;KILL拆估值层(已触发,只停加仓)/生存层(<$25)
 stage_history:
 - stage: 01-roadmap-pending
   entered_at: '2026-07-18T17:06:53.223393+00:00'
@@ -474,16 +491,27 @@ stage_history:
     empty_pending_decision: 0
 - stage: 04-post-synthesis
   entered_at: '2026-07-19T09:56:52.703151+00:00'
-  exited_at: null
+  exited_at: '2026-10-31T15:55:28.585772+00:00'
   gap_snapshot:
     uncovered_ks: []
     uncovered_ring_inputs:
     - bull-bear
     autofetch_debt: 0
     empty_pending_decision: 0
-pending_thesis_review:
-  since: '2026-08-05T21:04:34.578722+00:00'
-  reason: 依赖的『企稳偏弱（弱美元利好美元计价银锡）』已变『企稳偏强·逆周期因子越带·套利链失灵(利差走阔而人民币升)·外资参与度收缩(北向塌/南向负)』(regime
-    v3→v4)
-  proposal_id: 68f2788369cf
-  locator: fx_cny
+- stage: 05-critic-review
+  entered_at: '2026-10-31T15:55:28.585772+00:00'
+  exited_at: '2026-11-25T14:33:07.054476+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 04-post-synthesis
+  entered_at: '2026-11-25T14:33:07.054476+00:00'
+  exited_at: null
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+pending_thesis_review: null

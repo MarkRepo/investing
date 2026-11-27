@@ -2804,5 +2804,745 @@ evaluations:
   - conclusion_id: fragility
     verdict: held
     note: high held且本轮进入兑现期(实际利率/MOVE/carry同向恶化)
+- version: 5
+  evaluated_at: '2026-11-01T06:46:38.453883+00:00'
+  note: v5 重估 2026-11-01：修复7失效源后全量取数；Fed 9-17重启加息被v4漏判；勘误v4中间价偏离符号误读
+  input_snapshot:
+  - name: 联邦基金目标区间
+    value: 4.0
+    as_of: '2026-10-31'
+    used: true
+  - name: FOMC 点阵图(SEP)
+    value: 4.1
+    as_of: '2026-09-16'
+    used: true
+  - name: CME FedWatch 隐含路径
+    value: 4.065
+    as_of: '2026-10-30'
+    used: false
+  - name: FOMC 声明/纪要
+    value: 3.75
+    as_of: '2026-04-29'
+    used: false
+    stance: 中性
+  - name: 美联储官员讲话(主席)
+    value: null
+    as_of: '2026-03-21'
+    used: false
+    stance: 鹰
+  - name: 非农就业 NFP
+    value: 159044.0
+    as_of: '2026-09-01'
+    used: false
+  - name: 失业率
+    value: 4.2
+    as_of: '2026-09-01'
+    used: false
+  - name: 初请失业金
+    value: 194000.0
+    as_of: '2026-10-24'
+    used: true
+  - name: JOLTS 职位空缺/离职率
+    value: 7079.0
+    as_of: '2026-08-01'
+    used: false
+  - name: ISM 制造业 PMI
+    value: 54.5
+    as_of: '2026-10-01'
+    used: true
+  - name: ISM 服务业 PMI
+    value: 54.9
+    as_of: '2026-10-05'
+    used: true
+  - name: 零售销售
+    value: 745021.0
+    as_of: '2026-09-01'
+    used: false
+  - name: GDPNow 实时预测
+    value: 3.2217
+    as_of: '2026-10-01'
+    used: true
+  - name: 时薪 / ECI
+    value: 37.81
+    as_of: '2026-09-01'
+    used: false
+  - name: 核心 PCE
+    value: 130.902
+    as_of: '2026-09-01'
+    used: true
+  - name: CPI(核心+supercore)
+    value: 338.896
+    as_of: '2026-09-01'
+    used: true
+  - name: PCE 三分项(supercore/住房/商品)
+    value: 130.902
+    as_of: '2026-09-01'
+    used: false
+  - name: PPI
+    value: 159.78
+    as_of: '2026-09-01'
+    used: false
+  - name: WTI 油价(+供给/需求分解)
+    value: 103.37
+    as_of: '2026-10-27'
+    used: true
+  - name: 5y5y/breakeven 通胀预期
+    value: 2.22
+    as_of: '2026-10-30'
+    used: true
+  - name: 国债发行计划 QRA + 票/券构成
+    value: 125
+    as_of: '2026-05-06'
+    used: false
+    stance: 中性
+  - name: TGA 余额
+    value: 999727.0
+    as_of: '2026-10-28'
+    used: true
+  - name: 联邦赤字
+    value: -26900.34710202
+    as_of: '2026-09-01'
+    used: false
+  - name: 美联储资产 WALCL(QT 节奏)
+    value: 6745635.0
+    as_of: '2026-10-28'
+    used: true
+  - name: RRP 逆回购
+    value: 4.375
+    as_of: '2026-10-30'
+    used: true
+  - name: 净流动性(=资产−TGA−RRP)
+    value: 5745903.625
+    as_of: null
+    used: true
+  - name: 银行准备金 + 准备金/GDP
+    value: 2893770.0
+    as_of: '2026-10-28'
+    used: false
+  - name: SOFR−IORB / 回购压力
+    value: 0.040000000000000036
+    as_of: null
+    used: true
+  - name: FRA-OIS 利差
+    value: null
+    as_of: null
+    used: false
+  - name: Fed swap line / SRF / FIMA 动用
+    value: 156.0
+    as_of: '2026-10-28'
+    used: false
+    stance: 中性
+  - name: SLOOS 银行信贷标准
+    value: -5.7
+    as_of: '2026-07-01'
+    used: false
+  - name: 2Y/10Y/30Y 国债
+    value: 4.98
+    as_of: '2026-10-29'
+    used: true
+  - name: 10Y 实际利率 TIPS
+    value: 2.63
+    as_of: '2026-10-29'
+    used: true
+  - name: 期限溢价 ACM 分解
+    value: 0.9358
+    as_of: '2026-10-23'
+    used: true
+  - name: 2s10s 曲线斜率
+    value: 0.38
+    as_of: '2026-10-30'
+    used: true
+  - name: IG OAS
+    value: 0.89
+    as_of: '2026-10-29'
+    used: true
+  - name: HY OAS
+    value: 3.26
+    as_of: '2026-10-29'
+    used: true
+  - name: CMBS/ABS OAS(NFCI 最高权重)
+    value: null
+    as_of: null
+    used: false
+  - name: MOVE 债市波动率
+    value: 100.19999694824219
+    as_of: '2026-10-30'
+    used: true
+  - name: VIX
+    value: 17.2
+    as_of: '2026-10-29'
+    used: true
+  - name: 金融条件指数 FCI(NFCI/GS)
+    value: -0.487
+    as_of: '2026-10-23'
+    used: true
+  - name: 股票估值 CAPE
+    value: 39.41935320301406
+    as_of: '2025-12-01'
+    used: true
+  - name: 市场内部/breadth+集中度
+    value: null
+    as_of: null
+    used: false
+  - name: AI-capex 体制代理
+    value: null
+    as_of: null
+    used: false
+  - name: 持仓拥挤(杠杆基金UST10Y净头寸/basis-trade代理)
+    value: -2227275.0
+    as_of: '2026-10-27'
+    used: true
+  - name: 广义/EM加权美元(Fed DTWEXBGS)
+    value: 121.3202
+    as_of: '2026-10-23'
+    used: true
+  - name: DXY
+    value: 114.2969
+    as_of: '2026-10-23'
+    used: false
+  - name: Spot EURUSD
+    value: 1.1199
+    as_of: '2026-10-23'
+    used: false
+  - name: Spot USDJPY
+    value: 156.87
+    as_of: '2026-10-23'
+    used: false
+  - name: EURUSD 3M远期点
+    value: 39.4675
+    as_of: '2026-08-28'
+    used: false
+  - name: USDJPY 3M远期点
+    value: -111.028
+    as_of: '2026-08-28'
+    used: false
+  - name: USD 3M OIS
+    value: 3.77532
+    as_of: '2026-10-30'
+    used: false
+  - name: EUR 3M OIS
+    value: 2.654
+    as_of: '2026-10-29'
+    used: false
+  - name: JPY 3M OIS
+    value: 1.3013
+    as_of: '2026-10-23'
+    used: false
+  - name: EUR/USD 3M 基差
+    value: -2.01
+    as_of: '2026-06-10'
+    used: false
+  - name: JPY/USD 3M 基差
+    value: -38.3783673676247
+    as_of: '2026-08-28'
+    used: false
+  - name: USDJPY / 日元 carry
+    value: 156.87
+    as_of: '2026-10-23'
+    used: true
+  - name: BoJ 政策 / JGB 收益率
+    value: null
+    as_of: null
+    used: false
+    stance: 偏紧
+  - name: ECB 政策分化 / EUR-USD
+    value: null
+    as_of: null
+    used: false
+    stance: 偏鹰
+  - name: BIS 全球流动性(USD/EUR/JPY 对非银信用)
+    value: 8.03
+    as_of: 2026-Q2
+    used: false
+  - name: TIC / 外国持美债 + 中国持美债
+    value: 590.7
+    as_of: 2026-08
+    used: false
+  - name: 黄金
+    value: null
+    as_of: null
+    used: false
+  - name: 比特币
+    value: 77403.92
+    as_of: '2026-10-31'
+    used: false
+  - name: 大宗(铜/铁矿)
+    value: 14473.05590909091
+    as_of: '2026-09-01'
+    used: false
+  - name: 官方制造业 PMI
+    value: 49.3
+    as_of: '2026-10-01 00:00:00'
+    used: true
+  - name: 财新 PMI
+    value: null
+    as_of: null
+    used: false
+  - name: 工业增加值
+    value: null
+    as_of: null
+    used: false
+  - name: 社会消费品零售
+    value: 1.1
+    as_of: 2026-09
+    used: false
+  - name: 固定资产投资
+    value: null
+    as_of: null
+    used: false
+  - name: 出口(美元计)
+    value: null
+    as_of: null
+    used: false
+  - name: 用电量/货运(克强指标)
+    value: null
+    as_of: null
+    used: false
+  - name: 中国 CPI
+    value: 0.9
+    as_of: '2026-09-01 00:00:00'
+    used: false
+  - name: 中国 PPI
+    value: 5.0
+    as_of: '2026-09-01 00:00:00'
+    used: false
+  - name: 7天 OMO 逆回购利率(新锚)
+    value: 1.4
+    as_of: 2026年10月30日
+    used: true
+  - name: MLF 利率
+    value: null
+    as_of: null
+    used: false
+  - name: LPR 1Y(政策锚)
+    value: 3.0
+    as_of: '2026-10-20'
+    used: true
+  - name: LPR 5Y(房贷锚)
+    value: 3.5
+    as_of: '2026-10-20'
+    used: true
+  - name: RRR 存款准备金率
+    value: 9.0
+    as_of: '2025-05-07'
+    used: false
+    stance: 偏松
+  - name: DR007/R007
+    value: 1.3898
+    as_of: '2026-10-30'
+    used: true
+  - name: R007(全市场7天回购)
+    value: 1.4324
+    as_of: '2026-10-30'
+    used: false
+  - name: R007−DR007 利差
+    value: 0.04259999999999997
+    as_of: null
+    used: false
+  - name: NCD 同业存单利率
+    value: 1.4356
+    as_of: '2026-10-30'
+    used: false
+  - name: 超额准备金率(走廊下限)
+    value: null
+    as_of: null
+    used: false
+    stance: 中性
+  - name: 中国 10Y CGB + 资产荒需求
+    value: 1.65
+    as_of: '2026-10-30 00:00:00'
+    used: true
+  - name: 结构性工具 PSL/再贷款
+    value: null
+    as_of: null
+    used: false
+    stance: 中性
+  - name: 货币政策执行报告 MPR
+    value: null
+    as_of: '2026-08-12'
+    used: true
+    stance: 偏松
+  - name: 社融 TSF
+    value: 7.1
+    as_of: '2026-10-14'
+    used: true
+  - name: M1/M2/剪刀差
+    value: 7.2
+    as_of: 2026-09
+    used: true
+  - name: 信贷脉冲
+    value: -1.8500370005641809
+    as_of: 2026-04
+    used: true
+  - name: 贷款增速
+    value: null
+    as_of: null
+    used: false
+  - name: USDCNY
+    value: 6.6702
+    as_of: '2026-10-23'
+    used: true
+  - name: PBoC USD/CNY 中间价
+    value: 6.7138
+    as_of: 2026-10-30 9:15
+    used: true
+  - name: 中间价偏离(逆周期因子代理)
+    value: 0.05799999999999983
+    as_of: null
+    used: true
+  - name: USDCNH(离岸即期)
+    value: 6.6528
+    as_of: '2026-10-31'
+    used: true
+  - name: USDCNY(在岸即期)
+    value: 6.6558
+    as_of: '2026-10-31'
+    used: false
+  - name: CNH-CNY 价差
+    value: -0.0030000000000001137
+    as_of: null
+    used: false
+  - name: CNH HIBOR/离岸流动性 + 央行 HK 票
+    value: null
+    as_of: null
+    used: false
+  - name: 外汇储备(水平+变动)
+    value: 3482385.620113452
+    as_of: '2026-06-01'
+    used: false
+  - name: 中美 10Y 利差
+    value: -3.3300000000000005
+    as_of: null
+    used: true
+  - name: 中美实际利率差
+    value: null
+    as_of: null
+    used: false
+  - name: 北向资金
+    value: 274086.03
+    as_of: '2026-10-30'
+    used: true
+  - name: 南向港股通
+    value: -35.600433
+    as_of: '2026-10-30'
+    used: false
+  - name: 外资持 CGB(债券通)
+    value: null
+    as_of: null
+    used: false
+  - name: 远期售汇风险准备金率
+    value: null
+    as_of: null
+    used: false
+    stance: 中性
+  - name: CFETS 人民币篮子指数
+    value: null
+    as_of: null
+    used: false
+  - name: 出口商结汇率
+    value: null
+    as_of: null
+    used: false
+  - name: ADR/H 股溢价折价
+    value: null
+    as_of: null
+    used: false
+  - name: FDI 月度
+    value: null
+    as_of: null
+    used: false
+  - name: 中国专项基金 EPFR(非宽EM)
+    value: null
+    as_of: null
+    used: false
+  - name: MSCI/FTSE 中国权重调整
+    value: null
+    as_of: null
+    used: false
+  - name: 30 城新房成交(高频)
+    value: -5.0
+    as_of: '2026-10-29'
+    used: true
+  - name: 二手房价/成交
+    value: null
+    as_of: null
+    used: false
+  - name: 70 城房价
+    value: 100.0
+    as_of: '2026-09-01'
+    used: false
+  - name: 房地产开发投资
+    value: null
+    as_of: null
+    used: false
+  - name: 土地出让金
+    value: null
+    as_of: null
+    used: false
+  - name: 开发商美元债/地产高收益
+    value: null
+    as_of: null
+    used: false
+  - name: 地方专项债发行
+    value: null
+    as_of: null
+    used: false
+  - name: 财政存款
+    value: null
+    as_of: null
+    used: false
+  - name: LGFV/城投利差(TSF 质量过滤器)
+    value: null
+    as_of: null
+    used: false
+  - name: 中美地缘/关税
+    value: null
+    as_of: '2026-09-27'
+    used: false
+    stance: 缓和
+  - name: ADR 退市/HFCAA/PCAOB
+    value: null
+    as_of: '2022-12-29'
+    used: false
+    stance: 缓和
+  - name: 美出口管制/实体清单
+    value: null
+    as_of: null
+    used: false
+  - name: 资本管制/SAFE 出境规则
+    value: null
+    as_of: null
+    used: false
+    stance: 偏紧
+  - name: 中国政治局/NPC 经济信号
+    value: null
+    as_of: '2026-10-30'
+    used: false
+    stance: 偏松
+  - name: CSRC 监管动作
+    value: null
+    as_of: null
+    used: false
+    stance: 偏松
+  - name: 美财政/债务上限/财政主导
+    value: null
+    as_of: null
+    used: false
+  - name: 中国主权评级展望
+    value: null
+    as_of: null
+    used: false
+    stance: 上移
+  - name: 外汇占款
+    value: 217236.41
+    as_of: 2026-09
+    used: false
+  - name: 银行结售汇差额
+    value: 561.6229000000003
+    as_of: 2026-09
+    used: true
+  - name: 银行代客涉外收付差额
+    value: 406.73866516819817
+    as_of: 2026-09
+    used: false
+  - name: FedWatch下次会议隐含利率
+    value: 4.065
+    as_of: '2026-10-30'
+    used: false
+  - name: FedWatch下次会议降息概率
+    value: 0.0
+    as_of: '2026-10-30'
+    used: false
+  - name: FedWatch年内累计降息计价
+    value: -1.76
+    as_of: '2026-10-30'
+    used: true
+  conclusions:
+  - id: overall
+    label: 综合判断
+    state: 中美背离加剧·美再紧缩(Fed重启加息+油价冲击)·偏防御压久期压信用β·五层缓冲破四层仅股票vol未破(强度7)
+    causal: Fed加息+点阵图上移+零降息把利率底部抬高,信用/资金面/债vol已兑现,仅VIX未跟→组合需同时压久期与信用β
+    prior_verdict: held
+    based_on:
+    - input: 联邦基金目标区间
+      role: load_bearing
+      expected: up_or_flat
+    - input: 2Y/10Y/30Y 国债
+      role: load_bearing
+      expected: flat
+    - input: HY OAS
+      role: load_bearing
+      expected: up_or_flat
+    - input: VIX
+      role: confirming
+    - input: MOVE 债市波动率
+      role: confirming
+    - input: 中美 10Y 利差
+      role: background
+  - id: rates_us
+    label: 美国利率体制
+    state: 重启加息(3.75-4.00%)·官方市场双鹰加码·长端10月尖峰(5.31)后高位震荡·5y5y锚定=Fed信誉完好
+    causal: Fed 9-17加息+SEP中位4.1+FedWatch-1.76次锁定短端,长端尖峰回吐但期限溢价0.94新高→高位震荡而非续升
+    prior_verdict: partial
+    based_on:
+    - input: 联邦基金目标区间
+      role: load_bearing
+      expected: up_or_flat
+    - input: FedWatch年内累计降息计价
+      role: load_bearing
+      expected: down_or_flat
+    - input: 2Y/10Y/30Y 国债
+      role: load_bearing
+      expected: flat
+    - input: 10Y 实际利率 TIPS
+      role: load_bearing
+      expected: flat
+    - input: FOMC 点阵图(SEP)
+      role: confirming
+    - input: 期限溢价 ACM 分解
+      role: confirming
+    - input: 5y5y/breakeven 通胀预期
+      role: confirming
+    - input: 2s10s 曲线斜率
+      role: confirming
+  - id: rates_cn
+    label: 中国利率体制
+    state: 低位续降·市场驱动(非政策)的宽松·中美背离拉到-333bp
+    causal: PMI破线+紧信用→市场利率自降(10Y1.65/DR007 1.39),OMO与LPR未动=需求弱推动而非央行降息
+    prior_verdict: held
+    based_on:
+    - input: 中国 10Y CGB + 资产荒需求
+      role: load_bearing
+      expected: down_or_flat
+    - input: DR007/R007
+      role: load_bearing
+      expected: down_or_flat
+    - input: 7天 OMO 逆回购利率(新锚)
+      role: confirming
+    - input: LPR 1Y(政策锚)
+      role: confirming
+    - input: LPR 5Y(房贷锚)
+      role: confirming
+    - input: 货币政策执行报告 MPR
+      role: background
+  - id: liquidity_us
+    label: 美国流动性体制
+    state: 由松转紧第一阶段·SOFR-IORB转正已咬合·净流动性首降·HY离开地板·NFCI收紧中(仍宽松区)
+    causal: 加息+QT+TGA回升三方抽水→资金面咬合(+4bp)、净流动性-1718亿、信用有序走阔
+    prior_verdict: held
+    based_on:
+    - input: SOFR−IORB / 回购压力
+      role: load_bearing
+      expected: up_or_flat
+    - input: HY OAS
+      role: load_bearing
+      expected: up_or_flat
+    - input: 金融条件指数 FCI(NFCI/GS)
+      role: load_bearing
+      expected: up_or_flat
+    - input: IG OAS
+      role: confirming
+    - input: 净流动性(=资产−TGA−RRP)
+      role: confirming
+    - input: TGA 余额
+      role: confirming
+    - input: RRP 逆回购
+      role: background
+    - input: 美联储资产 WALCL(QT 节奏)
+      role: background
+  - id: liquidity_cn
+    label: 中国流动性体制
+    state: 宽货币×紧信用×制造业转收缩(PMI49.3破线)
+    causal: 央行→银行层更松(DR007低),银行→实体层更堵(社融7.1/M1 7.2续降)→紧信用传导到制造业收缩
+    prior_verdict: held
+    based_on:
+    - input: 社融 TSF
+      role: load_bearing
+      expected: down_or_flat
+    - input: M1/M2/剪刀差
+      role: load_bearing
+      expected: down_or_flat
+    - input: 官方制造业 PMI
+      role: load_bearing
+      expected: down_or_flat
+    - input: DR007/R007
+      role: confirming
+    - input: 30 城新房成交(高频)
+      role: confirming
+    - input: 信贷脉冲
+      role: background
+  - id: fx_cny
+    label: 人民币汇率体制
+    state: 人民币真强(资金流驱动)·PBoC逆向压升值·利差链彻底失效
+    causal: 结售汇顺差561.6亿美元推升人民币,中间价偏离+0.058=PBoC拉缰绳;利差-333bp而人民币升=利差零解释力
+    prior_verdict: partial
+    based_on:
+    - input: USDCNY
+      role: load_bearing
+      expected: down_or_flat
+    - input: 银行结售汇差额
+      role: load_bearing
+      expected: up_or_flat
+    - input: 中间价偏离(逆周期因子代理)
+      role: load_bearing
+      expected: up_or_flat
+    - input: 广义/EM加权美元(Fed DTWEXBGS)
+      role: confirming
+    - input: PBoC USD/CNY 中间价
+      role: confirming
+    - input: USDCNH(离岸即期)
+      role: confirming
+    - input: 北向资金
+      role: confirming
+    - input: 中美 10Y 利差
+      role: background
+  - id: quadrant
+    label: 增长/通胀象限
+    state: 过热（向滞胀边缘倾斜·油价供给冲击）
+    causal: 增长仍强(ISM54.5/GDPNow3.2)+油价+22.5%推实现通胀+Fed紧缩,但远端通胀预期回落→滞胀前夜配方而非已滞胀
+    prior_verdict: held
+    based_on:
+    - input: ISM 制造业 PMI
+      role: load_bearing
+      expected: down_or_flat
+    - input: WTI 油价(+供给/需求分解)
+      role: load_bearing
+      expected: down_or_flat
+    - input: 5y5y/breakeven 通胀预期
+      role: load_bearing
+      expected: flat
+    - input: 核心 PCE
+      role: confirming
+    - input: ISM 服务业 PMI
+      role: confirming
+    - input: 初请失业金
+      role: confirming
+    - input: GDPNow 实时预测
+      role: confirming
+    - input: CPI(核心+supercore)
+      role: background
+  - id: fragility
+    label: 脆弱度
+    state: high（兑现已蔓延到信用+资金面·股票vol是最后一道未破缓冲）
+    causal: 五层缓冲破四层(利率/债vol/资金面/信用),carry已有序释放一轮,仅VIX17未跟;有序去杠杆而非踩踏
+    prior_verdict: held
+    based_on:
+    - input: MOVE 债市波动率
+      role: load_bearing
+      expected: flat
+    - input: HY OAS
+      role: load_bearing
+      expected: up_or_flat
+    - input: VIX
+      role: load_bearing
+      expected: up_or_flat
+    - input: USDJPY / 日元 carry
+      role: confirming
+    - input: 持仓拥挤(杠杆基金UST10Y净头寸/basis-trade代理)
+      role: confirming
+    - input: IG OAS
+      role: confirming
+    - input: 股票估值 CAPE
+      role: background
 reeval_pending: null
-updated: '2026-07-28T09:27:42.041590+00:00'
+updated: '2026-11-01T06:46:38.454090+00:00'

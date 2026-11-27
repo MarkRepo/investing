@@ -1,0 +1,184 @@
+indicators:
+- id: cn-pv-polysilicon-price-weekly
+  industry: cn-pv-anti-involution
+  name: n型复投料多晶硅周成交均价(含税)
+  source: 中国有色金属工业协会硅业分会/安泰科周报
+  cadence: weekly
+  heat_rule: ≥4.5万元/吨，且成交企业≥5家，连续2周站稳
+  drop_rule: 跌破3.8万元/吨，或连续3周成交企业≤2家
+  readings:
+  - value: 4.30万元/吨，环比持平，成交2–3家
+    as_of: '2026-10-28'
+    url: https://mp.ofweek.com/solar/a356714918607
+    note: ''
+    recorded_at: '2026-10-31T16:40:16.348392+00:00'
+- id: cn-pv-polysilicon-inventory
+  industry: cn-pv-anti-involution
+  name: 多晶硅行业库存
+  source: InfoLink/集邦光储周报，硅业分会
+  cadence: weekly
+  heat_rule: 连续4周去库，且库存回落到≤45万吨
+  drop_rule: 库存突破60万吨，或连续8周累库
+  readings:
+  - value: 56万吨以上，继续累库，10月环比减产约2万吨
+    as_of: '2026-10-22'
+    url: https://www.sohu.com/a/1091112869_115863
+    note: ''
+    recorded_at: '2026-10-31T16:40:16.371179+00:00'
+- id: cn-pv-polysilicon-futures
+  industry: cn-pv-anti-involution
+  name: 广期所多晶硅主力合约价格(相对现货的贴水)
+  source: 广州期货交易所行情
+  cadence: weekly
+  heat_rule: 主力合约≥4.2万元/吨(贴水收敛到5%以内)
+  drop_rule: 主力合约<3.2万元/吨
+  readings:
+  - value: PS2611 10/13盘中最低34,020元/吨，4月以来新低，较现货贴水约20%
+    as_of: '2026-10-13'
+    url: https://caifuhao.eastmoney.com/news/20261015160021161687220
+    note: ''
+    recorded_at: '2026-10-31T16:40:16.395676+00:00'
+- id: cn-satellite-internet-monthly-sats
+  industry: cn-satellite-internet
+  name: 国网+千帆 月度组网入轨颗数
+  source: satnet.news(CelesTrak 编目) / 工信部、国家航天局通稿
+  cadence: monthly
+  heat_rule: 连续 3 个月月均 >= 40 颗(达到全年 500 颗所需节奏)
+  drop_rule: 连续 2 个月 < 10 颗，或 2027Q1 单季 < 60 颗
+  readings:
+  - value: 2026 年至今 29 次、260 颗；10 月国网 2 发共 18 颗；在轨千帆 257、国网 231
+    as_of: '2026-10-31'
+    url: https://satnet.news/launches
+    note: ''
+    recorded_at: '2026-10-31T16:40:16.446433+00:00'
+- id: cn-satellite-internet-private-launch
+  industry: cn-satellite-internet
+  name: 民营火箭执行星座组网发射次数
+  source: satnet.news / 国家航天局
+  cadence: monthly
+  heat_rule: 单月 >= 2 次，或朱雀三号复用飞行成功
+  drop_rule: 连续 3 个月 0 次，或朱雀三号复飞推迟到 2027-03 以后
+  readings:
+  - value: 9 月 2 次(朱雀二号改 10 星、引力一号 8 星)，10 月 0 次；朱雀三号复飞尚未进行
+    as_of: '2026-10-31'
+    url: https://satnet.news/launches
+    note: ''
+    recorded_at: '2026-10-31T16:40:16.474110+00:00'
+- id: us-nuclear-uranium-lt-price
+  industry: us-nuclear-uranium
+  name: 铀长协价（月末，美元/磅）
+  source: Cameco uranium price page（UxC/TradeTech 月末均值）；TradeTech 月度指标
+  cadence: monthly
+  heat_rule: 长协价 ≥ 100 美元且连续 2 个月上升
+  drop_rule: 长协价 < 90 美元
+  readings:
+  - value: 96.50（Cameco 10/15）；TradeTech 6–9 月持平 97
+    as_of: '2026-10-15'
+    url: http://www.miningaustralia.com.au/uranium-stocks-52-week-lows-term-price-us97-paladin-deep-yellow/
+    note: ''
+    recorded_at: '2026-10-31T16:40:16.524403+00:00'
+- id: us-nuclear-uranium-spot
+  industry: us-nuclear-uranium
+  name: U3O8 现货价（周）
+  source: TradeTech/UxC 周度现货指标
+  cadence: weekly
+  heat_rule: 现货 > 100 美元，且与长协价的差收窄到 0
+  drop_rule: 现货 < 80 美元
+  readings:
+  - value: 约 90.0（截至 10/16 当周）
+    as_of: '2026-10-16'
+    url: http://www.miningaustralia.com.au/uranium-stocks-52-week-lows-term-price-us97-paladin-deep-yellow/
+    note: ''
+    recorded_at: '2026-10-31T16:40:16.552961+00:00'
+- id: us-nuclear-uranium-term-volume
+  industry: us-nuclear-uranium
+  name: 全球长协签约量（年初至今，百万磅）
+  source: UxC，经 Sprott/TD Cowen 转引
+  cadence: monthly
+  heat_rule: 年化速度 > 1 亿磅（达到替代水平），或单月 > 1500 万磅
+  drop_rule: 全年 < 5000 万磅
+  readings:
+  - value: 约 38（截至 8/31，同比 -15%）
+    as_of: '2026-08-31'
+    url: https://247wallst.com/investing/2026/10/03/uranium-prices-just-broke-a-19-year-record-but-nuclear-stocks-are-collapsing-anyway/
+    note: ''
+    recorded_at: '2026-10-31T16:40:16.581930+00:00'
+- id: cn-chip-design-phone-output
+  industry: cn-chip-design
+  name: 全国移动通信手持机产量同比（消费类芯片设计下游）
+  source: 国家统计局 规模以上工业产品产量月报
+  cadence: monthly
+  heat_rule: 单月同比转正，或连续 2 月降幅收窄至 -10% 以内
+  drop_rule: 连续 3 个月同比 < -20%
+  readings:
+  - value: 2026-09 当月 10979 万台，同比 -26.9%；1–9 月 -8.6%
+    as_of: '2026-10-19'
+    url: https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html
+    note: ''
+    recorded_at: '2026-10-31T16:40:16.633535+00:00'
+- id: cn-chip-design-2027-consensus
+  industry: cn-chip-design
+  name: 科创芯片设计指数 2027 年营收一致预期增速
+  source: Wind 一致预期（卖方/ETF 推文转引）
+  cadence: monthly
+  heat_rule: 上修至 ≥ 40%
+  drop_rule: 下修至 < 25%
+  readings:
+  - value: 2027E 营收 +36.48%（2026E +62.77%）
+    as_of: '2026-09-30'
+    url: https://news.qq.com/rain/a/20261026A0AF5300
+    note: ''
+    recorded_at: '2026-10-31T16:40:16.662914+00:00'
+- id: cn-chip-design-pe-pct
+  industry: cn-chip-design
+  name: 科创芯片设计指数 PE-TTM 历史分位
+  source: Wind / ETF 管理人周报
+  cadence: weekly
+  heat_rule: 分位回升至 > 20% 且同期一致预期没有下修（说明资金回流而非盈利坍塌）
+  drop_rule: 分位维持 < 5% 且一致预期下修（价值陷阱）
+  readings:
+  - value: PE-TTM 101.81x，上市以来分位 0.86%
+    as_of: '2026-10-27'
+    url: https://www.nbd.com.cn/articles/2026-10-27/4621340.html
+    note: ''
+    recorded_at: '2026-10-31T16:40:16.693404+00:00'
+- id: cn-innovative-drug-bd-monthly
+  industry: cn-innovative-drug
+  name: 中国创新药license-out月度交易总额与首付款
+  source: 医药魔方NextPharma月报 / 21世纪经济报道转引
+  cadence: monthly
+  heat_rule: 单月披露首付款≥10亿美元，且连续2个月总额同比转正(二阶导回正)
+  drop_rule: 连续2个月总额同比≤-30%，或连续2个月单月首付款<3亿美元
+  readings:
+  - value: 2026H1总额997亿美元、首付款约50–64.5亿美元；截至10月累计超1400亿美元(7–10月月均约100亿，Q1月均约205亿)
+    as_of: '2026-10-17'
+    url: https://www.sohu.com/a/1088894993_714642
+    note: ''
+    recorded_at: '2026-10-31T16:40:16.748058+00:00'
+- id: cn-innovative-drug-export-catalog
+  industry: cn-innovative-drug
+  name: 《禁止出口限制出口技术目录》生物医药条目正式文本
+  source: 商务部/科技部公告(48号公告后续正式版)
+  cadence: monthly
+  heat_rule: 正式文本保持单资产out-license、CDMO、靶点授权走自动许可，且列管范围仍限于CGT/siRNA/病原微生物
+  drop_rule: 正式文本把ADC/双抗/小分子等常规管线授权纳入许可审批，或公布后出现≥2笔已签BD因登记/许可延期或终止
+  readings:
+  - value: 征求意见中(截止11/15)；临时登记10/16起生效；官方答问称单资产授权可正常开展
+    as_of: '2026-10-19'
+    url: https://www.lexology.com/library/detail.aspx?g=833ee2f0-66c6-4a7f-85cc-5f36879c84f3
+    note: ''
+    recorded_at: '2026-10-31T16:40:16.779638+00:00'
+- id: cn-innovative-drug-nrdl
+  industry: cn-innovative-drug
+  name: 2026版医保目录和商保创新药目录新增数量与降价幅度
+  source: 国家医保局公告
+  cadence: monthly
+  heat_rule: 商保创新药目录纳入≥10个，且基本医保新增谈判成功率≥75%
+  drop_rule: 商保目录纳入≤5个，或平均降价幅度>65%
+  readings:
+  - value: 124个目录外药品入围谈判、12个进入商保价格协商；10/20起签约，11月公布
+    as_of: '2026-10-20'
+    url: https://www.163.com/dy/article/L9OUDSFI0512D3VJ.html
+    note: ''
+    recorded_at: '2026-10-31T16:40:16.811964+00:00'
+updated: '2026-10-31T16:40:16.811966+00:00'

@@ -28,75 +28,138 @@ scope:
   - HKEX
 outputs_state:
   00_primer:
-    version: 1
-    last_updated: '2026-07-14T08:30:05.847293+00:00'
-    status: fresh
-    data_freshness: null
-    referenced_mat_ids:
-    - mat-19b71a
-    - mat-3627da
-    - mat-563186
-    - mat-6af232
-    - mat-7bbe51
-    - mat-9c90cc
-    - mat-ad144f
-    - mat-b9410f
-    - mat-c06e18
-    - mat-cd5307
-    - mat-de5e3c
-    - mat-fd2913
-    last_error: null
-    critic_passed: true
-  c_investment_case:
-    version: 1
-    last_updated: '2026-07-14T08:36:20.884173+00:00'
+    version: 2
+    last_updated: '2026-11-26T02:16:53.657728+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
     - mat-007aa9
     - mat-19b71a
     - mat-1d7248
+    - mat-2d9a09
     - mat-3627da
+    - mat-40096e
     - mat-4b1b6a
     - mat-563186
     - mat-609b0a
     - mat-6af232
     - mat-7bbe51
     - mat-7c0e5d
+    - mat-91241c
     - mat-9c90cc
+    - mat-9d4d23
+    - mat-a34477
     - mat-ad144f
+    - mat-b9410f
     - mat-c06e18
     - mat-c0da02
+    - mat-cd5307
+    - mat-d52791
+    - mat-dd5397
+    - mat-de5e3c
+    - mat-fd2913
+    last_error: null
+    critic_passed: true
+  c_investment_case:
+    version: 3
+    last_updated: '2026-11-26T02:16:53.672055+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-007aa9
+    - mat-19b71a
+    - mat-1d7248
+    - mat-2d9a09
+    - mat-3627da
+    - mat-40096e
+    - mat-4b1b6a
+    - mat-563186
+    - mat-609b0a
+    - mat-6af232
+    - mat-7bbe51
+    - mat-7c0e5d
+    - mat-91241c
+    - mat-9c90cc
+    - mat-9d4d23
+    - mat-a34477
+    - mat-ad144f
+    - mat-b9410f
+    - mat-c06e18
+    - mat-c0da02
+    - mat-cd5307
     - mat-d52791
     - mat-dd5397
     - mat-de5e3c
     - mat-fd2913
     last_error: null
   07_decision_kit:
-    version: 1
-    last_updated: '2026-07-14T08:36:20.907580+00:00'
+    version: 3
+    last_updated: '2026-11-26T02:16:53.684356+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
     - mat-007aa9
     - mat-19b71a
+    - mat-1d7248
+    - mat-2d9a09
     - mat-3627da
+    - mat-40096e
+    - mat-4b1b6a
     - mat-563186
     - mat-609b0a
+    - mat-6af232
+    - mat-7bbe51
+    - mat-7c0e5d
+    - mat-91241c
+    - mat-9c90cc
+    - mat-9d4d23
+    - mat-a34477
+    - mat-ad144f
+    - mat-b9410f
+    - mat-c06e18
     - mat-c0da02
+    - mat-cd5307
+    - mat-d52791
+    - mat-dd5397
     - mat-de5e3c
+    - mat-fd2913
     last_error: null
   08_living_feed:
-    version: 2
-    last_updated: '2026-08-05T21:04:34.744731+00:00'
+    version: 3
+    last_updated: '2026-11-26T02:16:53.709346+00:00'
     status: fresh
     data_freshness: null
-    referenced_mat_ids: null
+    referenced_mat_ids:
+    - mat-007aa9
+    - mat-19b71a
+    - mat-1d7248
+    - mat-2d9a09
+    - mat-3627da
+    - mat-40096e
+    - mat-4b1b6a
+    - mat-563186
+    - mat-609b0a
+    - mat-6af232
+    - mat-7bbe51
+    - mat-7c0e5d
+    - mat-91241c
+    - mat-9c90cc
+    - mat-9d4d23
+    - mat-a34477
+    - mat-ad144f
+    - mat-b9410f
+    - mat-c06e18
+    - mat-c0da02
+    - mat-cd5307
+    - mat-d52791
+    - mat-dd5397
+    - mat-de5e3c
+    - mat-fd2913
     last_error: null
 parent_materials: []
 next_actions:
-- 说「prism 推进 cn-montage-688008」走决策链合成（00_primer 领域入门 + c_investment_case 成稿 + 07_decision_kit
-  sidecar）
+- 说「评审 cn-montage-688008」对 case v2.1 复评(05)
+- 每月跟 G1 美光/SOXX 相对强弱 + G2 TrendForce DRAM 现货;2027-01/02 云capex指引;2027-04 一季报
 user_todos:
 - task: 澜起科技 2025 年报全文（营收/毛利拆分/前五大客户/境外收入/AI互连收入占比/分部）
   priority: P0
@@ -270,14 +333,36 @@ user_todos:
   fetch_status: unattempted
   fetch_attempts: 0
   disposition: undecided
-suggested_drilldowns: []
+suggested_drilldowns:
+- question: 澜起RCD下游渠道库存:模组厂RCD备货周数/Q4订单的量价拆分(出货量增速vs服务器DIMM产量增速)
+  rationale: 05反方:Q4订单同比+90-110%可能含囤货,2023年-38%同机制;当前不可观测
+  source: critic_weak_k
+  related:
+  - K1
+  priority: P0
+  status: open
+  suggested_at: '2026-11-26T01:56:03.027705+00:00'
+- question: 澜起历史周期回测:2018/2019与2021-23两轮中股价、营收、DRAM现货/合约价、美光股价的领先滞后时差
+  rationale: 05致命一击:进场闸门需用相对股价真正领先的信号
+  source: critic_weak_k
+  related:
+  - K1
+  - K2
+  priority: P0
+  status: open
+  suggested_at: '2026-11-26T01:56:03.027705+00:00'
 monitoring:
   enabled: false
   cadence: daily
-critic: null
+critic:
+  verdict: request-rewrite
+  summary: case v2估值区间与现价观望可信;致命一击=环⑥进场闸门(DRAM合约价/云capex/模组厂库存)经2021-22回测滞后股价2-3季、库存不可观测,熊情景头两季放行加仓;另利息口径少扣(年化~5.5亿)、概率/23x倍数敏感性需进框。重写c_investment_case环④⑤⑥
+  at: '2026-11-26T01:56:03.009887+00:00'
+  thesis_version: 2
+  next_stage: 04-synthesizing
 decomposition:
-  current_version: 1
-  last_updated: '2026-07-14T08:39:20.388775+00:00'
+  current_version: 2
+  last_updated: '2026-11-26T01:44:13.412701+00:00'
   history:
   - version: 0
     stage_set_at: 00-research-pending
@@ -291,9 +376,16 @@ decomposition:
     convergence_status: converged
     changelog: 结构delta空(三命门全保留无增删重排); 置信度更新:①中→高(现价翻倍EV负)/②中低→中/③低→中(扣非~20%定调,凭mat-de5e3c/d52791);
       primer12目标无增删,critic驱动3处写作修订; 对照全历史无震荡
+  - version: 2
+    stage_set_at: 04-synthesizing
+    set_at: '2026-11-26T01:44:13.412708+00:00'
+    summary: 命门①周期顶vs结构台阶(中,终局)/②监管+集中尾部(中低,韩国客户54%+美韩反垄断)/③AI新品是期权非引擎(中);v1极端估值与扣非含金量两命门已结案砍掉
+    convergence_status: open
+    changelog: 加命门①周期顶vs结构(凭mat-2d9a09/mat-9d4d23);升格K4监管为命门②(凭mat-91241c韩国搜查+mat-9d4d23韩国客户54%);v1命门②AI曲线降为期权(凭mat-91241c
+      Q2新品持平);砍v1命门①极端估值(PE120→40)与③扣非含金量(Q3扣非+167%已解);primer+2目标(周期传导/反垄断)以补丁落地;对照全历史无震荡;chain-critic两轮,待05
 thesis:
-  current_version: 1
-  last_updated: '2026-07-14T08:39:20.355555+00:00'
+  current_version: 3
+  last_updated: '2026-11-26T02:16:39.594688+00:00'
   history:
   - version: 0
     stage_set_at: 00-init-from-parent
@@ -309,6 +401,15 @@ thesis:
     stage_set_at: 04-post-synthesis
     set_at: '2026-07-14T08:39:20.355756+00:00'
     summary: 全球内存接口寡头(DDR5全球第一36.8%/ROIC17.2%/净现金),质量强验证、管理层可托付;但可持续增速约20-25%(扣非)非现价隐含的45-50%,现价252.79(4个月翻倍/PE120)三模型公允中枢95-105均低于现价、EV≈-13%。好生意错价位:现价不建仓,等回调130-175分批。强度5.5
+  - version: 2
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-11-26T01:44:13.382814+00:00'
+    summary: DDR5 RCD寡头,盈利加速(Q3剔SBC扣非环比+36%/Q4订单翻倍)而价格腰斩252.79→126.40(跌倍数非业绩);但增长=内存周期β非AI新品,三模型base
+      95-117均低于现价,EV+5.1%/2年(年化2.5%)跑不赢现金→观望,<123且领先指标(DRAM价/云capex/无起诉)未转坏试探。强度6.0
+  - version: 3
+    stage_set_at: 05-critic-rewrite
+    set_at: '2026-11-26T02:16:39.594699+00:00'
+    summary: 05评审后:DDR5 RCD寡头盈利创新高但价格领先营收~4季;领先信号G1美光/SOXX相对强弱红、G2 DRAM现货停涨黄→当前概率集A加权~121元,EV-4.4%/2年,现价126.40偏贵;<112首仓1-2%隔季加,信号转绿框上移至109/122/132。强度5.5
 stage_history:
 - stage: 01-roadmap-pending
   entered_at: '2026-07-14T07:14:11.509616+00:00'
@@ -349,15 +450,18 @@ stage_history:
     empty_pending_decision: 0
 - stage: 05-critic-review
   entered_at: '2026-07-14T08:44:55.415548+00:00'
+  exited_at: '2026-11-26T02:16:39.625859+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-11-26T02:16:39.625859+00:00'
   exited_at: null
   gap_snapshot:
     uncovered_ks: []
     uncovered_ring_inputs: []
     autofetch_debt: 0
     empty_pending_decision: 0
-pending_thesis_review:
-  since: '2026-08-05T21:04:34.757915+00:00'
-  reason: 依赖的『条件偏松·信用利差地板·风险偏好亢奋但脆弱』已变『偏松但缓冲抽干·RRP近零·SOFR-IORB向0咬合·IG起步走阔·MOVE解压=没有减震器的宽松』(regime
-    v3→v4)
-  proposal_id: b3a214f8de35
-  locator: liquidity_us
+pending_thesis_review: null

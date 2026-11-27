@@ -17,10 +17,10 @@ __all__ = ["AdapterError", "Quote", "QuoteAdapter", "get_adapter"]
 def get_adapter(market: str) -> "QuoteAdapter":
     """Return the adapter module for a given market.
 
-    ``US`` / ``HKEX`` → yfinance (yfinance natively serves HK via ``.HK``
-    symbols); CN markets (SSE/SZSE/BSE) → akshare.
+    ``US`` / ``HKEX`` / ``TSE`` → yfinance (natively serves HK via ``.HK`` and
+    Tokyo via ``.T`` symbols); CN markets (SSE/SZSE/BSE) → akshare.
     """
-    if market in ("US", "HKEX"):
+    if market in ("US", "HKEX", "TSE"):
         mod_name = "app.io.adapters.yfinance_adapter"
     else:
         mod_name = "app.io.adapters.akshare_adapter"

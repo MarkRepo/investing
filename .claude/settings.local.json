@@ -4,5 +4,10 @@
       "Bash(mkdir -p .claude/skills/ingest/prompts/_v1_archived)",
       "Bash(git mv *)"
     ]
-  }
+  },
+  "enabledMcpjsonServers": [
+    "tavily",
+    "exa",
+    "serper"
+  ]
 }

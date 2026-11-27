@@ -90,6 +90,39 @@ def _ps_normalized(info: dict) -> float | None:
     return mc / (rev * fx)
 
 
+def _repair_nan_bars(t, hist):
+    """yfinance 偶发把某日日线的 OHLC 返回成 NaN（只剩 Volume）。
+
+    以前这种行会以 ``close=0.0`` 写进库。现在：用 1h 线聚合补齐该日 OHLCV；
+    补不出来就整行丢弃 —— 宁可缺一天，也不写一个假收盘。
+    """
+    bad = hist["Close"].isna()
+    if not bad.any():
+        return hist
+    hist = hist.copy()
+    try:
+        first = min(hist.index[bad]).date()
+        last = max(hist.index[bad]).date()
+        hourly = t.history(start=first, end=last + timedelta(days=1),
+                           interval="1h", auto_adjust=False)
+    except Exception:
+        hourly = None
+    if hourly is not None and not hourly.empty:
+        hourly = hourly.dropna(subset=["Close"])
+        for idx in hist.index[bad]:
+            day = idx.strftime("%Y-%m-%d")
+            h = hourly[[i.strftime("%Y-%m-%d") == day for i in hourly.index]]
+            if h.empty:
+                continue
+            hist.loc[idx, "Open"] = h["Open"].iloc[0]
+            hist.loc[idx, "High"] = h["High"].max()
+            hist.loc[idx, "Low"] = h["Low"].min()
+            hist.loc[idx, "Close"] = h["Close"].iloc[-1]
+            if pd.isna(hist.loc[idx, "Volume"]) or not hist.loc[idx, "Volume"]:
+                hist.loc[idx, "Volume"] = h["Volume"].sum()
+    return hist[hist["Close"].notna()]
+
+
 def fetch_daily(
     ticker: str, market: str, start: date, end: date
 ) -> list[Quote]:
@@ -103,6 +136,9 @@ def fetch_daily(
             f"yfinance.fetch_daily({ticker}): {type(e).__name__}: {e}"
         ) from e
     if hist is None or hist.empty:
+        return []
+    hist = _repair_nan_bars(t, hist)
+    if hist.empty:
         return []
 
     float_shares = _f(info.get("floatShares"))

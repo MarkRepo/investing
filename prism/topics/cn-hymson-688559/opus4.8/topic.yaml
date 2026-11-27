@@ -3,7 +3,7 @@ display_name: 海目星激光 HYMSON (SSE_688559)
 type: company
 created: '2026-07-18T16:55:20.446860+00:00'
 status: active
-stage: 02-gather-materials
+stage: 05-critic-review
 canonical: true
 parent_topic: global-ssb-equipment
 monitoring_tier: dormant
@@ -23,8 +23,8 @@ scope:
   - 海目星 欣界能源 2GWh
 outputs_state:
   c_investment_case:
-    version: 1
-    last_updated: '2026-07-19T02:47:43.153121+00:00'
+    version: 2
+    last_updated: '2026-10-31T15:31:41.766136+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
@@ -44,8 +44,8 @@ outputs_state:
     - mat-e282aa
     last_error: null
   07_decision_kit:
-    version: 1
-    last_updated: '2026-07-19T02:47:43.173861+00:00'
+    version: 2
+    last_updated: '2026-10-31T15:31:41.777784+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
@@ -73,8 +73,8 @@ outputs_state:
     last_error: null
     critic_passed: true
   08_living_feed:
-    version: 4
-    last_updated: '2026-08-05T21:04:34.511077+00:00'
+    version: 5
+    last_updated: '2026-10-31T15:31:41.789076+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids: null
@@ -85,8 +85,10 @@ parent_materials:
   mat_id: mat-4b1700
   note: 海目星2025年报(已抽取findings)：2GWh固态订单/账龄47.83%/首亏8.8亿/出海钣金+213%/欣界能源入股。公司case复用父层findings_mat-4b1700.md
 next_actions:
-- 说「prism 推进 cn-hymson-688559」回到 02-gather-materials，先跑 web-search prescan
-- critic 评审：反方(多头)未击穿"中性偏空/等半年报"结论(反而强化)；暴露PB双标+减值单边解读两处论证张力；承重单线(consensus单源+命门2账龄2026未校准)→封顶request-more，核心验证待8月底半年报一手披露
+- case v2 已合成并经 critic 修正(中性5.0,EV≈+2%,PE敏感性-7%~+16%);周一按Q3反应后收盘价重算EV
+- 2027-01 业绩预告:我估2026归母2.3-2.6亿 vs 一致预期4.83亿
+- 2027-04 年报:1年以上应收绝对额(H1 10.1亿)/H2计提/新签订单——KILL-1/2/5 检查点
+- 跟踪定增股东会与发行价(现价下已按30%股数封顶)
 user_todos:
 - task: 下载3家卖方深度报告(含2026-2027盈利预测+目标价表)——浙商/国泰海通/中泰任选3家近半年更新版
   priority: P0
@@ -309,17 +311,18 @@ suggested_drilldowns:
   related:
   - K1
   priority: P1
-  status: open
+  status: closed
   suggested_at: '2026-07-19T05:58:36.334265+00:00'
+  resolution: 误读:financial_data的0.60%即0.6%而非60%;2026Q3商誉仅0.41亿,风险项作废(mat-4ab4d4)
 monitoring:
   enabled: false
   cadence: daily
 critic:
-  verdict: request-more
-  summary: 反方(多头)未击穿"中性偏空/等半年报"结论(反而强化)；暴露PB双标+减值单边解读两处论证张力；承重单线(consensus单源+命门2账龄2026未校准)→封顶request-more，核心验证待8月底半年报一手披露
-  at: '2026-07-19T05:58:36.082249+00:00'
-  thesis_version: 1
-  next_stage: 02-gather-materials
+  verdict: pass-after-revision
+  summary: v2 critic:数字核对约20项一致;指出PE推导不自洽(16x vs 同业折算21x)、反身性说反、深空口径不一、周期股不应倍数同向——已全部修正为18x中枢+16/18/21x敏感性+定增募资随底价联动+深空定增不成行;结论中性不变,EV由+0.8%修为+2%
+  at: '2026-10-31T15:37:04.477060+00:00'
+  thesis_version: 2
+  next_stage: 06-monitor
 decomposition:
   current_version: 1
   last_updated: '2026-07-19T02:47:43.236527+00:00'
@@ -337,8 +340,8 @@ decomposition:
     convergence_status: converged
     changelog: 三命门全保留无增删,均置信度更新:命门1/2由厚料(mat-b3f8e3/d302dd)定调偏负,命门2的v0低置信缺口已被80页问询函补实;primer目标微调(科目4扩为四科目+新增计提vs同业);对照全历史无震荡;delta空+双轴绿+chain-critic六环全通→converged
 thesis:
-  current_version: 1
-  last_updated: '2026-07-19T02:47:43.210102+00:00'
+  current_version: 2
+  last_updated: '2026-10-31T15:37:04.454126+00:00'
   history:
   - version: 0
     stage_set_at: 01-roadmap-pending
@@ -350,6 +353,10 @@ thesis:
     stage_set_at: 04-post-synthesis
     set_at: '2026-07-19T02:47:43.210272+00:00'
     summary: 中性偏空-观察不建仓(强度4.5)：现价44.48看似便宜(PS2.2)但PB4.55同业最贵;拐点靠预收款+账龄计提低于同业藏补提压力+固态零兑现+实控人谷底首次减持;EV≈+0.2%风险调整后负;半年报四大硬闸门验证前不动手
+  - version: 2
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-10-31T15:37:04.454327+00:00'
+    summary: 中性-观察为主(强度5.0):经营拐点坐实(Q3扣非7722万/毛利率29.5%/在手200亿),但30%摊薄定增+86%负债率+存货为净资产3.5倍;摊薄后加权价值约33.7≈现价33.08,EV≈+2%;≤29试探,≤24强买
 stage_history:
 - stage: 01-roadmap-pending
   entered_at: '2026-07-18T17:10:59.844893+00:00'
@@ -392,12 +399,20 @@ stage_history:
     empty_pending_decision: 1
 - stage: 05-critic-review
   entered_at: '2026-07-19T05:47:12.864972+00:00'
-  exited_at: null
+  exited_at: '2026-10-31T15:31:41.835750+00:00'
   gap_snapshot:
     uncovered_ks: []
     uncovered_ring_inputs:
     - bull-bear
     autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-10-31T15:31:41.835750+00:00'
+  exited_at: null
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 2
     empty_pending_decision: 0
 prescan_log:
 - round_at: '2026-07-18T17:35:29.143937+00:00'
@@ -405,9 +420,4 @@ prescan_log:
   triggered_by: 01-prescan
   hit_rate: 0.625
   failure_reason: prescan 校准率 62%（5/8，含 0 条已覆盖跳过），低于满分但高于失败阈值 50%
-pending_thesis_review:
-  since: '2026-08-05T21:04:34.524926+00:00'
-  reason: 依赖的『人民币企稳偏弱(利出海49%高毛利钣金)』已变『企稳偏强·逆周期因子越带·套利链失灵(利差走阔而人民币升)·外资参与度收缩(北向塌/南向负)』(regime
-    v3→v4)
-  proposal_id: 208040fac49a
-  locator: fx_cny
+pending_thesis_review: null

@@ -6,6 +6,7 @@ Usage:
 """
 from __future__ import annotations
 
+import re
 import sys
 from datetime import date, datetime, timezone
 from pathlib import Path
@@ -76,18 +77,65 @@ def _load_monitor_queue() -> list[dict]:
     return [p for p in pending if p.get("status") == "awaiting_confirm"]
 
 
-def _fetch_price(ticker: str) -> dict:
-    """Fetch current price via the existing market_data machinery."""
+# sidecar 里写的「交易所前缀」≠ 行情 adapter 认的 market。get_adapter 只把
+# US / HKEX 路由到 yfinance，其余一律打进 akshare（akshare 只认 A 股）——
+# 于是 NYSE_IONQ / NASDAQ_AXTI 这类写法会报 unsupported market。
+_EXCHANGE_ALIAS = {
+    "NYSE": "US", "NASDAQ": "US", "AMEX": "US", "NYSEAMERICAN": "US",
+    "NYSEARCA": "US", "ARCA": "US", "OTC": "US",
+    "SEHK": "HKEX", "HK": "HKEX",
+    "SHSE": "SSE", "SH": "SSE",
+}
+
+# 无前缀 ticker 的市场推断：全字母（可带 . 或 -）按美股处理，如 GPCR / BRK.B。
+_US_TICKER_RE = re.compile(r"^[A-Z][A-Z.\-]{0,6}$")
+
+
+def _resolve_ticker(ticker: str) -> tuple[str, str]:
+    """sidecar ticker → (adapter market, 裸代码)。
+
+    ``US_SPCX`` → (US, SPCX)；``NYSE_IONQ`` → (US, IONQ)；
+    ``GPCR``（漏写前缀）→ (US, GPCR)；``TSE_5253`` → (TSE, 5253)（adapter 无 TSE，
+    原样保留，由 _fetch_price 把失败原因带出去，而不是悄悄换 code 改坏数据）。
+    """
     if not ticker:
-        return {}
-    market, code = ("", ticker)
+        return "", ""
     if "_" in ticker:
         market, code = ticker.split("_", 1)
-    try:
-        from scripts.fetch_quotes_eod import run_for_ticker
-        run_for_ticker(code, market)
-    except Exception:
-        pass
+        return _EXCHANGE_ALIAS.get(market.upper(), market), code
+    if _US_TICKER_RE.match(ticker.upper()):
+        return "US", ticker
+    return "", ticker
+
+
+def _fetch_price(ticker: str) -> dict:
+    """Fetch current price via the existing market_data machinery.
+
+    取不到时返回 ``{"error": 原因}``（而不是空 dict），调用方据此把
+    「这是 sidecar 快照、实时抓取失败」显式标在仪表盘上 —— 静默回落到
+    sidecar 的冻结价会让人以为那是当日收盘。
+    """
+    if not ticker:
+        return {}
+    market, code = _resolve_ticker(ticker)
+    error = ""
+    res: dict = {}
+    if not market:
+        error = f"无法判定市场（ticker={ticker}）"
+    else:
+        try:
+            from scripts.fetch_quotes_eod import run_for_ticker
+            res = run_for_ticker(code, market) or {}
+            if res.get("error"):
+                error = f"{market} 行情抓取失败：{res['error']}"
+        except Exception as e:
+            error = f"{market} 行情抓取异常：{type(e).__name__}: {e}"
+    fetch_meta = {
+        "fetch_status": "error" if error else (res.get("status") or ""),
+        "quotes_added": res.get("quotes_added") or 0,
+        "refetched_partial": bool(res.get("refetched_partial")),
+        "partial": bool(res.get("latest_partial")),
+    }
     try:
         from app.io import quotes as quotes_io
         import datetime
@@ -101,16 +149,21 @@ def _fetch_price(ticker: str) -> dict:
                     quote_date = datetime.date.fromisoformat(raw_date[:10])
                 else:
                     quote_date = raw_date
-                if (datetime.date.today() - quote_date).days > 60:
-                    return {}
+                stale_days = (datetime.date.today() - quote_date).days
+                if stale_days > 60:
+                    return {**fetch_meta, "fetch_status": "error",
+                            "error": f"库内行情已 {stale_days} 天未更新（最后 {quote_date}）"}
             return {
+                **fetch_meta,
                 "close": latest.get("close"),
                 "date": str(latest.get("date", "")),
                 "pe_ttm": latest.get("pe_ttm"),
+                "error": error,
             }
-    except Exception:
-        pass
-    return {}
+    except Exception as e:
+        error = error or f"读取行情库异常：{type(e).__name__}: {e}"
+    return {**fetch_meta, "fetch_status": "error" if error else fetch_meta["fetch_status"],
+            "close": None, "date": "", "pe_ttm": None, "error": error}
 
 
 def _locate_zone(price: float, buy_box: dict) -> str:
@@ -131,12 +184,58 @@ def _locate_zone(price: float, buy_box: dict) -> str:
 
 def _zone_emoji(zone: str) -> str:
     return {
-        "strong_buy": "🟢 强力买入",
-        "accumulate": "🔵 可建仓",
+        "strong_buy": "🟢 强力",
+        "accumulate": "🔵 标准",
         "hold": "🟡 观望",
-        "above_hold": "🔴 高于观望区",
+        "above_hold": "🔴 减持",
         "unknown": "⚪ 未知",
     }.get(zone, zone)
+
+
+def _fmt_price_num(value: Any) -> str:
+    """8.5 → '8.5'、14 → '14'、2100.0 → '2100'（去掉无意义的尾零）。"""
+    if value is None:
+        return ""
+    try:
+        num = float(value)
+    except (TypeError, ValueError):
+        return str(value)
+    return f"{num:.2f}".rstrip("0").rstrip(".")
+
+
+def _buy_box_bands(buy_box: dict | None) -> list[str]:
+    """把 buy_box 拆成决策清单的四列：[强力买入, 标准买入, 观望, 减持]。
+
+    统一口径（改列时必须与详情卡同步）：
+      强力买入 ≤ strong_buy_max
+      标准买入 accumulate_min – accumulate_max
+      观望     hold_min – hold_max
+      减持     > hold_max
+    缺档位写 '—'，只有上界的写 '≤ X'（部分 sidecar 不填 _min）。
+    """
+    if not buy_box:
+        return ["—", "—", "—", "—"]
+    strong = _fmt_price_num(buy_box.get("strong_buy_max"))
+    acc_min = _fmt_price_num(buy_box.get("accumulate_min"))
+    acc_max = _fmt_price_num(buy_box.get("accumulate_max"))
+    hold_min = _fmt_price_num(buy_box.get("hold_min"))
+    hold_max = _fmt_price_num(buy_box.get("hold_max"))
+
+    def _band(lo: str, hi: str) -> str:
+        if lo and hi:
+            return f"{lo} – {hi}"
+        if hi:
+            return f"≤ {hi}"
+        if lo:
+            return f"≥ {lo}"
+        return "—"
+
+    return [
+        f"≤ {strong}" if strong else "—",
+        _band(acc_min, acc_max),
+        _band(hold_min, hold_max),
+        f"> {hold_max}" if hold_max else "—",
+    ]
 
 
 def _gap_to_buy(price: float, buy_box: dict) -> str | None:
@@ -179,6 +278,28 @@ def _fmt_freshness(r: dict) -> str:
     days = r.get("freshness_days")
     emoji = r.get("freshness_emoji", "⚪")
     return f"{emoji} {'?d' if days is None else f'{days}d'}"
+
+
+def _price_warning(r: dict) -> str:
+    """当前价不是最新收盘时返回一句人话说明，否则空串。
+
+    两种来源都要说：①回落 sidecar 快照（连库里的价都没有）；②库里价能用但
+    这次抓取失败（可能已滞后数日）。沉默会让旧价冒充当日收盘。
+    """
+    if r.get("missing_sidecar"):
+        return ""
+    err = (r.get("price_error") or "").strip()
+    if r.get("price_source") == "sidecar":
+        reason = err or "未取到实时行情"
+        return (f"当前价用的是 sidecar 快照（{r.get('price_date') or '日期未知'}），"
+                f"不是最新收盘。原因：{reason}。")
+    if err:
+        return (f"本次实时抓取失败，用的是库内 {r.get('price_date') or '未知日期'} 收盘。"
+                f"原因：{err}。")
+    if r.get("price_partial"):
+        return (f"{r.get('price_date') or '当日'} 尚未收盘，这是盘中价；"
+                f"收盘后再刷新会自动覆盖为收盘价。")
+    return ""
 
 
 def _parse_signpost_date(date_str: Any) -> date | None:
@@ -293,8 +414,15 @@ def _peer_topic_link(topic_slug: str | None) -> str:
 
 # ── topic collection ─────────────────────────────────────────────────────────
 
-def _collect_company_rows() -> list[dict]:
+def _noop_progress(event: str, payload: dict) -> None:
+    pass
+
+
+def _collect_company_rows(progress=None) -> list[dict]:
+    """progress(event, payload) 回调：``companies``（总清单）、``ticker_start``、
+    ``ticker_done``（含抓取结果）。供 web 端后台刷新显示逐只进度。"""
     from prism.scripts.topic import list_topics
+    progress = progress or _noop_progress
     rows = []
 
     slug_variants: dict[str, list[dict]] = {}
@@ -303,11 +431,16 @@ def _collect_company_rows() -> list[dict]:
             continue
         slug_variants.setdefault(topic["slug"], []).append(topic)
 
+    progress("companies", {"slugs": list(slug_variants)})
     for slug, topics in slug_variants.items():
         topic = _canonical_variant(topics)
         variant = topic.get("variant", "")
         sidecar = _load_sidecar(slug, variant)
         if not sidecar:
+            progress("ticker_done", {
+                "slug": slug, "name": topic.get("display_name", slug), "ticker": "",
+                "status": "skipped", "error": "缺 07 sidecar",
+            })
             rows.append({
                 "slug": slug,
                 "variant": variant,
@@ -318,9 +451,33 @@ def _collect_company_rows() -> list[dict]:
             continue
 
         ticker = sidecar.get("ticker", "")
+        name = sidecar.get("display_name", topic.get("display_name", slug))
+        progress("ticker_start", {"slug": slug, "name": name, "ticker": ticker})
         price_data = _fetch_price(ticker)
-        price = price_data.get("close") or sidecar.get("buy_box", {}).get("current_price")
+        live_close = price_data.get("close")
+        price = live_close or sidecar.get("buy_box", {}).get("current_price")
         price_date = price_data.get("date") or sidecar.get("buy_box", {}).get("price_as_of", "")
+        # 实时抓不到时回落 sidecar 快照是允许的，但必须标出来 —— 否则一个
+        # 冻结的旧价看起来和当日收盘没区别（GPCR 曾以 $20.00 挂了 10 天）。
+        price_source = "db" if live_close else ("sidecar" if price is not None else "none")
+        price_error = price_data.get("error") or ""
+        if not ticker:
+            status = "skipped"
+            price_error = price_error or "sidecar 未填 ticker"
+        elif price_source == "sidecar":
+            status = "fallback"
+        elif price_source == "none" or price_data.get("fetch_status") == "error":
+            status = "error"
+        else:
+            status = price_data.get("fetch_status") or "ok"
+        progress("ticker_done", {
+            "slug": slug, "name": name, "ticker": ticker, "status": status,
+            "close": price, "date": price_date, "source": price_source,
+            "quotes_added": price_data.get("quotes_added", 0),
+            "partial": price_data.get("partial", False),
+            "refetched_partial": price_data.get("refetched_partial", False),
+            "error": price_error,
+        })
         buy_box = sidecar.get("buy_box", {})
         zone = _locate_zone(price, buy_box) if price else "unknown"
         gap = _gap_to_buy(price, buy_box) if price else None
@@ -336,6 +493,9 @@ def _collect_company_rows() -> list[dict]:
             "ticker": ticker,
             "price": price,
             "price_date": price_date,
+            "price_source": price_source,
+            "price_error": price_error,
+            "price_partial": bool(price_data.get("partial")) and price_source == "db",
             "pe_ttm": price_data.get("pe_ttm"),
             "buy_box": buy_box,
             "zone": zone,
@@ -495,7 +655,8 @@ def _render_valuation_table(models: list[dict]) -> str:
 
 
 def _render_dashboard(company_rows: list[dict], other_rows: list[dict], macro: dict | None = None) -> str:
-    today_str = date.today().isoformat()
+    # 页面级「最后更新」= 本次构建时刻（本地时区），与行级「数据新鲜度」互补
+    updated_str = datetime.now().strftime("%Y-%m-%d %H:%M")
     lines: list[str] = []
 
     n_industry = sum(1 for r in other_rows if r["type"] == "industry")
@@ -503,7 +664,7 @@ def _render_dashboard(company_rows: list[dict], other_rows: list[dict], macro: d
     lines += [
         f"# 投资仪表盘",
         f"",
-        (f"> 生成：{today_str}　　公司：{len(company_rows)} 个　　"
+        (f"> 最后更新：{updated_str}　　公司：{len(company_rows)} 个　　"
          f"行业：{n_industry} 个　　竞技场：{n_arena} 个"),
         f"",
     ]
@@ -562,39 +723,7 @@ def _render_dashboard(company_rows: list[dict], other_rows: list[dict], macro: d
         lines += ["---", ""]
 
     # ── Section 1: Company decision table ────────────────────────────────────
-    lines += [
-        "## 公司层：决策清单",
-        "",
-        "| 公司 | 当前价 | 当前区间 | 距 Buy 区间 | 仓位上限 | Kill | 近期路标 | 数据新鲜度 |",
-        "|------|--------|---------|-----------|---------|------|---------|----------|",
-    ]
-    for r in company_rows:
-        if r.get("missing_sidecar"):
-            lines.append(
-                f"| [{r['display_name']}](/prism/{r['slug']}/{r['variant']}) "
-                f"| — | ⚪ 缺 sidecar | — | — | — | — | — |"
-            )
-            continue
-        price_str = f"{r['price']:.2f}" if r.get("price") is not None else "—"
-        kill_str = "🚨" if r["kill_triggered"] else "✅"
-        signpost_str = f"{len(r['upcoming_signposts'])} 个" if r["upcoming_signposts"] else "—"
-        # #5: 优先展示仓位档位（试探/标准/重仓）；initial_max_pct 为档位的可选人工落点
-        _init, _tier, _full = r.get("position_initial_max"), r.get("position_tier"), r.get("position_full_max")
-        if _tier:
-            pos_str = _tier + (f" (≤{_init}%)" if _init else "") + f" / {_full or '—'}%"
-        else:
-            pos_str = f"{_init or '—'}% / {_full or '—'}%"
-        lines.append(
-            f"| [{r['display_name']}](/prism/{r['slug']}/{r['variant']}) ({r['ticker']}) "
-            f"| {price_str} "
-            f"| {r['zone_label']} "
-            f"| {r.get('gap_to_buy') or '—'} "
-            f"| {pos_str} "
-            f"| {kill_str} "
-            f"| {signpost_str} "
-            f"| {_fmt_freshness(r)} |"
-        )
-
+    lines += _render_decision_table(company_rows)
     lines.append("")
 
     # ── Section 2: Company detail cards ─────────────────────────────────────
@@ -602,55 +731,7 @@ def _render_dashboard(company_rows: list[dict], other_rows: list[dict], macro: d
     for r in company_rows:
         if r.get("missing_sidecar"):
             continue
-        lines += [
-            f"### {r['display_name']} ({r['ticker']})",
-            f"",
-        ]
-
-        # Buy box summary
-        bb = r["buy_box"]
-        price_str_detail = f"{r['price']:.2f}" if r.get("price") is not None else "—"
-        lines += [
-            "**买入框**",
-            "",
-            f"| 区间 | 价格 |",
-            f"|------|------|",
-            f"| 🟢 强力买入 | ≤ {bb.get('strong_buy_max') or '—'} |",
-            f"| 🔵 可建仓 | {bb.get('accumulate_min') or '—'} – {bb.get('accumulate_max') or '—'} |",
-            f"| 🟡 观望 | {bb.get('hold_min') or '—'} – {bb.get('hold_max') or '—'} |",
-            f"| 🔴 高于观望 | > {bb.get('hold_max') or '—'} |",
-            f"| **当前** | **{price_str_detail}**（{r.get('price_date') or '—'}）→ {r['zone_label']} |",
-            "",
-        ]
-
-        # Valuation matrix
-        vm = r.get("valuation_models", [])
-        if vm:
-            lines += ["**估值矩阵**", ""]
-            lines.append(_render_valuation_table(vm))
-            lines.append("")
-
-        # Kill criteria
-        kills = r.get("kill_triggered", [])
-        if kills:
-            lines += ["**🚨 Kill 已触发**", ""]
-            for k in kills:
-                lines.append(f"- **{k['id']}**: {k['description']}")
-            lines.append("")
-
-        # Upcoming signposts
-        upcoming = r.get("upcoming_signposts", [])
-        if upcoming:
-            lines += ["**近期路标（60天内）**", ""]
-            for sp in upcoming:
-                event = sp.get('event') or sp.get('signal') or '—'
-                lines.append(
-                    f"- **{sp['date']}** {event}  "
-                    f"（多：{sp.get('bull_signal', '—')} / 空：{sp.get('bear_signal', '—')}）"
-                )
-            lines.append("")
-
-        lines.append("---")
+        lines += _render_company_card(r)
         lines.append("")
 
     # ── Section 3: Kill alerts (all companies) ────────────────────────────────
@@ -873,11 +954,127 @@ def _render_dashboard(company_rows: list[dict], other_rows: list[dict], macro: d
 
 # ── entry point ───────────────────────────────────────────────────────────────
 
-def build() -> Path:
-    """Build dashboard.md and return its path."""
-    company_rows = _collect_company_rows()
+# 决策清单不展示的市场（用户 2026-11-26 要求排除日股）。只影响 Section 1，
+# 详情卡 / 路标日历 / Kill 警报照常包含。
+_DECISION_TABLE_EXCLUDED_MARKETS = {"TSE"}
+
+
+def _excluded_from_decision_table(r: dict) -> bool:
+    market, _ = _resolve_ticker(r.get("ticker") or "")
+    if market.upper() in _DECISION_TABLE_EXCLUDED_MARKETS:
+        return True
+    # 缺 sidecar 的行没有 ticker，按 slug 前缀兜底
+    return not r.get("ticker") and str(r.get("slug", "")).startswith("jp-")
+
+
+def _render_decision_table(company_rows: list[dict]) -> list[str]:
+    """Section 1：决策清单。买入框四档价格各占一列，当前区间只做落点提示。"""
+    company_rows = [r for r in company_rows if not _excluded_from_decision_table(r)]
+    lines = [
+        "## 公司层：决策清单",
+        "",
+        "| 公司 | 当前价 | 当前区间 | 强力 | 标准 | 观望 | 减持 "
+        "| 距 Buy 区间 | Kill | 数据新鲜度 |",
+        "|------|--------|---------|------|------|------|------"
+        "|-----------|------|----------|",
+    ]
+    for r in company_rows:
+        if r.get("missing_sidecar"):
+            lines.append(
+                f"| [{r['display_name']}](/prism/{r['slug']}/{r['variant']}) "
+                f"| — | ⚪ 缺 sidecar | — | — | — | — | — | — | — |"
+            )
+            continue
+        price_str = f"{r['price']:.2f}" if r.get("price") is not None else "—"
+        if r.get("price_source") != "db":
+            price_str += "⚠️"
+        elif r.get("price_partial"):
+            price_str += "⏳"
+        kill_str = "🚨" if r["kill_triggered"] else "✅"
+        b0, b1, b2, b3 = _buy_box_bands(r.get("buy_box"))
+        lines.append(
+            f"| [{r['display_name']}](/prism/{r['slug']}/{r['variant']}) ({r['ticker']}) "
+            f"| {price_str} "
+            f"| {r['zone_label']} "
+            f"| {b0} | {b1} | {b2} | {b3} "
+            f"| {r.get('gap_to_buy') or '—'} "
+            f"| {kill_str} "
+            f"| {_fmt_freshness(r)} |"
+        )
+    return lines
+
+
+def _render_company_card(r: dict) -> list[str]:
+    """Section 2：单公司详情卡（买入框表 + 估值矩阵 + Kill + 路标）。"""
+    lines = [
+        f"### {r['display_name']} ({r['ticker']})",
+        "",
+    ]
+
+    # Buy box summary —— 四档口径与决策清单共用 _buy_box_bands，避免两处各写一套
+    b0, b1, b2, b3 = _buy_box_bands(r.get("buy_box"))
+    price_str_detail = f"{r['price']:.2f}" if r.get("price") is not None else "—"
+    lines += [
+        "**买入框**",
+        "",
+        "| 区间 | 价格 |",
+        "|------|------|",
+        f"| 🟢 强力买入 | {b0} |",
+        f"| 🔵 标准买入 | {b1} |",
+        f"| 🟡 观望 | {b2} |",
+        f"| 🔴 减持 | {b3} |",
+        f"| **当前** | **{price_str_detail}**（{r.get('price_date') or '—'}）→ {r['zone_label']} |",
+        "",
+    ]
+    warn = _price_warning(r)
+    if warn:
+        icon = "⏳" if r.get("price_partial") and r.get("price_source") == "db" and not r.get("price_error") else "⚠️"
+        lines += [f"> {icon} {warn}", ""]
+
+    # Valuation matrix
+    vm = r.get("valuation_models", [])
+    if vm:
+        lines += ["**估值矩阵**", ""]
+        lines.append(_render_valuation_table(vm))
+        lines.append("")
+
+    # Kill criteria
+    kills = r.get("kill_triggered", [])
+    if kills:
+        lines += ["**🚨 Kill 已触发**", ""]
+        for k in kills:
+            lines.append(f"- **{k['id']}**: {k['description']}")
+        lines.append("")
+
+    # Upcoming signposts
+    upcoming = r.get("upcoming_signposts", [])
+    if upcoming:
+        lines += ["**近期路标（60天内）**", ""]
+        for sp in upcoming:
+            event = sp.get('event') or sp.get('signal') or '—'
+            lines.append(
+                f"- **{sp['date']}** {event}  "
+                f"（多：{sp.get('bull_signal', '—')} / 空：{sp.get('bear_signal', '—')}）"
+            )
+        lines.append("")
+
+    lines.append("---")
+    return lines
+
+
+def build(progress=None) -> Path:
+    """Build dashboard.md and return its path.
+
+    ``progress(event, payload)``：可选进度回调（见 ``_collect_company_rows``），
+    另有 ``phase`` 事件标记阶段切换。
+    """
+    progress = progress or _noop_progress
+    progress("phase", {"phase": "prices", "label": "拉取公司行情"})
+    company_rows = _collect_company_rows(progress)
+    progress("phase", {"phase": "others", "label": "汇总行业 / 竞技场 / 宏观"})
     other_rows = _collect_non_company_rows()
     macro = _collect_macro_banner()
+    progress("phase", {"phase": "render", "label": "渲染并写入 dashboard.md"})
     content = _render_dashboard(company_rows, other_rows, macro)
     DASHBOARD_PATH.write_text(content, encoding="utf-8")
     # 进度输出仅为 CLI 反馈。当 build() 被 web 路由调用、而服务进程的 stdout

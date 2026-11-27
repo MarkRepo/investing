@@ -225,3 +225,41 @@ def test_run_eod_mixed_results(tmp_path, monkeypatch):
 
     result = eod.run_eod(base=tmp_path, sleep_between=False)
     assert result == {"ok": 1, "errors": 1, "uptodate": 1, "total": 3}
+
+
+# ---------- 盘中半成品 bar 回补 ----------
+
+
+def _quote_fetched_at(ticker, d, fetched_at, market="US", close=16.53):
+    q = _make_quote(ticker, d, market=market, close=close)
+    return Quote(**{**q.__dict__, "fetched_at": fetched_at})
+
+
+def test_run_for_ticker_refetches_intraday_bar(tmp_path, monkeypatch):
+    # GPCR 场景：11-24 那根在美东 10:02（北京 23:02）抓到 → 半成品；次日刷新须重抓 11-24
+    quotes_io.upsert(_quote_fetched_at("GPCR", "2026-11-24", "2026-11-24T10:02:07-05:00"), base=tmp_path)
+    fake = _FakeAdapter(rows=[_quote_fetched_at("GPCR", "2026-11-24", "2026-11-24T20:30:00-05:00", close=17.19)])
+    _patch_adapter(monkeypatch, fake)
+
+    r = eod.run_for_ticker("GPCR", "US", base=tmp_path, today=date(2026, 11, 25))
+    assert fake.calls[0][2] == date(2026, 11, 24)   # start 回到半成品那天
+    assert r["refetched_partial"] is True
+    assert r["latest_partial"] is False
+    assert quotes_io.latest_for("GPCR", base=tmp_path)["close"] == pytest.approx(17.19)
+
+
+def test_run_for_ticker_closed_bar_not_refetched(tmp_path, monkeypatch):
+    quotes_io.upsert(_quote_fetched_at("GPCR", "2026-11-24", "2026-11-24T17:00:00-05:00"), base=tmp_path)
+    fake = _FakeAdapter(rows=[])
+    _patch_adapter(monkeypatch, fake)
+    r = eod.run_for_ticker("GPCR", "US", base=tmp_path, today=date(2026, 11, 25))
+    assert fake.calls[0][2] == date(2026, 11, 25)
+    assert r["refetched_partial"] is False
+
+
+def test_bar_is_partial_cn_market():
+    row = {"date": "2026-11-24", "fetched_at": "2026-11-24T14:00:00+08:00"}
+    assert eod.bar_is_partial(row, "SSE") is True
+    row["fetched_at"] = "2026-11-24T15:30:00+08:00"
+    assert eod.bar_is_partial(row, "SSE") is False
+    assert eod.bar_is_partial(row, "LSE") is False   # 未知市场不猜

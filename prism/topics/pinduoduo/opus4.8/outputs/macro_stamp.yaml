@@ -1,0 +1,21 @@
+as_of_regime_version: 5
+regime_composite: 中美背离加剧·美再紧缩(Fed 9/17加息至3.75-4.00%,现金门槛年化4%)·10Y实际利率2.63%·人民币真强6.67(RMB利润/现金换美元+3%,但美元资产投资收益与重估受损)·外资对中概参与度收缩——中概低PE标的估值逆风、汇率顺风
+depends_on_states:
+- conclusion: rates_us
+  state: 重启加息(3.75-4.00%)·长端高位震荡·股权成本按11%(10Y 4.98+中概ERP~6%)
+  role: load_bearing
+- conclusion: fx_cny
+  state: 人民币真强6.67(资金流驱动)·PBoC逆向压升值
+  role: load_bearing
+- conclusion: liquidity_cn
+  state: 宽货币×紧信用×制造业转收缩·10月社零+0.4%
+  role: confirming
+- conclusion: fragility
+  state: high(信用+资金面已兑现)
+  role: confirming
+discount_rate: null
+slug: pinduoduo
+variant: opus4.8
+stamped_at: '2026-11-20T01:10:08.390745+00:00'
+stale: false
+stale_reason: null

@@ -1,0 +1,439 @@
+slug: us-pony
+display_name: 小马智行 Pony.ai (US_PONY)
+type: company
+created: '2026-11-24T14:06:10.635458+00:00'
+status: active
+stage: 05-critic-review
+canonical: true
+parent_topic: null
+monitoring_tier: dormant
+concepts: []
+scope:
+  geo: US
+  question: 小马智行 deep 研究（全公司口径：Robotaxi + Robotruck + 乘用车智驾授权），终局=买/卖/持有+EV+目标价。核心赌注：市值当前定价的是『第七代车降本→车队规模扩张→单车经济转正』这条兑现曲线，还是过度预支了
+    Robotaxi 顶点；命门在单公里成本曲线、车队投放节奏与监管扩城速度，安全事件尾部风险是最可能打穿估值的东西。市场共识押 2027 前后规模化盈利，我怀疑分歧就在兑现节奏与单位经济假设。scope
+    含美股 ADR 及可能的港股次上市。
+  depth: deep
+  terminal: 买/卖/持有 + 期望收益(EV) + 目标价/介入纪律
+  ticker: US_PONY
+  market: US
+  short_name: 小马智行
+  search_terms:
+  - 小马智行 财报
+  - Robotaxi 车队规模
+  - 第七代自动驾驶 成本
+  - Pony.ai 港股
+  extra_tickers:
+  - HKEX_02026
+  extra_markets:
+  - HKEX
+outputs_state:
+  00_primer:
+    version: 1
+    last_updated: '2026-11-25T01:20:37.319968+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-109817
+    - mat-1114f1
+    - mat-1cd309
+    - mat-2456e2
+    - mat-340a13
+    - mat-3f2d6b
+    - mat-428787
+    - mat-4b9d76
+    - mat-621870
+    - mat-6ff772
+    - mat-7a0e99
+    - mat-7bc1f8
+    - mat-7ca51e
+    - mat-934d2c
+    - mat-9d2127
+    - mat-d03e39
+    - mat-de14fa
+    - mat-e67646
+    - mat-ea848d
+    last_error: null
+    critic_passed: true
+  c_investment_case:
+    version: 1
+    last_updated: '2026-11-25T01:44:38.640821+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-109817
+    - mat-1114f1
+    - mat-1cd309
+    - mat-2456e2
+    - mat-340a13
+    - mat-3f2d6b
+    - mat-428787
+    - mat-4b8cad
+    - mat-4b9d76
+    - mat-621870
+    - mat-6ff772
+    - mat-7a0e99
+    - mat-7bc1f8
+    - mat-7ca51e
+    - mat-934d2c
+    - mat-9d2127
+    - mat-d03e39
+    - mat-de14fa
+    - mat-e67646
+    - mat-ea848d
+    last_error: null
+  07_decision_kit:
+    version: 1
+    last_updated: '2026-11-25T01:44:38.655718+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids: []
+    last_error: null
+  08_living_feed:
+    version: 1
+    last_updated: '2026-11-25T01:38:42.895709+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids: null
+    last_error: null
+parent_materials: []
+next_actions:
+- 说「评审 us-pony」对 v2 复评（重点：观望结论是否矫枉过正、熊市0.85折是否有据）
+- 07 深挖 P0：W6 倍数锚（烧钱期出行/自动驾驶公司车队翻倍后的 EV/S 路径）
+- 2027-03 全年业绩后按 06 监控重算框
+user_todos:
+- task: 2026Q3 财报全文与电话会纪要（收入三分拆、现金/capex/FCF、指引）
+  priority: P0
+  info_tier: public
+  addresses:
+  - K1
+  - K2
+  - K3
+  source_hint: ir.pony.ai / SEC 6-K
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-11ebc7
+  - mat-340a13
+  - mat-8cff30
+  last_fetch_note: 00 eager-fetch
+- task: 2025-11 港股招股书（02026.HK）：单车经济、募资用途、风险因素
+  priority: P0
+  info_tier: public
+  addresses:
+  - K1
+  - K5
+  - K3
+  source_hint: hkexnews.hk
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-ea848d
+  last_fetch_note: 00 eager-fetch
+- task: 2026Q1/Q2 财报与电话会（车队/城市数/单均/毛利）
+  priority: P0
+  info_tier: public
+  addresses:
+  - K2
+  source_hint: ir.pony.ai / SEC 6-K
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-3f2d6b
+  - mat-7a0e99
+  last_fetch_note: 00 eager-fetch
+- task: 中国 Robotaxi 牌照与监管：北上广深+新城市发牌、2026-04 三部门整改、深圳细则
+  priority: P0
+  info_tier: public
+  addresses:
+  - K4
+  source_hint: gov.cn / 地方政府网站
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-4b9d76
+  - mat-8179fd
+  last_fetch_note: 00 eager-fetch
+- task: 卖方一致预期与目标价模型（2026-2028 收入/EPS、目标价分布）
+  priority: P0
+  info_tier: half_public
+  addresses:
+  - K3
+  source_hint: seekingalpha / marketbeat / 中金 摩根
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-621870
+  - mat-94f656
+  - mat-d03e39
+  last_fetch_note: 00 eager-fetch
+- task: 管理层与资本配置史：融资轮次、港美股定价、增发/可转债、股权激励
+  priority: P1
+  info_tier: public
+  addresses:
+  - K3
+  source_hint: 招股书/20-F/公告
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-0633aa
+  - mat-ea848d
+  last_fetch_note: 00 eager-fetch
+- task: 新城市单车经济证据：杭州/重庆/珠海/萨格勒布运营数据
+  priority: P1
+  info_tier: half_public
+  addresses:
+  - K5
+  - K6
+  source_hint: 公司公告/媒体/财报电话会
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-109817
+  - mat-6ff772
+  - mat-7ca51e
+  last_fetch_note: 00 eager-fetch
+- task: 历史镜鉴：Cruise/Waymo 投入回报、网约车补贴战、激光雷达泡沫
+  priority: P1
+  info_tier: public
+  addresses:
+  - K5
+  source_hint: 公开报道/研究
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-1cd309
+  - mat-2456e2
+  last_fetch_note: 00 eager-fetch
+- task: 竞争格局：百度 Apollo Go 车队单量、文远知行财报、小鹏 Robotaxi、特斯拉
+  priority: P1
+  info_tier: public
+  addresses:
+  - K1
+  source_hint: 公司披露/媒体
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-1ceaef
+  - mat-4cf8e6
+  - mat-b721cd
+  last_fetch_note: 00 eager-fetch
+- task: Uber/Verne 欧洲合作披露与伙伴承诺车辆数、投放节奏
+  priority: P1
+  info_tier: public
+  addresses:
+  - K6
+  source_hint: uber investor / ir.pony.ai
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-07b3eb
+  - mat-cc79af
+  - mat-d518d6
+  last_fetch_note: 00 eager-fetch
+- task: Robotaxi 安全事故/召回/牌照处罚记录
+  priority: P1
+  info_tier: public
+  addresses:
+  - K4
+  source_hint: 监管通报/媒体
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-4b9d76
+  last_fetch_note: 00 eager-fetch
+- task: ADR/港股持仓结构与解禁、沽空、南向资金数据
+  priority: P2
+  info_tier: half_public
+  addresses:
+  - K3
+  source_hint: 港交所披露/13F/沽空数据
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-25311c
+  - mat-af9b84
+  last_fetch_note: 00 eager-fetch
+- task: 资料提取完成：18 份 actionable 全部处理完毕（12 份网页/SEC 分节 + 年报/招股书/6-K）
+  priority: P1
+  info_tier: public
+  addresses: []
+  source_hint: ''
+  status: done
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+- task: 04 合成完成：00_primer v1 + c_investment_case v1 + 07_decision_kit + thesis_v1
+    + decomposition_v1
+  priority: P1
+  info_tier: public
+  addresses: []
+  source_hint: ''
+  status: done
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+suggested_drilldowns:
+- question: Robotaxi 分部三分拆：车费 / 共建车队整车交付 / 工程服务各多少？Q3 产品收入 $19.4M > 分部 $17.8M 的口径如何对上？
+  rationale: 命门4（车费纯度）决定估值能否给出行平台倍数；公司不披露，需从 20-F 附注、电话会问答、卖方模型交叉还原
+  source: critic_weak_k
+  related:
+  - K2
+  priority: P0
+  status: open
+  suggested_at: '2026-11-25T01:29:58.664376+00:00'
+- question: 广深以外（杭州/重庆/珠海/萨格勒布）新城投放后的单车日收入与 J 曲线深度
+  rationale: 命门1 / W1 / k5 的唯一证据来源，2027-08 为退出节点
+  source: critic_weak_k
+  related:
+  - K5
+  - K1
+  priority: P1
+  status: open
+  suggested_at: '2026-11-25T01:29:58.664376+00:00'
+- question: 共建车队的收入确认与折旧归属、伙伴出资车辆占新增车队比例
+  rationale: W2 / k7：决定 2027 capex 与融资规模
+  source: critic_weak_k
+  related:
+  - K3
+  - K1
+  priority: P1
+  status: open
+  suggested_at: '2026-11-25T01:29:58.664376+00:00'
+- question: 烧钱期出行/自动驾驶公司在车队或收入翻倍后的 EV/S 与 EV/毛利路径（Uber/Lyft 2019-21、文远、蔚来小鹏加息期）
+  rationale: 05 critic：W6 2.5x 无同业或历史锚，承重单线
+  source: critic_weak_k
+  related:
+  - K3
+  - W6
+  priority: P0
+  status: open
+  suggested_at: '2026-11-25T01:38:42.899660+00:00'
+- question: 摩尔线程持股是否含在"现金及理财 $1,154M"内（2026 年 20-F 资产负债表附注）
+  rationale: 05 critic 疑重复计入约 $100M；findings 显示为 OCI 长期投资，但需复核
+  source: critic_weak_k
+  related:
+  - K3
+  priority: P1
+  status: open
+  suggested_at: '2026-11-25T01:38:42.899660+00:00'
+monitoring:
+  enabled: false
+  cadence: daily
+critic:
+  verdict: request-rewrite
+  summary: 修正口径（烧钱$26.8M/月、NTM $433M、熊市现金0.85折）后模型A年化+3.0%跌破4%现金线；W6 2.5x无锚；k8中点笔误、kill拦不住低价融资路径→重写case/kit、升thesis_v2转观望
+  at: '2026-11-25T01:38:42.881097+00:00'
+  thesis_version: 1
+  next_stage: 04-synthesizing
+decomposition:
+  current_version: 1
+  last_updated: '2026-11-25T01:29:58.140058+00:00'
+  history:
+  - version: 0
+    stage_set_at: 01-roadmap-pending
+    set_at: '2026-11-24T14:19:43.104490+00:00'
+    summary: 命门1=单位经济可复制性(中低); 命门2=现金地板vs摊薄(低); 命门3=监管扩城节奏(中)
+    convergence_status: open
+  - version: 1
+    stage_set_at: 04-synthesizing
+    set_at: '2026-11-25T01:29:58.140081+00:00'
+    summary: 命门1=新城单车打平复制(低); 命门4=车费纯度(低,新增); 命门2=现金撑到规模/摊薄(中); 命门3=监管安全(中)
+    convergence_status: open
+    changelog: 加命门4收入质量(凭mat-7bc1f8车费≤$10.6M、mat-340a13产品收入>分部)；改写命门2(v0"EV≈0期权白送"被证伪,现价EV$295M隐含49%CAGR)；命门1降至低并升为杠杆第一；删v0"招股书$45/日、每100辆$4000万"(查无此据,出自mat-4b8cad媒体稿)；primer目标+2(车辆层vs公司级打平、财报三噪声)、v0第11条坍缩入争议节；对照全历史无震荡；待05
+      critic定稿
+thesis:
+  current_version: 2
+  last_updated: '2026-11-25T01:44:38.608343+00:00'
+  history:
+  - version: 0
+    stage_set_at: 01-roadmap-pending
+    set_at: '2026-11-24T14:16:03.178797+00:00'
+    summary: 买（试探→兑现加仓）：市场把港股去泡沫+解禁读成基本面崩坏，但营收+75%、Robotaxi+165%、广深单车盈利转正；EV≈$0.3B买2,768辆全无人车队+Uber欧洲2,000辆订单。目标价$5.5（$2.0-10）。
+    prescan_status: partial
+    prescan_failure_reason: prescan 校准率 96%（26/27，含 0 条已覆盖跳过），低于满分但高于失败阈值 50%
+  - version: 1
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-11-25T01:29:58.102347+00:00'
+    summary: 试探0.5%（v0买6/10→4.5/10）：经营在进步但长期增速定价公允（隐含CAGR49% vs 我46%）；正收益只来自NTM EV/S
+      1.2x→2.5x倍数修复赌注，E[V]$3.66/年化+6%，建仓$2.92-3.43；模型B内在值$2.47。
+  - version: 2
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-11-25T01:44:38.608502+00:00'
+    summary: 观望0%：经营在进步但长期增速定价公允（隐含CAGR 49% vs 我46%）；唯一预期差W6倍数翻倍无锚，修正口径后即使兑现年化仅+3.0%<4%现金线；≤$3.28且无kill才建0.5%首仓
+stage_history:
+- stage: 01-roadmap-pending
+  entered_at: '2026-11-24T14:19:43.119458+00:00'
+  exited_at: '2026-11-24T14:38:56.074669+00:00'
+  gap_snapshot:
+    uncovered_ks:
+    - K1
+    - K2
+    - K3
+    - K4
+    - K5
+    - K6
+    uncovered_ring_inputs:
+    - biz-moat-unit-econ
+    - mgmt-capital-alloc
+    - consensus
+    - bull-bear
+    - historical-mirror
+    autofetch_debt: 12
+    empty_pending_decision: 0
+- stage: 03-extracting
+  entered_at: '2026-11-24T14:38:56.074669+00:00'
+  exited_at: '2026-11-24T14:53:47.792165+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 04-synthesizing
+  entered_at: '2026-11-24T14:53:47.792165+00:00'
+  exited_at: '2026-11-25T01:30:02.208280+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-11-25T01:30:02.208280+00:00'
+  exited_at: '2026-11-25T01:44:52.123593+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-11-25T01:44:52.123593+00:00'
+  exited_at: null
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0

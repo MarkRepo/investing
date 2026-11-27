@@ -1,0 +1,134 @@
+# E_misc 分片深评 · 2026-11-01 月扫
+# 市值来源：yfinance fast_info，2026-10-30 收盘口径（经 7890 代理拉取）；纯度为 LLM 依据公开主营结构估计
+# 背景（封存后补记）：10 月 A 股科技大跌，创业板 -23%、科创50 -24%；SOX 10/30 单日 -7%；美联储 3.75–4.00%（9 月加息）
+industries:
+  - slug: cn-chip-design
+    status: scored
+    archetype: policy_geo
+    items:
+      change_intensity: {score: 3, evidence: "科创芯片设计指数 2026 中报归母净利同比 +281.88%，Wind 一致预期 2026 营收 +62.77%、2027 +36.48%（https://news.qq.com/rain/a/20261026A0AF5300）；龙头仍在放量但二阶导转弱：海光 Q3 单季营收 +45.46%，低于前三季度 +57.58%（https://pdf.dfcfw.com/pdf/H3_AP202610271831043142_1.pdf）", proxy: false}
+      elasticity: {score: 3, evidence: "Fabless 轻资产、经营杠杆高；100–300 亿元的纯设计公司多（聚辰 158 亿、安路 107 亿、中微半导 108 亿、富瀚微 159 亿、恒玄 240 亿、纳芯微 276 亿，yfinance 2026-10-30）；但指数权重集中在海光、寒武纪这类超大市值", proxy: false}
+      unpriced: {score: 4, evidence: "科创芯片设计指数 PE-TTM 101.81x，上市以来分位 0.86%（10/27，https://www.nbd.com.cn/articles/2026-10-27/4621340.html）；近 5 年分位 0.36%，8 只芯片指数中最低（9/30，https://news.qq.com/rain/a/20261026A0AF5300）；ETF 588780 的 250 日位置 0.8%", proxy: false}
+      macro: {score: 2, evidence: "政策顺风：十五五科技自立（P1）、中方技术出口管制（G4）；但 10 月 A 股科技资金极致防御，科创50 单月 -24%，10/27 科创芯片设计指数单日跌超 4%（https://www.nbd.com.cn/articles/2026-10-27/4621340.html）", proxy: false}
+      catalyst: {score: 3, evidence: "G4 出口管制征求意见 11/15 截止；DeepSeek 乌兰察布 16 万颗昇腾 950DT 部署（T3，https://chinamodelapi.com/news/deepseek-160k-ascend-950dt-ulanqab）；2027-04 年报和一季报窗口验证 62.77% 的营收预期", proxy: false}
+      falsifiability: {score: 3, evidence: "指数 PE 分位可每周观测；国家统计局每月发布手机、微型计算机产量（消费类芯片下游）（https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html）；个股业绩只有季度频率", proxy: false}
+    total: 18
+    counter_evidence: "高增长集中在海光、寒武纪等大市值（归 cn-domestic-ai-chip），小盘消费类设计的下游在萎缩：9 月手机产量同比 -26.9%、微型计算机 -17.0%（统计局 10/19），存储涨价正在挤压终端。PE 分位低主要是因为分母（盈利）暴涨，不代表绝对便宜：PE-TTM 仍有约 100x。5 倍需要估值和盈利同时大幅扩张，在 A 股风险偏好塌缩时很难。"
+    pure_names: ["688123 聚辰股份 158亿", "688107 安路科技 107亿", "688380 中微半导 108亿", "300613 富瀚微 159亿", "688608 恒玄科技 240亿", "688052 纳芯微 276亿"]
+    indicators:
+      - {id: cn-chip-design-phone-output, name: "全国移动通信手持机产量同比（消费类芯片设计下游）", source: "国家统计局 规模以上工业产品产量月报", cadence: monthly, heat_rule: "单月同比转正，或连续 2 月降幅收窄至 -10% 以内", drop_rule: "连续 3 个月同比 < -20%", latest: "2026-09 当月 10979 万台，同比 -26.9%；1–9 月 -8.6%", latest_url: "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html", as_of: "2026-10-19"}
+      - {id: cn-chip-design-2027-consensus, name: "科创芯片设计指数 2027 年营收一致预期增速", source: "Wind 一致预期（卖方/ETF 推文转引）", cadence: monthly, heat_rule: "上修至 ≥ 40%", drop_rule: "下修至 < 25%", latest: "2027E 营收 +36.48%（2026E +62.77%）", latest_url: "https://news.qq.com/rain/a/20261026A0AF5300", as_of: "2026-09-30"}
+      - {id: cn-chip-design-pe-pct, name: "科创芯片设计指数 PE-TTM 历史分位", source: "Wind / ETF 管理人周报", cadence: weekly, heat_rule: "分位回升至 > 20% 且同期一致预期没有下修（说明资金回流而非盈利坍塌）", drop_rule: "分位维持 < 5% 且一致预期下修（价值陷阱）", latest: "PE-TTM 101.81x，上市以来分位 0.86%", latest_url: "https://www.nbd.com.cn/articles/2026-10-27/4621340.html", as_of: "2026-10-27"}
+
+  - slug: cn-eda-ip
+    status: vetoed
+    veto: no_pure_smallcap
+    reason: "满足 < 300 亿且 EDA/IP 收入占比 > 50% 的 A 股不足 3 只：华大九天 472 亿、芯原股份 516 亿，均超市值线；概伦电子 157 亿（纯 EDA）算 1 只；广立微 105 亿，但测试机及配件收入估计约占一半以上，纯度存疑；思尔芯、国微芯未查到 A 股上市（市值 yfinance 2026-10-30；板块名单 https://caifuhao.eastmoney.com/news/20261028123925514431520）"
+
+  - slug: cn-cloud-idc
+    status: scored
+    archetype: s_curve
+    items:
+      change_intensity: {score: 3, evidence: "阿里、腾讯、百度 2026Q2 资本开支合计 1318.5 亿元，同比 +114.1%（https://finance.eastmoney.com/a/202610253907165855.html）；润泽科技前三季度营收 +42.45%、扣非 +32.97%；但数据港前三季度营收 -2.31%，Q3 扣非 -17.49%，光环新网上架率约 60%（https://news.qq.com/rain/a/20261023A0DV6P00），分化严重", proxy: false}
+      elasticity: {score: 2, evidence: "重资产，固定成本高，上架率提升有杠杆；但国泰海通认为客户集中、买方议价强，IDC 价格短期难以快速回升（https://stock.10jqka.com.cn/20261026/c681066862.shtml）；小市值纯标的：光环 164 亿、数据港 163 亿、奥飞 154 亿、优刻得 115 亿", proxy: false}
+      unpriced: {score: 3, evidence: "ETF 516510 的 ret250 -17.3%，250 日位置 0.0%（分片数据）；国泰海通称四季度估值切换窗口打开（https://stock.10jqka.com.cn/20261026/c681066862.shtml）", proxy: false}
+      macro: {score: 2, evidence: "国内利率不收紧；但行业靠举债扩张：IDC 信用债 2026 年 1–8 月发行 82.54 亿元，持续扩张，现金流压力贯穿扩张周期（大公国际，https://pdf.dfcfw.com/pdf/H3_AP202610161830575010_1.pdf）；叠加 A 股风险偏好塌缩和 M4 的 AI 融资链脆弱性", proxy: false}
+      catalyst: {score: 2, evidence: "11 月中旬阿里、腾讯三季报的 capex 指引；工信部《信息通信行业十五五规划》要求 2030 年智算规模较 2025 年增长 5 倍以上（大公国际报告转引）；DeepSeek 乌兰察布约 1GW（T3）", proxy: false}
+      falsifiability: {score: 2, evidence: "官方没有常态化的月度上架率数据（大公国际报告明确指出）；互联网数据服务业用电量按月可得，前三季度 +41.6%（https://www.nea.gov.cn/20261030/dd2b15f04b92441aa59f839a1a3413ba/c.html）；CSP capex 只有季度频率", proxy: false}
+    total: 14
+    counter_evidence: "通用算力过剩、智算紧缺的结构性错配，红利集中在润泽、万国（港美股）这类头部；CAICT 统计上架率超过 75% 的只有 7 个省（T3）。价格修复滞后，主要靠折旧摊薄，重资产公司 1–2 年 5 倍几乎没有先例。数据港前五大客户占 99%，单一客户依赖重。"
+    pure_names: ["300383 光环新网 164亿", "603881 数据港 163亿", "300738 奥飞数据 154亿", "688158 优刻得 115亿", "300846 首都在线 76亿"]
+    indicators:
+      - {id: cn-cloud-idc-idc-power, name: "互联网数据服务业用电量累计同比", source: "国家能源局 / 中电联 月度用电数据", cadence: monthly, heat_rule: "累计同比 ≥ 45% 且单月同比继续抬升", drop_rule: "累计同比 < 25%", latest: "2026 年 1–9 月同比 +41.6%", latest_url: "https://www.nea.gov.cn/20261030/dd2b15f04b92441aa59f839a1a3413ba/c.html", as_of: "2026-10-30"}
+      - {id: cn-cloud-idc-gpu-rent, name: "国内 GPU 算力租赁价格（B200 等）周环比", source: "中财网 / 卖方算力周报", cadence: weekly, heat_rule: "连续 4 周环比上涨", drop_rule: "连续 4 周环比下跌，或累计跌幅 > 15%", latest: "B200 算力租赁价格周环比 +14.6%", latest_url: "https://pdf.dfcfw.com/pdf/H3_AP202610271831043142_1.pdf", as_of: "2026-10-27"}
+
+  - slug: cn-industrial-machine-tool
+    status: scored
+    archetype: policy_geo
+    items:
+      change_intensity: {score: 3, evidence: "金属切削机床 2026-09 当月 8 万台，同比 +12.5%；1–9 月 67 万台，同比 +10.1%，比 1–8 月的 +8.8% 加速（https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html）；海天精工 Q3 营收 +36.55%，高于前三季度 +26%，合同负债较年初 +16.64%（https://zc-baogao.com/report.html?id=46337）；但绝对增速只有 1 成左右", proxy: false}
+      elasticity: {score: 2, evidence: "小市值纯标的充足（海天精工 112 亿、纽威 75 亿、科德 56 亿）；但经营杠杆在反向：海天 Q3 毛利率同比 -1.21pct，扣非 +17.89% 跑输营收（https://zc-baogao.com/report.html?id=46337）", proxy: false}
+      unpriced: {score: 3, evidence: "中证机床指数 PE 43.19x，处近一年 0.81% 分位（iFind，截至 10/13，https://caifuhao.eastmoney.com/news/20261015140110253190780）；海天精工 2026E PE 22x；ETF 159663 的 250 日位置 8.3%", proxy: false}
+      macro: {score: 3, evidence: "9 月制造业 PMI 50.1，回到扩张区间，装备制造业 PMI 51.0；日本 8/16 起收紧高端五轴机床出口审批，给国产替代打开窗口（https://caifuhao.eastmoney.com/news/20261028105106276294100）；设备更新政策持续；但 A 股风险偏好低", proxy: false}
+      catalyst: {score: 2, evidence: "缺少日期明确的大事件；设备更新（淘汰 10 年以上老旧机床）属于持续性政策（https://caifuhao.eastmoney.com/news/20261015140110253190780）；AI 液冷件加工订单增长（创世纪 H1 AI 硬件新签 +352.8%），但只占约 20%", proxy: true}
+      falsifiability: {score: 4, evidence: "统计局每月中旬发布金属切削机床产量，月度可证伪（https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html）", proxy: false}
+    total: 17
+    counter_evidence: "低端普通机床产能过剩、价格战，量增价不增（海天毛利下滑、扣非跑输营收）；最大下游汽车 9 月产量同比 -5.7%、轿车 -23.4%（统计局）。行业是成熟周期品，1 成量增撑不起 5 倍，只有高端五轴替代这一小块有弹性，体量太小。"
+    pure_names: ["601882 海天精工 112亿", "688697 纽威数控 75亿", "688305 科德数控 56亿", "300083 创世纪 178亿"]
+    indicators:
+      - {id: cn-industrial-machine-tool-output, name: "金属切削机床产量当月同比", source: "国家统计局 规模以上工业产品产量月报", cadence: monthly, heat_rule: "连续 2 个月当月同比 ≥ 15%", drop_rule: "当月同比转负，或连续 2 个月 < 5%", latest: "2026-09 当月 8 万台，同比 +12.5%；1–9 月 +10.1%", latest_url: "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html", as_of: "2026-10-19"}
+      - {id: cn-industrial-machine-tool-pmi, name: "装备制造业 PMI", source: "国家统计局 / 中国物流与采购联合会 月度 PMI", cadence: monthly, heat_rule: "≥ 52 且连续 2 个月上行", drop_rule: "< 49.5", latest: "2026-09 装备制造业 PMI 51.0，制造业 PMI 50.1", latest_url: "https://caifuhao.eastmoney.com/news/20261015140110253190780", as_of: "2026-09-30"}
+
+  - slug: cn-robot-components
+    status: scored
+    archetype: s_curve
+    items:
+      change_intensity: {score: 3, evidence: "绿的谐波 Q3 营收 +56.1%，高于前三季度 +45.3%，具身智能业务大增（https://finance.eastmoney.com/a/202610303916877483.html）；双环 H1 RV 出货 +82%；但工业机器人产量二阶导转负：9 月当月 +18.9%，8 月是 +34.6%；服务机器人 9 月 -17.8%（https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html）", proxy: false}
+      elasticity: {score: 4, evidence: "小市值纯零部件标的密集：中大力德 109 亿、步科 98 亿、雷赛 158 亿、五洲新春 189 亿；中大力德与宇树签 2025–2027 年 32 亿元供货协议，对它的收入体量弹性很大（https://finance.sina.com.cn/tech/roll/2026-10-23/doc-iniwffes2624208.shtml）", proxy: false}
+      unpriced: {score: 1, evidence: "已高度定价：绿的谐波对应 2026E PE 179x（国金，http://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/lastest/rptid/846773586465/index.phtml）；人形机器人是全市场最拥挤的主题之一，卖方覆盖密集", proxy: false}
+      macro: {score: 3, evidence: "M3：1–9 月工业机器人产量 +29.1%；十五五把机器人列为重点（P1）；但 10 月 A 股成长风格大幅回撤", proxy: false}
+      catalyst: {score: 3, evidence: "媒体报道 Optimus 9 月周产能指引 1000 台，年底目标周产 2000–2500 台，明年 4 月 AI5 集成（https://caifuhao.eastmoney.com/news/20261028105106276294100，媒体口径未经 Tesla 确认）；宇树上市后的首份年报（2027-04）", proxy: false}
+      falsifiability: {score: 4, evidence: "统计局每月发布工业机器人和服务机器人产量（https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html）", proxy: false}
+    total: 18
+    counter_evidence: "估值已提前反映人形放量（龙头 PE 100–180x）；宇树招股书称一季度净利同比 -47.7%，并写明行业热度逐步缓和、市场竞争日趋激烈（https://dataclouds.cninfo.com.cn/sjother2/documents/2026/2026-05-25/3d7fc0538abe281340a95c9c77a90525.pdf）。国产减速器靠以价换量（售价约为哈默纳科的 60–70%），对宇树依赖约 70%；绿的谐波前三季度经营现金流 -7132 万元。工业机器人增速 9 月明显放缓。"
+    pure_names: ["002896 中大力德 109亿", "688160 步科股份 98亿", "002979 雷赛智能 158亿", "603667 五洲新春 189亿", "603728 鸣志电器 242亿", "003021 兆威机电 242亿"]
+    indicators:
+      - {id: cn-robot-components-ir-output, name: "工业机器人产量当月同比", source: "国家统计局 规模以上工业产品产量月报", cadence: monthly, heat_rule: "连续 2 个月当月同比 ≥ 30%", drop_rule: "当月同比 < 10%", latest: "2026-09 当月 96752 套，同比 +18.9%（8 月 +34.6%）；1–9 月 +29.1%", latest_url: "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html", as_of: "2026-10-19"}
+      - {id: cn-robot-components-optimus-rate, name: "Tesla Optimus 周产能", source: "Tesla 官方表态 / 媒体报道", cadence: weekly, heat_rule: "Tesla 官方确认周产 ≥ 2000 台", drop_rule: "Tesla 下调年底目标，或推迟量产", latest: "媒体称 9 月周产能指引 1000 台，年底目标周产 2000–2500 台（未经官方确认）", latest_url: "https://caifuhao.eastmoney.com/news/20261028105106276294100", as_of: "2026-10-28"}
+      - {id: cn-robot-components-service-output, name: "服务机器人产量当月同比", source: "国家统计局 规模以上工业产品产量月报", cadence: monthly, heat_rule: "当月同比转正且 ≥ 10%", drop_rule: "连续 3 个月同比 < -10%", latest: "2026-09 当月同比 -17.8%；1–9 月 +7.9%", latest_url: "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html", as_of: "2026-10-19"}
+
+  - slug: cn-grid-equipment
+    status: scored
+    archetype: policy_geo
+    items:
+      change_intensity: {score: 3, evidence: "到 2026-09，国网特高压设备累计招标 4 批、329.13 亿元，远超 2025 年全年 220.62 亿元（https://www.9fzt.com/detail/sh_600312_10_846448497925.html）；10/15 一交两直核准，总投资约 591 亿元（https://www.china5e.com/periodical/show_9122.html）；但利润表滞后：平高 Q3 营收只 +1.39%，许继前三季度净利 -33.35%（低价订单确收）", proxy: false}
+      elasticity: {score: 2, evidence: "以国企为主，招标价格有约束，毛利率弹性有限（许继 H1 毛利率同比 -3.85pct，http://basic.10jqka.com.cn/000400/event.html）；小市值纯标的：华明 165 亿、平高 279 亿、许继 224 亿、大连电瓷 50 亿", proxy: false}
+      unpriced: {score: 3, evidence: "ETF 561380 的 ret250 -7.2%，250 日位置 0.0%（分片数据）；招标金额已经大增，但营收和利润还没体现，一致预期上修滞后", proxy: false}
+      macro: {score: 3, evidence: "电网投资由国网资本开支驱动，不依赖外部股权融资；到 9 月底电网企业固投超过 6000 亿元，完成全年预计的三分之二（https://www.nea.gov.cn/20261030/dd2b15f04b92441aa59f839a1a3413ba/c.html）；9 月电力设备出口 +30.61%；A 股风险偏好低扣分", proxy: false}
+      catalyst: {score: 3, evidence: "阿坝北、甘孜中、甘孜南等 8 项特高压在做前期工作（https://news.qq.com/rain/a/20261025A08PTB00）；国网年度招标批次（2027 年第一批通常在一季度）；2027 年 1 月国网工作会议公布投资计划", proxy: false}
+      falsifiability: {score: 4, evidence: "国网 ECP 按批次公布招标结果；海关每月公布电力设备出口（9 月 131.76 亿元，+30.61%，https://news.qq.com/rain/a/20261025A08PTB00）", proxy: false}
+    total: 18
+    counter_evidence: "订单景气可以确认，但公司是受管制、低弹性的电网国企供应商：华明前三季度净利只 +6.45%（https://static.cninfo.com.cn/finalpage/2026-10-27/1225622378.PDF），许继利润同比 -33%，招标价格下行吞掉利润。这种增长 1–2 年给不出 5 倍，更像防御性 beta。出口有关税和地缘风险。"
+    pure_names: ["002270 华明装备 165亿", "600312 平高电气 279亿", "000400 许继电气 224亿", "002606 大连电瓷 50亿"]
+    indicators:
+      - {id: cn-grid-equipment-uhv-tender, name: "国网特高压设备年度累计招标金额", source: "国网电子商务平台（ECP）招标结果 / 卖方统计", cadence: monthly, heat_rule: "2026 全年 ≥ 400 亿元，或 2027 年首批同比 ≥ +20%", drop_rule: "2027 年前两批合计同比 ≤ -30%", latest: "截至 2026-09 累计 4 批 329.13 亿元（2025 全年 220.62 亿元）", latest_url: "https://www.9fzt.com/detail/sh_600312_10_846448497925.html", as_of: "2026-10-22"}
+      - {id: cn-grid-equipment-export, name: "电力设备出口金额当月同比", source: "海关总署 / 广发电新周报统计", cadence: monthly, heat_rule: "连续 2 个月同比 ≥ 30%", drop_rule: "当月同比 < 10%", latest: "2026-09 出口 131.76 亿元，同比 +30.61%；1–9 月 942.46 亿元，+23.33%", latest_url: "https://news.qq.com/rain/a/20261025A08PTB00", as_of: "2026-10-25"}
+
+  - slug: us-defense
+    status: scored
+    archetype: policy_geo
+    items:
+      change_intensity: {score: 3, evidence: "FY27 国防预算请求 1.5 万亿美元（+42%），其中 3500 亿走 reconciliation（https://www.ig.com/en/trading-strategies/trump-s-us-1-5-trillion-defence-budget--dream-or-nightmare-for-t-261022）；拟投 740 亿美元于自主和反无人机（https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-adds-kratos-defense-aero-vironment-stocks-as-pentagon-bets-on-drones-to-drive-future-warfare/cZDUJ2aRBZw）；AVAV 已获资金积压 15 亿美元，同比 +37%，book-to-bill 1.4（https://thesischeck.io/teardown/avav-bluehalo-backlog-cash-return-conversion-2026-10）；但现在靠 CR 维持 8385 亿美元的上年水平", proxy: false}
+      elasticity: {score: 2, evidence: "增量大头流向主承包商；< 50 亿美元的纯标的有限：MRCY 47 亿、DCO 24 亿、RCAT 7 亿、ONDS 37 亿（防务纯度存疑）；KTOS 77 亿、AVAV 64 亿、KRMN 53 亿都超线（yfinance 2026-10-30）", proxy: false}
+      unpriced: {score: 2, evidence: "ITA 的 ret250 -2.4%，250 日位置 20.9%；无人机小盘深度回撤（RCAT 1y -58.8%、KRMN -52.6%），但 DCO +74.7%；Macquarie、ARK 已公开看多 AVAV、KTOS，覆盖充分（https://entarabi.com/en/2026/10/defense-stocks-2026-macquarie-sees-over-70-upside-for-aerovironment-and-kratos）", proxy: false}
+      macro: {score: 3, evidence: "G1 美伊战争、霍尔木兹持续，美媒称中期选举后可能升级打击；行业由政府预算驱动，不依赖外部融资，加息影响有限；中期选举是二元风险（M2）", proxy: false}
+      catalyst: {score: 4, evidence: "11/3 中期选举；CR 12/11 到期；NDAA 目标感恩节前完成（https://www.yahoo.com/news/politics/articles/defense-bill-fight-threatens-end-171846993.html）；国防 reconciliation 预计跛脚鸭期推进（https://www.riotimesonline.com/us-pentagon-1-5-trillion-budget-reconciliation-explained-2026）；Golden Dome FY27 请求 175 亿美元，其中约 171 亿依赖新的 reconciliation（https://defensebriefing.co/transmissions/golden-dome-continuing-resolution-deadline-what-happened）", proxy: false}
+      falsifiability: {score: 3, evidence: "国会表决节点可按周跟踪；DoD 每个工作日公布合同授予（defense.gov/News/Contracts）；但预算落地到公司收入要滞后 2–4 个季度", proxy: false}
+    total: 17
+    counter_evidence: "民主党只要拿下任一院，reconciliation 就走不了，3500 亿增量和 Golden Dome 的 95% 资金都会落空（https://pitchbook.com/news/reports/q4-2026-midterm-election-impact-on-vc-and-tech-potential-boon-for-defense-light-touch-on-ai）。卡塔尔 10/30 重启斡旋，和谈会打掉地缘溢价。预算增量主要进主承包商，20–50 亿美元的小盘要拿下大项目才可能 5 倍，概率低。"
+    pure_names: ["MRCY Mercury Systems $4.7B", "DCO Ducommun $2.4B", "RCAT Red Cat $0.7B", "ONDS Ondas $3.7B（纯度存疑）"]
+    indicators:
+      - {id: us-defense-reconciliation, name: "FY27 国防 reconciliation 法案进度", source: "Congress.gov / Punchbowl / Politico", cadence: weekly, heat_rule: "两院通过含 ≥ 1500 亿美元国防增量的 reconciliation", drop_rule: "民主党拿下众院或参院（11/3 结果），或 reconciliation 移除国防条款", latest: "众院只通过 600 亿美元框架；截至 10/28 未见最终通过；CR 维持到 12/11", latest_url: "https://www.riotimesonline.com/us-pentagon-1-5-trillion-budget-reconciliation-explained-2026", as_of: "2026-10-28"}
+      - {id: us-defense-uas-awards, name: "DoD 无人机/反无人机合同授予周度合计", source: "defense.gov/News/Contracts 日度公告", cadence: weekly, heat_rule: "连续 4 周单周授予 ≥ 5 亿美元", drop_rule: "CR 延长到 2027 年中，且连续 8 周没有新的大额（≥ 1 亿美元）UAS 授予", latest: "未查到周度汇总；最近单笔：AVAV LOCUST 激光反无人机约 4.65 亿美元（IDIQ 上限口径待核）", latest_url: "https://www.droneanddefense.com/unmanned-systems/drones/aerovironment-vs-kratos", as_of: "2026-09-30"}
+
+  - slug: us-robotics
+    status: scored
+    archetype: s_curve
+    items:
+      change_intensity: {score: 2, evidence: "SYM FQ3 营收 7.21 亿美元，同比 +22%；OUST Q2 营收 +56%（https://www.fool.com/investing/stock-market/market-sectors/information-technology/robotics-stocks）；没有行业级的月度领先指标，按个股营收推断", proxy: true}
+      elasticity: {score: 3, evidence: "微盘纯标的弹性极大：SERV 2.3 亿、RR 2.1 亿美元；SYM 49 亿、OUST 21 亿美元（yfinance 2026-10-30）；纯度见 https://supercyclehq.com/ai-exposure-leaderboard", proxy: false}
+      unpriced: {score: 3, evidence: "BOTZ 的 ret250 -15.8%，250 日位置 2.4%；纯标的深跌：SERV 1y -80.3%、RR -80.4%、SYM -53.1%（yfinance 2026-10-30）", proxy: false}
+      macro: {score: 1, evidence: "M1：美联储 9 月加息，维持 3.75–4.00%，还有委员主张再加；SERV、RR 等微盘持续烧钱，靠股权融资；人形全球前 5 收入全是中国企业（https://xuzhaomeng.ai/columns/hotspot/2026-10-20）", proxy: false}
+      catalyst: {score: 2, evidence: "SERV 11/5 财报（https://finance.yahoo.com/quote/SERV）；Tesla Optimus 量产节奏（大市值，不在纯标的内）；其余没有日期可锚的行业事件", proxy: false}
+      falsifiability: {score: 2, evidence: "美股机器人没有月度官方数据，只能看季度财报和 SEC 增发文件", proxy: true}
+    total: 13
+    counter_evidence: "人形和零部件供应链的主导权在中国，美股纯标的不是烧钱微盘（SERV、RR）就是单一客户依赖（SYM 绑定 Walmart）。在加息体制下，微盘反弹往往伴随 ATM 增发稀释，股价涨了股本也在涨。BOTZ 权重在 NVDA、ISRG 等大盘，和 5 倍无关。"
+    pure_names: ["SYM Symbotic $4.9B", "OUST Ouster $2.1B", "SERV Serve Robotics $0.23B", "RR Richtech Robotics $0.21B"]
+    indicators:
+      - {id: us-robotics-dilution, name: "SERV、RR、OUST 新增 ATM/增发（SEC 424B5/S-3 文件）", source: "SEC EDGAR", cadence: monthly, heat_rule: "连续 2 个季度没有新增 ATM，且季度营收环比 ≥ +30%", drop_rule: "任一标的单季新增股本 > 10%", latest: "未查到本月新增文件", latest_url: "https://www.sec.gov/edgar/search/", as_of: "2026-11-01"}
+      - {id: us-robotics-optimus-rate, name: "Tesla Optimus 周产能（美国人形的需求代理）", source: "Tesla 官方表态 / 媒体报道", cadence: weekly, heat_rule: "Tesla 官方确认周产 ≥ 2000 台，且美股供应商拿到订单", drop_rule: "Tesla 推迟量产或下调目标", latest: "媒体称 9 月周产能指引 1000 台（未经官方确认）", latest_url: "https://caifuhao.eastmoney.com/news/20261028105106276294100", as_of: "2026-10-28"}
+
+  - slug: us-quantum
+    status: vetoed
+    veto: macro_headwind_financing
+    reason: "加息体制下行业靠股权融资扩张：美联储 9 月加息，维持 3.75–4.00%（M1 点名 us-quantum 受损）；IonQ 10 月中旬 3 天内发行至多 33 亿美元股票，可能让 3.97 亿股的总股本扩大近一半，2027 年预计烧钱 7.4 亿美元（https://www.foreignpolicyjournal.com/2026/10/27/ionq-nyse-ionq-raised-2-billion-in-days-heres-what-that-capital-buys-and-whether-the-selloff-is-a-buying-signal）；Rigetti、D-Wave 依赖 ATM 增发（https://247wallst.com/investing/2026/10/15/quantum-computing-stocks-rebound-after-dilution-scare-ionq-and-rigetti-climb-3-d-wave-advances-2）；纯标的 1 年跌幅：RGTI -74.6%、QBTS -71.3%。priced_in 不成立（QTUM ret250 +17.5%，位置 48.9%），也有 ≥ 3 只小盘（RGTI 37 亿、QBTS 40 亿、QUBT 15 亿美元）"

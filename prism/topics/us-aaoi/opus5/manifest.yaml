@@ -1,6 +1,6 @@
 slug: us-aaoi
 variant: opus5
-updated: '2026-09-01T09:05:49.194608+00:00'
+updated: '2026-11-20T05:14:34.343599+00:00'
 materials:
 - id: mat-618a50
   filename: 2026-08-26_applied-optoelectronics-q2-earnings-191-9m-revenue.md
@@ -3384,3 +3384,170 @@ materials:
   - historical-mirror
   - peer-comparison-financials
   confidence: 0.95
+- id: mat-37757a
+  filename: 2026_AAOI_10-Q_2026-11-05.htm
+  source_type: quarterly-report
+  added: '2026-11-18T14:40:42.647529+00:00'
+  processed: false
+  notes: Auto-downloaded from cninfo — APPLIED OPTOELECTRONICS, INC.
+  mineru_state: not_needed
+  rings:
+  - financial-arc
+- id: mat-6a2828
+  filename: sec/2026_AAOI_10-Q_2026-11-05/item_1_financial.md
+  source_type: sec-section
+  added: '2026-11-18T14:40:42.947544+00:00'
+  processed: false
+  notes: split from 2026_AAOI_10-Q_2026-11-05.htm (PartI_1)
+  mineru_state: not_needed
+  addresses:
+  - Q1
+  - valuation
+  parent_mat: mat-37757a
+  sec_section: item_1_financial
+- id: mat-76efaa
+  filename: sec/2026_AAOI_10-Q_2026-11-05/item_2_mda.md
+  source_type: sec-section
+  added: '2026-11-18T14:40:43.058267+00:00'
+  processed: false
+  notes: split from 2026_AAOI_10-Q_2026-11-05.htm (PartI_2)
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K5
+  - Q1
+  parent_mat: mat-37757a
+  sec_section: item_2_mda
+- id: mat-3b3a11
+  filename: sec/2026_AAOI_10-Q_2026-11-05/item_3_quant_risk.md
+  source_type: sec-section
+  added: '2026-11-18T14:40:43.150795+00:00'
+  processed: false
+  notes: split from 2026_AAOI_10-Q_2026-11-05.htm (PartI_3)
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - risk
+  parent_mat: mat-37757a
+  sec_section: item_3_quant_risk
+- id: mat-bac87b
+  filename: sec/2026_AAOI_10-Q_2026-11-05/item_1a_risk.md
+  source_type: sec-section
+  added: '2026-11-18T14:40:43.246658+00:00'
+  processed: false
+  notes: split from 2026_AAOI_10-Q_2026-11-05.htm (PartII_1A)
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K6
+  - risk
+  parent_mat: mat-37757a
+  sec_section: item_1a_risk
+- id: mat-a7d693
+  filename: 2026_300308_semi_2026-08-21_中际旭创_extracted.md
+  source_type: manual-note
+  added: '2026-11-18T15:11:30.673175+00:00'
+  processed: false
+  notes: 'early-ingest: 自动登记 topic 家底（元数据，未读正文）'
+  mineru_state: not_needed
+- id: mat-055a05
+  filename: 2026-11-20_aaoi-11-18-收盘-40-79--9-80-前收-45-22.md
+  source_type: web-search
+  added: '2026-11-20T00:57:40.149418+00:00'
+  processed: true
+  notes: query='AAOI 11-18 / 11-19 收盘价核实（critic 重锚）'
+  mineru_state: not_needed
+  addresses:
+  - K1
+  confidence: 0.8
+  search_meta:
+    query: AAOI 11-18 / 11-19 收盘价核实（critic 重锚）
+    url: https://www.globalbankingandfinance.com/applied-optoelectronics-aaoi-falls-2026-11-18
+    domain: globalbankingandfinance.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-20T00:57:40.090108+00:00'
+    stale_at: '2026-12-20T00:57:40.090108+00:00'
+    expire_at: '2027-02-18T00:57:40.090108+00:00'
+    triggered_by: 05-critic
+- id: mat-2a8b37
+  filename: 2026-11-20_aaoi-11-19-收盘-39-46--3-26.md
+  source_type: web-search
+  added: '2026-11-20T00:57:40.312780+00:00'
+  processed: true
+  notes: query='AAOI 11-18 / 11-19 收盘价核实（critic 重锚）'
+  mineru_state: not_needed
+  addresses:
+  - K1
+  confidence: 0.8
+  search_meta:
+    query: AAOI 11-18 / 11-19 收盘价核实（critic 重锚）
+    url: https://www.globalbankingandfinance.com/applied-optoelectronics-aaoi-falls-2026-11-19
+    domain: globalbankingandfinance.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-20T00:57:40.254008+00:00'
+    stale_at: '2026-12-20T00:57:40.254008+00:00'
+    expire_at: '2027-02-18T00:57:40.254008+00:00'
+    triggered_by: 05-critic
+- id: mat-3b6c32
+  filename: 2026-11-20_aaoi-q3-26-电话会-非gaap-opex-70-3m-26-非gaap营业利润-7-2m-.md
+  source_type: web-search
+  added: '2026-11-20T05:14:33.735734+00:00'
+  processed: true
+  notes: query='05-critic 兜底：AAOI Q3 电话会 —— opex 指引/口径、LTA 定价、Q4 指引'
+  mineru_state: not_needed
+  addresses:
+  - K10
+  - K11
+  - K13
+  confidence: 0.85
+  search_meta:
+    query: 05-critic 兜底：AAOI Q3 电话会 —— opex 指引/口径、LTA 定价、Q4 指引
+    url: https://tickertrends.io/transcripts/AAOI/Q3-earnings-transcript-2026
+    domain: tickertrends.io
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-20T05:14:33.679191+00:00'
+    stale_at: '2026-12-20T05:14:33.679191+00:00'
+    expire_at: '2027-02-18T05:14:33.679191+00:00'
+    triggered_by: 05-critic
+- id: mat-3cc7f2
+  filename: 2026-11-20_aaoi-q3-26-电话会纪要-lta-定价含递减-客户无资本投入-认股权证冲减约-2-5-收入.md
+  source_type: web-search
+  added: '2026-11-20T05:14:33.898171+00:00'
+  processed: true
+  notes: query='05-critic 兜底：AAOI Q3 电话会 —— opex 指引/口径、LTA 定价、Q4 指引'
+  mineru_state: not_needed
+  addresses:
+  - K10
+  - K11
+  - K13
+  confidence: 0.8
+  search_meta:
+    query: 05-critic 兜底：AAOI Q3 电话会 —— opex 指引/口径、LTA 定价、Q4 指引
+    url: https://fr.tradingview.com/news/marketbeat:fdb3dcf0a094b:0-what-applied-optoelectronics-aaoi-said-on-its-q3-earnings-call
+    domain: fr.tradingview.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-20T05:14:33.839924+00:00'
+    stale_at: '2026-12-20T05:14:33.839924+00:00'
+    expire_at: '2027-02-18T05:14:33.839924+00:00'
+    triggered_by: 05-critic
+- id: mat-f86a55
+  filename: 2026-11-20_aaoi-q3-26-业绩会-q4-指引-收入-385-420m-非gaap-gm-29-5-31-.md
+  source_type: web-search
+  added: '2026-11-20T05:14:34.060380+00:00'
+  processed: true
+  notes: query='05-critic 兜底：AAOI Q3 电话会 —— opex 指引/口径、LTA 定价、Q4 指引'
+  mineru_state: not_needed
+  addresses:
+  - K10
+  - K11
+  - K13
+  confidence: 0.8
+  search_meta:
+    query: 05-critic 兜底：AAOI Q3 电话会 —— opex 指引/口径、LTA 定价、Q4 指引
+    url: https://finance.yahoo.com/markets/stocks/articles/applied-optoelectronics-inc-aaoi-q3-111025689.html
+    domain: finance.yahoo.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-20T05:14:34.003231+00:00'
+    stale_at: '2026-12-20T05:14:34.003231+00:00'
+    expire_at: '2027-02-18T05:14:34.003231+00:00'
+    triggered_by: 05-critic

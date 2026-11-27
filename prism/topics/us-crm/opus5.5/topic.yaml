@@ -1,0 +1,654 @@
+slug: us-crm
+display_name: Salesforce (CRM, NYSE)
+type: company
+created: '2026-09-23T13:30:00.358617+00:00'
+status: active
+stage: 05-critic-review
+canonical: true
+parent_topic: null
+monitoring_tier: dormant
+concepts: []
+scope:
+  geo: US
+  question: 'Salesforce（NYSE: CRM，deep/US，核心 CRM 云+Agentforce/Data Cloud 为主轴，不拆 Slack/Tableau
+    细账）：赌 AI agent 冲击下按席位计费的 SaaS 并非被颠覆，而是 Salesforce 凭客户数据+工作流护城河转向消费/agent 计费；在压缩后的估值下倾向买入——命门是
+    cRPO/订阅增速能否守住高个位数以上且席位压缩不致收入萎缩，目标价区间待 prescan 校准（对比共识「SaaS 终结论」）'
+  depth: deep
+  terminal: 买/卖/持有 + 期望收益(EV) + 目标价/介入纪律
+  ticker: US_CRM
+  market: US
+  short_name: Salesforce
+  search_terms:
+  - Agentforce
+  - Salesforce cRPO
+  - SaaS seat AI
+  - Salesforce FCF
+outputs_state:
+  00_primer:
+    version: 1
+    last_updated: '2026-09-24T13:46:48.533408+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-022e92
+    - mat-0983f9
+    - mat-0c702d
+    - mat-0f264a
+    - mat-129398
+    - mat-1344ea
+    - mat-15d371
+    - mat-2053d8
+    - mat-31afc1
+    - mat-362c65
+    - mat-3af1ec
+    - mat-3bde1c
+    - mat-3da764
+    - mat-4a24bf
+    - mat-540f1c
+    - mat-57c6d1
+    - mat-57d7f3
+    - mat-5ac6f1
+    - mat-85fd91
+    - mat-86fe55
+    - mat-8934df
+    - mat-8ea0bf
+    - mat-978d39
+    - mat-980240
+    - mat-a8f9ef
+    - mat-a975fe
+    - mat-b143a3
+    - mat-b209aa
+    - mat-b94cf6
+    - mat-be8deb
+    - mat-bed04c
+    - mat-bf7804
+    - mat-c7fbd8
+    - mat-c858db
+    - mat-ca2be7
+    - mat-d4d38a
+    - mat-d50570
+    - mat-e3f591
+    - mat-e7b3a0
+    - mat-e839b3
+    - mat-ebd6b4
+    - mat-eed673
+    - mat-f23d58
+    - mat-f9f92e
+    - mat-fbd264
+    last_error: null
+    critic_passed: true
+  c_investment_case:
+    version: 2
+    last_updated: '2026-11-24T15:01:45.646001+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-022e92
+    - mat-06ab32
+    - mat-0983f9
+    - mat-0c702d
+    - mat-0f264a
+    - mat-129398
+    - mat-1344ea
+    - mat-15d371
+    - mat-2053d8
+    - mat-31afc1
+    - mat-362c65
+    - mat-3863d1
+    - mat-3af1ec
+    - mat-3bde1c
+    - mat-3da764
+    - mat-4a24bf
+    - mat-540f1c
+    - mat-57c6d1
+    - mat-57d7f3
+    - mat-5ac6f1
+    - mat-625bae
+    - mat-670220
+    - mat-6e2fb7
+    - mat-85fd91
+    - mat-86fe55
+    - mat-8934df
+    - mat-8ea0bf
+    - mat-978d39
+    - mat-980240
+    - mat-a0f06a
+    - mat-a8f9ef
+    - mat-a91774
+    - mat-a975fe
+    - mat-b143a3
+    - mat-b209aa
+    - mat-b94cf6
+    - mat-be8deb
+    - mat-bed04c
+    - mat-bf7804
+    - mat-c7fbd8
+    - mat-c858db
+    - mat-ca2be7
+    - mat-d4d38a
+    - mat-d50570
+    - mat-df0f34
+    - mat-e3f591
+    - mat-e404ed
+    - mat-e7b3a0
+    - mat-e839b3
+    - mat-ebd6b4
+    - mat-eed673
+    - mat-f2042d
+    - mat-f23d58
+    - mat-f9f92e
+    - mat-fbd264
+    last_error: null
+  07_decision_kit:
+    version: 2
+    last_updated: '2026-11-24T15:01:45.666215+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-022e92
+    - mat-06ab32
+    - mat-0983f9
+    - mat-0c702d
+    - mat-0f264a
+    - mat-129398
+    - mat-1344ea
+    - mat-15d371
+    - mat-2053d8
+    - mat-31afc1
+    - mat-362c65
+    - mat-3863d1
+    - mat-3af1ec
+    - mat-3bde1c
+    - mat-3da764
+    - mat-4a24bf
+    - mat-540f1c
+    - mat-57c6d1
+    - mat-57d7f3
+    - mat-5ac6f1
+    - mat-625bae
+    - mat-670220
+    - mat-6e2fb7
+    - mat-85fd91
+    - mat-86fe55
+    - mat-8934df
+    - mat-8ea0bf
+    - mat-978d39
+    - mat-980240
+    - mat-a0f06a
+    - mat-a8f9ef
+    - mat-a91774
+    - mat-a975fe
+    - mat-b143a3
+    - mat-b209aa
+    - mat-b94cf6
+    - mat-be8deb
+    - mat-bed04c
+    - mat-bf7804
+    - mat-c7fbd8
+    - mat-c858db
+    - mat-ca2be7
+    - mat-d4d38a
+    - mat-d50570
+    - mat-df0f34
+    - mat-e3f591
+    - mat-e404ed
+    - mat-e7b3a0
+    - mat-e839b3
+    - mat-ebd6b4
+    - mat-eed673
+    - mat-f2042d
+    - mat-f23d58
+    - mat-f9f92e
+    - mat-fbd264
+    last_error: null
+parent_materials: []
+next_actions:
+- 2026-12-02 盘后 Q3 FY27：有机≥8%且ARR口径未扩→加到3%；7-8%黄灯不加；<7%或ARR口径再扩→清仓（capital_discipline已触发，第二项kill即清仓）
+- Q3 同时核实：ASR最终结算均价/股数、Fin并表口径、毛利率同比、Braze/Cresta对FY28的说法 → 据此更新 case v3
+- 说「评审 us-crm」走正式 05 对抗式重审（v2 已过独立 chain-critic：pass-with-fixes）
+- 2027-02 FY28指引过 fy28_guide_weak 闸→加到满仓4%；持续盯 capital_discipline_2（至2027-10：>$3B并购/净杠杆>2.5x/S&P再降级→清仓）
+user_todos:
+- task: 下载 Salesforce FY26 10-K（截至2026-01-31）
+  priority: P0
+  info_tier: public
+  addresses:
+  - K1
+  - K2
+  - K5
+  source_hint: SEC EDGAR / fetch_report_prism US_CRM annual
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-a12354
+  last_fetch_note: fetch_sec→EDGAR 10-K 2026-03-02，已切 Item1/1A/7/7A/8
+- task: 下载 Salesforce FY27 Q1/Q2 10-Q（分业务口径收入、债务、回购）
+  priority: P0
+  info_tier: public
+  addresses:
+  - K1
+  - K2
+  - K4
+  source_hint: SEC EDGAR / fetch_report_prism US_CRM quarterly
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-4a7487
+  last_fetch_note: fetch_sec→EDGAR 最新 10-Q 2026-08-27（Q2，含上半年累计）；Q1 10-Q 未单独下载，Q1
+    数据由 Q1 电话会/新闻稿覆盖
+- task: 收 Q2 FY27 与 Q1 FY27 财报电话会全文（有机增速、Agentforce ARR 口径、NNAOV）
+  priority: P0
+  info_tier: public
+  addresses:
+  - K1
+  - K3
+  source_hint: investor.salesforce.com / s205.q4cdn.com 电话会 PDF
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-978d39
+  - mat-d4d38a
+  last_fetch_note: adapter→Motley Fool Q2 FY27 全文 + q4cdn Q1 FY27 电话会 PDF 全文
+- task: 收 Dreamforce Investor Day 2026 演示材料全文（FY30 $63B+ 财务框架、资本回报）
+  priority: P0
+  info_tier: public
+  addresses:
+  - K4
+  - K5
+  source_hint: s205.q4cdn.com Dreamforce-Investor-Day-2026-Presentation_Final.pdf
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-0983f9
+  - mat-eed673
+  last_fetch_note: adapter→q4cdn 演示 PDF 全文 + SEC 8-K 附件 investorday2026
+- task: 收卖方一致预期：FY27-FY29 营收/non-GAAP EPS/FCF 一致预期与目标价分布
+  priority: P0
+  info_tier: half_public
+  addresses:
+  - K4
+  source_hint: stockanalysis / marketscreener / yahoo analysis / 卖方 note 公开转载
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-362c65
+  - mat-a91774
+  - mat-f9544e
+  last_fetch_note: adapter→stockanalysis(FY27 一致预期)+TIKR 2028 展望+MarketScreener 目标价流水；FY28/29
+    明细在付费墙后
+- task: 收多空深度报告各1-2份（含 SaaS 末日空头论证与多头反驳）
+  priority: P1
+  info_tier: half_public
+  addresses:
+  - K2
+  - K4
+  source_hint: 卖方深度转载 / Seeking Alpha / 独立研究
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-0c702d
+  - mat-670220
+  - mat-86fe55
+  - mat-a8f9ef
+  - mat-a975fe
+  last_fetch_note: adapter→SA 多头(Q2 杀死熊市论)+SA 追涨/订单反弹+TIKR 低估论；空头：AI agent 杀席位长文+HubSpot
+    席位空头类比
+- task: 收席位压缩外部证据：CIO 调研、客服/SDR 岗位招聘趋势、续约席位变化
+  priority: P1
+  info_tier: hard
+  addresses:
+  - K2
+  source_hint: Morgan Stanley/UBS CIO survey 转载、Gartner、招聘数据
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-540f1c
+  - mat-6e2fb7
+  - mat-bf7804
+  last_fetch_note: adapter→SaaStr CIO 替换意向、客户成功岗位削减、Gartner 2026 CIO 调研转述；均非 Salesforce
+    客户级数据
+- task: 收 Agentforce 定价与计费口径材料（三种计价、Agentforce One、ARR 口径变化）
+  priority: P1
+  info_tier: public
+  addresses:
+  - K3
+  source_hint: salesforce.com 定价页、Salesforce Ben、SaaStr
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-3af1ec
+  - mat-f9f92e
+  last_fetch_note: adapter→Mirketa/Ekfrazo 2026 定价拆解（Flex Credits/Agentforce One）
+- task: 收资本配置史：Slack/Tableau/MuleSoft/Informatica/Fin 并购回报复盘 + 2023 激进投资者事件 + ASR
+    发债条款
+  priority: P1
+  info_tier: half_public
+  addresses:
+  - K5
+  source_hint: 8-K 发债公告、新闻复盘、激进投资者信
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-06ab32
+  - mat-0f264a
+  - mat-129398
+  - mat-c7fbd8
+  - mat-e7b3a0
+  last_fetch_note: adapter→The CFO 激进投资者→FCF 复盘、BI 激进投资者、GeekWire 停报 Slack/Tableau；$25B
+    高级票据定价公告
+- task: 收竞争对手数据：Sierra/Decagon/Microsoft Dynamics/ServiceNow CRM 的 ARR、增速与胜率
+  priority: P1
+  info_tier: half_public
+  addresses:
+  - K2
+  source_hint: 公司公告、The Information 转载、财报
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-a878cf
+  - mat-d50570
+  last_fetch_note: adapter→Dynamics 365 增速分析；Sierra/Decagon ARR 见 prescan mat-a878cf
+- task: 收历史失败镜鉴：Siebel 被 SaaS 颠覆时序、Oracle/SAP 云迁移估值压缩
+  priority: P2
+  info_tier: public
+  addresses:
+  - K2
+  source_hint: HBS 案例、历史报道、学术/长文复盘
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 2
+  disposition: undecided
+  covered_by:
+  - mat-3bde1c
+  - mat-4a24bf
+  - mat-85fd91
+  - mat-ca2be7
+  last_fetch_note: adapter→ComputerWeekly Oracle FY19 全文（混报云收入）+ IBD 2014（snippet-only
+    付费墙）；SAP 未命中实质复盘
+- task: 收历史估值区间与 peer 估值表（CRM 2016-2026 前瞻 P/E、EV/FCF；NOW/MSFT/ADBE/WDAY/HUBS/SAP）
+  priority: P2
+  info_tier: public
+  addresses:
+  - K4
+  source_hint: market_data / macrotrends / 卖方估值表
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-57d7f3
+  - mat-bed04c
+  - mat-df0f34
+  - mat-f23d58
+  last_fetch_note: adapter→FinanceCharts/Public PE 历史 + GuruFocus P/FCF + NOW 估值；peer
+    实时倍数走 market_data
+- task: 下载 Salesforce 2026 DEF 14A 委托书（高管薪酬指标、董事会、关联交易）
+  priority: P1
+  info_tier: public
+  addresses:
+  - K5
+  source_hint: SEC EDGAR DEF 14A；ring=mgmt-capital-alloc
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-5ac6f1
+  last_fetch_note: fetch_sec→EDGAR DEF 14A 2026-04-16
+- task: 收 Q3/Q4 FY26 电话会全文（口径切换前的核心云增速与 Agentforce ARR 旧口径基数）
+  priority: P1
+  info_tier: public
+  addresses:
+  - K2
+  - K3
+  source_hint: Motley Fool / q4cdn；ring=biz-moat-unit-econ
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-391f50
+  - mat-53c8bb
+  - mat-e9ee10
+  - mat-fbd264
+  last_fetch_note: adapter→earningscalls.dev Q4 FY26 全文 + Yahoo Q3/Q4 FY26 转录；SA Q3
+    仅摘要
+- task: 收有机增速/口径拆解分析（剔除 Informatica 后营收与 cRPO）
+  priority: P1
+  info_tier: half_public
+  addresses:
+  - K1
+  - K3
+  source_hint: 卖方 note 转载 / 独立研究；ring=bull-bear
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-a0f06a
+  - mat-b94cf6
+  last_fetch_note: adapter→Investing.com cRPO 再加速分析 + Morningstar Q2 点评
+- task: 收 Oracle/SAP 云迁移期估值压缩与订单滞后复盘
+  priority: P2
+  info_tier: public
+  addresses:
+  - K2
+  source_hint: 长文复盘；ring=historical-mirror
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-3bde1c
+  - mat-85fd91
+  last_fetch_note: adapter→ComputerWeekly Oracle FY19 全文（混报云收入）+ IBD 2014（snippet-only
+    付费墙）；SAP 未命中实质复盘
+- task: 收 Fin(Intercom)/Contentful 交易经济学（收购价、ARR、增速、倍数）
+  priority: P2
+  info_tier: half_public
+  addresses:
+  - K1
+  - K5
+  source_hint: 公告 / Constellation；ring=mgmt-capital-alloc
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-2053d8
+  - mat-3da764
+  - mat-57c6d1
+  last_fetch_note: adapter→OnlyCFO/DigitalApplied/Dealroom Fin 交易复盘；Contentful 价格未披露
+- task: 收 IBM 2012-2020 举债回购维持 EPS 的复盘（镜鉴）
+  priority: P2
+  info_tier: public
+  addresses:
+  - K5
+  source_hint: 长文复盘；ring=historical-mirror
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-b209aa
+  - mat-e3f591
+  - mat-ebd6b4
+  last_fetch_note: adapter→Reuters 回购综述 + CNBC 回购失败案例 + Sven Carlin IBM 十年复盘
+- task: 资料提取完成：52 份 actionable 资料全部处理（另 51 份为 prescan Role α 豁免）
+  priority: P1
+  info_tier: public
+  addresses: []
+  source_hint: ''
+  status: done
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+- task: 产出更新中...
+  priority: P1
+  info_tier: public
+  addresses: []
+  source_hint: ''
+  status: done
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+- task: 全部产出完成（00_primer / c_investment_case / 07_decision_kit + thesis_v1 / decomposition_v1），等待
+    05 评审
+  priority: P1
+  info_tier: public
+  addresses: []
+  source_hint: ''
+  status: done
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+suggested_drilldowns:
+- question: FY29-FY30 一致预期 EPS/FCF 明细与 ASR 结算后稀释股数
+  rationale: Base 情形与12个月目标压在自建 EPS 桥(一致营收×利润率)上，FY30+为外推，需付费一致预期或卖方模型核对
+  source: critic_weak_k
+  related:
+  - K4
+  priority: P0
+  status: open
+  suggested_at: '2026-09-24T14:00:26.190141+00:00'
+- question: Agentforce Apps 内部拆分：Sales/Service 席位 vs Slack vs Flex Credits
+  rationale: 新口径稀释席位压缩信号，命门1(席位净效应)与K2判定缺直接数据
+  source: critic_weak_k
+  related:
+  - K2
+  priority: P0
+  status: open
+  suggested_at: '2026-09-24T14:00:26.190141+00:00'
+- question: Q3 FY27 有机增速落在7-8%黄灯区时的处置与有机cRPO官方数字
+  rationale: kill线<7%与H1假设≥8%之间有空档，需Q3电话会拆分有机cRPO
+  source: critic_weak_k
+  related:
+  - K1
+  priority: P1
+  status: open
+  suggested_at: '2026-09-24T14:00:26.190141+00:00'
+- question: Slack/Tableau/MuleSoft 并购回报复盘(分部营收/利润代理)
+  rationale: 管理层维度停在定性有据，缺2019-22 >$60B 并购的ROIC
+  source: critic_weak_k
+  related:
+  - K5
+  priority: P1
+  status: open
+  suggested_at: '2026-09-24T14:00:26.190141+00:00'
+- question: 单 agent 推理成本与毛利率弹性
+  rationale: 命门4为v1新增，仅有单季毛利率-1.4pt证据，需连续跟踪订阅成本率与AELA用量
+  source: critic_weak_k
+  related:
+  - K4
+  - K5
+  priority: P1
+  status: open
+  suggested_at: '2026-09-24T14:00:26.190141+00:00'
+monitoring:
+  enabled: false
+  cadence: daily
+critic: null
+decomposition:
+  current_version: 1
+  last_updated: '2026-09-24T14:00:26.183662+00:00'
+  history:
+  - version: 0
+    stage_set_at: 00-research-pending
+    set_at: '2026-09-23T13:40:40.551827+00:00'
+    summary: 命门1=席位压缩vs agent计费净效应(低); 命门2=有机再加速真实性(剥离并表/口径/汇率)(中); 命门3=经常性EPS/每股FCF路径(剔投资收益+ASR利息+SBC)(中)
+    convergence_status: open
+  - version: 1
+    stage_set_at: 04-synthesizing
+    set_at: '2026-09-24T14:00:26.183674+00:00'
+    summary: 命门2有机再加速(短期第一杠杆)>命门3每股路径(已定量)>新增命门4推理成本vs毛利>命门1席位净效应(长期决定终值倍数、信息结构性不可得)
+    convergence_status: open
+    changelog: 加命门4推理成本vs毛利率(凭mat-8934df毛利-1.4pt/mat-86fe55/mat-5ac6f1)；命门2从"质量是否有问题"(已被10-Q定调)重写为"有机再加速能否兑现"并升为第一杠杆；命门3
+      FY28 EPS锚17.5→16.0；加primer目标13有机/并购/汇率拆分(凭mat-be8deb/mat-129398)；未砍；第二收料1轮；对照全历史无震荡；待05
+      critic定收敛
+thesis:
+  current_version: 2
+  last_updated: '2026-11-24T15:01:45.682715+00:00'
+  history:
+  - version: 0
+    stage_set_at: 01-roadmap-pending
+    set_at: '2026-09-23T13:38:54.769283+00:00'
+    summary: 中性偏多/持有(6/10)：SaaS末日抛售已被cRPO+14%部分证伪，但反弹至~$231-236已定价修复；命门=核心应用云增速能否从7%回到≥9%；12月目标$265-285，<$200加仓、>$300减持
+    prescan_status: full
+  - version: 1
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-09-24T14:00:26.148611+00:00'
+    summary: 中性 5/10：持有不追，$220下分批、$190下加满；现价237.58≈公允236-243（FY28 EPS 16.0×14.85x，隐含FY28-32
+      EPS CAGR 9.1%@15x终值）；有机仅6.4%，EPS被Anthropic收益与举债ASR抬高；12m目标base 281/加权267
+  - version: 2
+    stage_set_at: 05-critic-review
+    set_at: '2026-11-24T15:01:45.682720+00:00'
+    summary: 可建仓(标准档)6/10：锚$185.46，24个月EV约+43%(年化约20%，约一半来自倍数回归)；capital_discipline已触发→满仓4%、再触发任一kill即清仓；事件分批1.5%→3%(Q3有机≥8%)→4%(FY28指引过闸)
+stage_history:
+- stage: 01-roadmap-pending
+  entered_at: '2026-09-23T13:40:40.561659+00:00'
+  exited_at: '2026-09-24T02:26:53.986096+00:00'
+  gap_snapshot:
+    uncovered_ks:
+    - K1
+    - K2
+    - K3
+    - K4
+    - K5
+    uncovered_ring_inputs:
+    - biz-moat-unit-econ
+    - mgmt-capital-alloc
+    - consensus
+    - bull-bear
+    - historical-mirror
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 03-extracting
+  entered_at: '2026-09-24T02:26:53.986096+00:00'
+  exited_at: '2026-09-24T03:05:00.420746+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 04-synthesizing
+  entered_at: '2026-09-24T03:05:00.420746+00:00'
+  exited_at: '2026-09-24T14:00:39.266313+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-09-24T14:00:39.266313+00:00'
+  exited_at: null
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+prescan_log:
+- round_at: '2026-09-24T02:26:34.235621+00:00'
+  status: full
+  triggered_by: 01-prescan
+  hit_rate: 1.0
+  queries_run: 7
+  queries_with_hits: 7

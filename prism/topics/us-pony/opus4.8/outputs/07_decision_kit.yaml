@@ -1,0 +1,150 @@
+slug: us-pony
+variant: opus4.8
+topic_type: company
+display_name: 小马智行 Pony.ai (US_PONY)
+ticker: US_PONY
+generated: 2026-11-25T14:00:00Z
+version: 2
+data_freshness: 2026-11-24
+
+# ── company type 字段（v2：05 反方后转观望 0%）─────────────
+buy_box:
+  strong_buy_max: 2.79
+  accumulate_min: 2.79
+  accumulate_max: 3.28
+  hold_min: 3.28
+  hold_max: 3.49
+  current_price: 3.33
+  price_as_of: 2026-11-24
+  current_zone: hold
+
+position_framework:
+  position_tier: 观望
+  sizing_rationale: >-
+    v2（05 反方后）：模型A按修正口径重算（21个月烧钱按实际$26.8M/月→2028年中现金$591M；NTM收入$433M；熊市现金与增发打0.85折），
+    四档加权 E[V] $3.49（尾部10%/$1.04、熊35%/$1.94、基准40%/$3.85、牛15%/$7.77），相对$3.33 +4.8%、年化+3.0%，跌破"年化≥4%跑赢现金"线；
+    守住4%须基准NTM EV/S≈2.72x，而2.5x本身无同业锚（≈14x EV/毛利）。模型B $2.47（−26%）。长期增速无预期差（隐含CAGR 49% vs 我46%）。
+    现价不建仓：等价格进入建仓区（≤$3.28）且无kill触发，或W6出现锚（第三城打平+毛利率>20%带来倍数上行证据）。
+  initial_max_pct: 0
+  full_max_pct: 1.5
+  add_ladder_prices: [3.0, 2.6]
+  max_cluster_pct: 5
+
+valuation_models:
+  - name: scenario_value_mid2028
+    label: 模型A｜2028年中情景值 =（NTM收入$433M×EV/S + 净现金$591M + 摩尔线程持股 + 新增融资）÷ 股数；基准含$5亿@$3.5融资，熊市含$3亿@$2.2增发且现金打0.85折；加权$3.49（v1 $3.66）
+    bull_fair_value: [7.0, 8.5]
+    base_fair_value: [3.3, 4.0]
+    bear_fair_value: [1.0, 1.95]
+  - name: intrinsic_2030_dcf
+    label: 模型B｜2030内在价值折现（15%股权成本、股权激励2%/年、期间再融资全摊薄），四档加权$2.47
+    bull_fair_value: [5.5, 7.0]
+    base_fair_value: [2.8, 3.5]
+    bear_fair_value: [0.3, 0.8]
+  - name: market_implied_cagr
+    label: 现价反推｜4x终值EV/S下隐含2026→2030收入CAGR 49%（2030收入约$8亿）；3x对应60%、5x对应40%
+    bull_fair_value: [null, null]
+    base_fair_value: [null, null]
+    bear_fair_value: [null, null]
+  - name: sell_side_reference
+    label: 卖方参照｜11家覆盖 8买2持1卖，均值目标价$17.01（区间$4-30）；股价跌约70%期间目标价仅下修13%，属滞后数据，不采信
+    bull_fair_value: [null, 30.0]
+    base_fair_value: [17.0, 17.8]
+    bear_fair_value: [4.0, null]
+
+kill_criteria:
+  - id: k1_fleet_miss
+    description: 2026年底车队少于3,300台或覆盖城市少于15个（W2；v1阈值3,000形同虚设，已上调）
+    status: pending
+    check_at: 2027-03
+  - id: k2_fare_stall
+    description: 2026Q4或2027Q1服务收入（含车费、不含整车交付）环比低于10%，且仍不披露车费绝对额（W3）
+    status: pending
+    check_at: 2027-03
+  - id: k3_dilutive_raise
+    description: 股权融资价低于$3.0（绝对价）或折价超过15%或单轮超过$6亿，或现金及理财低于$6亿仍无融资方案（W4）
+    status: pending
+    check_at: 2027-08
+  - id: k4_safety
+    description: 小马或同业全无人致命事故，或北上广深任一城市、或全国性的全无人牌照暂停/收紧整改（W5，持续监控）
+    status: pending
+    check_at: 2027-03
+  - id: k5_third_city
+    description: 2027Q2业绩前仍未宣布广深以外任何城市单车经济打平（W1）
+    status: pending
+    check_at: 2027-08
+  - id: k6_uber_slip
+    description: Uber欧洲2,000台计划延期或缩减→牛市概率下调至≤10%
+    status: pending
+    check_at: 2027-06
+  - id: k7_partner_capex
+    description: 2026年20-F显示伙伴出资车辆不足新增车队30%，或2027年capex超过$1.5亿→上调融资规模重算（W2）
+    status: pending
+    check_at: 2027-04
+  - id: k8_no_rerating
+    description: 2027-08车队≥5,000台且non-GAAP经营亏损同比收窄，但NTM EV/S（市值−现金及理财，÷未来四季收入）仍<1.85x（1.2x→2.5x算术中点，亦≈期望回报零线）→倍数赌注证伪清仓（W6）
+    status: pending
+    check_at: 2027-08
+  - id: k9_margin_flat
+    description: 2027H1毛利率仍低于18%→基准倍数下调至2.0x重算（2.0x下年化≈0%，等同不持有）
+    status: pending
+    check_at: 2027-08
+
+signposts:
+  - date: 2027-03
+    event: 2026Q4及全年业绩
+    bull_signal: 车队≥3,500、20城兑现；Robotaxi收入达2025年3.5倍；首次披露车费绝对额
+    bear_signal: 车队<3,000；服务收入环比下滑
+    triggered: null
+  - date: 2027-03
+    event: 2027年经营指引
+    bull_signal: 车队目标≥7,000且多数由伙伴出资；给出公司级FCF转正时间表
+    bear_signal: 只给车队数不给盈利路径
+    triggered: null
+  - date: 2027-04
+    event: 2026年20-F
+    bull_signal: 披露共建车队占比与分部毛利率
+    bear_signal: 关联方收入占比回升；新增重大风险因素
+    triggered: null
+  - date: 2027-05
+    event: 2027Q1业绩
+    bull_signal: 第三座城市单车打平；毛利率突破20%
+    bear_signal: 单季FCF恶化至−$1亿以上
+    triggered: null
+  - date: 2027-06
+    event: Uber伦敦/曼彻斯特商业运营；2027年融资公告
+    bull_signal: 按期上线收费运营；融资折价≤10%
+    bear_signal: 延期或监管受阻；深折价融资
+    triggered: null
+
+cluster_tags: [autonomous-driving, robotaxi, china-adr, pre-profit-growth]
+
+chain_links:
+  rings_present: [1, 2, 3, 4, 5, 6]
+  r4_anchors_r2: true
+  r6_takes_r4_ev: true
+  r5_has_kill_signpost: true
+honest_gaps:
+  - ring: 1
+    kind: data-missing
+    note: 车费收入绝对额从未披露，Robotaxi分部混有整车交付与工程服务；Q3产品收入$19.4M大于分部$17.8M的口径矛盾未解
+  - ring: 1
+    kind: data-missing
+    note: 单车成本明细、远程人车比、共建车队折旧归属与收入确认方式均未披露
+  - ring: 2
+    kind: training-estimate
+    note: 终值EV/S倍数（2.5x/4x）与贴现率±50bp弹性为判断与训练知识估算，未跑正式DCF；05反方指出W6 2.5x无同业或历史锚（≈14x EV/毛利）
+  - ring: 2
+    kind: data-missing
+    note: 摩尔线程持股是否含在"现金及理财$1,154M"内待2026年20-F复核（findings显示为OCI长期投资，暂按不重复）
+  - ring: 2
+    kind: data-missing
+    note: 卖方模型只有目标价汇总，无收入/EPS预测明细；两家聚合源评级分布互相矛盾
+market_implied:
+  metric: ev_to_sales_ntm
+  value: 1.2
+my_vs_market_delta:
+  metric: ev_to_sales_ntm
+  my_value: 2.5
+  delta: "+1.3x（倍数翻倍，W6，无锚）；修正口径后即使2.5x成立年化也仅+3.0%<4%线，需≈2.72x；长期增速杠杆隐含CAGR 49% vs 我46%（−3pct）"
+  direction: neutral

@@ -1,0 +1,146 @@
+slug: us-pony
+created: 2026-11-24
+primer_scope: "覆盖：Robotaxi 商业模式与三层收入、单车经济成本结构、Gen-7 降本路径、中国/海外牌照体系、L2++/L3/L4 责任边界、共建车队资产轻模式、Robotruck 干线经济、ADR/港股双重上市机制、Robotaxi 行业史（Waymo/Cruise/中国网约车）。"
+
+learning_track:
+  l1_orientation: []   # 已坍缩进 primer_scope
+  l2_history: []       # 已坍缩进 primer_scope
+  l3_debates:
+    - question: "现金地板 vs 烧钱摊薄：$1.15B 现金、年烧 $3-4 亿，市场给的 EV≈$0.3B 到底是'期权白送'还是'现金终将被烧完'？共建车队能否真把车辆 capex 移出表？"
+      source_hint: "20-F/招股书现金流与 capex、季度 FCF、伙伴车辆交付节奏、历史融资条款"
+    - question: "广深 Gen-7 单车盈利转正，是密度+政策+补贴三重条件下的孤例，还是可复制的单位经济拐点？"
+      source_hint: "招股书单车经济拆解、电话会分城市披露、新城市投放 6 个月后的运营数据"
+    - question: "Robotaxi 收入 +165% 里，乘客车费、共建车队车辆交付、技术授权各占多少？卖车驱动的一次性收入能撑多久？"
+      source_hint: "6-K 分部收入附注、电话会 QA、卖方模型的三分拆"
+    - question: "2026-04 三部门整改之后，扩城牌照是常态化发放还是收紧观察？地方就业压力会不会成为隐形配额？"
+      source_hint: "政策原文、地方实施细则、逐城牌照公告、行业事故通报"
+    - question: "百度/文远/小鹏/特斯拉同时入局，Robotaxi 会不会重演网约车价格战？利润池最终归运营方、主机厂还是芯片/传感器？"
+      source_hint: "各家车队与单量、单均价格、主机厂自研进度、行业深度报告"
+  l4_hunting:
+    - question: "2026 年底 3,500 辆/20 城指引能否兑现？Q4 需要净增约 730 辆，投放节奏是否支持？"
+      addresses: [K1]
+      search_keywords: [小马智行 3500辆, Robotaxi 20城, 小马智行 四季度 投放]
+      source_hint: "公司公告/官网车队页、月度运营通报、地方牌照新闻"
+    - question: "剔除共建车队车辆交付后，乘客车费收入的环比增速是多少？增长是不是靠卖车？"
+      addresses: [K2]
+      search_keywords: [小马智行 车费收入, Robotaxi 收入 拆分, 小马智行 单车日均]
+      source_hint: "6-K 附注、电话会、卖方模型"
+    - question: "2027 年内是否会出现 >$300M 的股权融资或可转债？现金消耗速度与伙伴交付回款能否自洽？"
+      addresses: [K3]
+      search_keywords: [Pony.ai 增发, 小马智行 融资, 小马智行 现金 消耗]
+      source_hint: "SEC 6-K/424B、港交所公告、季度现金变动"
+    - question: "北上广深之外的新城市，Gen-7 单车盈利转正需要多久？杭州/重庆/珠海是否有可观测的单城数据？"
+      addresses: [K5]
+      search_keywords: [杭州 Robotaxi 小马, 重庆 珠海 小马智行, 单车盈利 转正]
+      source_hint: "地方媒体、公司运营通报、电话会分城市表述"
+    - question: "2026-04 整改后，是否有城市暂停/收紧全无人牌照？行业是否发生重大安全事故？"
+      addresses: [K4]
+      search_keywords: [Robotaxi 安全 监管, 全无人 事故, 自动驾驶 牌照 暂停]
+      source_hint: "工信部/交通部/地方交通局公告、监管通报、主流媒体"
+    - question: "Uber 欧洲 5 城 2,000 辆与伙伴承诺的 4,000+ 辆，实际投放进度如何？伦敦/曼彻斯特是否按期？"
+      addresses: [K6]
+      search_keywords: [Pony.ai Uber 欧洲, Verne 萨格勒布, Robotaxi 伦敦 曼彻斯特]
+      source_hint: "Uber investor 公告、Verne/Pony 联合发布、当地监管与媒体"
+
+material_priority:
+  tier1:
+    - title: "PONY 2025 年 20-F 年报（含单车经济、风险因素、资本开支）"
+      type: annual-report
+      ticker: PONY
+      source: SEC EDGAR
+      why: "唯一经审计的全景财务与风险披露，命门 1/2 的地板材料（已下载 mat-0633aa）"
+      addresses: [K1, K2, K3, K5]
+      rings: [biz-moat-unit-econ, financial-arc, mgmt-capital-alloc]
+    - title: "小马智行 2025-11 港股招股书（02026.HK）"
+      type: prospectus
+      ticker: HKEX_02026
+      source: HKEXnews
+      why: "单车经济锚（$45/日 vs $27.4）、募资用途、竞争与监管风险的最完整自述（已下载 mat-ea848d）"
+      addresses: [K1, K2, K3, K5]
+      rings: [biz-moat-unit-econ, consensus]
+    - title: "2026Q3 财报 6-K 与电话会纪要"
+      type: quarterly-report
+      ticker: PONY
+      source: SEC EDGAR / ir.pony.ai
+      why: "最新经营数据与指引，K1/K2 的直接观测点（已下载 mat-340a13 等）"
+      addresses: [K1, K2, K3]
+      rings: [financial-arc, valuation-anchor]
+    - title: "2025 年港股年报（02026.HK）"
+      type: annual-report
+      ticker: HKEX_02026
+      source: HKEXnews
+      why: "港股口径财务与股东结构，解禁/摊薄分析的底稿（已下载 mat-934d2c）"
+      addresses: [K3]
+      rings: [financial-arc, mgmt-capital-alloc]
+    - title: "卖方深度研报：PONY 单车经济与 2027-2028 规模化模型"
+      type: sell-side-note
+      source: 中金/摩根士丹利/高盛/大摩等公开摘要与转载
+      why: "共识假设与目标价的拆解，环②对照基准（MarketBeat 已有汇总 mat-d03e39，需补模型细节）"
+      addresses: [K2, K3, K5]
+      rings: [consensus, valuation-anchor]
+  tier2:
+    - title: "中国 Robotaxi 监管文件与地方细则（2026-04 三部门会议、深圳实施细则）"
+      type: policy
+      source: 工信部/交通部/地方政府网站
+      why: "命门 3 的一手依据（已有 mat-4b9d76 / mat-8179fd）"
+      addresses: [K4]
+      rings: [historical-mirror]
+    - title: "竞争对手财报与运营数据：文远知行 WRD、百度 Apollo Go、小鹏 Robotaxi"
+      type: quarterly-report
+      ticker: WRD
+      source: SEC EDGAR / 各公司公告
+      why: "横向验证单车经济与扩城速度，判断是否为行业普遍拐点"
+      addresses: [K5, K1]
+      rings: [biz-moat-unit-econ, consensus]
+    - title: "Uber / Verne / Pony 欧洲合作披露与伙伴承诺车辆数"
+      type: web-article
+      source: investor.uber.com / ir.pony.ai / Verne
+      why: "K6 的直接观测点与资产轻模式验证（已有 mat-cc79af / mat-d518d6 / mat-07b3eb）"
+      addresses: [K6]
+      rings: [biz-moat-unit-econ]
+    - title: "历史镜鉴：GM Cruise 关停复盘、Waymo 17 年投入回报、中国网约车补贴战"
+      type: industry-research
+      source: WSJ/行业复盘/研究文章
+      why: "环⑤ 失败镜鉴，校验 Robotaxi 规模化时间表是否过于乐观（已有 mat-1cd309 / mat-2456e2）"
+      addresses: [K5, K3]
+      rings: [historical-mirror]
+  tier3:
+    - title: "ADR/港股持仓结构、解禁与沽空数据"
+      type: data
+      source: 港交所披露 / 13F / 沽空统计
+      why: "解释 81% 回撤的供给面，判断抛压是否出清（已有 mat-25311c / mat-af9b84）"
+      addresses: [K3]
+      rings: [valuation-percentile]
+    - title: "ADC 域控与人形机器人业务背景（智能解决方案线）"
+      type: industry-research
+      source: 公司披露/行业报道
+      why: "解释第三条收入线与人形机器人期权，避免把公司简化为 Robotaxi"
+      addresses: [K2]
+      rings: [biz-moat-unit-econ]
+    - title: "中国 Robotaxi 行业规模与渗透率预测（第三方）"
+      type: industry-research
+      source: 中泰/慧博/券商行业深度
+      why: "校验 TAM 假设是否被卖方过度外推"
+      addresses: [K5]
+      rings: [valuation-anchor]
+
+key_risks_to_monitor:
+  - "K1：2026 年底车队 <3,000 辆或城市 <15 个（2027-01 核查）"
+  - "K2：剔除车辆交付后 Robotaxi 车费环比 <15-20%"
+  - "K3：2027 年 >$300M 股权融资且折价 >15%"
+  - "K4：全无人重大伤亡事故或一线城市牌照暂停"
+  - "K5：广深以外新城市单车盈利晚于 2027 年底"
+  - "K6：Uber 欧洲 2,000 辆延期/缩减"
+  - "中美 ADR 监管（HFCAA）与汇率"
+  - "港股 2026-05 后解禁抛压与南向资金流向"
+
+analogies_to_study:
+  - name: "GM Cruise（2016-2024，美国）"
+    logic: "主机厂重金投入 L4、规模化前夜因安全事件与现金消耗关停——类比'现金地板被烧穿'的熊市剧本"
+    limits: "Cruise 是主机厂子公司、无独立融资压力；小马有独立资本市场与轻资产出海"
+  - name: "Waymo（2009-2026，美国）"
+    logic: "技术领先但用 17 年才接近单位经济——类比 Robotaxi 规模化时间表可能远慢于卖方"
+    limits: "Waymo 自建车队重资产；小马走共建车队，扩张速度不同"
+  - name: "中国网约车补贴战（2012-2016，滴滴/快的）"
+    logic: "补贴换规模、价格战压缩单均收入——类比 Robotaxi 竞争终局与利润率"
+    limits: "Robotaxi 有牌照与安全门槛，供给端不像网约车那样无限"

@@ -307,4 +307,6 @@ def to_yf_symbol(ticker: str, market: str) -> str:
     """
     if market == "HKEX":
         return f"{ticker.lstrip('0').zfill(4)}.HK"
+    if market == "TSE":
+        return f"{ticker}.T"   # 东证：5032 → 5032.T
     return ticker

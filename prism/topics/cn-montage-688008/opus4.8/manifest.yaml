@@ -1,6 +1,6 @@
 slug: cn-montage-688008
 variant: opus4.8
-updated: '2026-07-23T23:46:21.047139+00:00'
+updated: '2026-11-26T01:31:07.628385+00:00'
 materials:
 - id: mat-8d89ea
   filename: 2026-07-14_澜起科技-688008---2025年度业绩快报公告新浪财经.md
@@ -1165,3 +1165,37 @@ materials:
     stale_at: '2026-08-22T23:46:21.025211+00:00'
     expire_at: '2026-10-21T23:46:21.025211+00:00'
     triggered_by: 06-daily-monitor
+- id: mat-91241c
+  filename: 2026_688008_semi_2026-08-28_澜起科技.PDF
+  source_type: quarterly-report
+  added: '2026-11-26T01:27:01.487405+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — 澜起科技
+  mineru_state: not_needed
+  rings:
+  - financial-arc
+- id: mat-2d9a09
+  filename: 2026_688008_quarterly_2026-10-29_澜起科技.PDF
+  source_type: quarterly-report
+  added: '2026-11-26T01:27:01.936890+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — 澜起科技
+  mineru_state: not_needed
+  rings:
+  - financial-arc
+- id: mat-9d4d23
+  filename: web_digest_2026-11-26_montage_jul-nov.md
+  source_type: web-search
+  added: '2026-11-26T01:30:48.461940+00:00'
+  processed: true
+  notes: 2026-07~11 事件/卖方/同业/内存周期 web 汇编(tavily/exa subagent)
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K2
+  - K4
+  - K5
+  rings:
+  - bull-bear
+  - consensus
+  - historical-mirror

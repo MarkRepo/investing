@@ -6,9 +6,32 @@
 <aside class="dash-rail">
   <a href="/prism" class="rail-back">← 研究主题</a>
   <nav id="dash-tabs" class="dash-tabs" hidden></nav>
-  <a href="/prism/dashboard?refresh=true" class="refresh-btn rail-refresh">🔄 刷新数据</a>
+  <button id="refresh-btn" type="button" class="refresh-btn rail-refresh">🔄 刷新数据</button>
+  <div id="refresh-mini" class="refresh-mini" hidden>
+    <div class="rf-bar"><div class="rf-bar-fill"></div></div>
+    <div class="rf-mini-text"></div>
+  </div>
 </aside>
 <div class="dash-main">
+
+{# 刷新任务详情：后台跑，切走/关页都不影响；重开页面会接着显示进度或上次结果 #}
+<section id="refresh-panel" class="refresh-panel" hidden aria-live="polite">
+  <div class="rf-head">
+    <strong class="rf-title"></strong>
+    <span class="rf-meta"></span>
+    <span class="rf-spacer"></span>
+    <button type="button" class="mini-btn rf-toggle">展开明细</button>
+    <button type="button" class="mini-btn rf-reload" hidden>查看新数据</button>
+    <button type="button" class="mini-btn rf-close" title="收起">✕</button>
+  </div>
+  <div class="rf-bar"><div class="rf-bar-fill"></div></div>
+  <div class="rf-chips"></div>
+  <div class="rf-error" hidden></div>
+  <table class="rf-table" hidden>
+    <thead><tr><th>状态</th><th>公司</th><th>Ticker</th><th>价格</th><th>日期</th><th>说明</th><th>耗时</th></tr></thead>
+    <tbody></tbody>
+  </table>
+</section>
 
 {# 「监控总览」=巡检/刷新 + 两个交互监控面板,作为 tab 之一(默认落点);JS 把它当首个面板挂到 tab 上 #}
 <div class="dash-panel" id="panel-monitor" data-group="monitor" data-count="{{ pending_proposals|length }}">
@@ -156,6 +179,154 @@
 </script>
 
 <script>
+// ── 刷新数据：后台任务 + 轮询进度（任务在服务端跑，与浏览器是否在前台无关）──
+(function () {
+  var btn = document.getElementById("refresh-btn");
+  var mini = document.getElementById("refresh-mini");
+  var panel = document.getElementById("refresh-panel");
+  if (!btn || !panel) return;
+  var $ = function (sel, root) { return (root || panel).querySelector(sel); };
+  var timer = null, lastId = null, sawRunning = false;
+  var DISMISS_KEY = "prism-refresh-dismissed";
+
+  var ST = {
+    pending:  ["⏸", "等待", "st-pending"],
+    running:  ["⏳", "抓取中", "st-running"],
+    ok:       ["✅", "已更新", "st-ok"],
+    uptodate: ["✅", "已是最新", "st-ok"],
+    fallback: ["⚠️", "回落快照", "st-warn"],
+    error:    ["❌", "失败", "st-err"],
+    skipped:  ["➖", "跳过", "st-skip"],
+  };
+  function esc(t) { return String(t == null ? "" : t).replace(/[&<>"]/g, function (c) {
+    return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function hhmm(iso) { return iso ? iso.slice(11, 16) : ""; }
+  function fmtPrice(v) { return (v === null || v === undefined || v === "") ? "—" : Number(v).toFixed(2); }
+  function isProblem(it) { return it.status === "error" || it.status === "fallback"; }
+
+  function note(it) {
+    var parts = [];
+    if (it.error) parts.push(esc(it.error));
+    if (it.partial) parts.push("⏳ 盘中价，未收盘");
+    if (it.refetched_partial) parts.push("已用收盘价覆盖之前的盘中 bar");
+    if (it.status === "ok" && it.quotes_added) parts.push("新增 " + it.quotes_added + " 根日线");
+    return parts.join("；");
+  }
+
+  function render(job) {
+    if (!job) { panel.hidden = true; mini.hidden = true; return; }
+    var running = job.status === "running";
+    var total = job.total || 0, done = job.done || 0;
+    var pct = running ? (total ? Math.round(done / total * 100) : 3) : 100;
+    var s = job.summary || {};
+    var problems = (job.items || []).filter(isProblem);
+
+    // 侧栏迷你进度
+    btn.disabled = running;
+    btn.textContent = running ? "⏳ 刷新中…" : "🔄 刷新数据";
+    mini.hidden = false;
+    mini.querySelector(".rf-bar-fill").style.width = pct + "%";
+    mini.querySelector(".rf-bar").className = "rf-bar" + (job.status === "failed" || job.status === "interrupted" ? " bar-err" : problems.length ? " bar-warn" : "");
+    mini.querySelector(".rf-mini-text").innerHTML = running
+      ? esc(job.phase_label || "") + (total ? " " + done + "/" + total : "") + (job.current ? "<br>正在：" + esc(job.current) : "")
+      : (job.status === "done"
+          ? "上次 " + hhmm(job.finished_at) + " · " + (problems.length ? "<span class='t-err'>" + problems.length + " 只有问题</span>" : "全部正常")
+          : "<span class='t-err'>上次刷新" + (job.status === "failed" ? "失败" : "中断") + "</span>");
+
+    // 主面板
+    var dismissed = null; try { dismissed = localStorage.getItem(DISMISS_KEY); } catch (e) {}
+    panel.hidden = !running && dismissed === job.id;
+    var title = running ? "⏳ 正在刷新数据" : job.status === "done"
+      ? (problems.length ? "⚠️ 刷新完成，" + problems.length + " 只行情有问题" : "✅ 刷新完成，全部行情正常")
+      : (job.status === "failed" ? "❌ 刷新失败" : "❌ 刷新中断");
+    $(".rf-title").textContent = title;
+    $(".rf-meta").textContent = running
+      ? (job.phase_label || "") + (total ? " · " + done + "/" + total : "") + (job.current ? " · 正在 " + job.current : "") + " · 开始于 " + hhmm(job.started_at)
+      : hhmm(job.started_at) + " → " + hhmm(job.finished_at) + (job.duration_s != null ? "（" + job.duration_s + "s）" : "");
+    panel.className = "refresh-panel" + (running ? " is-running" : job.status !== "done" ? " is-failed" : problems.length ? " is-warn" : " is-ok");
+    $(".rf-bar-fill").style.width = pct + "%";
+
+    var chips = [];
+    if (s.ok) chips.push("<span class='chip st-ok'>已更新 " + s.ok + "</span>");
+    if (s.uptodate) chips.push("<span class='chip st-ok'>已是最新 " + s.uptodate + "</span>");
+    if (s.partial) chips.push("<span class='chip st-running'>盘中价 " + s.partial + "</span>");
+    if (s.fallback) chips.push("<span class='chip st-warn'>回落快照 " + s.fallback + "</span>");
+    if (s.error) chips.push("<span class='chip st-err'>失败 " + s.error + "</span>");
+    if (s.skipped) chips.push("<span class='chip st-skip'>跳过 " + s.skipped + "</span>");
+    $(".rf-chips").innerHTML = chips.join(" ");
+
+    var errBox = $(".rf-error");
+    errBox.hidden = !job.error;
+    errBox.textContent = job.error ? "错误：" + job.error : "";
+
+    // 明细：问题行置顶，其余按原顺序
+    var items = (job.items || []).slice();
+    var rank = function (it) { return isProblem(it) ? 0 : it.status === "running" ? 1 : it.partial ? 2 : 3; };
+    items.sort(function (a, b) { return rank(a) - rank(b); });
+    $(".rf-table tbody").innerHTML = items.map(function (it) {
+      var st = ST[it.status] || ["?", it.status, ""];
+      return "<tr class='" + st[2] + "'><td>" + st[0] + " " + st[1] + "</td><td>" + esc(it.name || it.slug) +
+        "</td><td>" + esc(it.ticker) + "</td><td>" + fmtPrice(it.close) + (it.partial ? " ⏳" : "") +
+        "</td><td>" + esc(it.date) + "</td><td>" + note(it) + "</td><td>" + (it.elapsed != null ? it.elapsed + "s" : "") + "</td></tr>";
+    }).join("");
+    // 有问题时默认展开明细
+    if (lastId !== job.id) { setTable(problems.length > 0 || running); lastId = job.id; }
+
+    // 本页亲眼看着跑完 → 提示加载新数据（不自动刷新，免得打断阅读）
+    $(".rf-reload").hidden = !(sawRunning && !running && job.status === "done");
+  }
+
+  function setTable(open) {
+    $(".rf-table").hidden = !open;
+    $(".rf-toggle").textContent = open ? "收起明细" : "展开明细";
+  }
+
+  async function poll() {
+    clearTimeout(timer);
+    var job = null;
+    try {
+      var r = await fetch("/prism/dashboard/refresh/status", { cache: "no-store" });
+      job = (await r.json()).job;
+    } catch (e) {
+      $(".rf-meta").textContent = "进度获取失败（服务可能在重启），稍后重试…";
+      timer = setTimeout(poll, 3000);
+      return;
+    }
+    if (job && job.status === "running") sawRunning = true;
+    render(job);
+    if (job && job.status === "running") timer = setTimeout(poll, 1000);
+  }
+
+  btn.addEventListener("click", async function () {
+    btn.disabled = true;
+    try { localStorage.removeItem(DISMISS_KEY); } catch (e) {}
+    try {
+      var r = await fetch("/prism/dashboard/refresh", { method: "POST" });
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      var data = await r.json();
+      sawRunning = true;
+      render(data.job);
+    } catch (e) {
+      alert("启动刷新失败：" + e.message);
+      btn.disabled = false;
+      return;
+    }
+    poll();
+  });
+  $(".rf-toggle").addEventListener("click", function () { setTable($(".rf-table").hidden); });
+  $(".rf-reload").addEventListener("click", function () { location.reload(); });
+  $(".rf-close").addEventListener("click", function () {
+    panel.hidden = true;
+    try { localStorage.setItem(DISMISS_KEY, lastId || ""); } catch (e) {}
+  });
+  // 标签页切回前台时立刻补一次（后台标签页的定时器会被浏览器降频）
+  document.addEventListener("visibilitychange", function () { if (!document.hidden) poll(); });
+
+  poll();   // 打开页面：若有任务在跑就接上进度，否则显示上次结果
+})();
+</script>
+
+<script>
 // ── dashboard 正文按 H2 分组成 tab 子页（纯客户端，无 JS 时回退为纵向平铺）──
 (function () {
   var dashBody = document.querySelector(".dash-body");
@@ -251,6 +422,67 @@
 })();
 </script>
 
+<script>
+// ── 决策清单「距 Buy 区间」列点击排序（纯客户端；默认升序，点击循环 升序→降序→原序；"—" 无值行恒沉底）──
+(function () {
+  var COL_TEXT = "距 Buy 区间";
+  var LABELS = ["↕", "↑", "↓"];
+  var ARIA = ["none", "ascending", "descending"];
+  Array.prototype.forEach.call(document.querySelectorAll(".dash-body table"), function (table) {
+    // 宽表（决策清单 12 列）套一层横向滚动容器，窄屏不撑破页面
+    if (!table.parentElement.classList.contains("table-scroll")) {
+      var wrap = document.createElement("div");
+      wrap.className = "table-scroll";
+      table.parentNode.insertBefore(wrap, table);
+      wrap.appendChild(table);
+    }
+    var ths = table.querySelectorAll("thead th");
+    var col = -1;
+    Array.prototype.forEach.call(ths, function (th, i) { if (th.textContent.trim() === COL_TEXT) col = i; });
+    var tbody = table.tBodies[0];
+    if (col < 0 || !tbody) return;
+
+    var th = ths[col];
+    var original = Array.prototype.slice.call(tbody.rows);
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "sort-btn";
+    btn.title = "升序 = 越接近/越深入强力买入区越靠前";
+    btn.innerHTML = COL_TEXT + ' <span class="sort-ind" aria-hidden="true">' + LABELS[0] + "</span>";
+    th.textContent = "";
+    th.appendChild(btn);
+    th.setAttribute("aria-sort", ARIA[0]);
+
+    function val(row) {
+      var cell = row.cells[col];
+      var m = cell ? cell.textContent.match(/[-+]?\d+(\.\d+)?/) : null;
+      return m ? parseFloat(m[0]) : null;
+    }
+
+    var state = 0;
+    function apply(s) {
+      state = s;
+      var rows = original.slice();
+      if (state) {
+        var dir = state === 1 ? 1 : -1;
+        rows.sort(function (a, b) {
+          var va = val(a), vb = val(b);
+          if (va === null && vb === null) return 0;
+          if (va === null) return 1;      // 无值恒沉底，不随方向翻转
+          if (vb === null) return -1;
+          return (va - vb) * dir;
+        });
+      }
+      rows.forEach(function (r) { tbody.appendChild(r); });
+      btn.querySelector(".sort-ind").textContent = LABELS[state];
+      th.setAttribute("aria-sort", ARIA[state]);
+    }
+    btn.addEventListener("click", function () { apply((state + 1) % 3); });
+    apply(1);   // 默认升序：离强力买入区最近的排最前
+  });
+})();
+</script>
+
 <style>
   /* 侧栏：返回链 + tab 列表(监控总览也是其中一项)——纯导航 */
   .dash-rail { position: sticky; top: 50px; align-self: start; display: flex; flex-direction: column; gap: 0.55em; }
@@ -265,6 +497,42 @@
     font-size: 0.85em; text-decoration: none;
   }
   .refresh-btn:hover { background: #1e4a96; }
+  button.refresh-btn { border: none; cursor: pointer; font: inherit; font-size: 0.85em; }
+  button.refresh-btn:disabled { background: #8aa6d6; cursor: default; }
+  .refresh-mini { font-size: 0.75em; color: #666; line-height: 1.45; }
+  .refresh-mini .t-err, .refresh-panel .t-err { color: #c0392b; }
+  .rf-bar { height: 5px; background: #e6eaf0; border-radius: 3px; overflow: hidden; margin: 4px 0; }
+  .rf-bar-fill { height: 100%; width: 0; background: #2a5db0; transition: width 0.4s; }
+  .rf-bar.bar-warn .rf-bar-fill, .is-warn .rf-bar-fill { background: #d4a017; }
+  .rf-bar.bar-err .rf-bar-fill, .is-failed .rf-bar-fill { background: #c0392b; }
+  .is-ok .rf-bar-fill { background: #1a7f5a; }
+  .is-running .rf-bar-fill { background: #2a5db0; }
+  .refresh-panel {
+    border: 1px solid #dfe5ee; border-left: 4px solid #2a5db0; border-radius: 6px;
+    padding: 0.6em 1em 0.8em; margin: 0 0 1.2em; background: #fbfcfe; font-size: 0.88em;
+  }
+  .refresh-panel.is-ok { border-left-color: #1a7f5a; }
+  .refresh-panel.is-warn { border-left-color: #d4a017; background: #fffdf5; }
+  .refresh-panel.is-failed { border-left-color: #c0392b; background: #fff8f7; }
+  .rf-head { display: flex; align-items: center; gap: 0.6em; flex-wrap: wrap; }
+  .rf-meta { color: #777; font-size: 0.92em; }
+  .rf-spacer { flex: 1; }
+  .rf-chips { margin: 0.3em 0; }
+  .chip { display: inline-block; padding: 0 0.55em; border-radius: 9px; font-size: 0.85em; margin-right: 0.3em; }
+  .chip.st-ok { background: #e3f3ec; color: #1a7f5a; }
+  .chip.st-running { background: #e7eefb; color: #2a5db0; }
+  .chip.st-warn { background: #fdf1d3; color: #946200; }
+  .chip.st-err { background: #fbe1de; color: #c0392b; }
+  .chip.st-skip { background: #eee; color: #666; }
+  .rf-error { color: #c0392b; white-space: pre-wrap; margin: 0.3em 0; }
+  .rf-table { border-collapse: collapse; width: 100%; font-size: 0.92em; margin-top: 0.5em; }
+  .rf-table th, .rf-table td { border: 1px solid #e6e6e6; padding: 4px 8px; text-align: left; vertical-align: top; }
+  .rf-table th { background: #f3f5f8; }
+  .rf-table tr.st-err td { background: #fff3f1; }
+  .rf-table tr.st-warn td { background: #fffaeb; }
+  .rf-table tr.st-running td { background: #f1f5fd; }
+  .rf-table tr.st-pending td, .rf-table tr.st-skip td { color: #999; }
+  .refresh-panel[hidden], .refresh-mini[hidden], .rf-table[hidden], .rf-error[hidden] { display: none; }
   .monitor-btn {
     display: inline-block; padding: 0.3em 0.8em; cursor: pointer;
     background: #1a7f5a; color: #fff; border: none; border-radius: 4px;
@@ -297,9 +565,18 @@
   .mini-btn.discard-one { border-color: #c0392b; color: #c0392b; }
   .thesis-review { font-size: 0.85em; color: #b45309; background: #fff7ed; padding: 6px 10px; border-radius: 4px; }
   .dash-body table { border-collapse: collapse; width: 100%; font-size: 0.88em; margin: 0.75em 0; }
+  /* 决策清单 12 列，窄屏交给容器横向滚动，别把整页撑破 */
+  .dash-body .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
   .dash-body th, .dash-body td { border: 1px solid #e0e0e0; padding: 6px 10px; text-align: left; }
   .dash-body th { background: #f5f5f5; font-weight: 600; }
   .dash-body tr:hover { background: #fafafa; }
+  .dash-body .sort-btn {
+    background: none; border: none; padding: 0; cursor: pointer;
+    font: inherit; font-weight: 600; color: inherit; white-space: nowrap;
+  }
+  .dash-body .sort-btn:hover { color: #2a5db0; }
+  .dash-body .sort-btn:focus-visible { outline: 2px solid #2a5db0; outline-offset: 2px; }
+  .dash-body .sort-ind { color: #999; font-size: 0.85em; }
   .dash-body h2 { font-size: 1.05em; margin-top: 2em; border-bottom: 1px solid #e8e8e8; padding-bottom: 4px; }
   .dash-body h3 { font-size: 0.95em; margin-top: 1.5em; color: #222; }
   .dash-body blockquote { color: #666; border-left: 3px solid #ddd; margin: 0.5em 0; padding: 4px 12px; font-size: 0.88em; }

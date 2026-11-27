@@ -48,6 +48,7 @@ research-topic → 01-build-roadmap → 02-gather-materials → 03-extract → 0
 - **中文进度名**（web 三处共用，`topic.py:STAGE_PHASE_NAMES`）：`["立项","规划","收料","抽取","合成","评审","完成"]`——把细 stage 收敛成 7 个读者看得懂的大阶段。
 - **`-pending` / `-reopen` 后缀**：同阶段的子态。`01-roadmap-pending`=待跑规划；`01-roadmap-reopen`=thesis 升版后 reverse-check 发现 roadmap 漏 K#，路由回 `02-gather-materials`。
 - **旁支 workflow**（不在主线，按需触发）：`06-daily-monitor`（每日巡检）、`07-drilldown`（深挖单个命门）。
+- **上游 workflow `08-radar`**（行业雷达，在 00 之前）：根据世界局势 + 行业跟踪筛出 1–2 年可能 5 倍的行业，状态机 观察→升温→立项→淘汰，立项时调 `create_topic(..., 'industry', ...)` 交给主线。数据在 `prism/radar/`，脚本 `prism/scripts/radar.py`。设计见 `docs/superpowers/specs/2026-10-31-prism-radar-design.md`。
 - **四类 type 的 stage 流**（`topic.py:next_stage`）：industry/arena/company/macro 第 6 阶段统一为 `05-critic-review`——company 必跑 critic 才能 done；industry/arena/macro critic 可选（对话跑评审或 web 点「完成」均可 done）。company 比其余多一个 `00-quality-screen`（红线门控）。
 
 ## 1.4 四种 topic 类型 + 类型 tier

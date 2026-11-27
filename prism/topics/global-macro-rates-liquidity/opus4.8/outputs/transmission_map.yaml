@@ -1,22 +1,23 @@
 slug: global-macro-rates-liquidity
 variant: opus4.8
-generated: '2026-07-28T09:15:00+00:00'
+generated: '2026-11-01T06:30:00+00:00'
 regime:
   rates:
-    state: 高位/官方市场长端同向再上·再通胀式熊陡
-    note: 10Y4.69(+31bp)、10Y实际利率2.43%(周期新高,+27bp)、期限溢价0.78(+9bp)、2s10s+34bp走陡;油价反弹84.4;v3牛平背离消解,久期重新不友好;中10Y1.73低位偏松
-    confidence: 7
+    state: 重启加息·官方市场双鹰加码·长端尖峰后高位震荡
+    note: Fed 2026-09-17加息25bp至3.75-4.00%;点阵图3.8→4.1;FedWatch年内-1.76次/零降息;10Y峰5.31@10-05→4.98、实际利率峰2.95→2.63(仍高于v4的2.43);期限溢价0.94新高;2s10s+38;5y5y反降2.22(远端通胀预期锚定=Fed信誉完好);中10Y1.65续降
+    confidence: 8
   liquidity:
-    state: 偏松但缓冲抽干·SOFR-IORB咬合
-    note: 美NFCI-0.55更松、净流动性5.92万亿续升,但RRP抽干至近零(13.8亿)、SOFR-IORB向0咬合(binding driver黄灯)、IG起步走阔0.80、MOVE解压77;中宽货币紧信用、信贷脉冲仍负-1.85
-    confidence: 6
+    state: 由松转紧第一阶段·资金面已咬合
+    note: SOFR-IORB转正+4bp(binding红灯);净流动性5.92→5.75万亿首降(TGA回升至1万亿抽水);HY2.79→3.26(峰3.40)离开地板、IG0.89;NFCI-0.55→-0.49收紧中;MOVE77→100;中宽货币紧信用+PMI破线49.3、社融7.1/M1
+      7.2续降
+    confidence: 7
   fx:
-    state: 人民币企稳偏强
-    note: USDCNY6.772走强、中间价6.793更强、逆周期因子越带;广义美元微弱120.7;利差走阔至-296bp而人民币反升(套利链失灵印证);北向成交塌+南向转负=外资参与度收缩;日元carry163.7再越带
-    confidence: 6
-  composite: 中美背离延续,美端本轮从"反通胀降温+长端牛平"翻转为"再通胀式利率再上+熊陡"(10Y4.69/实际利率2.43创新高/油价反弹/劳动力再走强);流动性仍偏松但RRP抽干、SOFR-IORB咬合=没有减震器的宽松;脆弱度high已在利率+vol轴兑现;人民币反企稳偏强(v3判贬被证伪)。组合偏防御、久期风险重回利率端,真雷从"可能被刺破"转为"利率+vol轴已被刺破,看是否蔓延到信用/股票/carry"
-  conviction: 6
-  quadrant: 过热（再通胀风险回升）
+    state: 人民币真强·PBoC逆向压升值
+    note: USDCNY6.77→6.656(+1.7%)、离岸更强;中间价偏离+0.058越带近倍=PBoC压升值(v4+0.025同向被误读为顶贬,本版勘误);9月结售汇顺差561.6亿美元=真驱动;利差-333bp而人民币升=套利链彻底失效;广义美元121.3微升;日元carry已平仓一轮(163.9→153.5)
+    confidence: 5
+  composite: 中美背离加剧:美端从"实际利率主导熊陡"升级为"Fed重启加息+油价冲击+信用/资金面/债vol兑现"的再紧缩体制;10月初利率尖峰已回吐但政策把底部抬高25bp;五层缓冲破四层,仅股票波动(VIX17)未破;中国宽货币紧信用+制造业转收缩、PPI输入型冲高;人民币真强(资金流驱动)、PBoC在拉缰绳。组合偏防御、压久期、压信用β;USD营收折算标的转逆风
+  conviction: 7
+  quadrant: 过热（向滞胀边缘倾斜·油价供给冲击）
   fragility: high
 holdings:
 - slug: cn-kweichow-moutai-600519
@@ -27,7 +28,7 @@ holdings:
   liquidity_beta: mid
   exposure_score: mid
   regime_favor:
-  - 人民币企稳偏强
+  - 人民币真强(6.656)
   - 中国宽货币/低利率抬红利估值锚
   regime_hurt:
   - 中国紧信用/内需走弱
@@ -35,7 +36,7 @@ holdings:
   plain: 人民币内需防御票,几乎无美元暴露;估值已低、盈利稳,主看国内流动性与风险偏好;本轮美熊陡/实际利率再上对其基本无直接影响,人民币偏强略利
   source: macro_synth
   provisional: false
-  as_of_regime: v4
+  as_of_regime: v5
 - slug: cn-luzhou-laojiao
   display_name: 泸州老窖
   duration: mid
@@ -44,7 +45,7 @@ holdings:
   liquidity_beta: mid
   exposure_score: mid
   regime_favor:
-  - 人民币企稳偏强
+  - 人民币真强(6.656)
   - 中国低利率(10Y1.73)抬红利估值锚、高股息率利差吸引
   regime_hurt:
   - 中国紧信用(信贷脉冲-1.85)/社零弱→白酒需求端逆风
@@ -53,7 +54,7 @@ holdings:
     已改名)
   source: macro_synth
   provisional: false
-  as_of_regime: v4
+  as_of_regime: v5
 - slug: cn-popmart
   display_name: 泡泡玛特
   duration: long
@@ -62,15 +63,16 @@ holdings:
   liquidity_beta: high
   exposure_score: high
   regime_favor:
-  - 人民币企稳偏强(港股/中概外资流出压力缓)
+  - 人民币真强(6.656)(港股/中概外资流出压力缓)
   - 风险偏好回升
   regime_hurt:
-  - 美实际利率2.43%创新高(港元盯美元→估值硬约束加剧)
+  - Fed 2026-09-17重启加息(3.75-4.00%)+零降息=贴现率底部抬高
+  - 美实际利率2.63%(10月峰2.95)高位(港元盯美元→估值硬约束加剧)
   - 流动性收紧/低波动反转/carry平仓
-  plain: 高PE成长(贴现率渠道)+港股风险偏好票;港元盯美元→10Y实际利率2.43%(本轮+27bp)是加剧的估值硬约束;人民币偏强略缓外资压力,但碰上carry平仓/vol解压最先挨打
+  plain: 高PE成长(贴现率渠道)+港股风险偏好票;港元盯美元→10Y实际利率2.63%(本轮+27bp)是加剧的估值硬约束;人民币偏强略缓外资压力,但碰上carry平仓/vol解压最先挨打
   source: macro_synth
   provisional: false
-  as_of_regime: v4
+  as_of_regime: v5
 - slug: pinduoduo
   display_name: 拼多多
   duration: mid
@@ -79,7 +81,7 @@ holdings:
   liquidity_beta: high
   exposure_score: high
   regime_favor:
-  - 人民币企稳偏强(中概外资流出压力缓)
+  - 人民币真强(6.656)(中概外资流出压力缓)
   - 关税缓和
   regime_hurt:
   - 美实际利率再上压中概成长估值
@@ -88,7 +90,7 @@ holdings:
   plain: 中概ADR,广义美元/外资流向直接定价(汇率渠道);本轮人民币走强(6.77)是边际顺风,但北向成交塌+南向转负使外资支撑变虚,美实际利率再上是估值逆风
   source: macro_synth
   provisional: false
-  as_of_regime: v4
+  as_of_regime: v5
 - slug: global-futu
   display_name: 富途控股
   duration: long
@@ -98,15 +100,16 @@ holdings:
   exposure_score: high
   regime_favor:
   - 风险偏好回升
-  - 人民币企稳偏强
+  - 人民币真强(6.656)
   regime_hurt:
-  - 美实际利率2.43%再上压高久期估值
-  - 信用利差起步走阔(IG0.80)/carry(163.7)平仓/低波动反转
+  - Fed 2026-09-17重启加息(3.75-4.00%)+零降息=贴现率底部抬高
+  - 美实际利率2.63%高位(10月峰2.95)压高久期估值
+  - 信用利差起步走阔(IG0.89/HY3.26)/carry(156.9,已有序平仓一轮/低波动反转
   - 外资参与度收缩
-  plain: 券商=风险偏好放大器(风险偏好渠道)+中概美元暴露(汇率渠道);IG利差离开地板+MOVE解压+carry越带时交投与估值双杀,对本体制脆弱度兑现最敏感
+  plain: 券商=风险偏好放大器(风险偏好渠道)+中概美元暴露(汇率渠道);HY离开地板(3.26)+MOVE 100+carry平仓时交投与估值双杀,对本体制脆弱度兑现最敏感
   source: macro_synth
   provisional: false
-  as_of_regime: v4
+  as_of_regime: v5
 - slug: us-robinhood
   display_name: Robinhood
   duration: mid
@@ -119,12 +122,13 @@ holdings:
   - 美金融条件偏松(NFCI-0.55)
   - 散户活跃+短端高利率支撑净息
   regime_hurt:
+  - Fed 2026-09-17重启加息(3.75-4.00%)+零降息=贴现率底部抬高
   - 信用利差走阔(IG起步)/MOVE解压
   - 风险偏好走弱/carry平仓踩踏
   plain: 美元本币,=美国流动性与风险偏好纯多头;NFCI仍松是顺风,但RRP抽干+SOFR-IORB咬合+VIX18.6抬升时高β券商先跌;短端3.50-3.75支撑利息收入
   source: macro_synth
   provisional: false
-  as_of_regime: v4
+  as_of_regime: v5
 - slug: cn-yuanli-heng-688499
   display_name: 利元亨
   duration: long
@@ -135,15 +139,16 @@ holdings:
   regime_favor:
   - 中国宽货币转宽信用
   - 风险偏好回升
-  - 人民币企稳偏强
+  - 人民币真强(6.656)
   regime_hurt:
+  - Fed 2026-09-17重启加息(3.75-4.00%)+零降息=贴现率底部抬高
   - 中国紧信用持续(信贷脉冲-1.85)
-  - 美实际利率2.43%高位(间接压高久期)
+  - 美实际利率2.63%高位(间接压高久期)
   - 流动性收紧
   plain: 高久期锂电设备成长(贴现率渠道);受中国宽松托底但需宽货币传导到宽信用才反转,本轮信贷脉冲仍负+美实际利率再上是双压制
   source: macro_synth
   provisional: false
-  as_of_regime: v4
+  as_of_regime: v5
 - slug: cn-leadex-300450
   display_name: 先导智能
   duration: long
@@ -154,15 +159,16 @@ holdings:
   regime_favor:
   - 中国宽货币转宽信用
   - 风险偏好回升
-  - 人民币企稳偏强
+  - 人民币真强(6.656)
   regime_hurt:
+  - Fed 2026-09-17重启加息(3.75-4.00%)+零降息=贴现率底部抬高
   - 中国紧信用持续(信贷脉冲-1.85)
-  - 美实际利率2.43%高位(间接压高久期)
+  - 美实际利率2.63%高位(间接压高久期)
   - 流动性收紧
   plain: 高久期顺周期成长(贴现率+风险偏好渠道);受中国宽松托底,但需宽货币真传导到宽信用才反转,本轮信贷脉冲仍负+美实际利率再上压制加深
   source: macro_synth
   provisional: false
-  as_of_regime: v4
+  as_of_regime: v5
 - slug: us-micron-mu
   display_name: 美光科技 (Micron, MU)
   duration: long
@@ -175,14 +181,15 @@ holdings:
   - 金融条件偏松(NFCI-0.55)
   - 再通胀式增长强(周期性内存需求)
   regime_hurt:
-  - 美实际利率2.43%创新高(压高倍数,本轮rate_beta升至high)
+  - Fed 2026-09-17重启加息(3.75-4.00%)+零降息=贴现率底部抬高
+  - 美实际利率2.63%(10月峰2.95)高位(压高倍数,本轮rate_beta升至high)
   - risk-off/MOVE解压/低波动反转
   - AI capex 2027 减速
   - 强美元+对华地缘(CAC禁令/CXMT)
-  plain: 高β AI内存周期股:risk-on顺风、缓冲薄;本轮实际利率+27bp至2.43%从"边际松"翻为逆风,AI capex拐点仍是最大尾部;USD功能货币、直接CNY敞口低但地缘(CAC/CXMT)高
+  plain: 高β AI内存周期股:risk-on顺风、缓冲薄;本轮实际利率+27bp至2.63%从"边际松"翻为逆风,AI capex拐点仍是最大尾部;USD功能货币、直接CNY敞口低但地缘(CAC/CXMT)高
   source: macro_synth
   provisional: false
-  as_of_regime: v4
+  as_of_regime: v5
 - slug: us-eli-lilly
   display_name: 礼来 (LLY)
   duration: long
@@ -194,13 +201,14 @@ holdings:
   - 防御性医疗需求(GLP-1结构性放量与周期弱相关)
   - franchise定价权抗通胀(再通胀环境相对占优)
   regime_hurt:
-  - 美实际利率2.43%创新高压长久期成长估值倍数(本轮逆风加剧)
+  - Fed 2026-09-17重启加息(3.75-4.00%)+零降息=贴现率底部抬高
+  - 美实际利率2.63%(10月峰2.95)高位压长久期成长估值倍数(本轮逆风加剧)
   - risk-on脆弱:任何readout/指引miss放大回撤
   - 强美元拖累~40%海外营收折算
-  plain: 长久期高估值成长股:10Y实际利率2.43%(本轮+27bp)是加剧的估值倍数逆风,医疗需求防御性+GLP-1结构性放量+定价权抗通胀部分对冲;命门在增速换挡而非宏观,故exposure中
+  plain: 长久期高估值成长股:10Y实际利率2.63%(本轮+27bp)是加剧的估值倍数逆风,医疗需求防御性+GLP-1结构性放量+定价权抗通胀部分对冲;命门在增速换挡而非宏观,故exposure中
   source: macro_synth
   provisional: false
-  as_of_regime: v4
+  as_of_regime: v5
 - slug: cn-momenta
   display_name: Momenta 魔门塔 (06880)
   duration: long
@@ -209,16 +217,17 @@ holdings:
   usd_exposure: low
   exposure_score: high
   regime_favor:
-  - 人民币企稳偏强+外资参与(利港股流动性与基石认购)
+  - 人民币真强(6.656)+外资参与(利港股流动性与基石认购)
   - 美risk-on亢奋(短期IPO情绪/稀缺溢价顺风)
   regime_hurt:
-  - 美10Y实际利率2.43%创新高(高久期/pre-profit成长估值硬天花板加剧)
+  - Fed 2026-09-17重启加息(3.75-4.00%)+零降息=贴现率底部抬高
+  - 美10Y实际利率2.63%(10月峰2.95)高位(高久期/pre-profit成长估值硬天花板加剧)
   - risk-on脆弱+CAPE39.4+MOVE解压(投机标的先被杀,首日破发放大)
   - 恒科逆风+智驾被资本冷落
-  plain: 高久期pre-profit成长IPO:实际利率创新高压估值分母+风险偏好脆弱放大破发;人民币企稳偏强与外资参与仅薄顺风,对风险偏好/carry尾部极敏感
+  plain: 高久期pre-profit成长IPO:实际利率2.63%(10月峰2.95)高位压估值分母+风险偏好脆弱放大破发;人民币真强(6.656)与外资参与仅薄顺风,对风险偏好/carry尾部极敏感
   source: macro_synth
   provisional: false
-  as_of_regime: v4
+  as_of_regime: v5
 - slug: cn-baili-688506
   display_name: 百利天恒
   duration: long
@@ -229,15 +238,16 @@ holdings:
   regime_favor:
   - 风险偏好回升(创新药BD情绪)
   - 中国宽货币(资产荒推高成长估值)
-  - 人民币企稳偏强
+  - 人民币真强(6.656)
   regime_hurt:
-  - 美实际利率2.43%创新高(pre-profit创新药久期极长,估值分母硬约束加剧)
+  - Fed 2026-09-17重启加息(3.75-4.00%)+零降息=贴现率底部抬高
+  - 美实际利率2.63%(10月峰2.95)高位(pre-profit创新药久期极长,估值分母硬约束加剧)
   - risk-on脆弱/MOVE解压(高波动生物科技先杀)
   - 人民币走强(海外BD里程碑/授权款美元计价折算减值)
-  plain: A股高久期pre-profit创新药:现金流极远置,10Y实际利率2.43%是加剧的估值硬约束(贴现率渠道最敏感);BD授权款美元暴露、人民币走强反成折算逆风;命门在管线读出但宏观放大波动
+  plain: A股高久期pre-profit创新药:现金流极远置,10Y实际利率2.63%是加剧的估值硬约束(贴现率渠道最敏感);BD授权款美元暴露、人民币走强反成折算逆风;命门在管线读出但宏观放大波动
   source: macro_synth
   provisional: false
-  as_of_regime: v4
+  as_of_regime: v5
 - slug: cn-hengrui-600276
   display_name: 恒瑞医药
   duration: long
@@ -248,7 +258,7 @@ holdings:
   regime_favor:
   - 防御性医疗需求(与经济周期弱相关)
   - 中国宽货币/资产荒(红利+成长兼具)
-  - 人民币企稳偏强
+  - 人民币真强(6.656)
   regime_hurt:
   - 美实际利率高位(长久期成长估值倍数间接逆风)
   - 中国紧信用/内需走弱(集采+需求端)
@@ -256,7 +266,7 @@ holdings:
   plain: A股创新药龙头,盈利稳+管线厚,久期长但非pre-profit;人民币内需为主、美元暴露低,受美利率间接;主看国内医药政策与需求,exposure_score中
   source: macro_synth
   provisional: false
-  as_of_regime: v4
+  as_of_regime: v5
 - slug: cn-wuxixdc-02268
   display_name: 药明合联
   duration: long
@@ -268,14 +278,15 @@ holdings:
   - 全球生物药外包(ADC)结构性放量
   - 风险偏好回升(港股成长)
   regime_hurt:
-  - 人民币走强(海外美元收入折算减值,本轮汇率逆风翻向)
-  - 美实际利率2.43%创新高(高久期CDMO成长)
+  - Fed 2026-09-17重启加息(3.75-4.00%)+零降息=贴现率底部抬高
+  - 人民币走强(海外美元收入折算减值,v5人民币真强+1.7%加深)
+  - 美实际利率2.63%(10月峰2.95)高位(高久期CDMO成长)
   - 对华生物地缘尾部(BIOSECURE类)
   - risk-on脆弱/MOVE解压
-  plain: 港股ADC/CDMO外包,全球美元收入占比高(汇率渠道)+高久期成长(贴现率渠道);本轮人民币走强变折算逆风+实际利率2.43%双压;BIOSECURE类地缘是特有尾部
+  plain: 港股ADC/CDMO外包,全球美元收入占比高(汇率渠道)+高久期成长(贴现率渠道);v5人民币真强(+1.7%)折算逆风加深+实际利率2.63%双压;BIOSECURE类地缘是特有尾部
   source: macro_synth
   provisional: false
-  as_of_regime: v4
+  as_of_regime: v5
 - slug: cn-hengerda-300946
   display_name: 恒而达 (Hengerda)
   duration: long
@@ -286,7 +297,7 @@ holdings:
   regime_favor:
   - 中国宽货币转宽信用
   - 顺周期资本开支/人形机器人PRS量产逻辑
-  - 人民币企稳偏强
+  - 人民币真强(6.656)
   regime_hurt:
   - 中国紧信用持续(信贷脉冲-1.85)
   - 风险偏好走弱(PE212极高估值先杀)
@@ -294,7 +305,7 @@ holdings:
   plain: A股高PE(212)磨床+PRS成长制造;人民币计价、美元暴露低,美利率仅间接;高久期对国内风险偏好/流动性极敏感,真驱动是国内宽货币能否传导到宽信用+制造资本开支;US侧regime不直接触及故exposure中
   source: macro_synth
   provisional: false
-  as_of_regime: v4
+  as_of_regime: v5
 - slug: cn-wuzhou-xinchun-603667
   display_name: 五洲新春 (Wuzhou Xinchun)
   duration: long
@@ -305,7 +316,7 @@ holdings:
   regime_favor:
   - 中国宽货币转宽信用
   - 顺周期资本开支/PRS-T链二供弹性
-  - 人民币企稳偏强
+  - 人民币真强(6.656)
   regime_hurt:
   - 中国紧信用持续(信贷脉冲-1.85)
   - 风险偏好走弱(PE300极高估值先杀)
@@ -313,7 +324,7 @@ holdings:
   plain: A股高PE(300)轴承+PRS二供成长;主内需+泰国工厂含部分出口美元敞口;高久期对国内风险偏好/流动性极敏感,真驱动国内宽信用传导+制造复苏;US侧regime间接故exposure中
   source: macro_synth
   provisional: false
-  as_of_regime: v4
+  as_of_regime: v5
 - slug: cn-montage-688008
   display_name: 澜起科技
   duration: long
@@ -325,13 +336,14 @@ holdings:
   - risk-on/流动性宽松(半导体动量龙头最受益)
   - 再通胀式增长强(周期性内存接口需求)
   regime_hurt:
-  - 美实际利率2.43%创新高(三位数PE无估值缓冲,参Astera单日-12%)
+  - Fed 2026-09-17重启加息(3.75-4.00%)+零降息=贴现率底部抬高
+  - 美实际利率2.63%(10月峰2.95)高位(三位数PE无估值缓冲,参Astera单日-12%)
   - risk-off急杀/MOVE解压/流动性收紧
   - 人民币走强(72%境外USD营收折算缩水+H股USD募资汇兑)
   plain: 高毛利fabless内存接口寡头,72%境外USD收入;AI半导体高PE动量龙头,涨时领涨、跌时零估值缓冲领跌;本轮人民币走强变营收折算逆风,实际利率再上压三位数PE。已复核确认自注册标签
   source: self_registered
   provisional: false
-  as_of_regime: v4
+  as_of_regime: v5
 - slug: us-coinbase
   display_name: Coinbase (COIN)
   duration: long
@@ -344,13 +356,14 @@ holdings:
   - 流动性宽松/加密周期回暖
   - 高利率维持(短端支撑稳定币利息收入)
   regime_hurt:
+  - Fed 2026-09-17重启加息(3.75-4.00%)+零降息=贴现率底部抬高
   - risk-off/脆弱性刺破(加密高beta首当其冲)
-  - 实际利率2.43%创新高压长久期估值
+  - 实际利率2.63%(10月峰2.95)高位压长久期估值
   - MOVE解压/carry平仓等尾部去杠杆
-  plain: 加密高beta(3.35)长久期资产:风险偏好/流动性是总开关(liquidity_us载重),实际利率2.43%(本轮+27bp)压估值,短端Fed3.50-3.75支撑稳定币利息但深度降息会反噬息差。已复核确认
+  plain: 加密高beta(3.35)长久期资产:风险偏好/流动性是总开关(liquidity_us载重),实际利率2.63%(本轮+27bp)压估值,短端Fed3.50-3.75支撑稳定币利息但深度降息会反噬息差。已复核确认
   source: self_registered
   provisional: false
-  as_of_regime: v4
+  as_of_regime: v5
 - slug: us-spacex-spcx
   display_name: SpaceX (SPCX)
   duration: long
@@ -362,13 +375,14 @@ holdings:
   - risk-on亢奋+散户/指数纳入溢价
   - 流动性条件偏松(NFCI-0.55)
   regime_hurt:
-  - 美实际利率2.43%创新高抬贴现率(本轮从"牛平利好"翻为逆风)
+  - Fed 2026-09-17重启加息(3.75-4.00%)+零降息=贴现率底部抬高
+  - 美实际利率2.63%(10月峰2.95)高位抬贴现率(本轮从"牛平利好"翻为逆风)
   - 脆弱度high兑现中(MOVE解压/carry越带)被risk-off刺破
-  - 信用利差起步走阔(IG0.80)/风险偏好退潮
-  plain: 深度负FCF至2029的长久期故事股:贴现率与风险偏好双高敏——本轮实际利率+27bp至2.43%从顺风翻逆风,MOVE解压+carry越带下终值主导+散户溢价标的杀估值最猛。已复核并改写(v3"长端牛平利好"已翻转)
+  - 信用利差起步走阔(IG0.89/HY3.26)/风险偏好退潮
+  plain: 深度负FCF至2029的长久期故事股:贴现率与风险偏好双高敏——本轮实际利率+27bp至2.63%从顺风翻逆风,MOVE解压+carry越带下终值主导+散户溢价标的杀估值最猛。已复核并改写(v3"长端牛平利好"已翻转)
   source: self_registered
   provisional: false
-  as_of_regime: v4
+  as_of_regime: v5
 - slug: us-palantir-pltr
   display_name: Palantir (PLTR)
   duration: long
@@ -380,13 +394,14 @@ holdings:
   - risk-on/流动性充裕
   - 散户+被动流回补
   regime_hurt:
-  - 利率再加速/实际利率2.43%创新高(本轮兑现)
+  - Fed 2026-09-17重启加息(3.75-4.00%)+零降息=贴现率底部抬高
+  - 利率再加速/实际利率2.63%(10月峰2.95)高位(本轮兑现)
   - risk-off/MOVE解压/VIX抬升
   - 极端估值均值回归/de-rating
-  plain: 极端估值(60x PS/41x fwd)长久期成长股:贴现率+风险偏好双高敏感,本轮实际利率+27bp至2.43%高位与risk-on脆弱兑现共存,倍数压缩风险最大。已复核确认(regime_hurt"实际利率上行"本轮正兑现)
+  plain: 极端估值(60x PS/41x fwd)长久期成长股:贴现率+风险偏好双高敏感,本轮实际利率+27bp至2.63%高位与risk-on脆弱兑现共存,倍数压缩风险最大。已复核确认(regime_hurt"实际利率上行"本轮正兑现)
   source: self_registered
   provisional: false
-  as_of_regime: v4
+  as_of_regime: v5
 - slug: cn-xingye-silver-tin
   display_name: 兴业银锡
   duration: long
@@ -399,13 +414,15 @@ holdings:
   - 弱美元(广义美元微降120.7)
   - 风险偏好上行
   regime_hurt:
-  - 实际利率2.43%创新高(本轮金融属性白银逆风加剧)
+  - Fed 2026-09-17重启加息(3.75-4.00%)+零降息=贴现率底部抬高
+  - 实际利率2.63%(10月峰2.95)高位(本轮金融属性白银逆风加剧)
   - 全球衰退致工业需求萎缩
   - 流动性收紧
-  plain: 银锡以美元计价+白银强金融属性:本轮再通胀/油价反弹利工业金属,但实际利率+27bp至2.43%是白银金融属性的加剧逆风(方向对冲);实际利率上行+需求萎缩仍是主杀。已复核并改写(本轮实际利率翻向逆风)
+  - 人民币真强(+1.7%)→USD营收折算逆风加深
+  plain: 银锡以美元计价+白银强金融属性:本轮再通胀/油价反弹利工业金属,但实际利率+27bp至2.63%是白银金融属性的加剧逆风(方向对冲);实际利率上行+需求萎缩仍是主杀。已复核并改写(本轮实际利率翻向逆风)
   source: self_registered
   provisional: false
-  as_of_regime: v4
+  as_of_regime: v5
 - slug: cn-hymson-688559
   display_name: 海目星激光
   duration: long
@@ -425,7 +442,7 @@ holdings:
   plain: 国产替代+电池capex周期股+固态期权;强风险偏好/流动性驱动的小盘成长,对锂电扩产景气与固态叙事高度敏感;本轮人民币走强对出海毛利折算转逆风,利率敏感度中等。已复核并改写
   source: self_registered
   provisional: false
-  as_of_regime: v4
+  as_of_regime: v5
 - slug: us-viking-vktx
   display_name: Viking Therapeutics (VKTX)
   duration: long
@@ -437,13 +454,13 @@ holdings:
   - 流动性宽松(NFCI-0.55)
   - 风险偏好上行(risk-on)
   regime_hurt:
-  - 实际利率2.43%创新高(本轮加息式熊陡兑现,超长久期杀估值)
+  - 实际利率2.63%(10月峰2.95)高位(本轮加息式熊陡兑现,超长久期杀估值)
   - MOVE解压/流动性收紧
   - 风险偏好下行(risk-off)
   plain: 临床期无收入生物科技=超长久期资产,价值几乎全在2027+ pivotal读出后的远期现金流/并购期权;贴现率与风险偏好双敏感,本轮实际利率再上+熊陡环境下spec小盘biotech杀估值最狠。已复核确认(regime_hurt"实际利率上行"正兑现)
   source: self_registered
   provisional: false
-  as_of_regime: v4
+  as_of_regime: v5
 - slug: us-structure-gpcr
   display_name: Structure Therapeutics (GPCR)
   duration: long
@@ -455,13 +472,14 @@ holdings:
   - 风险偏好回升(risk-on)
   - 流动性宽松
   regime_hurt:
-  - 实际利率2.43%创新高(本轮兑现,超长久期rNPV杀估值)
+  - Fed 2026-09-17重启加息(3.75-4.00%)+零降息=贴现率底部抬高
+  - 实际利率2.63%(10月峰2.95)高位(本轮兑现,超长久期rNPV杀估值)
   - risk-off/生物科技估值杀/MOVE解压
   - 流动性收紧
   plain: pre-revenue临床期biotech,现金流远在2029/30后→超长久期,贴现率与风险偏好双高敏感;估值=管线rNPV,本轮实际利率再上直接杀估值。已复核确认
   source: self_registered
   provisional: false
-  as_of_regime: v4
+  as_of_regime: v5
 - slug: us-tesla
   display_name: 特斯拉 Tesla (US_TSLA)
   duration: long
@@ -472,13 +490,14 @@ holdings:
   regime_favor:
   - risk-on/流动性宽松
   regime_hurt:
-  - 实际利率2.43%创新高(超长久期期权股杀估值,本轮兑现)
+  - Fed 2026-09-17重启加息(3.75-4.00%)+零降息=贴现率底部抬高
+  - 实际利率2.63%(10月峰2.95)高位(超长久期期权股杀估值,本轮兑现)
   - risk-off/信用利差走阔(IG起步)
   - 强美元期(本轮广义美元微弱略缓)
-  plain: 346x期权定价的超长久期成长股:实际利率与风险偏好是估值主导变量,本轮实际利率+27bp至2.43%是加剧逆风;基本面(汽车+能源)对利率不敏感但期权部分极敏感。已复核确认
+  plain: 346x期权定价的超长久期成长股:实际利率与风险偏好是估值主导变量,本轮实际利率+27bp至2.63%是加剧逆风;基本面(汽车+能源)对利率不敏感但期权部分极敏感。已复核确认
   source: self_registered
   provisional: false
-  as_of_regime: v4
+  as_of_regime: v5
 - slug: us-google
   display_name: Alphabet 谷歌 (GOOGL)
   duration: long
@@ -490,13 +509,13 @@ holdings:
   - risk-on/流动性宽松
   - 现金流强、低杠杆缓冲利率冲击(相对抗跌)
   regime_hurt:
-  - 贴现率上行(10Y4.69/实际利率2.43本轮兑现)
+  - 贴现率上行(10Y 4.98、10月峰5.31;实际利率2.63、10月峰2.95)
   - risk-off/流动性收紧
   - AI资本开支周期证伪致成长溢价压缩
-  plain: 长久期成长股+AI资本开支重仓:贴现率与风险偏好双敏感;48%美国本土+52%国际,广义美元微弱本轮折算逆风略减;现金流强、低杠杆使其为megacap里相对抗利率冲击者故exposure中。已复核确认
+  plain: 长久期成长股+AI资本开支重仓:贴现率与风险偏好双敏感;48%美国本土+52%国际,人民币真强、广义美元微升(121.3);现金流强、低杠杆使其为megacap里相对抗利率冲击者故exposure中。已复核确认
   source: self_registered
   provisional: false
-  as_of_regime: v4
+  as_of_regime: v5
 - slug: us-nvidia
   display_name: 英伟达(NVDA)
   duration: long
@@ -508,13 +527,14 @@ holdings:
   - 风险偏好升/AI资本开支扩张
   - 再通胀式增长强(算力需求周期)
   regime_hurt:
-  - 贴现率上行(实际利率2.43创新高,本轮兑现)
+  - Fed 2026-09-17重启加息(3.75-4.00%)+零降息=贴现率底部抬高
+  - 贴现率上行(实际利率2.63%(10月峰2.95)高位,本轮兑现)
   - 流动性收紧/MOVE解压
   - risk-off杀高估值成长
-  plain: 长久期高beta成长龙头:风险偏好↑利好但本轮贴现率上行(实际利率+27bp至2.43)成逆风;估值对实际利率敏感,risk-off首当其冲被杀。已复核确认(v3"降息利好"本轮转为利率上行逆风)
+  plain: 长久期高beta成长龙头:风险偏好↑利好但本轮贴现率上行(实际利率+27bp至2.63)成逆风;估值对实际利率敏感,risk-off首当其冲被杀。已复核确认(v3"降息利好"本轮转为利率上行逆风)
   source: self_registered
   provisional: false
-  as_of_regime: v4
+  as_of_regime: v5
 - slug: cn-hengli-hydraulic-601100
   display_name: 恒立液压
   duration: long
@@ -525,16 +545,17 @@ holdings:
   regime_favor:
   - risk-on机器人叙事
   - 地产基建刺激
-  - 人民币企稳偏强(略缓外资压力,但压出口折算)
+  - 人民币真强(6.656)(略缓外资压力,但压出口折算)
   regime_hurt:
   - 紧缩/流动性收紧/紧信用
   - risk-off估值杀
   - 地产链下行
   - 人民币走强压出口/贸易摩擦
+  - 人民币真强(+1.7%)→USD营收折算逆风加深
   plain: 工程机械主业吃地产基建+出口(利率/汇率)；机器人期权吃risk-on流动性(高PS对流动性最敏感);本轮人民币走强对出口略逆风。已复核确认
   source: self_registered
   provisional: false
-  as_of_regime: v4
+  as_of_regime: v5
 - slug: us-ionq
   display_name: IonQ (IONQ)
   duration: long
@@ -546,13 +567,14 @@ holdings:
   - risk-on持续/主题资金流入
   - 板块逼空/期权gamma
   regime_hurt:
-  - 鹰派重定价/实际利率2.43%创新高(本轮兑现,长久期估值杀)
+  - Fed 2026-09-17重启加息(3.75-4.00%)+零降息=贴现率底部抬高
+  - 鹰派重定价/实际利率2.63%(10月峰2.95)高位(本轮兑现,长久期估值杀)
   - risk-off/MOVE解压/VIX飙升(脆弱risk-on被刺破)
   - 流动性收紧/主题资金退潮
   plain: 前盈利长久期主题股:利润在多年之后→贴现率与风险偏好双高beta;本轮鹰派+实际利率再上+脆弱risk-on体制对其估值不利,是逆风而非顺风。已复核确认(regime_hurt正兑现)
   source: self_registered
   provisional: false
-  as_of_regime: v4
+  as_of_regime: v5
 - slug: us-applovin
   display_name: AppLovin (APP)
   duration: long
@@ -564,14 +586,15 @@ holdings:
   - risk-on延续
   - 波动压缩期(本轮反向:MOVE解压中)
   regime_hurt:
-  - 长端实际利率2.43%创新高压成长股倍数(本轮兑现)
+  - Fed 2026-09-17重启加息(3.75-4.00%)+零降息=贴现率底部抬高
+  - 长端实际利率2.63%(10月峰2.95)高位压成长股倍数(本轮兑现)
   - risk-off/软件-AI板块抛售
   - 脆弱度爆发VIX跳升(18.6抬升中)
   - 强美元压RoW折算(本轮广义美元微弱略缓)
   plain: 长久期高beta(2.48)成长股:估值随10Y实际利率与风险偏好放大波动;本轮higher-for-longer+实际利率+27bp+脆弱度兑现是加剧逆风。已复核确认
   source: self_registered
   provisional: false
-  as_of_regime: v4
+  as_of_regime: v5
 - slug: cn-3sbio-01530
   display_name: 三生制药 (3SBio)
   duration: mid
@@ -581,7 +604,7 @@ holdings:
   exposure_score: mid
   regime_favor:
   - 港股风险偏好回升/BD情绪(707授权Pfizer里程碑)
-  - 人民币企稳偏强
+  - 人民币真强(6.656)
   - 防御性医疗需求(EPO/血制品有盈利)
   regime_hurt:
   - 美实际利率高位(间接压港股成长估值)
@@ -590,7 +613,7 @@ holdings:
   plain: 港股生物药,有盈利(EPO/特比澳)+707 BD期权;久期中(非纯pre-profit),受美利率间接、港股风险偏好直接;BD美元里程碑含汇率暴露。训练知识估算(无公司case,标签保守)
   source: macro_synth
   provisional: false
-  as_of_regime: v4
+  as_of_regime: v5
 - slug: cn-akeso-09926
   display_name: 康方生物 (Akeso)
   duration: long
@@ -600,16 +623,17 @@ holdings:
   exposure_score: high
   regime_favor:
   - 港股风险偏好回升(依沃西/BD情绪)
-  - 人民币企稳偏强
+  - 人民币真强(6.656)
   - 创新药BD授权催化
   regime_hurt:
-  - 美实际利率2.43%创新高(early-profit创新药久期长,估值硬约束)
+  - Fed 2026-09-17重启加息(3.75-4.00%)+零降息=贴现率底部抬高
+  - 美实际利率2.63%(10月峰2.95)高位(early-profit创新药久期长,估值硬约束)
   - risk-off/港股生物科技估值杀/MOVE解压
   - 人民币走强(Summit等海外BD美元里程碑折算)
   plain: 港股创新药,依沃西(PD-1/VEGF双抗)放量+海外BD;久期长、对贴现率与港股风险偏好双敏感;美元BD里程碑含汇率暴露。训练知识估算(无公司case,标签保守)
   source: macro_synth
   provisional: false
-  as_of_regime: v4
+  as_of_regime: v5
 - slug: cn-cambricon-688256
   display_name: 寒武纪 (688256, 思元ASIC)
   duration: long
@@ -622,13 +646,14 @@ holdings:
   - risk-on/A股流动性宽松
   - 中国宽货币(资产荒推高成长估值)
   regime_hurt:
+  - Fed 2026-09-17重启加息(3.75-4.00%)+零降息=贴现率底部抬高
   - risk-off杀高估值成长(三位数PE无缓冲)
   - 中国紧信用/流动性收紧
   - 美实际利率再上(间接压高久期成长)
   plain: A股AI芯片ASIC龙头,高PE长久期,主内需/国产替代逻辑、美元暴露低,美利率仅间接;真驱动是国内AI capex+A股风险偏好/流动性。训练知识估算(无公司case,标签保守)
   source: macro_synth
   provisional: false
-  as_of_regime: v4
+  as_of_regime: v5
 - slug: cn-hygon-688041
   display_name: 海光信息 (688041, DCU)
   duration: long
@@ -641,13 +666,14 @@ holdings:
   - risk-on/A股流动性宽松
   - 中国宽货币
   regime_hurt:
+  - Fed 2026-09-17重启加息(3.75-4.00%)+零降息=贴现率底部抬高
   - risk-off杀高估值成长
   - 中国紧信用/流动性收紧
   - 美实际利率再上(间接压高久期成长)
   plain: A股DCU/CPU AI芯片,有盈利但高PE长久期,信创国产替代逻辑、美元暴露低,美利率间接;真驱动国内AI capex+A股风险偏好。训练知识估算(无公司case,标签保守)
   source: macro_synth
   provisional: false
-  as_of_regime: v4
+  as_of_regime: v5
 - slug: cn-jcet-600584
   display_name: 长电科技
   duration: mid
@@ -666,7 +692,7 @@ holdings:
   plain: A股OSAT封测龙头(含星科金朋),海外USD营收占比高;周期股、盈利波动大,久期中;吃全球半导体周期(USD计价)+国内流动性;本轮人民币走强对海外营收折算是实质逆风(usd_exposure升至high),对半导体景气/风险偏好敏感。训练知识估算(无公司case,标签保守)
   source: macro_synth
   provisional: false
-  as_of_regime: v4
+  as_of_regime: v5
 - slug: cn-shuanglin-300100
   display_name: 双林股份 (300100)
   duration: long
@@ -685,7 +711,7 @@ holdings:
   plain: A股汽车零部件+机器人减速器期权,高PE成长;人民币计价、美元暴露低,美利率间接;高久期对国内风险偏好/流动性敏感,真驱动机器人叙事+顺周期复苏。训练知识估算(无公司case,标签保守)
   source: macro_synth
   provisional: false
-  as_of_regime: v4
+  as_of_regime: v5
 - slug: cn-tfme-002156
   display_name: 通富微电
   duration: mid
@@ -704,7 +730,7 @@ holdings:
   plain: A股OSAT封测(AMD封装核心伙伴,海外USD营收占比高);周期股、盈利波动大,久期中;吃AMD/全球算力封装(USD)+国内流动性;本轮人民币走强对海外营收折算是实质逆风(usd_exposure升至high),对半导体景气敏感。训练知识估算(无公司case,标签保守)
   source: macro_synth
   provisional: false
-  as_of_regime: v4
+  as_of_regime: v5
 - slug: jp-cover-5253
   display_name: COVER株式会社 (hololive, TSE 5253)
   duration: mid
@@ -717,13 +743,13 @@ holdings:
   - risk-on/日股散户活跃
   - 弱日元利海外(美元)营收折算
   regime_hurt:
-  - 日元carry平仓致JPY急升(163.7越带,日股回撤+海外收入折算缩水)
+  - 日元carry二次平仓→JPY急升(日股回撤+海外收入折算缩水);v5已有序平仓一轮、拥挤度缓解
   - BoJ转紧/JGB收益率上行
   - risk-off/日本成长股估值杀
-  plain: 日股VTuber内容成长(hololive),JPY计价+海外USD周边收入;独有日元carry尾部暴露——USDJPY163.7越带,carry平仓时JPY急升冲击日股+海外折算;久期中。训练知识估算(无公司case,标签保守)
+  plain: 日股VTuber内容成长(hololive),JPY计价+海外USD周边收入;独有日元carry尾部暴露——v5:USDJPY 7-9月已从163.9有序平仓到153.5、未触发日股踩踏,现回补至156.9,该尾部部分释放但未清零;久期中。训练知识估算(无公司case,标签保守)
   source: macro_synth
   provisional: false
-  as_of_regime: v4
+  as_of_regime: v5
 - slug: us-novo-nvo
   display_name: 诺和诺德 (Novo Nordisk, NVO)
   duration: long
@@ -736,13 +762,14 @@ holdings:
   - franchise定价权抗通胀(再通胀相对占优)
   - 强美元期利美元营收换DKK/EUR(本轮广义美元微弱略减)
   regime_hurt:
-  - 美实际利率2.43%创新高压长久期成长估值倍数
+  - Fed 2026-09-17重启加息(3.75-4.00%)+零降息=贴现率底部抬高
+  - 美实际利率2.63%(10月峰2.95)高位压长久期成长估值倍数
   - 竞争(LLY)+指引miss放大回撤(risk-on脆弱)
   - EUR/DKK-USD折算与ADR汇率
-  plain: GLP-1防御性pharma(Ozempic/Wegovy),DKK/EUR base+大额USD营收;长久期高估值,实际利率2.43%是估值逆风,医疗需求防御+定价权部分对冲;命门在竞争格局而非宏观故exposure中。训练知识估算(无公司case,标签保守)
+  plain: GLP-1防御性pharma(Ozempic/Wegovy),DKK/EUR base+大额USD营收;长久期高估值,实际利率2.63%是估值逆风,医疗需求防御+定价权部分对冲;命门在竞争格局而非宏观故exposure中。训练知识估算(无公司case,标签保守)
   source: macro_synth
   provisional: false
-  as_of_regime: v4
+  as_of_regime: v5
 - slug: jp-anycolor-5032
   display_name: ANYCOLOR (5032, にじさんじ)
   duration: long
@@ -751,17 +778,17 @@ holdings:
   usd_exposure: low
   exposure_score: mid
   regime_favor:
-  - 日元升值/BoJ正常化（营收96.4%国内日元、无海外折算损失，内需股相对受益）
-  - 风险偏好回升（年振幅100%+、自由流通股换手6.8x，高beta弹性大）
-  - 实际利率回落（成长股贴现率缓解，但已de-rate到EV/EBIT 6.7x故弹性有限）
+  - 日元carry已有序平仓一轮(163.9→153.5)且未触发日股踩踏=最大尾部已部分释放
+  - 营收96.4%国内日元、无海外折算损失
+  - 已de-rate到EV/EBIT 6.7x,贴现率敏感度钝化
   regime_hurt:
-  - 10Y实际利率2.43%创周期新高=估值天花板（虽PER已压到11.3x，进一步扩张受限）
-  - 日元carry(USDJPY 163.71)拥挤平仓→日股整体强制抛售，高换手高beta小盘首当其冲
-  - MOVE/VIX上行的波动解压环境不利高波动标的
-  plain: 实际利率再上压制成长股倍数扩张，但本标的已de-rate到EV/EBIT 6.7x、零负债、净现金占市值14%，贴现率敏感度已大幅钝化；真正的传导是carry平仓引发的日股系统性抛售（高换手高beta），而非基本面。营收96.4%国内日元→汇率直接暴露低。
-  as_of_regime: v4
-  source: self_registered
-  provisional: true
+  - 美实际利率2.63%(10月峰2.95)仍高位=全球成长估值天花板
+  - carry回补至156.9后若二次平仓,高换手高beta小盘首当其冲
+  - MOVE 100债vol解压环境不利高波动标的
+  plain: 传导主渠道是日元carry平仓引发的日股系统性抛售(高换手高beta),非基本面。v5:carry已有序平仓一轮且未引发日股踩踏,该尾部部分释放;估值已de-rate、净现金占市值14%,美实际利率再上对其边际影响钝化。营收96.4%国内日元→汇率直接暴露低。
+  as_of_regime: v5
+  source: macro_synth
+  provisional: false
 - slug: us-tempus
   display_name: Tempus AI (TEM)
   duration: long
@@ -770,17 +797,16 @@ holdings:
   usd_exposure: low
   exposure_score: high
   regime_favor:
-  - risk-on/流动性宽松
-  - 实际利率下行
+  - 实际利率从10月峰2.95回吐至2.63
   - 成长股风险偏好回升
   regime_hurt:
-  - 再通胀式熊陡/实际利率上行
-  - 风险偏好收缩
-  - 信用利差走阔
-  plain: 未盈利高久期成长股+持续股权/可转债再融资依赖：贴现率上行直接压估值、流动性收紧抬高再融资摊薄成本、风险偏好退潮时缺基本面地板；对美国实际利率与风险偏好双高敏感
-  as_of_regime: v4
-  source: self_registered
-  provisional: true
+  - Fed重启加息(3.75-4.00%)+零降息=贴现率底部抬高
+  - HY 3.26离开地板=再融资摊薄成本上升
+  - SOFR-IORB转正/流动性由松转紧
+  plain: 未盈利高久期成长+持续股权/可转债再融资依赖:v5 Fed重启加息抬高贴现率底部,HY离开地板+资金面咬合直接抬高再融资成本、缺基本面地板。对美实际利率、信用利差、风险偏好三者皆高敏感,属v5体制下最受伤的一类。
+  as_of_regime: v5
+  source: macro_synth
+  provisional: false
 - slug: us-sandisk
   display_name: SanDisk (SNDK)
   duration: short
@@ -789,15 +815,16 @@ holdings:
   usd_exposure: mid
   exposure_score: high
   regime_favor:
-  - 再通胀/名义需求强利好周期品ASP
+  - 名义需求强(ISM 54.5/GDPNow 3.2)利好周期品ASP
   - NBM近端现金流可见度=short-duration抗贴现率
+  - 净现金资产负债表缓冲
   regime_hurt:
-  - 高实际利率2.43%压高估值/AI主题beta
-  - 脆弱度high+MOVE无减震器放大超高beta回撤(已从$2354→$1260)
-  plain: 超高beta NAND周期股;盈利受名义需求(利好),但估值/情绪受高实际利率+risk-off压制;净现金资产负债表是缓冲
-  as_of_regime: v4
-  source: self_registered
-  provisional: true
+  - 美实际利率2.63%压AI主题估值倍数
+  - MOVE 100+信用走阔放大超高beta回撤
+  plain: 超高beta NAND周期股:盈利受名义需求强支撑(v5 ISM回升、GDPNow 3.2),但估值/情绪受高实际利率+债vol/信用走阔压制;short-duration与净现金是相对缓冲。
+  as_of_regime: v5
+  source: macro_synth
+  provisional: false
 - slug: us-moderna-mrna
   display_name: Moderna (MRNA)
   duration: long
@@ -806,18 +833,16 @@ holdings:
   usd_exposure: high
   exposure_score: high
   regime_favor:
-  - 实际利率下行
-  - 风险偏好扩张/流动性宽松
-  - 生物科技板块 derate 逆转
+  - 实际利率回吐(峰2.95→2.63)
+  - 生物科技板块derate逆转
   regime_hurt:
-  - 10Y实际利率再上(现2.43%创周期新高)
-  - 偏防御压久期
-  - vol 解压/无减震器的宽松
-  - 脆弱度high兑现期
-  plain: 零/负现金流+价值全在终局期权→久期最长的一类权益：实际利率每上行都直接压缩 rNPV 现值；且 2027 必需的股权再融资窗口依赖风险偏好，流动性收紧会同时打估值与融资通道(双重挤压)
-  as_of_regime: v4
-  source: self_registered
-  provisional: true
+  - Fed重启加息+实际利率高位(2.63)直接压rNPV现值
+  - HY走阔/资金面咬合=2027股权再融资窗口收窄
+  - 脆弱度high·五层缓冲破四层
+  plain: 零/负现金流+价值全在终局期权→久期最长的权益:实际利率每上行都压缩rNPV;v5 Fed加息+信用走阔+资金面咬合三方同时收窄2027必需的股权再融资窗口(估值与融资双重挤压),属v5最受伤一类。
+  as_of_regime: v5
+  source: macro_synth
+  provisional: false
 - slug: us-aaoi
   display_name: Applied Optoelectronics 应用光电 (AAOI)
   duration: long
@@ -826,19 +851,16 @@ holdings:
   usd_exposure: mid
   exposure_score: high
   regime_favor:
-  - 实际利率下行 / 久期重新友好
-  - 流动性宽松 + 风险偏好高（AI capex 主题溢价）
-  - 信用利差收窄（股权与可转债融资窗口宽）
+  - 实际利率从峰值回吐
+  - AI capex主题需求(超大厂资本开支未见放缓)
   regime_hurt:
-  - 实际利率上行（v4 已到 2.43% 周期新高，正在发生）
-  - MOVE/VIX 上行 · 脆弱度兑现期（高 beta 高波动标的首当其冲）
-  - IG/HY 利差走阔（ATM 增发窗口关闭 → 扩产资金链直接受压）
-  - AI capex 叙事降温 / 超大厂资本开支节奏放缓
-  plain: 实际利率上行 → 压 16x P/S 的纯久期估值；同时风险偏好收缩关掉 ATM 增发窗口 → 扩产资金链断档 → 产能爬坡（K5）与 1.6T
-    交付（K4）同时延后。宏观对 AAOI 是估值与融资双通道打击，且两条通道在同一体制下同向恶化。
-  as_of_regime: v4
-  source: self_registered
-  provisional: true
+  - Fed重启加息+实际利率2.63高位压16x P/S纯久期估值
+  - HY 3.26离开地板=ATM增发窗口收窄、扩产资金链受压
+  - MOVE 100·脆弱度兑现(高beta首当其冲)
+  plain: 实际利率+加息压16x P/S纯久期估值;v5 HY离开地板+资金面咬合使ATM增发窗口收窄→扩产资金链(K5)与1.6T交付(K4)同受压。估值与融资双通道在v5再紧缩体制下同向恶化。
+  as_of_regime: v5
+  source: macro_synth
+  provisional: false
 - slug: us-axti
   display_name: AXT Inc (AXTI) 化合物半导体衬底
   duration: long
@@ -847,35 +869,97 @@ holdings:
   usd_exposure: mid
   exposure_score: high
   regime_favor:
-  - 流动性偏松
-  - 风险偏好高位
   - AI资本开支超级周期
+  - 实际利率从峰值回吐
   regime_hurt:
-  - 实际利率上行
-  - 波动率上行/MOVE解压
-  - 风险偏好反转
-  - 人民币升值(成本端在人民币)
-  plain: 价值几乎全在2029+终值(fwd PE 29x但TTM EPS为负、PS 34x)→贴现率与风险偏好双敞口最大;成本与99.5%资产在人民币、收入约1/3为美元→人民币升值抬高美元口径成本(但汇兑损益体量极小,渠道定性次要);实际利率2.43%创周期新高是最硬的估值天花板
-  as_of_regime: v4
-  provisional: true
+  - Fed重启加息+实际利率2.63高位(价值在2029+终值)
+  - 人民币真强(+1.7%)抬高美元口径成本(成本/资产在人民币)
+  - 信用走阔/风险偏好收缩
+  plain: 价值几乎全在2029+终值(TTM EPS负、PS 34x)→贴现率与风险偏好双敞口最大;v5 Fed加息把贴现率底部抬高。成本与99.5%资产在人民币、收入约1/3美元→v5人民币真强(+1.7%)抬高美元口径成本,汇兑渠道从"定性次要"升为"可感知逆风"。
+  as_of_regime: v5
+  provisional: false
   provisional_note: 由 us-axti/opus5 case 合成时自注册（company 强制 macro hook），待 macro 复核
+  source: macro_synth
+- slug: us-coreweave
+  display_name: CoreWeave (CRWV)
+  duration: long
+  rate_beta: high
+  liquidity_beta: high
+  usd_exposure: low
+  exposure_score: high
+  regime_favor:
+  - AI capex 扩张/风险偏好升
+  - 信用利差收窄(再融资窗口打开)
+  - Fed 转向降息
+  regime_hurt:
+  - Fed 2026-09-17重启加息+零降息=浮息DDTL与新发债成本底部抬高
+  - 流动性由松转紧(SOFR-IORB转正/HY离开地板)=2027 $109.7亿到期再融资窗口收窄
+  - risk-off杀高杠杆长久期成长
+  - fragility high:信用轴已兑现
+  plain: 高杠杆 GPU 租赁商:股权≈对信用窗口的看涨期权;本轮再紧缩体制下母公司层融资成本~9.5-9.75%、CDS 高企,流动性收紧直接打到K1融资闭环;USD
+    营收无汇率敞口
+  as_of_regime: v5
   source: self_registered
+  provisional: true
+- slug: us-pony
+  display_name: 小马智行
+  duration: long
+  rate_beta: high
+  liquidity_beta: high
+  usd_exposure: mid
+  exposure_score: high
+  regime_favor:
+  - 全球风险偏好回升/科技成长β修复
+  - 中国宽货币(10Y 1.65)利好国内运营融资
+  - 人民币偏强抬升港股/中概估值
+  regime_hurt:
+  - Fed 重启加息+长端高位→远期现金流贴现率抬升
+  - 美国流动性由松转紧→高β亏损股首当其冲
+  - fragility high：股票 vol 若破则小盘成长股流动性折价放大
+  plain: 亏损期长久期成长股，价值几乎全在 2029+ 现金流：对美元贴现率与风险偏好高度敏感；收入与成本人民币计价、ADR 美元报价，人民币强利好折算；本轮美再紧缩是逆风
+  as_of_regime: v5
+  source: self_registered
+  provisional: true
+- slug: us-circle
+  display_name: Circle (CRCL)
+  duration: long
+  rate_beta: high
+  liquidity_beta: high
+  usd_exposure: low
+  exposure_score: high
+  regime_favor:
+  - Fed 2026-09-17重启加息(3.75-4.00%)=储备收益率回升,储备收入直接受益
+  - 加密周期回暖/风险偏好回升=USDC流通量扩张
+  regime_hurt:
+  - risk-off/加密熊市(BTC回落至6.4万区间)=USDC存量停滞
+  - 实际利率2.63%高位压长久期成长估值
+  - 未来重回降息=每100bp净伤RLDC约$370-390M
+  plain: 利率双刃:短端利率是收入单价(每100bp≈储备收入±$740M,渠道分走约一半),但同一紧缩体制压加密风险偏好→流通量(收入数量)停滞;估值是长久期成长股,受实际利率压制
+  as_of_regime: v5
+  source: self_registered
+  provisional: true
 categorical_tail:
 - name: 中美地缘/关税
   state: 平静
-  note: 关税摩擦边际缓和但结构性博弈未消,仍属可随时重定价的尾部
+  note: LLM 本轮诚实返空、沿用6月立场(缓和);判读陈旧,待补
 - name: ADR退市/HFCAA
   state: 平静
-  note: HFCAA/PCAOB 监管摩擦边际缓和,中概ADR(拼多多/富途)非自愿退市尾部降温但未清零
+  note: 沿用6月立场(缓和);人民币真强+结售汇顺差使中概ADR外资流出尾部进一步降温
 - name: 日元carry平仓
-  state: 警示
-  note: USDJPY 163.71 本轮再越带(v3 161.67)、carry更拥挤,BoJ转紧或风险骤升可触发拥挤平仓踩踏,冲击全球高β风险资产(含新增jp-cover日股直接暴露)
+  state: 观察
+  note: 已于7-29→9-09有序平仓一轮(USDJPY163.9→153.5,-6.3%)且未引发全球risk-off(同期VIX20.7→14.2);现回补至156.9、拥挤度明显缓解,由"警示"降为"观察"
 - name: 美信用利差走阔
   state: 警示
-  note: IG 80bp本轮率先离开地板(+4bp)、HY 279bp仍地板;缓冲极薄且MOVE解压至77,一旦从地板走阔对券商/成长杀伤最快;脆弱度已在利率+vol轴兑现,信用侧起步松动
+  note: HY已离开地板2.79→3.26(峰3.40@10-22)、IG0.89;属有序走阔(距4.5警示带远且已从峰回落14bp),但叠加SOFR-IORB转正与MOVE100,对券商/未盈利成长/再融资依赖标的杀伤最快
 - name: 生物地缘(BIOSECURE类)
   state: 平静
-  note: 对华生物医药地缘立法风险当前平静,但药明合联等CDMO外包一旦重定价冲击海外订单,属结构性尾部
+  note: 对华生物医药地缘立法当前平静;药明合联等CDMO属结构性尾部
 - name: 美长端/期限溢价失锚
   state: 警示
-  note: 10Y+31bp至4.69、期限溢价+9bp至0.78、实际利率2.43%创周期新高;若熊陡由财政/发行(QRA)供给面主导而非需求,可演变为股债双杀的系统性尾部
+  note: 10Y峰5.31、实际利率峰2.95(10-05)后回吐;期限溢价0.94仍创新高;5y5y反降说明不是通胀失锚而是期限溢价/供给——若10Y二次冲破5.3则股债双杀尾部
+- name: 股票波动补跌(最后缓冲)
+  state: 警示
+  note: 新增:利率/债vol/资金面/信用四层缓冲已破,仅VIX17.2(9-22曾低至14.2)未破="债崩股不崩"自满读数;一旦补跌,全部高exposure_score持仓同步重估
+- name: 美联储续加息
+  state: 警示
+  note: 新增:FedWatch年内-1.76次=市场押还有1-2次加息;若SOFR-IORB持续>+5bp,Fed可能被迫提前结束QT(拐点信号)

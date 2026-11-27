@@ -1,6 +1,6 @@
 slug: pinduoduo
 variant: opus4.8
-updated: '2026-06-05T14:27:45.615553+00:00'
+updated: '2026-11-20T01:06:15.777069+00:00'
 materials:
 - id: mat-a3b032
   filename: 2026-06-05_pdd-holdings-pdd-reports-2025-revenue-of-rmb431-8b.md
@@ -1031,3 +1031,38 @@ materials:
     stale_at: '2026-07-05T14:27:45.475504+00:00'
     expire_at: '2026-09-03T14:27:45.475504+00:00'
     triggered_by: 05-critic
+- id: mat-8f3191
+  filename: 2026_PDD_6-K-ex99_2026-08-25.htm
+  source_type: sec-filing
+  added: '2026-11-20T01:05:11.790230+00:00'
+  processed: true
+  notes: Q2 2026 earnings release 6-K ex99.1 (2026-08-24)
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K2
+  - K5
+- id: mat-4fcfa2
+  filename: 2026_PDD_6-K-earnings_2026-11-19.htm
+  source_type: sec-filing
+  added: '2026-11-20T01:05:11.820996+00:00'
+  processed: true
+  notes: Q3 2026 earnings release 6-K ex99.1 (2026-11-19)
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K2
+  - K4
+  - K5
+- id: mat-2e5150
+  filename: 2026-11-20_q3-2026-market-reaction-and-temu-eu-data.md
+  source_type: web-search
+  added: '2026-11-20T01:05:11.851875+00:00'
+  processed: true
+  notes: Q2/Q3 市场反应+一致预期+Temu EU第三方数据 逐源摘录
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K2
+  - K3
+  - K5

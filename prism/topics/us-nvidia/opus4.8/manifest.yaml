@@ -1,6 +1,6 @@
 slug: us-nvidia
 variant: opus4.8
-updated: '2026-07-23T23:28:44.631751+00:00'
+updated: '2026-11-12T07:09:34.410608+00:00'
 materials:
 - id: mat-32a09a
   filename: 2026-07-23_nvidia-announces-financial-results-for-fourth-quar.md
@@ -1356,3 +1356,180 @@ materials:
     stale_at: '2026-08-22T17:10:36.282822+00:00'
     expire_at: '2026-10-21T17:10:36.282822+00:00'
     triggered_by: 00-deep-fetch
+- id: mat-eff7db
+  filename: 2026-11-12_nvidia-announces-financial-results-for-second-quar.md
+  source_type: web-search
+  added: '2026-11-12T07:09:33.365115+00:00'
+  processed: true
+  notes: query='Nvidia Q2 FY2027 results'
+  mineru_state: not_needed
+  addresses:
+  - K3
+  - K4
+  - K6
+  confidence: 0.85
+  search_meta:
+    query: Nvidia Q2 FY2027 results
+    url: https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-second-quarter-fiscal-2027
+    domain: nvidianews.nvidia.com
+    domain_tier: other
+    searched_at: '2026-11-12T07:09:33.339191+00:00'
+    stale_at: '2026-12-12T07:09:33.339191+00:00'
+    expire_at: '2027-02-10T07:09:33.339191+00:00'
+    triggered_by: 04-update-v2
+- id: mat-d7f5f4
+  filename: 2026-11-12_nvidia-forecast-vera-rubin-ramp-and-a-108-billion-.md
+  source_type: web-search
+  added: '2026-11-12T07:09:33.488114+00:00'
+  processed: true
+  notes: 'query=''Nvidia Q2 FY27 call: FY28 ~70% growth, supply bottleneck'''
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K3
+  - K6
+  confidence: 0.85
+  search_meta:
+    query: 'Nvidia Q2 FY27 call: FY28 ~70% growth, supply bottleneck'
+    url: https://www.tikr.com/blog/nvidia-forecast-vera-rubin-ramp-and-a-108-billion-guide-set-the-stage-for-2027
+    domain: tikr.com
+    domain_tier: other
+    searched_at: '2026-11-12T07:09:33.462118+00:00'
+    stale_at: '2026-12-12T07:09:33.462118+00:00'
+    expire_at: '2027-02-10T07:09:33.462118+00:00'
+    triggered_by: 04-update-v2
+- id: mat-8ecbe4
+  filename: 2026-11-12_ai-hyperscalers-expected-to-spend-up-to-828b-in-20.md
+  source_type: web-search
+  added: '2026-11-12T07:09:33.608034+00:00'
+  processed: true
+  notes: query='Hyperscaler capex Q3 2026 earnings'
+  mineru_state: not_needed
+  addresses:
+  - K1
+  confidence: 0.85
+  search_meta:
+    query: Hyperscaler capex Q3 2026 earnings
+    url: https://www.businessinsider.com/amazon-alphabet-meta-microsoft-spacex-capex-ai-spending-total-2026-10
+    domain: businessinsider.com
+    domain_tier: other
+    searched_at: '2026-11-12T07:09:33.580561+00:00'
+    stale_at: '2026-12-12T07:09:33.580561+00:00'
+    expire_at: '2027-02-10T07:09:33.580561+00:00'
+    triggered_by: 04-update-v2
+- id: mat-f90794
+  filename: 2026-11-12_nasdaq-set-to-confirm-correction-as-ai-spending-wo.md
+  source_type: web-search
+  added: '2026-11-12T07:09:33.728467+00:00'
+  processed: true
+  notes: query='Nasdaq correction Nov 2026 post-midterm AI unwind'
+  mineru_state: not_needed
+  addresses:
+  - K1
+  confidence: 0.85
+  search_meta:
+    query: Nasdaq correction Nov 2026 post-midterm AI unwind
+    url: https://www.reuters.com/markets/us/nasdaq-set-correction-investors-reassess-ai-spending-boom-2026-11-05
+    domain: reuters.com
+    domain_tier: whitelist
+    searched_at: '2026-11-12T07:09:33.701444+00:00'
+    stale_at: '2026-12-12T07:09:33.701444+00:00'
+    expire_at: '2027-02-10T07:09:33.701444+00:00'
+    triggered_by: 04-update-v2
+- id: mat-ff0402
+  filename: 2026-11-12_nvidia-s-board-to-investigate-reports-that-jensen-.md
+  source_type: web-search
+  added: '2026-11-12T07:09:33.851166+00:00'
+  processed: true
+  notes: query='Jensen Huang board investigation alleged Chinese spy'
+  mineru_state: not_needed
+  addresses:
+  - K5
+  confidence: 0.85
+  search_meta:
+    query: Jensen Huang board investigation alleged Chinese spy
+    url: https://www.wsj.com/tech/ai/nvidias-board-to-investigate-reports-that-jensen-huang-was-spying-target-c630325e
+    domain: wsj.com
+    domain_tier: whitelist
+    searched_at: '2026-11-12T07:09:33.823903+00:00'
+    stale_at: '2026-12-12T07:09:33.823903+00:00'
+    expire_at: '2027-02-10T07:09:33.823903+00:00'
+    triggered_by: 04-update-v2
+- id: mat-e9498b
+  filename: 2026-11-12_nvidia-chinese-spy-story-is-getting-worse-7-5-bill.md
+  source_type: web-search
+  added: '2026-11-12T07:09:33.979310+00:00'
+  processed: true
+  notes: query='Megaspeed $7.5B chip diversion report'
+  mineru_state: not_needed
+  addresses:
+  - K5
+  confidence: 0.85
+  search_meta:
+    query: Megaspeed $7.5B chip diversion report
+    url: https://finance.yahoo.com/markets/stocks/articles/nvidia-chinese-spy-story-getting-171022006.html
+    domain: finance.yahoo.com
+    domain_tier: other
+    searched_at: '2026-11-12T07:09:33.949113+00:00'
+    stale_at: '2026-12-12T07:09:33.949113+00:00'
+    expire_at: '2027-02-10T07:09:33.949113+00:00'
+    triggered_by: 04-update-v2
+- id: mat-cfb895
+  filename: 2026-11-12_commerce-dept-halted-a-chip-probe-after-nvidia-int.md
+  source_type: web-search
+  added: '2026-11-12T07:09:34.106762+00:00'
+  processed: true
+  notes: query='Commerce probe halted after Nvidia intervention; DOJ criminal inquiry
+    into Megaspeed'
+  mineru_state: not_needed
+  addresses:
+  - K5
+  confidence: 0.85
+  search_meta:
+    query: Commerce probe halted after Nvidia intervention; DOJ criminal inquiry into
+      Megaspeed
+    url: https://www.tikr.com/blog/trumps-commerce-dept-halted-a-chip-probe-after-nvidia-intervention-thats-nvidias-bigger-problem
+    domain: tikr.com
+    domain_tier: other
+    searched_at: '2026-11-12T07:09:34.078720+00:00'
+    stale_at: '2026-12-12T07:09:34.078720+00:00'
+    expire_at: '2027-02-10T07:09:34.078720+00:00'
+    triggered_by: 04-update-v2
+- id: mat-b5e690
+  filename: 2026-11-12_broadcom-forecasts-58b-fy26-ai-revenue-115b-fy27-2.md
+  source_type: web-search
+  added: '2026-11-12T07:09:34.235114+00:00'
+  processed: true
+  notes: query='Broadcom FQ3 2026 AI revenue outlook'
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.85
+  search_meta:
+    query: Broadcom FQ3 2026 AI revenue outlook
+    url: https://seekingalpha.com/news/4639799-broadcom-forecasts-58b-fiscal-2026-ai-revenue-and-outlines-115b-in-2027-230b-in-2028
+    domain: seekingalpha.com
+    domain_tier: whitelist
+    searched_at: '2026-11-12T07:09:34.206889+00:00'
+    stale_at: '2026-12-12T07:09:34.206889+00:00'
+    expire_at: '2027-02-10T07:09:34.206889+00:00'
+    triggered_by: 04-update-v2
+- id: mat-68694f
+  filename: 2026-11-12_meta-s-100b-amd-deal.md
+  source_type: web-search
+  added: '2026-11-12T07:09:34.364061+00:00'
+  processed: true
+  notes: query='AMD MI450 / Meta 6GW deal'
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.85
+  search_meta:
+    query: AMD MI450 / Meta 6GW deal
+    url: https://introl.com/blog/meta-amd-100-billion-gpu-deal-nvidia-exclusivity
+    domain: introl.com
+    domain_tier: other
+    searched_at: '2026-11-12T07:09:34.335479+00:00'
+    stale_at: '2026-12-12T07:09:34.335479+00:00'
+    expire_at: '2027-02-10T07:09:34.335479+00:00'
+    triggered_by: 04-update-v2

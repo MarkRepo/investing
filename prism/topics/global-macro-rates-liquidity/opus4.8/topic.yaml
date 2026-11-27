@@ -30,15 +30,15 @@ outputs_state:
     last_error: null
     critic_passed: true
   m_regime_read:
-    version: 4
-    last_updated: '2026-07-28T09:14:58.238420+00:00'
+    version: 5
+    last_updated: '2026-11-01T06:47:00.817963+00:00'
     status: fresh
-    data_freshness: snapshot@2026-07-28
+    data_freshness: live@2026-10-31
     referenced_mat_ids: []
     last_error: null
   transmission_map:
-    version: 4
-    last_updated: '2026-07-28T09:22:08.051095+00:00'
+    version: 5
+    last_updated: '2026-11-01T06:47:00.812632+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids: []
@@ -69,8 +69,8 @@ monitoring:
   cadence: daily
 critic: null
 decomposition:
-  current_version: 4
-  last_updated: '2026-07-28T09:24:53.317819+00:00'
+  current_version: 5
+  last_updated: '2026-11-01T06:47:00.842422+00:00'
   history:
   - version: 2
     stage_set_at: 04-synthesizing
@@ -91,6 +91,12 @@ decomposition:
       命门3=人民币企稳偏强是政策维稳暂态还是外资参与收缩下的虚稳
     convergence_status: converged
     changelog: v4相对v3:①命门1方向翻转-从降温软/硬着陆改为再通胀式熊陡成因归属(需求vs供给/期限溢价),仍首要;②命门2从何时被刺破升级为已在利率+vol轴兑现、是否蔓延到信用/股vol/carry;③命门3锚翻转-v3判贬本轮反强,改问政策维稳暂态vs外资参与收缩虚稳。无增删/复活,收敛
+  - version: 5
+    stage_set_at: 04-synthesizing
+    set_at: '2026-11-01T06:47:00.842427+00:00'
+    summary: 命门1=油价+加息→软着陆还是滞胀;命门2=股票vol这最后一道缓冲会否补跌;命门3=PBoC续拉缰绳还是放手让人民币加速升值
+    convergence_status: converged
+    changelog: v5相对v4:命门1因Fed实际加息被改写为紧缩结局(软着陆vs滞胀);命门2由是否蔓延推进到最后一道缓冲(股票vol);命门3因中间价偏离符号误读被证伪,改问PBoC拉缰绳vs放手
 stage_history:
 - stage: done
   entered_at: '2026-06-07T08:06:52.775725+00:00'
@@ -109,8 +115,8 @@ stage_history:
     autofetch_debt: 0
     empty_pending_decision: 0
 thesis:
-  current_version: 4
-  last_updated: '2026-07-28T09:24:53.298307+00:00'
+  current_version: 5
+  last_updated: '2026-11-01T06:47:00.822118+00:00'
   history:
   - version: 2
     stage_set_at: 04-synthesizing
@@ -124,4 +130,8 @@ thesis:
     stage_set_at: 04-synthesizing
     set_at: '2026-07-28T09:24:53.298466+00:00'
     summary: 中美背离延续;美端从反通胀降温翻转为再通胀式利率再上/熊陡:10Y4.69+31bp、实际利率2.43创新高、油价反弹、劳动力再走强,牛平背离消解;流动性偏松但RRP抽干SOFR-IORB咬合;人民币反企稳偏强(v3判贬被证伪)。偏防御压久期,久期风险重回利率端,脆弱度high已在利率+vol轴兑现。强度6
+  - version: 5
+    stage_set_at: 04-synthesizing
+    set_at: '2026-11-01T06:47:00.822121+00:00'
+    summary: 中美背离加剧·美再紧缩(Fed重启加息+油价冲击)·五层缓冲破四层仅股票vol未破·人民币真强PBoC压升值→偏防御压久期压信用β,强度7/10
 suggested_drilldowns: []

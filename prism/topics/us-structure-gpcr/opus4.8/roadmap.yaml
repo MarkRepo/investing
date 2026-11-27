@@ -44,7 +44,7 @@ learning_track:
       addresses: [K4]
       search_keywords: [Structure 专利组合 到期, GLP-1 专利诉讼, Roche 许可协议 条款]
       source_hint: 专利族分析、Roche 8-K/协议、丙肝专利判例
-    - question: "现金 $14.6 亿 + ATM $341.5M 按当前烧钱（Q1'26 −$76M/季）跑道多久、够不够到商业化（2029/30）？Phase 3 全成本估算？ATM 已增发多少、对每股价值摊薄多大？"
+    - question: "Q3'26 已确认：现金+短投 $1,240M、季 opex $156.3M（环比+34%）、ATM 上限已于 2026-05 取消。按 opex 爬坡到 $160-170M/季，顶线(2H2028)前净烧多少、余量多少、融资规模与价位？无上限 ATM 下的低位增厚风险多大？"
       addresses: [K5]
       search_keywords: [Structure Therapeutics 现金 跑道, ATM 增发 摊薄, GPCR burn rate]
       source_hint: 10-Q 现金流量表、ATM 披露、卖方摊薄模型
@@ -83,6 +83,16 @@ material_priority:
       why: "K4 命门：IP 护城河耐久性 + Roche $100M 背书性质（许可 vs 买断诉讼）"
       addresses: [K4]
       info_tier: half_public
+    - question: "口服 amylin/DACRA 赛道拥挤度：Lilly eloralintide（二期 48 周 20%）、EloraTZP（tirzepatide+amylin 23.3%）、petrelintide 等已把『口服 amylin 期权』的稀缺性打掉多少？ACCG-2671（半衰期 ~6 天、SAD 单次 3.3% 减重）在 1H2027 MAD 读数上要打到什么水平才算保住期权值？"
+      addresses: [K6]
+      search_keywords: [eloralintide 二期, EloraTZP tirzepatide amylin, amylin 口服 竞争格局, ACCG-2671 MAD]
+      source_hint: ObesityWeek 2026 摘要、Lilly/Roche IR、ClinicalTrials.gov
+      info_tier: half_public
+    - question: "退出机制：口服/代谢 biotech 的并购先例（Roche-Carmot $2.7B+$0.4B CVR 买 3 个资产含 Phase 1 口服 CT-996、Pfizer-Metsera、Novo-Metsera 争夺）单资产隐含多少？三期阳性、4,700 人、76 周终点的口服资产 2028 年合理出价区间？哪些大厂缺口服资产（AZ/Pfizer/Amgen/Roche）？管理层与第三方的任何接触实证（8-K、公开表态、13D/13G 异动）？"
+      addresses: [K7]
+      search_keywords: [口服 GLP-1 并购 估值, Roche Carmot 交易 条款, Metsera Pfizer Novo 收购价, GPCR takeover speculation, 13D 13G Structure Therapeutics]
+      source_hint: 交易公告/8-K、卖方 M&A comps、13D/13G 申报
+      info_tier: half_public
 
   tier2:              # 补充，有最好
     - title: "Structure 管理层背景 + 资本配置 track record（proxy/治理）"
@@ -90,6 +100,12 @@ material_priority:
       source: SEC DEF 14A / 公司治理
       why: "A 轴合同必收 mgmt-capital-alloc——喂环①；pre-revenue biotech 管理层烧钱纪律与并购取向"
       addresses: [K2, K5]
+      info_tier: half_public
+    - title: "代谢/口服 GLP-1 并购交易可比（Roche-Carmot / Pfizer-Metsera / Novo-Metsera）单资产定价与溢价倍数"
+      type: industry-research
+      source: 交易公告、卖方 M&A comps
+      why: "K7 退出机制承重——v5 新增命门；并购权重 8% 与 $5.0B 价格目前是纯先例外推、无接触实证"
+      addresses: [K7]
       info_tier: half_public
     - title: "口服 GLP-1 biotech M&A comps（Viking/Metsera 估值倍数）"
       type: industry-research

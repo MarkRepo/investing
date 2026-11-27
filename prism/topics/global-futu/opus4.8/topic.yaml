@@ -18,6 +18,7 @@ scope:
   extra_markets:
   - HKEX
   short_name: 富途控股
+  terminal: 买/卖/持有 + 期望收益(EV) + 目标价/介入纪律
 outputs_state:
   00_primer:
     version: 2
@@ -40,8 +41,8 @@ outputs_state:
     last_error: null
     critic_passed: true
   c_investment_case:
-    version: 6
-    last_updated: '2026-06-14T10:57:36.545286+00:00'
+    version: 7
+    last_updated: '2026-11-25T08:56:53.089637+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
@@ -59,15 +60,15 @@ outputs_state:
     - mat-d2f5c8
     last_error: null
   08_living_feed:
-    version: 11
-    last_updated: '2026-06-15T00:19:03.537178+00:00'
+    version: 12
+    last_updated: '2026-11-25T08:56:53.116242+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids: null
     last_error: null
   07_decision_kit:
-    version: 6
-    last_updated: '2026-06-14T10:57:36.568640+00:00'
+    version: 7
+    last_updated: '2026-11-25T08:56:53.101130+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
@@ -86,9 +87,9 @@ outputs_state:
     last_error: null
 parent_materials: []
 next_actions:
-- 研究主题已闭环，下一步「监控 global-futu」启动 06-daily-monitor
-- thesis_v5 已通过 critic-review
-- critic 评审：第4轮复评 v6(独立多头反方,与第3轮空头相反方向):第3轮致命一击峰值-E双标已被v6实质拆除;本轮多头最强点(Q1经营加速被偏空不对称处理/Base中点偏低)case已大体应答(取midpoint非bear底+明文Q1未兑现压缩+设H2上修signpost),属配权分歧非框架漏洞,反方亦偏早(Q1仅降息第一leg)。评分逻辑4/证据4/反面5/透明5/整体4。"中性4/10/现价基本公允/观望/绝不裸空"经复评成立,分歧仅在再偏多半档配权。approve→done。
+- 2026-11-25 重估完成:case v7/thesis_v6,4/10 中性观望(chain-critic 改写后)
+- 下一 catalyst:Q4'26 业绩(2027-03)——总净利 ≥HK$3.0B 且 CSRC 终决无加码 → 试探线升至 ~$87
+- 监控:CSRC 终决 / 美国对 moomoo 审视 / 回购是否重启 / 大陆营收占比
 user_todos:
 - task: (已收·待析) FUTU 2025 年报/20-F + 业绩会的分部+地域营收/利润拆解，定位大陆真实利润占比
   priority: P0
@@ -340,8 +341,8 @@ decomposition:
     convergence_status: converged
     changelog: 命门1 中→中-(黑箱不可证伪); 命门3 中→中+(海外兑现); primer 新增8.5盯盘表; 残留缺口=命门1黑箱+consensus未收
 thesis:
-  current_version: 5
-  last_updated: '2026-06-14T10:57:36.622389+00:00'
+  current_version: 6
+  last_updated: '2026-11-25T08:56:53.129605+00:00'
   history:
   - version: 0
     stage_set_at: 01-roadmap-pending
@@ -382,6 +383,11 @@ thesis:
     stage_set_at: 04-post-synthesis
     set_at: '2026-06-14T10:57:36.622397+00:00'
     summary: 中性/现价基本公允非错杀 4/10(自5/10下调):Base去峰值-E后正常化~$110(+13%),错杀安全垫蒸发;EV偏多+12%→bear-tilt-6%→灾难-22%(中位贴零偏负);consensus纠偏后bear档$87-102已落现价之下。franchise仍优/罚没一次性/Q1经营加速→不看空、绝不裸空,但质量高≠现价值得买。默认零仓观望待2026-Q2/H2,小仓≤2%仅在≤$80。
+  - version: 6
+    stage_set_at: done
+    set_at: '2026-11-25T08:56:53.129617+00:00'
+    summary: 4/10 中性:命门1揭盅(大陆营收20%→low teens,有序退出);剔除大陆+交易正常化 2027E EPS $9.76×9-11x→Base
+      $88-107;现价$88 中心EV −1.9%未过4%现金门槛→观望;试探≤$83/标准≤$76/强买≤$69;Q4'26总净利≥HK$3.0B且CSRC终决无加码→试探线~$87
 canonical: true
 stage_history:
 - stage: 04-post-synthesis
@@ -416,3 +422,4 @@ pending_thesis_review:
   reason: 报表净利YoY -61%,bull'维持正增'证伪→翻bear;但纯一次性CSRC罚没驱动,营收反+25%,留thesis review判10x立论存续。
   proposal_id: 36d34e02465c
   locator: e4105196
+suggested_drilldowns: []

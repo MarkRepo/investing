@@ -26,7 +26,7 @@ variant: {variant}
 topic_type: {type}           # company / arena / industry
 display_name: {display_name}
 ticker: {ticker}             # "SZSE_001270" 格式；非 company 留空 ""
-generated: {ISO8601 timestamp}
+generated: {ISO8601 timestamp}  # ⚠️ 每次写/增量改本文件都必须刷新为当前时间——dashboard「数据新鲜度」只读它（us-applovin v8 原地改了 data_freshness 漏刷 generated，重估后仍显示 121d）
 data_freshness: {date}       # 同 frontmatter
 
 # ── 仅 company type 填写以下字段 ─────────────────────────

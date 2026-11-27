@@ -1,15 +1,18 @@
-as_of_regime_version: 4
-regime_composite: 'Q2 2026: 降息临近但未加速;HOOD对贴现率/风险偏好高beta(2.29),对利率久期短(<1yr)但NII顺周期,预测市场增长引擎对监管政策敏感'
+as_of_regime_version: 5
+regime_composite: 沿用 regime v5（2026-11-01 快照：Fed 9-17 重启加息至 3.75-4.00%、10Y 4.98、实际利率
+  2.63、MOVE 100）。但 v5 自己标注的"股票波动是最后一道未破的缓冲"在 11 月已破：VIX 16.8→29.3、MOVE 100、10Y 回落到
+  4.90。regime 尚未重评为 v6，本 case 按"v5 + 股票波动已跟进"读，倍数取 23x（低于 v6 的 28x）
 depends_on_states:
 - conclusion: rates_us
-  state: 降息路径未定,每25bp≈-$76M税前营收;Q2 NII+9%靠margin book+127%以量补价
-  role: confirming
-- conclusion: risk_appetite
-  state: 高beta(2.29),风险偏好退潮时倍数(PE39)第一个被杀
+  state: 联邦基金 3.75-4.00%，9-17 加息 25bp，点阵图 4.1，Waller 提 50bp；10Y 4.90、实际利率约 2.5；25bp≈±$92M
+    NII
+  role: load_bearing
+- conclusion: liquidity_us
+  state: MOVE 99、HY OAS 走阔（HYG 76.5）、VIX 29.3；高 beta 先受压，倍数端折价
   role: load_bearing
 discount_rate: null
 slug: us-robinhood
 variant: opus4.8
-stamped_at: '2026-08-05T21:22:28.477705+00:00'
+stamped_at: '2026-11-25T01:24:55.298863+00:00'
 stale: false
 stale_reason: null

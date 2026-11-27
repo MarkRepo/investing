@@ -3,7 +3,7 @@ display_name: Moderna (MRNA, NASDAQ)
 type: company
 created: '2026-08-25T15:14:07.582639+00:00'
 status: active
-stage: done
+stage: 02-gather-materials
 canonical: true
 parent_topic: null
 monitoring_tier: dormant
@@ -64,95 +64,206 @@ outputs_state:
     last_error: null
     critic_passed: true
   c_investment_case:
-    version: 1
-    last_updated: '2026-08-26T09:39:11.024159+00:00'
+    version: 3
+    last_updated: '2026-11-09T15:57:56.200031+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
+    - mat-04541a
     - mat-092291
+    - mat-097870
+    - mat-0c8acc
     - mat-10e2e6
     - mat-17252a
+    - mat-198b84
+    - mat-1cd6f9
+    - mat-1ed709
+    - mat-20e2b4
     - mat-20fec5
+    - mat-276866
+    - mat-2d55f1
     - mat-2f068d
     - mat-2f4635
     - mat-32ed4a
-    - mat-489d4a
-    - mat-5480e0
+    - mat-359a8d
+    - mat-3f45cb
+    - mat-466056
+    - mat-47b561
+    - mat-4d0284
+    - mat-4e0b9f
+    - mat-535a36
+    - mat-553b49
+    - mat-576ba8
+    - mat-592c83
+    - mat-5b3102
+    - mat-5b971e
+    - mat-609716
+    - mat-64adde
+    - mat-6595eb
+    - mat-68c1dd
+    - mat-694b3b
+    - mat-6f12e3
+    - mat-6f44cb
     - mat-6fbd47
     - mat-72c8ae
+    - mat-780e03
+    - mat-79f55c
     - mat-7c2029
+    - mat-7f4701
+    - mat-805556
+    - mat-8217cc
+    - mat-86a729
     - mat-8842c2
+    - mat-884707
+    - mat-8b3895
     - mat-8ee163
+    - mat-8f1f61
+    - mat-910c9b
     - mat-923b7e
     - mat-967429
+    - mat-978a59
+    - mat-97eaac
     - mat-99916a
     - mat-a08a45
+    - mat-a55c21
+    - mat-a81c12
     - mat-a9a469
     - mat-ace761
+    - mat-ae6086
+    - mat-b1e157
+    - mat-b2c5ed
     - mat-bc7e01
+    - mat-c02450
+    - mat-c0bcbd
+    - mat-c31355
+    - mat-c91c45
+    - mat-cb3b8d
+    - mat-cbad7d
+    - mat-cc27c4
+    - mat-ce7958
     - mat-d04406
     - mat-d134d4
+    - mat-d3199e
     - mat-d946d7
+    - mat-d95328
+    - mat-dbcb34
     - mat-de0507
     - mat-df9859
+    - mat-e1c3e5
+    - mat-e6df57
     - mat-e9e1b7
     - mat-edc57c
+    - mat-f03235
     - mat-f2d0a8
     - mat-fb3ad2
     - mat-fd317b
     last_error: null
   07_decision_kit:
-    version: 1
-    last_updated: '2026-08-26T09:39:11.050583+00:00'
+    version: 3
+    last_updated: '2026-11-09T15:57:56.233797+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
+    - mat-04541a
     - mat-092291
+    - mat-097870
+    - mat-0c8acc
     - mat-10e2e6
     - mat-17252a
+    - mat-198b84
+    - mat-1cd6f9
+    - mat-1ed709
+    - mat-20e2b4
     - mat-20fec5
+    - mat-276866
+    - mat-2d55f1
     - mat-2f068d
     - mat-2f4635
     - mat-32ed4a
-    - mat-489d4a
-    - mat-5480e0
+    - mat-359a8d
+    - mat-3f45cb
+    - mat-466056
+    - mat-47b561
+    - mat-4d0284
+    - mat-4e0b9f
+    - mat-535a36
+    - mat-553b49
+    - mat-576ba8
+    - mat-592c83
+    - mat-5b3102
+    - mat-5b971e
+    - mat-609716
+    - mat-64adde
+    - mat-6595eb
+    - mat-68c1dd
+    - mat-694b3b
+    - mat-6f12e3
+    - mat-6f44cb
     - mat-6fbd47
     - mat-72c8ae
+    - mat-780e03
+    - mat-79f55c
     - mat-7c2029
+    - mat-7f4701
+    - mat-805556
+    - mat-8217cc
+    - mat-86a729
     - mat-8842c2
+    - mat-884707
+    - mat-8b3895
     - mat-8ee163
+    - mat-8f1f61
+    - mat-910c9b
     - mat-923b7e
     - mat-967429
+    - mat-978a59
+    - mat-97eaac
     - mat-99916a
     - mat-a08a45
+    - mat-a55c21
+    - mat-a81c12
     - mat-a9a469
     - mat-ace761
+    - mat-ae6086
+    - mat-b1e157
+    - mat-b2c5ed
     - mat-bc7e01
+    - mat-c02450
+    - mat-c0bcbd
+    - mat-c31355
+    - mat-c91c45
+    - mat-cb3b8d
+    - mat-cbad7d
+    - mat-cc27c4
+    - mat-ce7958
     - mat-d04406
     - mat-d134d4
+    - mat-d3199e
     - mat-d946d7
+    - mat-d95328
+    - mat-dbcb34
     - mat-de0507
     - mat-df9859
+    - mat-e1c3e5
+    - mat-e6df57
     - mat-e9e1b7
     - mat-edc57c
+    - mat-f03235
     - mat-f2d0a8
     - mat-fb3ad2
     - mat-fd317b
     last_error: null
   08_living_feed:
-    version: 2
-    last_updated: '2026-08-26T09:58:04.825909+00:00'
+    version: 5
+    last_updated: '2026-11-09T15:57:56.391376+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids: null
     last_error: null
 parent_materials: []
 next_actions:
-- 研究主题已闭环，下一步「监控 us-moderna-mrna」启动 06-daily-monitor
-- thesis_v1 已通过 critic-review
-- critic 评审：c_investment_case 整体 4/5：独立多头反方复现最强多头逻辑，其致命一击(Bull $120 vs kill线 $220-260)已被
-  case 内在-市场口径区分预应答；未尽两点(平台凸性/NSCLC非冷肿瘤)仅收窄不闭合核心估值差。承重充分性=够(W1为最弱承重项但P3 HR已waive)，无缺失材料，gap双轴全绿
-  → approve。
+- 说「prism 推进 us-moderna-mrna」回到 02-gather-materials，先跑 web-search prescan
+- critic 评审：第3轮:方向稳健(押做多反方按其全部输入仍得内在-50%);修正内在EV重复计概率、交易概率对齐逐瘤种、条件价值随黑色素瘤同步;单线承重=各瘤种成功条件价值仅训练知识估算→P0深挖
 user_todos:
 - task: INTerpath-001 P3 完整数据/ESMO 2026 摘要（RFS+DMFS 的 HR/CI/亚组/安全性）
   priority: P0
@@ -363,6 +474,27 @@ user_todos:
   fetch_status: unattempted
   fetch_attempts: 0
   disposition: undecided
+- task: 深挖:各瘤种INT成功条件价值(NSCLC辅助/围术期可及人群vs高危黑色素瘤倍数、RCC/膀胱IO辅助渗透与定价、时滞)——07-drilldown
+  priority: P0
+  info_tier: half_public
+  addresses:
+  - K2
+  - K3
+  source_hint: ''
+  status: pending
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+- task: 核实:RCC P2 INTerpath-004 读出窗口(事件驱动,影响交易口径Bull概率)
+  priority: P1
+  info_tier: public
+  addresses:
+  - K3
+  source_hint: ''
+  status: pending
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
 suggested_drilldowns:
 - question: 把跨癌种从"8瘤种×独立30%"改述为平台贝叶斯级联，并区分辅助NSCLC(高TMB热肿瘤,IO最起效)与真冷肿瘤(RCC/膀胱/胰腺)的分层概率——前者应显著高于后者
   rationale: 独立多头反方指出笼统30%把NSCLC隐含当冷肿瘤，系统性低估NSCLC概率+抹掉平台凸性；W1是终局delta命门
@@ -391,20 +523,54 @@ suggested_drilldowns:
   priority: P1
   status: open
   suggested_at: '2026-08-26T09:58:29.979178+00:00'
+- question: 逐瘤种"成功条件价值"拆解:辅助NSCLC/RCC/膀胱各自的可及患者池×辅助IO渗透×INT加药份额×美/欧定价×上市时点,复核NSCLC
+    $150亿、RCC/膀胱各$50亿是否系统性偏低
+  rationale: 第2轮critic致命一击:作者只检验概率从未检验条件价值;NSCLC价值决定Bull上限与"即使Bull也-25%"结论
+  source: critic_weak_k
+  related:
+  - K2
+  - K3
+  priority: P0
+  status: open
+  suggested_at: '2026-10-09T14:55:08.474505+00:00'
+- question: ESMO 2026(10/24)INTerpath-001 P3 HR/DMFS/亚组披露后:重算黑色素瘤分部并按"平台先验"更新NSCLC/中间瘤种概率
+  rationale: K1时点缺口;决定剩余一半仓位去留
+  source: critic_weak_k
+  related:
+  - K1
+  priority: P0
+  status: open
+  suggested_at: '2026-10-09T14:55:08.474505+00:00'
+- question: 各瘤种 INT 成功条件价值拆解:NSCLC 辅助/围术期可及人群相对高危黑色素瘤的真实倍数、RCC/膀胱的 IO 辅助渗透与定价、读出到上市时滞
+  rationale: 三轮 critic 点名的唯一承重缺口;当前 NSCLC $170 亿/RCC·膀胱 $55 亿为训练知识估算;敏感性:NSCLC 翻倍→Base
+    $108
+  source: critic_weak_k
+  related:
+  - K2
+  - K3
+  priority: P0
+  status: open
+  suggested_at: '2026-11-09T15:57:56.335247+00:00'
+- question: RCC P2(INTerpath-004)与膀胱读出时点
+  rationale: 交易口径 Bull 45% 依赖窗口内读出概率估计
+  source: critic_weak_k
+  related:
+  - K3
+  priority: P1
+  status: open
+  suggested_at: '2026-11-09T15:57:56.335247+00:00'
 monitoring:
   enabled: false
   cadence: daily
 critic:
-  verdict: approve
-  summary: c_investment_case 整体 4/5：独立多头反方复现最强多头逻辑，其致命一击(Bull $120 vs kill线 $220-260)已被
-    case 内在-市场口径区分预应答；未尽两点(平台凸性/NSCLC非冷肿瘤)仅收窄不闭合核心估值差。承重充分性=够(W1为最弱承重项但P3 HR已waive)，无缺失材料，gap双轴全绿
-    → approve。
-  at: '2026-08-26T09:58:04.805990+00:00'
-  thesis_version: 1
-  next_stage: done
+  verdict: request-more
+  summary: 第3轮:方向稳健(押做多反方按其全部输入仍得内在-50%);修正内在EV重复计概率、交易概率对齐逐瘤种、条件价值随黑色素瘤同步;单线承重=各瘤种成功条件价值仅训练知识估算→P0深挖
+  at: '2026-11-09T15:57:56.301246+00:00'
+  thesis_version: 3
+  next_stage: 02-gather-materials
 decomposition:
-  current_version: 1
-  last_updated: '2026-08-26T09:39:11.094416+00:00'
+  current_version: 3
+  last_updated: '2026-11-09T15:57:56.283532+00:00'
   history:
   - version: 0
     stage_set_at: 00-research-pending
@@ -417,9 +583,22 @@ decomposition:
     summary: 命门2条:①INT跨癌种外推(置信度低→中,内部广谱≠跨癌种);②Merck实得经济(会计口径已解=利润50/50/生产COGS未定)。命门3(呼吸道地板)降入环⑤+环②。
     convergence_status: open
     changelog: 命门3→2(呼吸道降级);命门1低→中(mat-df9859上调/mat-edc57c约束);命门2会计口径已解(利润50/50);primer目标12→13(+竞争并购条);chain-critic修断点①(Bull锚回SOTP,EV-33%→-53%);无震荡。待05定稿converged。
+  - version: 2
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-10-09T14:55:08.467498+00:00'
+    summary: 命门1重构为逐瘤种成功面(概率×条件价值,条件价值子问题交07);命门2删分成口径双计;现金跑道结项(0%可转债)
+    convergence_status: open
+    changelog: 05-critic第2轮触发:命门1由单一跨癌种概率改逐瘤种Σp·V并拆出条件价值子问题(凭critic;BNT122 mat-5b3102只压真冷瘤);命门2删除分成口径作独立价差来源(mat-276866/4d0284);现金跑道降级→结项(mat-f03235);无复活、无震荡
+  - version: 3
+    stage_set_at: 05-critic-review
+    set_at: '2026-11-09T15:57:56.283542+00:00'
+    summary: 命门1 跨癌种成功面(逐瘤种p×V,条件价值未拆解)+命门2 实得经济;原K1(P3数据)结项转监管上市
+    convergence_status: capped
+    changelog: 原K1结项(凭mat-a55c21/6f12e3/805556)转监管上市;命门1概率NSCLC+5pt、RCC/膀胱+5pt(凭mat-6f12e3,mat-466056为上限约束);条件价值随黑色素瘤同步NSCLC
+      $150→170亿、中间瘤种$50→55亿(第3轮反方一致性);呼吸道证据转好(mat-780e03);条件价值子问题三轮未解→capped踢07;无震荡
 thesis:
-  current_version: 1
-  last_updated: '2026-08-26T09:39:11.061826+00:00'
+  current_version: 3
+  last_updated: '2026-11-09T15:57:56.250337+00:00'
   history:
   - version: 0
     stage_set_at: 01-roadmap-pending
@@ -431,6 +610,15 @@ thesis:
     stage_set_at: 04-post-synthesis
     set_at: '2026-08-26T09:39:11.061846+00:00'
     summary: 卖出/减持(2-3/10)。8/19 P3 只de-risk黑色素瘤;Merck利润50/50(卖方口径打对折);三档SOTP全负,即使跨癌种兑现内在价值也仅$120(-22%);目标$55-85中枢$68,EV-53%。不做空。
+  - version: 2
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-10-09T14:55:08.435769+00:00'
+    summary: 卖出/减持(3/10,不做空):6周+27%来自可转债/ESMO排期/纳指纳入,无新疗效数据;SOTP(逐瘤种Σp·V+总部负项)$24/71/147,极端右尾~$204≈现价$197;隐含跨癌种期权$648亿≈INT年销$260-280亿;内在E-59%/交易E-14%;ESMO(10/24)前减半,余下按HR处理
+  - version: 3
+    stage_set_at: 05-critic-review
+    set_at: '2026-11-09T15:57:56.250344+00:00'
+    summary: 卖出/减持(3/10)不做空:SOTP $29/$85/$164、右尾$223,现价$254.19高于右尾14%;隐含跨癌种期权$864亿≈INT峰值年销$270-380亿;内在E
+      -67%(Base vs 现价),交易E -5%~+8%;剩余仓位减到底仓押读出右尾
 stage_history:
 - stage: 01-roadmap-pending
   entered_at: '2026-08-25T15:32:45.858738+00:00'
@@ -477,6 +665,22 @@ stage_history:
     empty_pending_decision: 0
 - stage: 05-critic-review
   entered_at: '2026-08-26T09:39:37.372440+00:00'
+  exited_at: '2026-10-09T14:55:08.509361+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 04-post-synthesis
+  entered_at: '2026-10-09T14:55:08.509361+00:00'
+  exited_at: '2026-10-09T14:55:09.220672+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-10-09T14:55:09.220672+00:00'
   exited_at: null
   gap_snapshot:
     uncovered_ks: []

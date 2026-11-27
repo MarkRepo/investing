@@ -1,23 +1,23 @@
-as_of_regime_version: 3
-regime_composite: 中美背离·risk-on但脆弱(反通胀式增长降温)/久期端因牛平边际转友好、但脆弱度high+利差地板+CAPE39.4=顺风后期
+as_of_regime_version: 4
+regime_composite: 中美背离·再通胀式熊陡·10Y实际利率2.43%创周期新高·脆弱度high已在利率+vol轴兑现——长久期、深度负FCF、需外部融资的故事股处逆风体制
 depends_on_states:
-- conclusion: liquidity_us
-  state: 条件偏松·信用利差历史地板·风险偏好亢奋但脆弱
-  role: load_bearing
 - conclusion: rates_us
-  state: 高位企稳·长端牛平·10Y实际利率2.16%边际回落
+  state: 高位·官方/市场/长端同向再上·再通胀式熊陡(2s10s+34bp)·10Y实际利率2.43创周期新高
+  role: load_bearing
+- conclusion: liquidity_us
+  state: 偏松但缓冲抽干·RRP近零·SOFR-IORB向0咬合·IG起步走阔·MOVE解压=没有减震器的宽松
   role: load_bearing
 - conclusion: fragility
-  state: high(波动压缩临界+CAPE39.4+carry拥挤)
+  state: high（利率+vol轴已进入兑现期）
   role: confirming
 discount_rate:
-  risk_free: 2.16
-  applied_wacc: null
-  rate_sensitivity: 反向DCF口径:10Y实际利率2.16%作无风险腿;利率反弹是长久期故事股的头号杀估值渠道(定性为主)
-  source_input: regime v3 10Y实际利率TIPS
+  risk_free: 2.43
+  applied_wacc: 11.0
+  rate_sensitivity: 反向DCF(2031 EBITDA口径,5.25年):贴现率±50bp→现价所需2031 EBITDA约∓/±$7B(@13.4x,$289-303B);base带约±$2-3/股
+  source_input: regime v4 10Y实际利率TIPS 2.43%
 slug: us-spacex-spcx
 variant: opus4.8
-stamped_at: '2026-07-17T16:26:17.425605+00:00'
+stamped_at: '2026-09-30T18:29:08.948955+00:00'
 stale: true
-stale_reason: 依赖的『条件偏松·信用利差历史地板·风险偏好亢奋但脆弱』已变『偏松但缓冲抽干·RRP近零·SOFR-IORB向0咬合·IG起步走阔·MOVE解压=没有减震器的宽松』(regime
-  v3→v4)
+stale_reason: 依赖的『高位·官方/市场/长端同向再上·再通胀式熊陡(2s10s+34bp)·10Y实际利率2.43创周期新高』已变『重启加息(3.75-4.00%)·官方市场双鹰加码·长端10月尖峰(5.31)后高位震荡·5y5y锚定=Fed信誉完好』(regime
+  v4→v5)

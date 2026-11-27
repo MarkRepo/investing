@@ -1,0 +1,128 @@
+# 分片 B · 能源/资源 · 2026-11-01 月扫深评
+# 市值口径：本地 market_data（收盘 2026-10-30）；A 股单位亿元，美股单位十亿美元
+industries:
+  - slug: us-ai-power
+    status: vetoed
+    veto: no_pure_smallcap
+    reason: "找不到 3 只市值 < 50 亿美元且数据中心供电业务收入占比 > 50% 的标的。候选：POWL 56.9 亿美元（超线，传统油气/石化配电为主）、SEI 71.1 亿美元（超线）、BE 600 亿美元、VRT 895 亿、GEV 2271 亿（都是大盘）；FRMI 16.7 亿美元（尚无收入，纯度无法定义）；BW 6.4 亿美元、PUMP 9.5 亿美元（数据中心收入非主业）。另附背景：10/6 以来数据中心建设链中位数 -23%，CoreWeave 债券跌入困境区间（https://finance.yahoo.com/markets/article/the-ai-sell-off-is-crushing-stocks-of-companies-leading-the-data-center-build-out-175206076.html ；https://dealroom.co/news/other-1ni755j-investors-dump-data-centre-bonds-as-ai-borrowers-face-darwin-moment/），融资逆风同样成立"
+  - slug: us-natgas-lng
+    status: vetoed
+    veto: priced_in
+    reason: "FCG 位置分位 99.4（ret250 +44.4%），领先指标 Henry Hub 二阶导已转负：11 月合约 10/26 跌到 2.60 美元，为 6 个月低点，10/28 以 2.82 交割；库存 3644 Bcf，高于五年均值；EIA 10 月 STEO 预测 2027 年均价 3.16，较 2026 年降 9%（https://www.aga.org/research-policy/resource-library/natural-gas-market-indicators-october-29-2026 ；https://www.rigzone.com/news/what_direction_will_the_henry_hub_gas_price_take_in_2026_2027-21-oct-2026-184900-article）。LNG 出口创纪录（19.9 Bcf/d）、JKM/TTF 走强，但美股天然气标的主要跟 Henry Hub 走"
+  - slug: us-oil-gas-ep
+    status: vetoed
+    veto: priced_in
+    reason: "XOP 位置分位 98.6（ret250 +59.6%），油价二阶导转负。实物 Dated Brent 9 月中旬见顶约 130 美元，即期对 12 月期货的升水在 10/2–10/20 间从 33.26 美元塌到 6.43 美元；海湾原油出口已恢复到战前 75–81% 以上；EIA 预测 2027 年油价从 1 月 97 美元一路降到 12 月 72 美元；2027 年 WTI 曲线贴水约 77 美元；Vance 致信伊朗、卡塔尔 10/30 重返德黑兰斡旋，和谈的回落风险是主要反面（https://shanakaanslemperera.substack.com/p/shanakas-oil-and-gas-letter-issue ；https://www.iea.org/reports/oil-market-report-october-2026 ；https://www.fitchratings.com/research/corporate-finance/north-american-oil-hedges-underwater-gas-producers-to-lock-favorable-2028-05-10-2026 ；https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Fall-as-Vance-Moves-to-Restart-Iran-Peace-Talks.html）"
+  - slug: us-nuclear-uranium
+    status: scored
+    archetype: supply_demand
+    items:
+      change_intensity: {score: 2, evidence: "长协价处在历史高位，但 6–9 月持平在 96.5–97 美元/磅（TradeTech 6–9 月 97，Cameco 10/15 为 96.50），二阶导约等于 0；现货约 90 美元，同比 +16%；2026 年长协签约量截至 8/31 约 3800 万磅，同比 -15%，连续第 14 年低于替代水平。https://www.northernminer.com/news/uranium-shares-slide-even-as-analysts-see-tighter-supply/1003896397/ ；https://247wallst.com/investing/2026/10/03/uranium-prices-just-broke-a-19-year-record-but-nuclear-stocks-are-collapsing-anyway/", proxy: false}
+      elasticity: {score: 4, evidence: "纯标的很多且市值小：URG 3.4 亿、EU 1.4 亿、DNN 20.0 亿、UUUU 20.4 亿、NNE 6.3 亿、SMR 23.1 亿、LTBR 1.8 亿、UEC 38.2 亿美元（本地 market_data，2026-10-30）。开发商对铀价的杠杆很高，没有对冲的产量直接吃价格", proxy: false}
+      unpriced: {score: 4, evidence: "NLR ret250 -38.4%、位置分位 1.9；URA 从 1 月高点到 10/21 跌 42.5%，同期长协价从 89 涨到 96.5，股价和商品价格背离。Sprott 认为下跌由流动性和去杠杆驱动；ASX 铀股空头仓位都在两位数。https://www.cruxinvestor.com/posts/uranium-selloff-overlooks-producers-despite-record-contract-prices ；https://www.miningweekly.com/article/liquidity-shocks-risk-off-sentiment-heavily-impacting-uranium-equities-sprott-reports-2026-10-30", proxy: false}
+      macro: {score: 2, evidence: "顺逆风混合。顺风：油气冲击强化能源安全叙事，CEG 拿到 DOE 50 亿美元贷款要约。逆风：美联储加息加上风险偏好收缩，小盘高 beta 被抛售；Deep Yellow 10/15 以股权市场条件不支持为由推迟 Tumas 项目 FID，说明开发商融资受阻。https://investingnews.com/uranium-price-chart ；http://www.miningaustralia.com.au/uranium-stocks-52-week-lows-term-price-us97-paladin-deep-yellow/", proxy: true}
+      catalyst: {score: 3, evidence: "秋季签约季，WNS 之后预计有 3–4 个重要 RFP；NNSA 就每年约 400 万磅 U3O8 发了 RFI；BMI 预计天然铀采购在 2027–28 年上量；Paladin 下半财年品位修复有日期可查；美国禁止进口俄铀法案的豁免在 2027 年底到期。https://fnarena.com/2026/10/06/uranium-week-u308-price-bucks-rising-yields/ ；https://www.congress.gov/bill/118th-congress/house-bill/1042", proxy: false}
+      falsifiability: {score: 4, evidence: "现货有每周读数（TradeTech/UxC），长协价按月公布（Cameco 引用的月末价），签约量按月汇总（UxC/Sprott）", proxy: false}
+    total: 19
+    counter_evidence: "长协价已经横盘 4 个月，签约量同比 -15%，公用事业面对报价犹豫不签，签约连续 14 年低于替代水平，说明价格是在很小的成交量上形成的。股价跟着流动性和风险偏好走，不跟铀价走；加息体制不变的话，开发商只能靠低价增发融资（Deep Yellow 已推迟 FID）。纯 SMR 标的没有收入，5 倍需要现货重回 130 美元以上，同时风险偏好全面回暖，两件事都不在眼前"
+    pure_names: ["UEC Uranium Energy 38.2亿美元", "UUUU Energy Fuels 20.4亿美元", "DNN Denison 20.0亿美元", "URG Ur-Energy 3.4亿美元", "EU enCore 1.4亿美元", "NNE Nano Nuclear 6.3亿美元", "SMR NuScale 23.1亿美元", "LTBR Lightbridge 1.8亿美元"]
+    indicators:
+      - {id: us-nuclear-uranium-lt-price, name: "铀长协价（月末，美元/磅）", source: "Cameco uranium price page（UxC/TradeTech 月末均值）；TradeTech 月度指标", cadence: monthly, heat_rule: "长协价 ≥ 100 美元且连续 2 个月上升", drop_rule: "长协价 < 90 美元", latest: "96.50（Cameco 10/15）；TradeTech 6–9 月持平 97", latest_url: "http://www.miningaustralia.com.au/uranium-stocks-52-week-lows-term-price-us97-paladin-deep-yellow/", as_of: "2026-10-15"}
+      - {id: us-nuclear-uranium-spot, name: "U3O8 现货价（周）", source: "TradeTech/UxC 周度现货指标", cadence: weekly, heat_rule: "现货 > 100 美元，且与长协价的差收窄到 0", drop_rule: "现货 < 80 美元", latest: "约 90.0（截至 10/16 当周）", latest_url: "http://www.miningaustralia.com.au/uranium-stocks-52-week-lows-term-price-us97-paladin-deep-yellow/", as_of: "2026-10-16"}
+      - {id: us-nuclear-uranium-term-volume, name: "全球长协签约量（年初至今，百万磅）", source: "UxC，经 Sprott/TD Cowen 转引", cadence: monthly, heat_rule: "年化速度 > 1 亿磅（达到替代水平），或单月 > 1500 万磅", drop_rule: "全年 < 5000 万磅", latest: "约 38（截至 8/31，同比 -15%）", latest_url: "https://247wallst.com/investing/2026/10/03/uranium-prices-just-broke-a-19-year-record-but-nuclear-stocks-are-collapsing-anyway/", as_of: "2026-08-31"}
+  - slug: cn-power-equipment-export
+    status: scored
+    archetype: supply_demand
+    items:
+      change_intensity: {score: 2, evidence: "海关 1–9 月变压器出口 +22.5%、电线电缆 +28.1%，需求在。但 2026 上半年 HS85043190 小类出口只有 +8.6%，北美 -4.3%；8/27 美国行政令禁止采购部分外国大型电力设备；瑞银 9 月称全球变压器短缺缓解快于预期，二阶导偏负。https://www.chinaafricasps.org/zh/xxdt/xwdt/861142459793477.shtml ；https://www.bigtradedata.com/contents/58/1050.html ；https://caifuhao.eastmoney.com/news/20261016104635906824500", proxy: false}
+      elasticity: {score: 3, evidence: "纯标的多在 40–220 亿元：华明装备 165 亿、伊戈尔 79 亿、明阳电气 112 亿、神马电力 135 亿、望变电气 38 亿、金盘科技 213 亿（本地 market_data，10-30）；海外订单毛利率较高，但属于制造业，经营杠杆中等", proxy: false}
+      unpriced: {score: 3, evidence: "560390 ret250 -32.2%、位置分位 0.0；四方、思源、金盘从高点回撤约 50%；瑞银下调评级。不过 PE 仍有 20–35 倍（华明 22、伊戈尔 35、明阳 36），并不是绝对便宜。https://news.qq.com/rain/a/20261016A056S100", proxy: false}
+      macro: {score: 2, evidence: "A 股 10 月极端防御，只有银行创新高，对成长制造是逆风；美国禁令属于贸易逆风。对冲项：国网十五五投资约 4 万亿（较十四五 +40%），新型电网纳入 PSL 支持。https://k.sina.com.cn/article_5953466437_162dab0450670bg6fy.html", proxy: true}
+      catalyst: {score: 2, evidence: "美国禁令细则和豁免（SpaceX 已提交意见信）、思源 10 月美国订单、思源和伊戈尔港股 IPO（偏负面，摊薄股东）、十五五特高压核准。都没有能精确锚定的大事件。https://caifuhao.eastmoney.com/news/20261019210031276031040", proxy: false}
+      falsifiability: {score: 4, evidence: "海关按月公布变压器/电线电缆出口额；国家能源局按月公布电网投资完成额", proxy: false}
+    total: 16
+    counter_evidence: "这轮已经炒过一次，2025 年到 2026 年高点龙头涨了 1.6–4 倍，现在是回撤之后的第二波，不是从零开始。美国禁令封住了最大的增量市场；瑞银预计 2028–29 年起出口商份额和利润率承压；龙头赴港上市会摊薄股东；PE 回撤后仍有 20–35 倍，5 倍需要盈利再翻 3 倍左右，在需求二阶导转负的情况下很难做到"
+    pure_names: ["002270 华明装备 165亿", "002922 伊戈尔 79亿", "301291 明阳电气 112亿", "603530 神马电力 135亿", "603191 望变电气 38亿", "688676 金盘科技 213亿"]
+    indicators:
+      - {id: cn-power-equipment-export-xfmr-yoy, name: "中国变压器出口额累计同比", source: "海关总署月度数据 / 国新办发布会", cadence: monthly, heat_rule: "单月同比 > 30% 且连续 2 个月", drop_rule: "累计同比 < 10%", latest: "1–9 月 +22.5%", latest_url: "https://www.chinaafricasps.org/zh/xxdt/xwdt/861142459793477.shtml", as_of: "2026-09-30"}
+      - {id: cn-power-equipment-export-grid-capex, name: "国内电网投资完成额累计同比", source: "国家能源局月度电力工业统计", cadence: monthly, heat_rule: "累计同比 > 15%", drop_rule: "累计同比 < 5%", latest: "2026 上半年 +13.5%", latest_url: "https://k.sina.com.cn/article_5953466437_162dab0450670bg6fy.html", as_of: "2026-06-30"}
+  - slug: cn-gas-turbine-aeroengine
+    status: scored
+    archetype: supply_demand
+    items:
+      change_intensity: {score: 2, evidence: "价格强：GEV 称 2026 年燃机订单单价 /kW 比 2025 年高约 50%，已经在卖 2032 年的槽位。订单二阶导转负：GEV Q3 新签燃机 11GW，Q2 是 20GW；新槽位预留 8GW，Q2 是 18GW；巴克莱提示 2026 年可能是订单峰值。https://www.marketbeat.com/articles/ge-vernovas-reservations-are-turning-into-real-ordersbut-the-market-still-wants-more ；https://247wallst.com/investing/2026/10/29/ai-data-centers-have-driven-gas-turbine-prices-up-50", proxy: false}
+      elasticity: {score: 3, evidence: "两机纯标的市值 48–233 亿元：航宇科技 76 亿、航亚科技 48 亿、图南股份 113 亿、钢研高纳 105 亿、派克新材 87 亿、航发科技 122 亿；应流股份 233 亿，上半年两机收入占比 49.56%，处在边界。高温合金叶片毛利率约 38–46%。https://m.10jqka.com.cn/20260909/c679742777.shtml", proxy: false}
+      unpriced: {score: 2, evidence: "没有代表 ETF；应流市值从 9/9 的 337 亿跌到 233 亿（-31%）。但应流 PE 55 倍、钢研高纳 131 倍，卖方覆盖密集（东吴、广发、国金、浙商都有深度报告），估值分位仍然偏高。本地 market_data；https://www.sgpjbg.com/labels/yingliugufenliangjiyepian/1/6879057.html", proxy: false}
+      macro: {score: 2, evidence: "A 股成长股极端去风险是逆风；海外数据中心融资收紧（47 个大项目延期，德州暂停）会传导到燃机需求；军工发动机受十五五自主可控支持。https://investinglive.com/news/only-a-third-of-the-us-data-centre-pipeline-looks-credible-as-ai-financing-strains-build/", proxy: true}
+      catalyst: {score: 2, evidence: "西门子能源 FY26 年报（11 月）、GEV Q4 订单（2027 年 1 月）、国产重燃和长江发动机型号节点（日期未查到）；东方电气 G50 出口、加拿大 20 台订单约 40 亿元已经兑现。https://xuangutong.com.cn/article/1290567", proxy: false}
+      falsifiability: {score: 3, evidence: "领先指标主要是主机厂季度订单，GEV、西门子能源、三菱重工按季公布，不能每月观测；海关 HS8411 燃机零件出口有月度数据，但本期最新读数未查到", proxy: false}
+    total: 14
+    counter_evidence: "主机厂新签订单环比腰斩，巴克莱提示 2026 年可能是订单、自由现金流和供给紧张同时见顶；北美数据中心融资断裂会先砍自备电源。A 股两机标的估值 50–130 倍，已经提前反映了订单；军品部分受装备采购节奏影响，有扰动；应流的燃机纯度只有约 50%"
+    pure_names: ["688239 航宇科技 76亿", "688510 航亚科技 48亿", "300855 图南股份 113亿", "300034 钢研高纳 105亿", "605123 派克新材 87亿", "600391 航发科技 122亿", "603308 应流股份 233亿(两机占比49.6%,边界)"]
+    indicators:
+      - {id: cn-gas-turbine-aeroengine-oem-orders, name: "GEV 季度新签燃机订单 GW（季报，按月复核）", source: "GE Vernova / Siemens Energy / MHI 季报", cadence: monthly, heat_rule: "GEV 单季新签燃机 ≥ 20GW", drop_rule: "GEV 单季新签 < 10GW 且连续 2 个季度", latest: "Q3 11GW（Q2 20GW）；新槽位预留 8GW（Q2 18GW）", latest_url: "https://www.marketbeat.com/articles/ge-vernovas-reservations-are-turning-into-real-ordersbut-the-market-still-wants-more", as_of: "2026-09-30"}
+      - {id: cn-gas-turbine-aeroengine-hs8411, name: "中国燃气轮机及零件出口额同比（HS8411）", source: "海关总署统计数据在线查询", cadence: monthly, heat_rule: "累计同比 > 40%", drop_rule: "累计同比转负", latest: "未查到", latest_url: "http://stats.customs.gov.cn", as_of: "2026-11-01"}
+  - slug: us-refining
+    status: scored
+    archetype: supply_demand
+    items:
+      change_intensity: {score: 2, evidence: "NYH 柴油裂解价差 10 月创纪录 124.55 美元，10/20 回到 113.24 美元；欧洲柴油裂解价差从 100 美元回落到约 60 美元；IEA 预计 2027 年全球开工 +2.8 mb/d。价差在高位，二阶导转负。https://thevaultreport.com/oil/refining-margins ；https://www.iea.org/reports/oil-market-report-october-2026", proxy: false}
+      elasticity: {score: 3, evidence: "小盘纯炼厂：PARR 38.2 亿、DK 45.0 亿、CLMT 43.6 亿美元；CVI 58.7 亿、PBF 92.5 亿美元（超线）；PBF Q3 EPS 12.78 美元，超预期 15%。经营杠杆高。https://www.marketbeat.com/earnings/reports/2026-10-29-pbf-energy-inc-stock", proxy: false}
+      unpriced: {score: 1, evidence: "Mizuho 10/8 下调 DK、PARR 评级，理由是涨幅已经计价；炼油股 2026 年 +152%；两年远期 EV/EBITDA 8.5 倍，比历史均值 6.7 倍高约 2 个标准差；目标价平均只剩 4% 空间。https://www.streetinsider.com/General+News/Mizuho+cuts+Phillips+66%2C+Delek%2C+Par+Pacific+as+refiner+rally+prices+in+gains/27163805.html", proxy: false}
+      macro: {score: 2, evidence: "地缘造成的成品油紧缺是顺风；但 Brent 117 美元引发需求破坏，美国中期选举把取暖油价格政治化，和谈会同时压低油价和价差。https://www.reuters.com/business/energy/oil-prices-down-almost-1-early-trading-2026-10-25", proxy: true}
+      catalyst: {score: 2, evidence: "Mizuho 估计 2027 年检修损失产能从 5% 升到约 7%，价差可能维持高位；Q4 财报在 2027 年 1–2 月。没有向上重估的单一事件，和谈是向下的催化。https://finance.yahoo.com/markets/stocks/articles/mizuho-cuts-phillips-66-delek-121610065.html", proxy: false}
+      falsifiability: {score: 5, evidence: "EIA 每周公布现货价差、炼厂开工率和馏分油库存", proxy: false}
+    total: 15
+    counter_evidence: "现在的盈利是峰值盈利：股价年内 +152%，估值高出历史 2 个标准差，Mizuho 模型里价差从 2026 年 42 美元降到 2027 年 34 美元、2028 年 28 美元。PE 只有 3–5 倍，本身就是市场按周期顶部定价的信号。要 5 倍得价差再翻倍并且长期维持，历史上从没发生过"
+    pure_names: ["PARR Par Pacific 38.2亿美元", "DK Delek US 45.0亿美元", "CLMT Calumet 43.6亿美元", "CVI CVR Energy 58.7亿美元(超线)", "PBF PBF Energy 92.5亿美元(超线)"]
+    indicators:
+      - {id: us-refining-nyh-ulsd-crack, name: "NYH ULSD-WTI 裂解价差（美元/桶）", source: "EIA 现货价格（每周三）", cadence: weekly, heat_rule: "> 125 美元，创新高", drop_rule: "连续 4 周 < 60 美元", latest: "113.24（10 月创纪录 124.55）", latest_url: "https://thevaultreport.com/oil/refining-margins", as_of: "2026-10-20"}
+      - {id: us-refining-distillate-stocks, name: "美国馏分油商业库存（百万桶）", source: "EIA Weekly Petroleum Status Report", cadence: weekly, heat_rule: "< 100", drop_rule: "回到五年均值以上", latest: "104.3（偏紧）", latest_url: "https://thevaultreport.com/oil/refining-margins", as_of: "2026-10-16"}
+  - slug: cn-shipping
+    status: scored
+    archetype: supply_demand
+    items:
+      change_intensity: {score: 2, evidence: "运价处在历史极值（VLCC 综合 TCE 约 94 万美元/日，中东湾到中国 TD3C 约 136 万），但 10/16 出现首次普遍回调：TD34 周环比 -7.7%，TD3C -2.8%；Aframax 10 月下旬仍创纪录 38.5 万美元/日。VLCC 的二阶导转负。https://www.shipuniverse.com/news/tanker-market-suddenly-turns-lower-as-record-vlcc-rates-start-falling ；https://www.rivieramm.com/news-content-hub/news-content-hub/aframaxlr2-tanker-rates-hit-record-highs-as-vlcc-cargo-cascade-boosts-demand-90399", proxy: false}
+      elasticity: {score: 3, evidence: "A 股小盘：招商南油 174 亿、兴通股份 47 亿、盛航股份 24 亿、宁波远洋 120 亿、海通发展 149 亿（内贸、化学品、干散占比高，对 VLCC 现货弹性一般）；美股 DHT 40 亿、TNK 35 亿、ASC 8.6 亿、NAT 16.7 亿美元，现货敞口高", proxy: false}
+      unpriced: {score: 1, evidence: "一致预期已经大幅上修：招商轮船 2026 年一致预期 155 亿，申万 203 亿；10/8 油运股集体涨停；5 年船龄 VLCC 二手价比新造船高 45%，典型的周期顶部信号。https://caifuhao.eastmoney.com/news/20261014104056273053500 ；https://www.xindemarinenews.com/news/2108769858612408321", proxy: false}
+      macro: {score: 2, evidence: "霍尔木兹受阻和暗航带来的效率损失（相当于少了约 100 艘 VLCC）是顺风；和谈（卡塔尔斡旋、Vance 致信）是最大反面；A 股防御风格对周期股是中性。https://www.163.com/dy/article/LAEABT8F0512B07B.html", proxy: true}
+      catalyst: {score: 2, evidence: "招商轮船称 Q4 将是今年 VLCC 盈利最好的季度；2028 年新造船集中交付，招商南油 18 艘在建船也在 2028 年交付，是偏负面的催化。https://caifuhao.eastmoney.com/news/20261012211510074552860", proxy: false}
+      falsifiability: {score: 5, evidence: "Baltic Exchange 的 TD3C/TD34 TCE 每天公布；Signal Ocean 有周报", proxy: false}
+    total: 15
+    counter_evidence: "这是超级周期的高潮期，不是起点：运价已经是历史峰值的数倍，盈利一致预期已经上修，二手船价高于新造船。和谈一旦签署，霍尔木兹恢复和暗航消失会让吨海里需求快速回落；2028 年新船集中交付。A 股纯标的多数是内贸或化学品运输，享受不到 VLCC 现货的弹性"
+    pure_names: ["601975 招商南油 174亿", "603209 兴通股份 47亿", "001205 盛航股份 24亿", "601022 宁波远洋 120亿", "603162 海通发展 149亿", "DHT DHT Holdings 40.3亿美元", "TNK Teekay Tankers 35.0亿美元"]
+    indicators:
+      - {id: cn-shipping-td3c-tce, name: "VLCC 中东湾–中国 TD3C TCE（美元/日）", source: "Baltic Exchange，经 Signal Ocean 周报", cadence: weekly, heat_rule: "> 150 万美元/日并创新高", drop_rule: "连续 4 周 < 30 万美元/日，或美伊签署停火/和平协议", latest: "1,356,523（周环比 -2.8%）", latest_url: "https://www.thesignalgroup.com/weekly-market-monitor/weekly-tanker-market-monitor-week-41-2026", as_of: "2026-10-15"}
+      - {id: cn-shipping-gulf-exports, name: "海湾原油出口相对战前水平", source: "IEA 月度油市报告", cadence: monthly, heat_rule: "回落到战前 60% 以下（受阻加剧）", drop_rule: "恢复到战前 95% 以上", latest: "9 月 13.9 mb/d，超过战前 75%；霍尔木兹总流量 10.9 mb/d", latest_url: "https://www.iea.org/reports/oil-market-report-october-2026", as_of: "2026-09-30"}
+  - slug: cn-potash-phosphate
+    status: scored
+    archetype: supply_demand
+    items:
+      change_intensity: {score: 1, evidence: "国内价格偏弱：氯化钾港口库存约 370–374 万吨（8 月底同比 +131%），8 月底氯化钾均价 3148 元/吨，同比 -3.9%；一铵、磷矿松动，硫磺从年内高点回落三成以上；复合肥开工约三成。全球化肥价格暴涨（中东尿素约 850 美元），但出口管制把国内外隔离开了。https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/search/rptid/842495457743/index.phtml ；https://www.enongzi.com/news/details/28499a58-15f9-4b04-bc0c-cf2b43d5959b", proxy: false}
+      elasticity: {score: 2, evidence: "川恒股份 169 亿、云图控股 130 亿、新洋丰 178 亿、芭田股份 92 亿、东方铁塔 141 亿、六国化工 24 亿；亚钾国际 315 亿（略超线），藏格、盐湖超过千亿。属于资源和化工，经营杠杆中等", proxy: false}
+      unpriced: {score: 2, evidence: "PE 9–15 倍（新洋丰 11、云图 12.6、芭田 10.9、川恒 13.8，本地 market_data），估值不高；但中信建投、华创等覆盖密集，没有明显的预期差", proxy: false}
+      macro: {score: 2, evidence: "超强厄尔尼诺（9 月形成，持续到 2027 年 2 月）加上霍尔木兹断供是全球顺风；国内保供稳价政策（发改经贸〔2026〕149 号）和出口配额封住了价格上限。https://finance.sina.com.cn/wm/2026-10-23/doc-iniweiyw4779322.shtml", proxy: true}
+      catalyst: {score: 2, evidence: "9/1 起磷肥恢复出口申报，实行许可证加年度配额，额度向头部倾斜；尿素第三批出口配额尚未获官方确认；2027 年钾肥大合同谈判（日期未查到）。https://www.enongzi.com/news/details?id=32fb5a03-0918-4e4a-83dc-6591e62dcd2e", proxy: false}
+      falsifiability: {score: 4, evidence: "百川、隆众、卓创每周报价，港口库存每周公布；海关按月公布出口量", proxy: false}
+    total: 13
+    counter_evidence: "全球化肥危机的超额利润被中国出口管制拦在国门外，国内钾肥港口库存在历史高位，下游需求清淡，价格反而同比下跌。出口是牌照生意，额度给头部企业，小盘拿不到。钾肥是寡头定价，大合同托底，波动有限，结构上不具备 5 倍弹性"
+    pure_names: ["002895 川恒股份 169亿", "002539 云图控股 130亿", "000902 新洋丰 178亿", "002170 芭田股份 92亿", "002545 东方铁塔 141亿", "600470 六国化工 24亿", "000893 亚钾国际 315亿(略超线)"]
+    indicators:
+      - {id: cn-potash-phosphate-kcl-port-stock, name: "氯化钾港口库存（万吨）", source: "隆众资讯 / 农资与市场周报", cadence: weekly, heat_rule: "< 250 万吨", drop_rule: "> 400 万吨", latest: "约 370–374", latest_url: "https://www.enongzi.com/news/details/28499a58-15f9-4b04-bc0c-cf2b43d5959b", as_of: "2026-10-27"}
+      - {id: cn-potash-phosphate-map-export, name: "农用磷酸一铵/二铵月度出口量", source: "海关总署，经隆众资讯整理", cadence: monthly, heat_rule: "MAP+DAP 单月出口 > 50 万吨", drop_rule: "到 12 月仍维持近零出口", latest: "9 月农用一铵零出口", latest_url: "https://www.enongzi.com/news/details/28499a58-15f9-4b04-bc0c-cf2b43d5959b", as_of: "2026-09-30"}
+  - slug: us-smart-grid
+    status: scored
+    archetype: supply_demand
+    items:
+      change_intensity: {score: 4, evidence: "Q3 财报季公用事业集体上调 capex：AEP 五年计划从 780 亿提到 1000 亿（+30%，输电 370 亿），FirstEnergy 输电计划至少 +25%，CenterPoint +40 亿；Hubbell 今年新增积压订单超 5 亿美元，供给紧张是最近两个季度才出现的（4 月时还说没有明显约束），二阶导为正；GEV 电气化积压 461 亿美元，同比 +55%。https://www.utilitydive.com/news/aep-transmission-data-center-earnings/873189/ ；https://drillr.ai/article/cnp-aep-transmission-headroom-grid-spending-2026 ；https://www.enr.com/articles/64094-ge-vernovas-9b-planned-buy-of-trench-group-targets-grid-equipment-crunch", proxy: false}
+      elasticity: {score: 2, evidence: "纯小盘：PLPC 14.2 亿、AMSC 13.1 亿、ITRI 42.0 亿、MYRG 44.0 亿美元（POWL 56.9 亿，超线）。多为施工承包和电表，经营杠杆有限", proxy: false}
+      unpriced: {score: 2, evidence: "GRID ret250 +4.4%、位置分位 33.8，没有被炒高；但个股估值不低（MYRG PE 23、PLPC 24），公用事业 capex 是卖方共识主线，预期差不大", proxy: false}
+      macro: {score: 2, evidence: "受监管资产可以把成本传导给用户，再加上 BAAJA 输电法案是顺风；但加息抬高公用事业融资成本（Exelon 到 2029 年要做 34 亿美元股权融资），电价的可负担性正在成为政治议题", proxy: true}
+      catalyst: {score: 3, evidence: "FirstEnergy 新五年计划（预计 2027 年初发布）、CenterPoint 输电研究更新（2027 上半年）、PJM 可靠性兜底拍卖、11/3 中期选举后 BAAJA 的立法进程。https://drillr.ai/article/cnp-aep-transmission-headroom-grid-spending-2026", proxy: false}
+      falsifiability: {score: 3, evidence: "capex 计划和设备积压订单是季度数据；大型电力变压器交期有 DOE/ENR 引用的调研，不能每周观测", proxy: false}
+    total: 16
+    counter_evidence: "这是一个慢变量：公用事业 capex 有监管节奏，大多数小盘是施工承包或电表公司，利润率和经营杠杆都不足以支撑 5 倍。Wood Mackenzie 估计只有 23% 的数据中心电力申请属于高确定性，如果出现取消潮，公用事业会推迟输电项目；溢价主要被 GEV、Hubbell 这类大盘拿走"
+    pure_names: ["PLPC Preformed Line Products 14.2亿美元", "AMSC American Superconductor 13.1亿美元", "ITRI Itron 42.0亿美元", "MYRG MYR Group 44.0亿美元"]
+    indicators:
+      - {id: us-smart-grid-iou-capex, name: "大型 IOU 五年 capex/输电计划修订（季报，按月复核）", source: "各 IOU 财报电话会，经 Utility Dive 汇总", cadence: monthly, heat_rule: "单季 ≥ 3 家 IOU 上调 ≥ 10%", drop_rule: "单季 ≥ 2 家 IOU 下调或推迟输电项目", latest: "AEP +30% 到 1000 亿；FE 输电 +25%；CNP +40 亿", latest_url: "https://www.utilitydive.com/news/aep-transmission-data-center-earnings/873189/", as_of: "2026-10-29"}
+      - {id: us-smart-grid-lpt-leadtime, name: "大型电力变压器（100MVA）交期", source: "DOE 资助调研，经 ENR 引用；Wood Mackenzie 供应链报告", cadence: monthly, heat_rule: "交期继续拉长到 3 年以上", drop_rule: "交期缩到 18 个月以内", latest: "2.5–3 年（特高压最长 5 年）", latest_url: "https://www.enr.com/articles/64094-ge-vernovas-9b-planned-buy-of-trench-group-targets-grid-equipment-crunch", as_of: "2026-10-28"}

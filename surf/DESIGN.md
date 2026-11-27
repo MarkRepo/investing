@@ -693,6 +693,8 @@ A 股 / 美股分开统计，每块按信息价值排序展示（**不是按漏�
 
 代码零交叉：surf 不 import prism 任何模块，prism 也不感知 surf 的存在。
 
+**唯一例外（2026-11-01）**：`prism/radar`（行业雷达，见 `prism/workflows/08-radar.md`）**只读** `surf/scans/*/matrix.yaml` 作可选输入（`too_early` 格补候选）。不 import surf 代码、不写 surf 任何文件；surf 停更不影响 radar 运行。surf 自身无需任何改动。
+
 共用限于**基础设施与市场数据**，不含研究产物：`main.py` 两行挂载、`config.SURF_DIR` 常量、`base.html` 一个导航链接、`app/io/{company,quotes,adapters}` 数据层。
 
 **行情是市场事实，不是研究产物**，故 surf 的个股写入 `data/financials.db` 的 `quotes_daily` 与 `companies/` 注册表是可接受的共用；prism 的研究数据（`topics/`、`financials`、narratives）surf 一概不碰，也不产出任何基本面结论——需要深研时只写 `prism_refs` 并提醒用户转 prism（§6.5）。

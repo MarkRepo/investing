@@ -10,6 +10,19 @@ import httpx
 FRED_BASE = "https://api.stlouisfed.org/fred/series/observations"
 
 
+def _load_repo_dotenv() -> None:
+    """加载仓库根 .env（override=False，不覆盖真实环境变量）。仅 CLI 入口调用：
+    web 服务经 main.py 的 load_dotenv() 拿得到 key，但**独立跑脚本**（python -m
+    prism.scripts.fred_fetch）时环境里没有，会整通道全报「未设置」。不在导入期加载，
+    以免把 .env 灌进 os.environ 污染测试与其它导入方。"""
+    try:
+        from pathlib import Path
+        from dotenv import load_dotenv
+        load_dotenv(Path(__file__).resolve().parents[2] / ".env")
+    except Exception:
+        pass
+
+
 def get_fred_api_key() -> str:
     key = os.getenv("FRED_API_KEY")
     if not key:
@@ -145,6 +158,7 @@ def run_fred_fetch(slug: str, variant: str, *, client=None,
 
 
 def main(argv=None):
+    _load_repo_dotenv()
     argv = argv if argv is not None else sys.argv[1:]
     slug = argv[0] if len(argv) > 0 else "global-macro-rates-liquidity"
     variant = argv[1] if len(argv) > 1 else "opus4.8"

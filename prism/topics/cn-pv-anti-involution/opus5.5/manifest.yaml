@@ -1,0 +1,2726 @@
+slug: cn-pv-anti-involution
+variant: opus5.5
+updated: '2026-11-20T01:15:27.113778+00:00'
+materials:
+- id: mat-96d35d
+  filename: 2026-11-01_硅料龙头会议明确价格底线-是行业-不低于成本价销售-走向落地执行的关键一步---华尔街见闻.md
+  source_type: web-search
+  added: '2026-11-01T12:15:17.957967+00:00'
+  processed: true
+  notes: query='多晶硅 n型复投料 成交均价 2026年10月 硅业分会 周报'
+  mineru_state: not_needed
+  addresses:
+  - K4
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 硅料 落后产能 定义 二三线 成本 4万元以上 名单
+    url: https://wallstreetcn.com/articles/3783513
+    domain: wallstreetcn.com
+    domain_tier: whitelist
+    searched_at: '2026-11-01T12:27:01.021560+00:00'
+    stale_at: '2026-12-01T12:27:01.021560+00:00'
+    expire_at: '2027-01-30T12:27:01.021560+00:00'
+    triggered_by: 00-deep-fetch
+    prev_queries:
+    - 多晶硅 n型复投料 成交均价 2026年10月 硅业分会 周报
+- id: mat-410238
+  filename: 2026-11-01_多晶硅价格累计反弹超三成-头部企业锚定4-3万元-吨成本线.md
+  source_type: web-search
+  added: '2026-11-01T12:15:17.961416+00:00'
+  processed: false
+  notes: query='多晶硅 n型复投料 成交均价 2026年10月 硅业分会 周报'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 多晶硅 n型复投料 成交均价 2026年10月 硅业分会 周报
+    url: https://www.cls.cn/detail/2503166
+    domain: cls.cn
+    domain_tier: whitelist
+    searched_at: '2026-11-01T12:15:17.960551+00:00'
+    stale_at: '2026-12-01T12:15:17.960551+00:00'
+    expire_at: '2027-01-30T12:15:17.960551+00:00'
+    triggered_by: 00-prescan
+- id: mat-2b0955
+  filename: 2026-11-01_多晶硅库存继续累积-减产执行落地影响后续供需-腾讯新闻.md
+  source_type: web-search
+  added: '2026-11-01T12:15:17.965079+00:00'
+  processed: false
+  notes: query='多晶硅 行业库存 2026年10月 万吨 累库'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 多晶硅 行业库存 2026年10月 万吨 累库
+    url: https://news.qq.com/rain/a/20261017A03K3K00
+    domain: news.qq.com
+    domain_tier: whitelist
+    searched_at: '2026-11-01T12:15:17.963807+00:00'
+    stale_at: '2026-12-01T12:15:17.963807+00:00'
+    expire_at: '2027-01-30T12:15:17.963807+00:00'
+    triggered_by: 00-prescan
+- id: mat-46d39e
+  filename: 2026-11-01_库存逼近60万吨-多晶硅再现-小作文-减产250万吨---搜狐时间线.md
+  source_type: web-search
+  added: '2026-11-01T12:15:17.970190+00:00'
+  processed: false
+  notes: query='多晶硅 行业库存 2026年10月 万吨 累库'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 多晶硅 行业库存 2026年10月 万吨 累库
+    url: https://timeline.sohu.com/news/DnLV3lmUqg
+    domain: timeline.sohu.com
+    domain_tier: whitelist
+    searched_at: '2026-11-01T12:15:17.968678+00:00'
+    stale_at: '2026-12-01T12:15:17.968678+00:00'
+    expire_at: '2027-01-30T12:15:17.968678+00:00'
+    triggered_by: 00-prescan
+- id: mat-dc6505
+  filename: 2026-11-01_单季减产50万吨-多晶硅行业再现-小作文-搜狐网.md
+  source_type: web-search
+  added: '2026-11-01T12:15:17.975065+00:00'
+  processed: false
+  notes: query='多晶硅 行业库存 2026年10月 万吨 累库'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 多晶硅 行业库存 2026年10月 万吨 累库
+    url: https://m.sohu.com/a/1072905396_122014422?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334
+    domain: m.sohu.com
+    domain_tier: whitelist
+    searched_at: '2026-11-01T12:15:17.973217+00:00'
+    stale_at: '2026-12-01T12:15:17.973217+00:00'
+    expire_at: '2027-01-30T12:15:17.973217+00:00'
+    triggered_by: 00-prescan
+- id: mat-a89d4b
+  filename: 2026-11-01_三项光伏领域强制性国标明年1月1日起实施-全链条能效标准系统性升级-行业-产业-产品.md
+  source_type: web-search
+  added: '2026-11-01T12:15:17.982828+00:00'
+  processed: false
+  notes: query='多晶硅单位产品能源消耗限额 国家标准 2026 实施日期 综合电耗'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 多晶硅单位产品能源消耗限额 国家标准 2026 实施日期 综合电耗
+    url: https://www.sohu.com/a/1044240735_120988576
+    domain: sohu.com
+    domain_tier: whitelist
+    searched_at: '2026-11-01T12:15:17.980352+00:00'
+    stale_at: '2026-12-01T12:15:17.980352+00:00'
+    expire_at: '2027-01-30T12:15:17.980352+00:00'
+    triggered_by: 00-prescan
+- id: mat-a21d6a
+  filename: 2026-11-01_多晶硅能耗将有新国标-约30-落后产能将被淘汰-新浪财经-新浪网.md
+  source_type: web-search
+  added: '2026-11-01T12:15:17.990090+00:00'
+  processed: false
+  notes: query='多晶硅单位产品能源消耗限额 国家标准 2026 实施日期 综合电耗'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 多晶硅单位产品能源消耗限额 国家标准 2026 实施日期 综合电耗
+    url: https://finance.sina.com.cn/money/future/wemedia/2025-09-23/doc-infrmpnr3980599.shtml
+    domain: finance.sina.com.cn
+    domain_tier: whitelist
+    searched_at: '2026-11-01T12:15:17.987127+00:00'
+    stale_at: '2026-12-01T12:15:17.987127+00:00'
+    expire_at: '2027-01-30T12:15:17.987127+00:00'
+    triggered_by: 00-prescan
+- id: mat-3a98df
+  filename: 2026-11-01_近一半硅料产能不达标-三项光伏能耗能效强制性国标正式发布-搜狐网.md
+  source_type: web-search
+  added: '2026-11-01T12:15:17.997968+00:00'
+  processed: false
+  notes: query='多晶硅单位产品能源消耗限额 国家标准 2026 实施日期 综合电耗'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 多晶硅单位产品能源消耗限额 国家标准 2026 实施日期 综合电耗
+    url: https://m.sohu.com/a/1053358445_146940?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334
+    domain: m.sohu.com
+    domain_tier: whitelist
+    searched_at: '2026-11-01T12:15:17.994849+00:00'
+    stale_at: '2026-12-01T12:15:17.994849+00:00'
+    expire_at: '2027-01-30T12:15:17.994849+00:00'
+    triggered_by: 00-prescan
+- id: mat-c81ae0
+  filename: 2026-11-01_光伏制造新规征求意见-n-型组件效率门槛提至-24-行业-内卷-综合.md
+  source_type: web-search
+  added: '2026-11-01T12:15:18.007994+00:00'
+  processed: false
+  notes: query='光伏制造行业规范条件 2026年本 征求意见 工信部 组件效率'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 光伏制造行业规范条件 2026年本 征求意见 工信部 组件效率
+    url: https://www.sohu.com/a/1089607616_121611385
+    domain: sohu.com
+    domain_tier: whitelist
+    searched_at: '2026-11-01T12:15:18.004472+00:00'
+    stale_at: '2026-12-01T12:15:18.004472+00:00'
+    expire_at: '2027-01-30T12:15:18.004472+00:00'
+    triggered_by: 00-prescan
+- id: mat-263f7c
+  filename: 2026-11-01_工业和信息化部电子信息司公开征求对光伏制造行业规范条件及公告管理办法-征求意见稿-的意见-新浪财经-.md
+  source_type: web-search
+  added: '2026-11-01T12:15:18.017845+00:00'
+  processed: false
+  notes: query='光伏制造行业规范条件 2026年本 征求意见 工信部 组件效率'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 光伏制造行业规范条件 2026年本 征求意见 工信部 组件效率
+    url: https://finance.sina.com.cn/roll/2026-10-17/doc-inivnkut7438891.shtml
+    domain: finance.sina.com.cn
+    domain_tier: whitelist
+    searched_at: '2026-11-01T12:15:18.013989+00:00'
+    stale_at: '2026-12-01T12:15:18.013989+00:00'
+    expire_at: '2027-01-30T12:15:18.013989+00:00'
+    triggered_by: 00-prescan
+- id: mat-b15d33
+  filename: 2026-11-01_工信部就光伏制造行业规范条件及公告管理办法-征求意见稿-公开征求意见-腾讯新闻.md
+  source_type: web-search
+  added: '2026-11-01T12:15:18.028945+00:00'
+  processed: false
+  notes: query='光伏制造行业规范条件 2026年本 征求意见 工信部 组件效率'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 光伏制造行业规范条件 2026年本 征求意见 工信部 组件效率
+    url: https://view.inews.qq.com/a/20261016A0AQ5O00
+    domain: view.inews.qq.com
+    domain_tier: whitelist
+    searched_at: '2026-11-01T12:15:18.024408+00:00'
+    stale_at: '2026-12-01T12:15:18.024408+00:00'
+    expire_at: '2027-01-30T12:15:18.024408+00:00'
+    triggered_by: 00-prescan
+- id: mat-3bd2cd
+  filename: 2026-11-01_工信部就光伏制造行业规范条件征求意见-中国光伏行业协会副秘书长江华称需以标准引领推动低效产能有序退出.md
+  source_type: web-search
+  added: '2026-11-01T12:15:18.042135+00:00'
+  processed: false
+  notes: query='光伏制造行业规范条件 2026年本 征求意见 工信部 组件效率'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 光伏制造行业规范条件 2026年本 征求意见 工信部 组件效率
+    url: https://m.sohu.com/a/1089638502_114984?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334
+    domain: m.sohu.com
+    domain_tier: whitelist
+    searched_at: '2026-11-01T12:15:18.036379+00:00'
+    stale_at: '2026-12-01T12:15:18.036379+00:00'
+    expire_at: '2027-01-30T12:15:18.036379+00:00'
+    triggered_by: 00-prescan
+- id: mat-41a2e2
+  filename: 2026-11-01_多晶硅收储进展与2026年市场展望-产能出清加速-供需格局重塑-引言-行业背景与研究动因2025年-.md
+  source_type: web-search
+  added: '2026-11-01T12:15:18.057421+00:00'
+  processed: false
+  notes: query='多晶硅 收储 产能整合平台 2026 进展'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 多晶硅 收储 产能整合平台 2026 进展
+    url: https://xueqiu.com/5798578993/359431403
+    domain: xueqiu.com
+    domain_tier: whitelist
+    searched_at: '2026-11-01T12:15:18.052144+00:00'
+    stale_at: '2026-12-01T12:15:18.052144+00:00'
+    expire_at: '2027-01-30T12:15:18.052144+00:00'
+    triggered_by: 00-prescan
+- id: mat-ea5bb1
+  filename: 2026-11-01_多晶硅整合平台有新进展-光和谦成公司今日注册成立-相关公司股价收涨-腾讯新闻.md
+  source_type: web-search
+  added: '2026-11-01T12:15:18.072571+00:00'
+  processed: false
+  notes: query='多晶硅 收储 产能整合平台 2026 进展'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 多晶硅 收储 产能整合平台 2026 进展
+    url: https://news.qq.com/rain/a/20251209A0772H00
+    domain: news.qq.com
+    domain_tier: whitelist
+    searched_at: '2026-11-01T12:15:18.066656+00:00'
+    stale_at: '2026-12-01T12:15:18.066656+00:00'
+    expire_at: '2027-01-30T12:15:18.066656+00:00'
+    triggered_by: 00-prescan
+- id: mat-fba626
+  filename: 2026-11-01_光伏大转向-收储受限-整合主导-2026是收购大年-行业风向标-财经头条.md
+  source_type: web-search
+  added: '2026-11-01T12:15:18.087865+00:00'
+  processed: false
+  notes: query='多晶硅 收储 产能整合平台 2026 进展'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 光和谦成 收储 2026年10月 最新进展 整改
+    url: https://finance.sina.com.cn/cj/2026-02-26/doc-inhpcqkq1492373.shtml
+    domain: finance.sina.com.cn
+    domain_tier: whitelist
+    searched_at: '2026-11-01T12:18:59.450385+00:00'
+    stale_at: '2026-12-01T12:18:59.450385+00:00'
+    expire_at: '2027-01-30T12:18:59.450385+00:00'
+    triggered_by: 00-prescan
+    prev_queries:
+    - 多晶硅 收储 产能整合平台 2026 进展
+  rings:
+  - migration-path-evidence
+- id: mat-6fca3a
+  filename: 2026-11-01_一边涨停-一边停涨-光伏前景愈发难料-钛媒体官方网站.md
+  source_type: web-search
+  added: '2026-11-01T12:15:18.106997+00:00'
+  processed: false
+  notes: query='光伏组件 TOPCon 价格 2026年10月 元/W InfoLink'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 光伏组件 TOPCon 价格 2026年10月 元/W InfoLink
+    url: https://www.tmtpost.com/7748393.html
+    domain: tmtpost.com
+    domain_tier: whitelist
+    searched_at: '2026-11-01T12:15:18.100852+00:00'
+    stale_at: '2026-12-01T12:15:18.100852+00:00'
+    expire_at: '2027-01-30T12:15:18.100852+00:00'
+    triggered_by: 00-prescan
+- id: mat-0f6394
+  filename: 2026-11-01_关于2026年1月全国新增建档立卡新能源发电-不含户用光伏-项目情况的公告-国家能源局.md
+  source_type: web-search
+  added: '2026-11-01T12:15:18.128451+00:00'
+  processed: false
+  notes: query='2026年1-9月 全国光伏新增装机 国家能源局'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 2026年1-9月 全国光伏新增装机 国家能源局
+    url: https://www.nea.gov.cn/20260304/00841099b2d543099f5c957cb3f85b42/c.html
+    domain: nea.gov.cn
+    domain_tier: whitelist
+    searched_at: '2026-11-01T12:15:18.121926+00:00'
+    stale_at: '2026-12-01T12:15:18.121926+00:00'
+    expire_at: '2027-01-30T12:15:18.121926+00:00'
+    triggered_by: 00-prescan
+- id: mat-fc103b
+  filename: 2026-11-01_国家能源局组织召开全国可再生能源电力开发建设月度-9月-调度视频会---国家能源局.md
+  source_type: web-search
+  added: '2026-11-01T12:15:18.147613+00:00'
+  processed: false
+  notes: query='2026年1-9月 全国光伏新增装机 国家能源局'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 2026年1-9月 全国光伏新增装机 国家能源局
+    url: https://www.nea.gov.cn/20261008/62d48c8886be4821bfcbf9a30c2de48c/c.html
+    domain: nea.gov.cn
+    domain_tier: whitelist
+    searched_at: '2026-11-01T12:15:18.140296+00:00'
+    stale_at: '2026-12-01T12:15:18.140296+00:00'
+    expire_at: '2027-01-30T12:15:18.140296+00:00'
+    triggered_by: 00-prescan
+- id: mat-f9cf63
+  filename: 2026-11-01_国家能源局发布2026年1-9月份全国电力统计数据---国家能源局.md
+  source_type: web-search
+  added: '2026-11-01T12:15:18.165977+00:00'
+  processed: false
+  notes: query='2026年1-9月 全国光伏新增装机 国家能源局'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 2026年1-9月 全国光伏新增装机 国家能源局
+    url: https://www.nea.gov.cn/20261026/7e48f52542c94c0f99c166262453627d/c.html
+    domain: nea.gov.cn
+    domain_tier: whitelist
+    searched_at: '2026-11-01T12:15:18.158750+00:00'
+    stale_at: '2026-12-01T12:15:18.158750+00:00'
+    expire_at: '2027-01-30T12:15:18.158750+00:00'
+    triggered_by: 00-prescan
+- id: mat-d9cdba
+  filename: 2026-11-01_太阳能-风电合计占48-7-国家能源局公布2026年1-9月份全国电力统计数据-新浪财经-新浪网.md
+  source_type: web-search
+  added: '2026-11-01T12:15:18.187406+00:00'
+  processed: false
+  notes: query='2026年1-9月 全国光伏新增装机 国家能源局'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 2026年1-9月 全国光伏新增装机 国家能源局
+    url: https://finance.sina.com.cn/stock/stockzmt/2026-10-26/doc-iniwpwiq2441204.shtml
+    domain: finance.sina.com.cn
+    domain_tier: whitelist
+    searched_at: '2026-11-01T12:15:18.178440+00:00'
+    stale_at: '2026-12-01T12:15:18.178440+00:00'
+    expire_at: '2027-01-30T12:15:18.178440+00:00'
+    triggered_by: 00-prescan
+- id: mat-d9baef
+  filename: 2026-11-01_通威股份-600438-公司公告-通威股份-2026年半年度报告新浪财经-新浪网.md
+  source_type: web-search
+  added: '2026-11-01T12:15:18.210474+00:00'
+  processed: false
+  notes: query='通威股份 大全能源 隆基绿能 2026年三季报 净利润'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 通威股份 大全能源 隆基绿能 2026年三季报 净利润
+    url: https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600438&id=12545102
+    domain: vip.stock.finance.sina.com.cn
+    domain_tier: whitelist
+    searched_at: '2026-11-01T12:15:18.202498+00:00'
+    stale_at: '2026-12-01T12:15:18.202498+00:00'
+    expire_at: '2027-01-30T12:15:18.202498+00:00'
+    triggered_by: 00-prescan
+- id: mat-5dca62
+  filename: 2026-11-01_光伏巨头通威股份上半年最高预亏54亿元-存续债176亿元-债市财报观察.md
+  source_type: web-search
+  added: '2026-11-01T12:15:18.235634+00:00'
+  processed: false
+  notes: query='通威股份 大全能源 隆基绿能 2026年三季报 净利润'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 通威股份 大全能源 隆基绿能 2026年三季报 净利润
+    url: https://www.cls.cn/detail/2428482
+    domain: cls.cn
+    domain_tier: whitelist
+    searched_at: '2026-11-01T12:15:18.225541+00:00'
+    stale_at: '2026-12-01T12:15:18.225541+00:00'
+    expire_at: '2027-01-30T12:15:18.225541+00:00'
+    triggered_by: 00-prescan
+- id: mat-a19446
+  filename: 2026-11-01_隆基绿能科技股份有限公司2026-年半年度报告.md
+  source_type: web-search
+  added: '2026-11-01T12:15:18.257636+00:00'
+  processed: false
+  notes: query='通威股份 大全能源 隆基绿能 2026年三季报 净利润'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 通威股份 大全能源 隆基绿能 2026年三季报 净利润
+    url: https://stockmc.xueqiu.com/202608/601012_20260831_CSGN.pdf
+    domain: stockmc.xueqiu.com
+    domain_tier: whitelist
+    searched_at: '2026-11-01T12:15:18.249146+00:00'
+    stale_at: '2026-12-01T12:15:18.249146+00:00'
+    expire_at: '2027-01-30T12:15:18.249146+00:00'
+    triggered_by: 00-prescan
+- id: mat-4fd3b6
+  filename: 2026-11-01_光伏至暗时刻-通威-隆基两巨头一季度均报亏损-通威公告回购-财报见闻.md
+  source_type: web-search
+  added: '2026-11-01T12:15:18.280533+00:00'
+  processed: false
+  notes: query='通威股份 大全能源 隆基绿能 2026年三季报 净利润'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 通威股份 大全能源 隆基绿能 2026年三季报 净利润
+    url: https://wallstreetcn.com/articles/3713946
+    domain: wallstreetcn.com
+    domain_tier: whitelist
+    searched_at: '2026-11-01T12:15:18.271412+00:00'
+    stale_at: '2026-12-01T12:15:18.271412+00:00'
+    expire_at: '2027-01-30T12:15:18.271412+00:00'
+    triggered_by: 00-prescan
+- id: mat-3a52d4
+  filename: 2026-11-01_光伏多晶硅-硅片-电池制备工艺及设备被列入禁止出口-限制出口目录-新浪财经-新浪网.md
+  source_type: web-search
+  added: '2026-11-01T12:15:18.307967+00:00'
+  processed: false
+  notes: query='商务部 48号公告 多晶硅 技术出口限制 光伏'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 商务部 48号公告 多晶硅 技术出口限制 光伏
+    url: https://finance.sina.com.cn/jjxw/2026-10-19/doc-inivtynr6938236.shtml
+    domain: finance.sina.com.cn
+    domain_tier: whitelist
+    searched_at: '2026-11-01T12:15:18.298374+00:00'
+    stale_at: '2026-12-01T12:15:18.298374+00:00'
+    expire_at: '2027-01-30T12:15:18.298374+00:00'
+    triggered_by: 00-prescan
+- id: mat-0c29fe
+  filename: 2026-11-01_商务部-科技部公告2026年第48号-就修订-中国禁止出口限制出口技术目录-公开征求意见并对相关技术.md
+  source_type: web-search
+  added: '2026-11-01T12:15:18.334219+00:00'
+  processed: true
+  notes: query='商务部 48号公告 多晶硅 技术出口限制 光伏'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 商务部 48号公告 多晶硅 技术出口限制 光伏
+    url: https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_0a31a3c9ac404f7a9b0e917ce3412997.html
+    domain: mofcom.gov.cn
+    domain_tier: whitelist
+    searched_at: '2026-11-01T12:15:18.323569+00:00'
+    stale_at: '2026-12-01T12:15:18.323569+00:00'
+    expire_at: '2027-01-30T12:15:18.323569+00:00'
+    triggered_by: 00-prescan
+- id: mat-57639a
+  filename: 2026-11-01_商务部-12项光伏技术-核心设备禁止或限制出口-相关-目录-登记.md
+  source_type: web-search
+  added: '2026-11-01T12:15:18.363741+00:00'
+  processed: true
+  notes: query='商务部 48号公告 多晶硅 技术出口限制 光伏'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 商务部 48号公告 多晶硅 技术出口限制 光伏
+    url: https://news.sohu.com/a/1089046283_121119270
+    domain: news.sohu.com
+    domain_tier: whitelist
+    searched_at: '2026-11-01T12:15:18.352914+00:00'
+    stale_at: '2026-12-01T12:15:18.352914+00:00'
+    expire_at: '2027-01-30T12:15:18.352914+00:00'
+    triggered_by: 00-prescan
+- id: mat-79fd05
+  filename: 2026-11-01_重磅-光伏领域12项技术拟纳入出口管控-搜狐网.md
+  source_type: web-search
+  added: '2026-11-01T12:15:18.393842+00:00'
+  processed: false
+  notes: query='商务部 48号公告 多晶硅 技术出口限制 光伏'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 商务部 48号公告 多晶硅 技术出口限制 光伏
+    url: https://m.sohu.com/a/1088643315_146940?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334
+    domain: m.sohu.com
+    domain_tier: whitelist
+    searched_at: '2026-11-01T12:15:18.383251+00:00'
+    stale_at: '2026-12-01T12:15:18.383251+00:00'
+    expire_at: '2027-01-30T12:15:18.383251+00:00'
+    triggered_by: 00-prescan
+- id: mat-4b3676
+  filename: 2026-11-01_专家观点-卷价格-如何转向-优价值-产经视野--国家发展和改革委员会.md
+  source_type: web-search
+  added: '2026-11-01T12:15:18.423649+00:00'
+  processed: false
+  notes: query='光伏 反内卷 反垄断 价格协同 市场监管总局 2026'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 光伏 反内卷 反垄断 价格协同 市场监管总局 2026
+    url: https://www.ndrc.gov.cn/wsdwhfz/202604/t20260423_1404849.html
+    domain: ndrc.gov.cn
+    domain_tier: whitelist
+    searched_at: '2026-11-01T12:15:18.412946+00:00'
+    stale_at: '2026-12-01T12:15:18.412946+00:00'
+    expire_at: '2027-01-30T12:15:18.412946+00:00'
+    triggered_by: 00-prescan
+  rings:
+  - migration-path-evidence
+- id: mat-5ad240
+  filename: 2026-11-01_硅业分会-多晶硅减产逐步落地-本周n型复投料成交价4-30万元-吨---观点网.md
+  source_type: web-search
+  added: '2026-11-01T12:15:31.887982+00:00'
+  processed: false
+  notes: query='多晶硅 n型复投料 成交均价 2026年10月 硅业分会 周报'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.8
+  search_meta:
+    query: 多晶硅 n型复投料 成交均价 2026年10月 硅业分会 周报
+    url: https://www.guandian.cn/article/20261014/613353.html
+    domain: guandian.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:15:31.876830+00:00'
+    stale_at: '2026-12-01T12:15:31.876830+00:00'
+    expire_at: '2027-01-30T12:15:31.876830+00:00'
+    triggered_by: 00-prescan
+- id: mat-146545
+  filename: 2026-11-01_2026-年-8-月中国光伏组件与电池片出口-组件单月止稳但累计年减扩大-产业-infolink-c.md
+  source_type: web-search
+  added: '2026-11-01T12:15:31.923582+00:00'
+  processed: false
+  notes: query='光伏组件 TOPCon 价格 2026年10月 元/W InfoLink'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.8
+  search_meta:
+    query: 光伏组件 TOPCon 价格 2026年10月 元/W InfoLink
+    url: https://www.infolink-group.com/energy-article/cn/solar-topic-august-2026-china-pv-exports
+    domain: infolink-group.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:15:31.912161+00:00'
+    stale_at: '2026-12-01T12:15:31.912161+00:00'
+    expire_at: '2027-01-30T12:15:31.912161+00:00'
+    triggered_by: 00-prescan
+- id: mat-71ce39
+  filename: 2026-11-01_光伏现货价格.md
+  source_type: web-search
+  added: '2026-11-01T12:15:31.958436+00:00'
+  processed: false
+  notes: query='光伏组件 TOPCon 价格 2026年10月 元/W InfoLink'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.8
+  search_meta:
+    query: 硅片 电池片 价格 2026年10月 涨价 传导 硅料
+    url: https://www.infolink-group.com/spot-price/cn
+    domain: infolink-group.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:15:59.825318+00:00'
+    stale_at: '2026-12-01T12:15:59.825318+00:00'
+    expire_at: '2027-01-30T12:15:59.825318+00:00'
+    triggered_by: 00-prescan
+    prev_queries:
+    - 光伏组件 TOPCon 价格 2026年10月 元/W InfoLink
+- id: mat-b69d58
+  filename: 2026-11-01_光伏-反内卷-应以创新破局-以精准施策护航-新华网.md
+  source_type: web-search
+  added: '2026-11-01T12:15:31.996118+00:00'
+  processed: false
+  notes: query='光伏 反内卷 反垄断 价格协同 市场监管总局 2026'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.8
+  search_meta:
+    query: 光伏 反内卷 反垄断 价格协同 市场监管总局 2026
+    url: https://www.news.cn/energy/20260115/a9f19c16b4254fb8aa7979ef478e896a/c.html
+    domain: news.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:15:31.983852+00:00'
+    stale_at: '2026-12-01T12:15:31.983852+00:00'
+    expire_at: '2027-01-30T12:15:31.983852+00:00'
+    triggered_by: 00-prescan
+- id: mat-1b9f5e
+  filename: 2026-11-01_反-内卷-市场监管总局公布经营者集中审查案例-新华网.md
+  source_type: web-search
+  added: '2026-11-01T12:15:32.031686+00:00'
+  processed: false
+  notes: query='光伏 反内卷 反垄断 价格协同 市场监管总局 2026'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.8
+  search_meta:
+    query: 光伏 反内卷 反垄断 价格协同 市场监管总局 2026
+    url: http://www.xinhuanet.com/fortune/20260821/f2f36acb66684406a57a9203d1aa57bb/c.html
+    domain: xinhuanet.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:15:32.018854+00:00'
+    stale_at: '2026-12-01T12:15:32.018854+00:00'
+    expire_at: '2027-01-30T12:15:32.018854+00:00'
+    triggered_by: 00-prescan
+- id: mat-ef51ac
+  filename: 2026-11-01_2026-年-1-2-月中国光伏组件与电池片出口-4-月退税取消前市场节奏提前转变-产业-infol.md
+  source_type: web-search
+  added: '2026-11-01T12:15:59.549150+00:00'
+  processed: false
+  notes: query='光伏 出口退税 取消 2026年4月 影响 组件出口' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.75
+  search_meta:
+    query: 光伏 出口退税 取消 2026年4月 影响 组件出口
+    url: https://www.infolink-group.com/energy-article/cn/china-pv-module-cell-exports-signal-early-market-shift-ahead-april-rebate-removal
+    domain: infolink-group.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:15:59.536209+00:00'
+    stale_at: '2026-12-01T12:15:59.536209+00:00'
+    expire_at: '2027-01-30T12:15:59.536209+00:00'
+    triggered_by: 00-prescan
+- id: mat-8fa86f
+  filename: 2026-11-01_光伏电池出口退税将落幕-行业发展迎拐点---21经济网.md
+  source_type: web-search
+  added: '2026-11-01T12:15:59.587298+00:00'
+  processed: false
+  notes: query='光伏 出口退税 取消 2026年4月 影响 组件出口'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 光伏 出口退税 取消 2026年4月 影响 组件出口
+    url: https://www.21jingji.com/article/20260402/herald/3d964fb60b6cd8fe6fd74c3933a5c2f4.html
+    domain: 21jingji.com
+    domain_tier: whitelist
+    searched_at: '2026-11-01T12:15:59.572458+00:00'
+    stale_at: '2026-12-01T12:15:59.572458+00:00'
+    expire_at: '2027-01-30T12:15:59.572458+00:00'
+    triggered_by: 00-prescan
+- id: mat-02ddf4
+  filename: 2026-11-01_4月1日起取消光伏等产品增值税出口退税-出口退税-新浪财经-新浪网.md
+  source_type: web-search
+  added: '2026-11-01T12:15:59.632882+00:00'
+  processed: false
+  notes: query='光伏 出口退税 取消 2026年4月 影响 组件出口'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 光伏 出口退税 取消 2026年4月 影响 组件出口
+    url: https://finance.sina.com.cn/roll/2026-01-10/doc-inhftymf0110278.shtml?cre=tianyi&mod=pchp&loc=25&r=0&rfunc=4&tj=cxvertical_pc_hp&tr=181
+    domain: finance.sina.com.cn
+    domain_tier: whitelist
+    searched_at: '2026-11-01T12:15:59.616723+00:00'
+    stale_at: '2026-12-01T12:15:59.616723+00:00'
+    expire_at: '2027-01-30T12:15:59.616723+00:00'
+    triggered_by: 00-prescan
+- id: mat-54e91f
+  filename: 2026-11-01_政策调控预期催化挺价情绪-电池片-组件价格率先反弹-8-12光伏价格-集邦新能源网.md
+  source_type: web-search
+  added: '2026-11-01T12:15:59.681175+00:00'
+  processed: false
+  notes: query='硅片 电池片 价格 2026年10月 涨价 传导 硅料' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.75
+  search_meta:
+    query: 硅片 电池片 价格 2026年10月 涨价 传导 硅料
+    url: https://www.energytrend.cn/pricequotes/20260813-148348.html
+    domain: energytrend.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:15:59.667297+00:00'
+    stale_at: '2026-12-01T12:15:59.667297+00:00'
+    expire_at: '2027-01-30T12:15:59.667297+00:00'
+    triggered_by: 00-prescan
+- id: mat-2a3dfe
+  filename: 2026-11-01_光伏产业链价格全面上涨-组件硅片电池片齐涨---光伏---低碳网.md
+  source_type: web-search
+  added: '2026-11-01T12:15:59.723889+00:00'
+  processed: false
+  notes: query='硅片 电池片 价格 2026年10月 涨价 传导 硅料' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.75
+  search_meta:
+    query: 硅片 电池片 价格 2026年10月 涨价 传导 硅料
+    url: https://www.ditan.com/industry/pv/103458.html
+    domain: ditan.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:15:59.709153+00:00'
+    stale_at: '2026-12-01T12:15:59.709153+00:00'
+    expire_at: '2027-01-30T12:15:59.709153+00:00'
+    triggered_by: 00-prescan
+  rings:
+  - arena-scoring-inputs
+- id: mat-39b5d2
+  filename: 2026-11-01_每日行情---盖锡新能源-国内新能源专业资讯平台.md
+  source_type: web-search
+  added: '2026-11-01T12:15:59.771396+00:00'
+  processed: false
+  notes: query='硅片 电池片 价格 2026年10月 涨价 传导 硅料' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.75
+  search_meta:
+    query: 硅片 电池片 价格 2026年10月 涨价 传导 硅料
+    url: http://www.gessey.com/h-col-210.html
+    domain: gessey.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:15:59.753143+00:00'
+    stale_at: '2026-12-01T12:15:59.753143+00:00'
+    expire_at: '2027-01-30T12:15:59.753143+00:00'
+    triggered_by: 00-prescan
+- id: mat-029d05
+  filename: 2026-11-01_业绩拐点出现-光伏会变好吗-a股2026投资策略-界面新闻.md
+  source_type: web-search
+  added: '2026-11-01T12:15:59.878150+00:00'
+  processed: false
+  notes: query='光伏 2026 三季度 减亏 拐点 业绩 硅料 盈利' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.75
+  search_meta:
+    query: 光伏 2026 三季度 减亏 拐点 业绩 硅料 盈利
+    url: https://m.jiemian.com/article/13832881.html
+    domain: m.jiemian.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:15:59.861950+00:00'
+    stale_at: '2026-12-01T12:15:59.861950+00:00'
+    expire_at: '2027-01-30T12:15:59.861950+00:00'
+    triggered_by: 00-prescan
+- id: mat-553110
+  filename: 2026-11-01_光伏周期拐点将至-通威股份硅料业务修复-海外销售新高-一季度环比减亏-通威股份-新浪财经-新浪网.md
+  source_type: web-search
+  added: '2026-11-01T12:15:59.927211+00:00'
+  processed: false
+  notes: query='光伏 2026 三季度 减亏 拐点 业绩 硅料 盈利'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 光伏 2026 三季度 减亏 拐点 业绩 硅料 盈利
+    url: https://finance.sina.com.cn/wm/2026-05-03/doc-inhwqvrh8944705.shtml
+    domain: finance.sina.com.cn
+    domain_tier: whitelist
+    searched_at: '2026-11-01T12:15:59.908195+00:00'
+    stale_at: '2026-12-01T12:15:59.908195+00:00'
+    expire_at: '2027-01-30T12:15:59.908195+00:00'
+    triggered_by: 00-prescan
+- id: mat-db7e53
+  filename: 2026-11-01_从减亏到提效-晶科能源三季报折射光伏行业价值竞争回归.md
+  source_type: web-search
+  added: '2026-11-01T12:15:59.979315+00:00'
+  processed: false
+  notes: query='光伏 2026 三季度 减亏 拐点 业绩 硅料 盈利'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 光伏 2026 三季度 减亏 拐点 业绩 硅料 盈利
+    url: https://www.cls.cn/detail/2521067
+    domain: cls.cn
+    domain_tier: whitelist
+    searched_at: '2026-11-01T12:15:59.958899+00:00'
+    stale_at: '2026-12-01T12:15:59.958899+00:00'
+    expire_at: '2027-01-30T12:15:59.958899+00:00'
+    triggered_by: 00-prescan
+- id: mat-449c32
+  filename: 2026-11-01_光伏三季度业绩触底回升-反内卷-政策推动产业链盈利修复---21经济网.md
+  source_type: web-search
+  added: '2026-11-01T12:16:00.033972+00:00'
+  processed: false
+  notes: query='光伏 2026 三季度 减亏 拐点 业绩 硅料 盈利'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 光伏 2026 三季度 减亏 拐点 业绩 硅料 盈利
+    url: https://www.21jingji.com/article/20251103/herald/2af847175284579b5a8172a55f1688f0.html
+    domain: 21jingji.com
+    domain_tier: whitelist
+    searched_at: '2026-11-01T12:16:00.014901+00:00'
+    stale_at: '2026-12-01T12:16:00.014901+00:00'
+    expire_at: '2027-01-30T12:16:00.014901+00:00'
+    triggered_by: 00-prescan
+  rings:
+  - arena-scoring-inputs
+- id: mat-9c1360
+  filename: 2026-11-01_硅料收储平台来了-光和谦成股东名单曝光-通威-协鑫-大全-新特均在列.md
+  source_type: web-search
+  added: '2026-11-01T12:16:17.150759+00:00'
+  processed: false
+  notes: query='光伏 兼并重组 2026 通威 收购 丽豪 硅料 产能整合' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.75
+  search_meta:
+    query: 光伏 兼并重组 2026 通威 收购 丽豪 硅料 产能整合
+    url: https://cn.investing.com/news/stock-market-news/article-3120690
+    domain: cn.investing.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:16:17.132096+00:00'
+    stale_at: '2026-12-01T12:16:17.132096+00:00'
+    expire_at: '2027-01-30T12:16:17.132096+00:00'
+    triggered_by: 00-prescan
+- id: mat-a4f73e
+  filename: 2026-11-01_多晶硅重组推进-光伏板块逆势大涨-三季度龙头盈利改善-业内人士-四季度或有反复.md
+  source_type: web-search
+  added: '2026-11-01T12:16:17.204896+00:00'
+  processed: false
+  notes: query='光伏 兼并重组 2026 通威 收购 丽豪 硅料 产能整合' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.75
+  search_meta:
+    query: 光伏 兼并重组 2026 通威 收购 丽豪 硅料 产能整合
+    url: https://cn.investing.com/news/stock-market-news/article-3071006
+    domain: cn.investing.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:16:17.183212+00:00'
+    stale_at: '2026-12-01T12:16:17.183212+00:00'
+    expire_at: '2027-01-30T12:16:17.183212+00:00'
+    triggered_by: 00-prescan
+- id: mat-600cdb
+  filename: 2026-11-01_龙头7天5板-本周披露并购重组进展的a股名单一览.md
+  source_type: web-search
+  added: '2026-11-01T12:16:17.260612+00:00'
+  processed: false
+  notes: query='光伏 兼并重组 2026 通威 收购 丽豪 硅料 产能整合' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.75
+  search_meta:
+    query: 光伏 兼并重组 2026 通威 收购 丽豪 硅料 产能整合
+    url: https://cn.investing.com/news/stock-market-news/article-3236764
+    domain: cn.investing.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:16:17.240859+00:00'
+    stale_at: '2026-12-01T12:16:17.240859+00:00'
+    expire_at: '2027-01-30T12:16:17.240859+00:00'
+    triggered_by: 00-prescan
+- id: mat-a45441
+  filename: 2026-11-01_一片退役光伏板引发的千亿暗战-国家队-豪掷180亿入场-小作坊高价争夺货源.md
+  source_type: web-search
+  added: '2026-11-01T12:16:17.318072+00:00'
+  processed: false
+  notes: query='光伏 兼并重组 2026 通威 收购 丽豪 硅料 产能整合' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.75
+  search_meta:
+    query: 光伏 兼并重组 2026 通威 收购 丽豪 硅料 产能整合
+    url: https://cn.investing.com/news/stock-market-news/article-3004386
+    domain: cn.investing.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:16:17.295166+00:00'
+    stale_at: '2026-12-01T12:16:17.295166+00:00'
+    expire_at: '2027-01-30T12:16:17.295166+00:00'
+    triggered_by: 00-prescan
+- id: mat-5fbeb9
+  filename: 2026-11-01_交銀國際-多晶硅產能收儲平台正式成立-內地光伏反內捲變-深入整治.md
+  source_type: web-search
+  added: '2026-11-01T12:16:17.380023+00:00'
+  processed: false
+  notes: query='光伏 兼并重组 2026 通威 收购 丽豪 硅料 产能整合' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.75
+  search_meta:
+    query: 光伏 兼并重组 2026 通威 收购 丽豪 硅料 产能整合
+    url: https://hk.finance.yahoo.com/news/%E4%BA%A4%E9%8A%80%E5%9C%8B%E9%9A%9B-%E5%A4%9A%E6%99%B6%E7%A1%85%E7%94%A2%E8%83%BD%E6%94%B6%E5%84%B2%E5%B9%B3%E5%8F%B0%E6%AD%A3%E5%BC%8F%E6%88%90%E7%AB%8B-%E5%85%A7%E5%9C%B0%E5%85%89%E4%BC%8F%E5%8F%8D%E5%85%A7%E6%8D%B2%E8%AE%8A-%E6%B7%B1%E5%85%A5%E6%95%B4%E6%B2%BB-022601347.html
+    domain: hk.finance.yahoo.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:16:17.357315+00:00'
+    stale_at: '2026-12-01T12:16:17.357315+00:00'
+    expire_at: '2027-01-30T12:16:17.357315+00:00'
+    triggered_by: 00-prescan
+- id: mat-971a40
+  filename: 2026-11-01_光伏行业再现重大并购案-硅料老大通威拟吞并老六.md
+  source_type: web-search
+  added: '2026-11-01T12:18:59.501993+00:00'
+  processed: false
+  notes: query='光和谦成 收储 2026年10月 最新进展 整改'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 光和谦成 收储 2026年10月 最新进展 整改
+    url: https://www.stcn.com/article/detail/3648632.html
+    domain: stcn.com
+    domain_tier: whitelist
+    searched_at: '2026-11-01T12:18:59.482916+00:00'
+    stale_at: '2026-12-01T12:18:59.482916+00:00'
+    expire_at: '2027-01-30T12:18:59.482916+00:00'
+    triggered_by: 00-prescan
+- id: mat-90b55d
+  filename: 2026-11-01_硅料-收储-遇反垄断风暴-新特能源等光伏企业股价大跌-腾讯新闻.md
+  source_type: web-search
+  added: '2026-11-01T12:18:59.558940+00:00'
+  processed: false
+  notes: query='光和谦成 收储 2026年10月 最新进展 整改'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 光和谦成 收储 2026年10月 最新进展 整改
+    url: https://news.qq.com/rain/a/20260109A06DB600
+    domain: news.qq.com
+    domain_tier: whitelist
+    searched_at: '2026-11-01T12:18:59.536851+00:00'
+    stale_at: '2026-12-01T12:18:59.536851+00:00'
+    expire_at: '2027-01-30T12:18:59.536851+00:00'
+    triggered_by: 00-prescan
+- id: mat-d57280
+  filename: 2026-11-01_多晶硅大并购终于来了-通威股份拟收购青海丽豪-标的最高估值超百亿元-速读公告-青海省-新浪财经-新浪.md
+  source_type: web-search
+  added: '2026-11-01T12:18:59.620505+00:00'
+  processed: false
+  notes: query='通威 收购 青海丽豪 多晶硅 2026 并购'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 通威 收购 青海丽豪 多晶硅 2026 并购
+    url: https://finance.sina.com.cn/roll/2026-02-25/doc-inhnyqfy2476217.shtml
+    domain: finance.sina.com.cn
+    domain_tier: whitelist
+    searched_at: '2026-11-01T12:18:59.600400+00:00'
+    stale_at: '2026-12-01T12:18:59.600400+00:00'
+    expire_at: '2027-01-30T12:18:59.600400+00:00'
+    triggered_by: 00-prescan
+- id: mat-38292e
+  filename: 2025_600438_annual_2026-04-29_通威股份.PDF
+  source_type: annual-report
+  added: '2026-11-01T12:25:35.162488+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — 通威股份
+  mineru_state: not_needed
+  rings:
+  - industry-financial-arc
+  - value-chain-profit-pool
+  addresses:
+  - K2
+  - K4
+  - K5
+- id: mat-afff9e
+  filename: 2025_688303_annual_2026-04-20_大全能源.PDF
+  source_type: annual-report
+  added: '2026-11-01T12:25:36.597203+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — 大全能源
+  mineru_state: not_needed
+  rings:
+  - industry-financial-arc
+  - value-chain-profit-pool
+  addresses:
+  - K2
+  - K4
+  - K5
+- id: mat-653a6d
+  filename: 2025_601012_annual_2026-04-28_隆基绿能.PDF
+  source_type: annual-report
+  added: '2026-11-01T12:25:37.477302+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — 隆基绿能
+  mineru_state: not_needed
+  rings:
+  - industry-financial-arc
+  - value-chain-profit-pool
+  addresses:
+  - K2
+  - K4
+  - K5
+- id: mat-82766f
+  filename: 2025_002129_annual_2026-03-24_TCL中环.PDF
+  source_type: annual-report
+  added: '2026-11-01T12:25:39.250036+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — TCL中环
+  mineru_state: not_needed
+  rings:
+  - industry-financial-arc
+  - value-chain-profit-pool
+  addresses:
+  - K2
+  - K4
+  - K5
+- id: mat-b9bf15
+  filename: 2025_688223_annual_2026-04-29_晶科能源.PDF
+  source_type: annual-report
+  added: '2026-11-01T12:25:40.629168+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — 晶科能源
+  mineru_state: not_needed
+  rings:
+  - industry-financial-arc
+  - value-chain-profit-pool
+  addresses:
+  - K2
+  - K4
+  - K5
+- id: mat-ff4159
+  filename: 2025_002865_annual_2026-03-30_钧达股份.PDF
+  source_type: annual-report
+  added: '2026-11-01T12:25:42.854867+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — 钧达股份
+  mineru_state: not_needed
+  rings:
+  - industry-financial-arc
+  - value-chain-profit-pool
+  addresses:
+  - K2
+  - K4
+  - K5
+- id: mat-b65add
+  filename: 2026_600438_quarterly_2026-10-30_通威股份.PDF
+  source_type: quarterly-report
+  added: '2026-11-01T12:25:51.275328+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — 通威股份
+  mineru_state: not_needed
+  rings:
+  - industry-financial-arc
+  addresses:
+  - K2
+  - K4
+  - K5
+- id: mat-ea70dc
+  filename: 2026_688303_quarterly_2026-10-27_大全能源.PDF
+  source_type: quarterly-report
+  added: '2026-11-01T12:25:52.431824+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — 大全能源
+  mineru_state: not_needed
+  rings:
+  - industry-financial-arc
+  addresses:
+  - K2
+  - K4
+  - K5
+- id: mat-96604d
+  filename: 2026_601012_quarterly_2026-10-30_隆基绿能.PDF
+  source_type: quarterly-report
+  added: '2026-11-01T12:25:53.636230+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — 隆基绿能
+  mineru_state: not_needed
+  rings:
+  - industry-financial-arc
+  addresses:
+  - K2
+  - K4
+  - K5
+- id: mat-b7f467
+  filename: 2026_002129_quarterly_2026-10-29_TCL中环.PDF
+  source_type: quarterly-report
+  added: '2026-11-01T12:25:54.211917+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — TCL中环
+  mineru_state: not_needed
+  rings:
+  - industry-financial-arc
+  addresses:
+  - K2
+  - K4
+  - K5
+- id: mat-b1e09e
+  filename: 2026_688223_quarterly_2026-10-30_晶科能源.PDF
+  source_type: quarterly-report
+  added: '2026-11-01T12:25:54.797642+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — 晶科能源
+  mineru_state: not_needed
+  rings:
+  - industry-financial-arc
+  addresses:
+  - K2
+  - K4
+  - K5
+- id: mat-7756b2
+  filename: 2026_002865_quarterly_2026-10-21_钧达股份.PDF
+  source_type: quarterly-report
+  added: '2026-11-01T12:25:55.979545+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — 钧达股份
+  mineru_state: not_needed
+  rings:
+  - industry-financial-arc
+  addresses:
+  - K2
+  - K4
+  - K5
+- id: mat-1d1aa5
+  filename: 2026-11-01_跌破现金成本之后-2026年多晶硅企业成本曲线大拆解-谁在裸泳谁在抄底.md
+  source_type: web-search
+  added: '2026-11-01T12:27:00.091440+00:00'
+  processed: true
+  notes: query='多晶硅 单位成本 电耗 元/吨 完全成本 现金成本 拆解' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  - K5
+  confidence: 0.75
+  search_meta:
+    query: 多晶硅成本曲线拆解 + 利润池历史重分配（全文精读）
+    url: https://cwese.com/index.php?m=home&c=View&a=index&aid=944
+    domain: cwese.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:28:31.690130+00:00'
+    stale_at: '2026-12-01T12:28:31.690130+00:00'
+    expire_at: '2027-01-30T12:28:31.690130+00:00'
+    triggered_by: 00-deep-fetch
+    prev_queries:
+    - 多晶硅 单位成本 电耗 元/吨 完全成本 现金成本 拆解
+  rings:
+  - arena-scoring-inputs
+- id: mat-e23f8e
+  filename: 2026-11-01_能耗新规下的多晶硅成本分化与产能出清预测.md
+  source_type: web-search
+  added: '2026-11-01T12:27:00.171334+00:00'
+  processed: true
+  notes: query='多晶硅 单位成本 电耗 元/吨 完全成本 现金成本 拆解' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.75
+  search_meta:
+    query: 多晶硅 单位成本 电耗 元/吨 完全成本 现金成本 拆解
+    url: https://htfc.com/wz_upload/png_upload/20260914/1789355310547be9122.pdf
+    domain: htfc.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:27:00.142171+00:00'
+    stale_at: '2026-12-01T12:27:00.142171+00:00'
+    expire_at: '2027-01-30T12:27:00.142171+00:00'
+    triggered_by: 00-deep-fetch
+  rings:
+  - migration-path-evidence
+- id: mat-3b8565
+  filename: 2026-11-01_光伏的2023-一个有关内卷与出清的故事---21经济网.md
+  source_type: web-search
+  added: '2026-11-01T12:27:00.287988+00:00'
+  processed: true
+  notes: query='光伏 各环节 毛利占比 2021 2024 利润池 变化 硅料 组件' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.75
+  search_meta:
+    query: 光伏 各环节 毛利占比 2021 2024 利润池 变化 硅料 组件
+    url: https://www.21jingji.com/article/20231227/herald/b5830853214c94753bc6b3f29a059d58.html
+    domain: 21jingji.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:27:00.253510+00:00'
+    stale_at: '2026-12-01T12:27:00.253510+00:00'
+    expire_at: '2027-01-30T12:27:00.253510+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-71c7b9
+  filename: 2026-11-01_光伏产业价值链盈利重分配-产业-infolink-consulting.md
+  source_type: web-search
+  added: '2026-11-01T12:27:00.372425+00:00'
+  processed: true
+  notes: query='光伏 各环节 毛利占比 2021 2024 利润池 变化 硅料 组件' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  - K5
+  confidence: 0.75
+  search_meta:
+    query: 多晶硅成本曲线拆解 + 利润池历史重分配（全文精读）
+    url: https://www.infolink-group.com/energy-article/cn/solar-topic-profit-redistribution-of-pv-supplychain
+    domain: infolink-group.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:28:31.869729+00:00'
+    stale_at: '2026-12-01T12:28:31.869729+00:00'
+    expire_at: '2027-01-30T12:28:31.869729+00:00'
+    triggered_by: 00-deep-fetch
+    prev_queries:
+    - 光伏 各环节 毛利占比 2021 2024 利润池 变化 硅料 组件
+  rings:
+  - migration-path-evidence
+- id: mat-7d6079
+  filename: 2026-11-01_通威股份-600438-个股资讯-新浪财经-新浪网.md
+  source_type: web-search
+  added: '2026-11-01T12:27:00.477370+00:00'
+  processed: true
+  notes: query='通威 大全 协鑫 新特 吨产能市值 估值 PB 对比 2026'
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.9
+  search_meta:
+    query: 通威 大全 协鑫 新特 吨产能市值 估值 PB 对比 2026
+    url: https://vip.stock.finance.sina.com.cn/corp/go.php/vCB_AllNewsStock/symbol/sh600438.phtml
+    domain: vip.stock.finance.sina.com.cn
+    domain_tier: whitelist
+    searched_at: '2026-11-01T12:27:00.445711+00:00'
+    stale_at: '2026-12-01T12:27:00.445711+00:00'
+    expire_at: '2027-01-30T12:27:00.445711+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-4256c3
+  filename: 2026-11-01_全面实施供给侧结构性改革的中国方案与经验.md
+  source_type: web-search
+  added: '2026-11-01T12:27:00.572311+00:00'
+  processed: true
+  notes: query='钢铁 煤炭 供给侧改革 去产能 经验 光伏 可迁移性 对比' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.75
+  search_meta:
+    query: 钢铁 煤炭 供给侧改革 去产能 经验 光伏 可迁移性 对比
+    url: http://hprc.cssn.cn/gsyj/jjs/jgzhn/202212/P020221228360864931548.pdf
+    domain: hprc.cssn.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:27:00.542710+00:00'
+    stale_at: '2026-12-01T12:27:00.542710+00:00'
+    expire_at: '2027-01-30T12:27:00.542710+00:00'
+    triggered_by: 00-deep-fetch
+  rings:
+  - migration-path-evidence
+- id: mat-2e2920
+  filename: 2026-11-01_反内卷和供给侧改革有何不同-观点频道-财新网.md
+  source_type: web-search
+  added: '2026-11-01T12:27:00.661214+00:00'
+  processed: true
+  notes: query='钢铁 煤炭 供给侧改革 去产能 经验 光伏 可迁移性 对比' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.75
+  search_meta:
+    query: 钢铁 煤炭 供给侧改革 去产能 经验 光伏 可迁移性 对比
+    url: https://opinion.caixin.com/2025-07-17/102342033.html
+    domain: opinion.caixin.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:27:00.631323+00:00'
+    stale_at: '2026-12-01T12:27:00.631323+00:00'
+    expire_at: '2027-01-30T12:27:00.631323+00:00'
+    triggered_by: 00-deep-fetch
+  rings:
+  - migration-path-evidence
+- id: mat-736b9f
+  filename: 2026-11-01_煤炭生产重心加快向中西部转移-2024年智能化产能占比过半-国内行业动态-省工信厅.md
+  source_type: web-search
+  added: '2026-11-01T12:27:00.746575+00:00'
+  processed: true
+  notes: query='钢铁 煤炭 供给侧改革 去产能 经验 光伏 可迁移性 对比' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.75
+  search_meta:
+    query: 钢铁 煤炭 供给侧改革 去产能 经验 光伏 可迁移性 对比
+    url: https://gxt.fujian.gov.cn/zwgk/xw/hydt/xydt/202504/t20250415_6900599.htm
+    domain: gxt.fujian.gov.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:27:00.716261+00:00'
+    stale_at: '2026-12-01T12:27:00.716261+00:00'
+    expire_at: '2027-01-30T12:27:00.716261+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-9d8e9e
+  filename: 2026-11-01_多晶硅的终局-钛媒体官方网站.md
+  source_type: web-search
+  added: '2026-11-01T12:27:00.846020+00:00'
+  processed: true
+  notes: query='硅料 落后产能 定义 二三线 成本 4万元以上 名单' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.75
+  search_meta:
+    query: 硅料 落后产能 定义 二三线 成本 4万元以上 名单
+    url: https://www.tmtpost.com/7944528.html
+    domain: tmtpost.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:27:00.815106+00:00'
+    stale_at: '2026-12-01T12:27:00.815106+00:00'
+    expire_at: '2027-01-30T12:27:00.815106+00:00'
+    triggered_by: 00-deep-fetch
+  rings:
+  - migration-path-evidence
+- id: mat-622f1c
+  filename: 2026-11-01_机构看好这些多晶硅概念股-附名单---21经济网.md
+  source_type: web-search
+  added: '2026-11-01T12:27:00.935445+00:00'
+  processed: true
+  notes: query='硅料 落后产能 定义 二三线 成本 4万元以上 名单' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.75
+  search_meta:
+    query: 硅料 落后产能 定义 二三线 成本 4万元以上 名单
+    url: https://www.21jingji.com/article/20261030/herald/1a7d00407511972905d1c51497c4621c.html
+    domain: 21jingji.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:27:00.904931+00:00'
+    stale_at: '2026-12-01T12:27:00.904931+00:00'
+    expire_at: '2027-01-30T12:27:00.904931+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-29b172
+  filename: 2026-11-01_光伏材料行业-景气筑底修复与信用风险前瞻.md
+  source_type: web-search
+  added: '2026-11-01T12:27:01.124496+00:00'
+  processed: true
+  notes: query='光伏 电池 组件 辅材 2026 三季度 毛利率 亏损 对比' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.75
+  search_meta:
+    query: 光伏 硅料 硅片 电池 组件 2026年三季度 毛利率 盈利 分化 对比
+    url: https://www.dagongcredit.com/dggj/content_file/creditResearch/industry/2026/10/e19b39f94a6a48dcb97947777ceebc5b.pdf
+    domain: dagongcredit.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:33:10.038834+00:00'
+    stale_at: '2026-12-01T12:33:10.038834+00:00'
+    expire_at: '2027-01-30T12:33:10.038834+00:00'
+    triggered_by: 00-deep-fetch
+    prev_queries:
+    - 光伏 电池 组件 辅材 2026 三季度 毛利率 亏损 对比
+  rings:
+  - arena-scoring-inputs
+- id: mat-6fa346
+  filename: 2026-11-01_市占率30-目标-协鑫科技第三季光伏板块利润约9-21亿元-碳索储能网.md
+  source_type: web-search
+  added: '2026-11-01T12:27:01.235458+00:00'
+  processed: true
+  notes: query='颗粒硅 协鑫 市占率 2026 成本 优势' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.75
+  search_meta:
+    query: 颗粒硅 协鑫 市占率 2026 成本 优势
+    url: https://cn.solarbe.com/news/20231026/81611.html
+    domain: cn.solarbe.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:27:01.204204+00:00'
+    stale_at: '2026-12-01T12:27:01.204204+00:00'
+    expire_at: '2027-01-30T12:27:01.204204+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-f5b20b
+  filename: 2026-11-01_全球光伏市场概况.md
+  source_type: web-search
+  added: '2026-11-01T12:27:01.354011+00:00'
+  processed: true
+  notes: query='光伏 2027 需求 预测 全球 装机 GW 增速' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.75
+  search_meta:
+    query: 光伏 2027 需求 预测 全球 装机 GW 增速
+    url: https://iea-pvps.org/wp-content/uploads/2025/05/Snapshot-2025-FS-Chinese.pdf
+    domain: iea-pvps.org
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:27:01.323196+00:00'
+    stale_at: '2026-12-01T12:27:01.323196+00:00'
+    expire_at: '2027-01-30T12:27:01.323196+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-74f171
+  filename: 2026-11-01_晶硅朤朤-多晶硅上市前瞻-二-多晶硅供应格局与成本分析.md
+  source_type: web-search
+  added: '2026-11-01T12:27:13.497485+00:00'
+  processed: true
+  notes: query='多晶硅 单位成本 电耗 元/吨 完全成本 现金成本 拆解' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.75
+  search_meta:
+    query: 多晶硅 单位成本 电耗 元/吨 完全成本 现金成本 拆解
+    url: https://www.glqh.com/u/cms/www/202409/03090150wmgy.pdf
+    domain: glqh.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:27:13.465452+00:00'
+    stale_at: '2026-12-01T12:27:13.465452+00:00'
+    expire_at: '2027-01-30T12:27:13.465452+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-7c1de7
+  filename: 2026-11-01_多晶硅-国内龙头机会凸显-海外产能景气分化.md
+  source_type: web-search
+  added: '2026-11-01T12:27:13.590094+00:00'
+  processed: true
+  notes: query='多晶硅 单位成本 电耗 元/吨 完全成本 现金成本 拆解' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.75
+  search_meta:
+    query: 多晶硅 单位成本 电耗 元/吨 完全成本 现金成本 拆解
+    url: http://pdf.dfcfw.com/pdf/H3_AP201810111211324599_1.pdf
+    domain: pdf.dfcfw.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:27:13.558184+00:00'
+    stale_at: '2026-12-01T12:27:13.558184+00:00'
+    expire_at: '2027-01-30T12:27:13.558184+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-50a86c
+  filename: 2026-11-01_全球光伏产业现状-政策及产业链利润拆解.md
+  source_type: web-search
+  added: '2026-11-01T12:27:13.694034+00:00'
+  processed: true
+  notes: query='光伏 各环节 毛利占比 2021 2024 利润池 变化 硅料 组件' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.75
+  search_meta:
+    query: 光伏 各环节 毛利占比 2021 2024 利润池 变化 硅料 组件
+    url: https://pdf.dfcfw.com/pdf/H3_AP202208191577364365_1.pdf
+    domain: pdf.dfcfw.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:27:13.660787+00:00'
+    stale_at: '2026-12-01T12:27:13.660787+00:00'
+    expire_at: '2027-01-30T12:27:13.660787+00:00'
+    triggered_by: 00-deep-fetch
+  rings:
+  - arena-scoring-inputs
+  - migration-path-evidence
+- id: mat-28847c
+  filename: 2026-11-01_能源新纪元系列-光伏行业趋势洞察篇.md
+  source_type: web-search
+  added: '2026-11-01T12:27:13.801217+00:00'
+  processed: true
+  notes: query='光伏 各环节 毛利占比 2021 2024 利润池 变化 硅料 组件' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.75
+  search_meta:
+    query: 光伏 硅料 硅片 电池 组件 2026年三季度 毛利率 盈利 分化 对比
+    url: https://www.pwccn.com/zh/issues-based/esg/insight-into-trends-in-the-photovoltaic-industry-jun2024.pdf
+    domain: pwccn.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:33:09.813935+00:00'
+    stale_at: '2026-12-01T12:33:09.813935+00:00'
+    expire_at: '2027-01-30T12:33:09.813935+00:00'
+    triggered_by: 00-deep-fetch
+    prev_queries:
+    - 光伏 各环节 毛利占比 2021 2024 利润池 变化 硅料 组件
+- id: mat-77a731
+  filename: 2026-11-01_光伏行业估值研究专题.md
+  source_type: web-search
+  added: '2026-11-01T12:27:13.911801+00:00'
+  processed: true
+  notes: query='通威 大全 协鑫 新特 吨产能市值 估值 PB 对比 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.75
+  search_meta:
+    query: 通威 大全 协鑫 新特 吨产能市值 估值 PB 对比 2026
+    url: https://pdf.dfcfw.com/pdf/H3_AP202407041637542516_1.pdf
+    domain: pdf.dfcfw.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:27:13.877810+00:00'
+    stale_at: '2026-12-01T12:27:13.877810+00:00'
+    expire_at: '2027-01-30T12:27:13.877810+00:00'
+    triggered_by: 00-deep-fetch
+  rings:
+  - arena-scoring-inputs
+- id: mat-195809
+  filename: 2026-11-01_供给侧视角下的地产煤炭对比.md
+  source_type: web-search
+  added: '2026-11-01T12:27:14.020456+00:00'
+  processed: true
+  notes: query='钢铁 煤炭 供给侧改革 去产能 经验 光伏 可迁移性 对比' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.75
+  search_meta:
+    query: 钢铁 煤炭 供给侧改革 去产能 经验 光伏 可迁移性 对比
+    url: https://pdf.dfcfw.com/pdf/H3_AP202211011579702496_1.pdf
+    domain: pdf.dfcfw.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:27:13.985313+00:00'
+    stale_at: '2026-12-01T12:27:13.985313+00:00'
+    expire_at: '2027-01-30T12:27:13.985313+00:00'
+    triggered_by: 00-deep-fetch
+  rings:
+  - migration-path-evidence
+- id: mat-2b9157
+  filename: 2026-11-01_2026年光伏发展报告-主链续亏-反内卷-光储一体化-财富号-东方财富网.md
+  source_type: web-search
+  added: '2026-11-01T12:27:14.126914+00:00'
+  processed: true
+  notes: query='光伏 电池 组件 辅材 2026 三季度 毛利率 亏损 对比' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.75
+  search_meta:
+    query: 光伏 电池 组件 辅材 2026 三季度 毛利率 亏损 对比
+    url: https://caifuhao.eastmoney.com/news/20261022165736286286290
+    domain: caifuhao.eastmoney.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:27:14.091519+00:00'
+    stale_at: '2026-12-01T12:27:14.091519+00:00'
+    expire_at: '2027-01-30T12:27:14.091519+00:00'
+    triggered_by: 00-deep-fetch
+  rings:
+  - arena-scoring-inputs
+- id: mat-674c71
+  filename: 2026-11-01_光伏行业三季报收官-爱旭单季扭亏-bc与储能撑起未来---财闻网.md
+  source_type: web-search
+  added: '2026-11-01T12:27:14.228425+00:00'
+  processed: true
+  notes: query='光伏 电池 组件 辅材 2026 三季度 毛利率 亏损 对比' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.75
+  search_meta:
+    query: 光伏 电池 组件 辅材 2026 三季度 毛利率 亏损 对比
+    url: https://www.caiwennews.com/article/1677972.shtml
+    domain: caiwennews.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:27:14.192210+00:00'
+    stale_at: '2026-12-01T12:27:14.192210+00:00'
+    expire_at: '2027-01-30T12:27:14.192210+00:00'
+    triggered_by: 00-deep-fetch
+  rings:
+  - arena-scoring-inputs
+- id: mat-2ca81f
+  filename: 2026-11-01_从盈利王到亏损王-光伏组件五巨头一季度集体亏损-年内能靠储能翻身吗.md
+  source_type: web-search
+  added: '2026-11-01T12:27:14.329650+00:00'
+  processed: true
+  notes: query='光伏 电池 组件 辅材 2026 三季度 毛利率 亏损 对比' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.75
+  search_meta:
+    query: 光伏 电池 组件 辅材 2026 三季度 毛利率 亏损 对比
+    url: https://www.jwview.com/jingwei/html/m/05-09/670040.shtml
+    domain: jwview.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:27:14.294453+00:00'
+    stale_at: '2026-12-01T12:27:14.294453+00:00'
+    expire_at: '2027-01-30T12:27:14.294453+00:00'
+    triggered_by: 00-deep-fetch
+  rings:
+  - arena-scoring-inputs
+- id: mat-c000f8
+  filename: 2026-11-01_聚焦颗粒硅-协-新-科技引领新周期.md
+  source_type: web-search
+  added: '2026-11-01T12:27:14.439451+00:00'
+  processed: true
+  notes: query='颗粒硅 协鑫 市占率 2026 成本 优势' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.75
+  search_meta:
+    query: 颗粒硅 协鑫 市占率 2026 成本 优势
+    url: https://pdf.dfcfw.com/pdf/H3_AP202410131640277529_1.pdf?1728838585000.pdf=
+    domain: pdf.dfcfw.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:27:14.405510+00:00'
+    stale_at: '2026-12-01T12:27:14.405510+00:00'
+    expire_at: '2027-01-30T12:27:14.405510+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-e56759
+  filename: 2026-11-01_颗粒硅-目前市占率3-预计未来市占率将大幅提升行业资讯-新闻与活动.md
+  source_type: web-search
+  added: '2026-11-01T12:27:14.542469+00:00'
+  processed: true
+  notes: query='颗粒硅 协鑫 市占率 2026 成本 优势' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.75
+  search_meta:
+    query: 颗粒硅 协鑫 市占率 2026 成本 优势
+    url: https://www.gcl-power.com/newdetail/1633.html
+    domain: gcl-power.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:27:14.506800+00:00'
+    stale_at: '2026-12-01T12:27:14.506800+00:00'
+    expire_at: '2027-01-30T12:27:14.506800+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-92787b
+  filename: 2026-11-01_颗粒硅产业靠创新-出圈-记者探访徐州光伏产业媒体报道-新闻与活动.md
+  source_type: web-search
+  added: '2026-11-01T12:27:14.648734+00:00'
+  processed: true
+  notes: query='颗粒硅 协鑫 市占率 2026 成本 优势' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.75
+  search_meta:
+    query: 颗粒硅 协鑫 市占率 2026 成本 优势
+    url: https://www.gcl-power.com/newdetail/5570.html
+    domain: gcl-power.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:27:14.610742+00:00'
+    stale_at: '2026-12-01T12:27:14.610742+00:00'
+    expire_at: '2027-01-30T12:27:14.610742+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-4bfdf1
+  filename: 2026-11-01_全球光伏装机预测上调-中国引领作用持续凸显.md
+  source_type: web-search
+  added: '2026-11-01T12:27:14.760369+00:00'
+  processed: true
+  notes: query='光伏 2027 需求 预测 全球 装机 GW 增速' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.75
+  search_meta:
+    query: 光伏 2027 需求 预测 全球 装机 GW 增速
+    url: https://paper.people.com.cn/zgnyb/pc/content/202508/04/content_30093508.html
+    domain: paper.people.com.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:27:14.725183+00:00'
+    stale_at: '2026-12-01T12:27:14.725183+00:00'
+    expire_at: '2027-01-30T12:27:14.725183+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-cdad2a
+  filename: 2026-11-01_全球新型储能累计装机规模占比持续提升-单位.md
+  source_type: web-search
+  added: '2026-11-01T12:27:14.863164+00:00'
+  processed: true
+  notes: query='光伏 2027 需求 预测 全球 装机 GW 增速' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.75
+  search_meta:
+    query: 光伏 2027 需求 预测 全球 装机 GW 增速
+    url: https://pdf.dfcfw.com/pdf/H3_AP202507101706279388_1.pdf?1752153724000.pdf=
+    domain: pdf.dfcfw.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:27:14.826880+00:00'
+    stale_at: '2026-12-01T12:27:14.826880+00:00'
+    expire_at: '2027-01-30T12:27:14.826880+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-613922
+  filename: 2026-11-01_硅料联盟土崩瓦解-硅料产能出清梦碎.md
+  source_type: web-search
+  added: '2026-11-01T12:28:31.776910+00:00'
+  processed: true
+  notes: query='多晶硅成本曲线拆解 + 利润池历史重分配（全文精读）' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  - K5
+  confidence: 0.75
+  search_meta:
+    query: 多晶硅成本曲线拆解 + 利润池历史重分配（全文精读）
+    url: https://caifuhao.eastmoney.com/news/20260301002900125398630
+    domain: caifuhao.eastmoney.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:28:31.745383+00:00'
+    stale_at: '2026-12-01T12:28:31.745383+00:00'
+    expire_at: '2027-01-30T12:28:31.745383+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-1eb7d7
+  filename: 2026-11-01_多晶硅能耗标准正式落地-清退力度有限-老旧产能面临关停或转型抉择-产业-infolink-consu.md
+  source_type: web-search
+  added: '2026-11-01T12:30:16.730192+00:00'
+  processed: true
+  notes: query='多晶硅 能耗 不达标 产能 停产 整改 通知 省工信厅 2026'
+  mineru_state: not_needed
+  addresses:
+  - K1
+  confidence: 0.8
+  search_meta:
+    query: 多晶硅 能耗 不达标 产能 停产 整改 通知 省工信厅 2026
+    url: https://www.infolink-group.com/energy-article/cn/solar-topic-polysilicon-energy-standard-issued
+    domain: infolink-group.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:30:16.697421+00:00'
+    stale_at: '2026-12-01T12:30:16.697421+00:00'
+    expire_at: '2027-01-30T12:30:16.697421+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-71cb48
+  filename: 2026-11-01_多晶硅-三项光伏能耗能效强制性国家标准落地影响分析.md
+  source_type: web-search
+  added: '2026-11-01T12:30:16.828500+00:00'
+  processed: true
+  notes: query='多晶硅 能耗 不达标 产能 停产 整改 通知 省工信厅 2026'
+  mineru_state: not_needed
+  addresses:
+  - K1
+  confidence: 0.8
+  search_meta:
+    query: 多晶硅 能耗 不达标 产能 停产 整改 通知 省工信厅 2026
+    url: https://www.wkjyqh.com/ueditor/jsp/upload/file/20260713/1783903308313008289.pdf
+    domain: wkjyqh.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:30:16.793477+00:00'
+    stale_at: '2026-12-01T12:30:16.793477+00:00'
+    expire_at: '2027-01-30T12:30:16.793477+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-c915dc
+  filename: 2026-11-01_多晶硅能耗将有新国标约30-落后产能将被淘汰.md
+  source_type: web-search
+  added: '2026-11-01T12:30:16.928547+00:00'
+  processed: true
+  notes: query='多晶硅 能耗 不达标 产能 停产 整改 通知 省工信厅 2026'
+  mineru_state: not_needed
+  addresses:
+  - K1
+  confidence: 0.8
+  search_meta:
+    query: 多晶硅 能耗 不达标 产能 停产 整改 通知 省工信厅 2026
+    url: https://finance.eastmoney.com/a/202509223519277921.html
+    domain: finance.eastmoney.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:30:16.891696+00:00'
+    stale_at: '2026-12-01T12:30:16.891696+00:00'
+    expire_at: '2027-01-30T12:30:16.891696+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-4b0b91
+  filename: 2026-11-01_三项光伏全链条能耗能效强制国标正式发布---chemnet化工头条.md
+  source_type: web-search
+  added: '2026-11-01T12:30:17.029129+00:00'
+  processed: true
+  notes: query='多晶硅 能耗 不达标 产能 停产 整改 通知 省工信厅 2026'
+  mineru_state: not_needed
+  addresses:
+  - K1
+  confidence: 0.8
+  search_meta:
+    query: 多晶硅 能耗 不达标 产能 停产 整改 通知 省工信厅 2026
+    url: https://news.chemnet.com/toutiao/detail-72207.html
+    domain: news.chemnet.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:30:16.994381+00:00'
+    stale_at: '2026-12-01T12:30:16.994381+00:00'
+    expire_at: '2027-01-30T12:30:16.994381+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-eecea9
+  filename: 2026-11-01_三项光伏强标实施进入倒计时-头部企业判断-硅料产能出清还有三个步骤.md
+  source_type: web-search
+  added: '2026-11-01T12:30:17.128440+00:00'
+  processed: true
+  notes: query='多晶硅 能耗 不达标 产能 停产 整改 通知 省工信厅 2026'
+  mineru_state: not_needed
+  addresses:
+  - K1
+  confidence: 0.8
+  search_meta:
+    query: 多晶硅 能耗 不达标 产能 停产 整改 通知 省工信厅 2026
+    url: https://www.cls.cn/detail/2416919
+    domain: cls.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:30:17.093978+00:00'
+    stale_at: '2026-12-01T12:30:17.093978+00:00'
+    expire_at: '2027-01-30T12:30:17.093978+00:00'
+    triggered_by: 00-deep-fetch
+  rings:
+  - migration-path-evidence
+- id: mat-47cf38
+  filename: 2026-11-01_光伏行业反垄断约谈引关注-平台定位偏差成核心诱因---中国工业新闻网.md
+  source_type: web-search
+  added: '2026-11-01T12:30:17.259418+00:00'
+  processed: true
+  notes: query='市场监管总局 光伏 约谈 垄断协议 整改 官方 通报 2026'
+  mineru_state: not_needed
+  addresses:
+  - K3
+  confidence: 0.8
+  search_meta:
+    query: 市场监管总局 光伏 约谈 垄断协议 整改 官方 通报 2026
+    url: https://www.cinn.cn/2026/01-09/PDEpdvyr.html
+    domain: cinn.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:30:17.209559+00:00'
+    stale_at: '2026-12-01T12:30:17.209559+00:00'
+    expire_at: '2027-01-30T12:30:17.209559+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-140144
+  filename: 2026-11-01_业内人士-市场监管总局约谈6家光伏龙头及行业协会-不得约定产能及销售价格等.md
+  source_type: web-search
+  added: '2026-11-01T12:30:17.371911+00:00'
+  processed: true
+  notes: query='市场监管总局 光伏 约谈 垄断协议 整改 官方 通报 2026'
+  mineru_state: not_needed
+  addresses:
+  - K3
+  confidence: 0.8
+  search_meta:
+    query: 市场监管总局 光伏 约谈 垄断协议 整改 官方 通报 2026
+    url: https://www.cls.cn/detail/2252186
+    domain: cls.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:30:17.335311+00:00'
+    stale_at: '2026-12-01T12:30:17.335311+00:00'
+    expire_at: '2027-01-30T12:30:17.335311+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-28b2c0
+  filename: 2026-11-01_多晶硅期货跌停-知情人士-多晶硅龙头被约谈确有其事---21经济网.md
+  source_type: web-search
+  added: '2026-11-01T12:30:17.474011+00:00'
+  processed: true
+  notes: query='市场监管总局 光伏 约谈 垄断协议 整改 官方 通报 2026'
+  mineru_state: not_needed
+  addresses:
+  - K3
+  confidence: 0.8
+  search_meta:
+    query: 市场监管总局 光伏 约谈 垄断协议 整改 官方 通报 2026
+    url: https://www.21jingji.com/article/20260108/herald/97097031449532089132ad17da58646b.html
+    domain: 21jingji.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:30:17.436870+00:00'
+    stale_at: '2026-12-01T12:30:17.436870+00:00'
+    expire_at: '2027-01-30T12:30:17.436870+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-a9950c
+  filename: 2026-11-01_界面早报-中国石化与中国航油官宣重组-市场监管总局约谈6家光伏龙头及行业协会-界面新闻-中国.md
+  source_type: web-search
+  added: '2026-11-01T12:30:17.578700+00:00'
+  processed: true
+  notes: query='市场监管总局 光伏 约谈 垄断协议 整改 官方 通报 2026'
+  mineru_state: not_needed
+  addresses:
+  - K3
+  confidence: 0.8
+  search_meta:
+    query: 市场监管总局 光伏 约谈 垄断协议 整改 官方 通报 2026
+    url: https://www.jiemian.com/article/13861387.html
+    domain: jiemian.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:30:17.542251+00:00'
+    stale_at: '2026-12-01T12:30:17.542251+00:00'
+    expire_at: '2027-01-30T12:30:17.542251+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-51c761
+  filename: 2026-11-01_市场监管总局开展光伏行业价格合规指导-新华网.md
+  source_type: web-search
+  added: '2026-11-01T12:30:17.690088+00:00'
+  processed: true
+  notes: query='市场监管总局 光伏 约谈 垄断协议 整改 官方 通报 2026'
+  mineru_state: not_needed
+  addresses:
+  - K3
+  confidence: 0.8
+  search_meta:
+    query: 市场监管总局 光伏 约谈 垄断协议 整改 官方 通报 2026
+    url: https://www.news.cn/fortune/20260731/aac58ee7d6754735a47fece3ece74d3f/c.html
+    domain: news.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:30:17.649944+00:00'
+    stale_at: '2026-12-01T12:30:17.649944+00:00'
+    expire_at: '2027-01-30T12:30:17.649944+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-b3eca5
+  filename: 2026-11-01_通威股份-600438-sh.md
+  source_type: web-search
+  added: '2026-11-01T12:30:17.806628+00:00'
+  processed: true
+  notes: query='通威股份 大全能源 2027年 盈利预测 一致预期 EPS 目标价 研报'
+  mineru_state: not_needed
+  addresses:
+  - K5
+  confidence: 0.8
+  search_meta:
+    query: 通威股份 大全能源 2027年 盈利预测 一致预期 EPS 目标价 研报
+    url: https://pdf.dfcfw.com/pdf/H3_AP202301051581714899_1.pdf
+    domain: pdf.dfcfw.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:30:17.768683+00:00'
+    stale_at: '2026-12-01T12:30:17.768683+00:00'
+    expire_at: '2027-01-30T12:30:17.768683+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-57b6f4
+  filename: 2026-11-01_科学网-尚德破产启示录.md
+  source_type: web-search
+  added: '2026-11-01T12:30:17.921563+00:00'
+  processed: true
+  notes: query='光伏 2012 双反 尚德 破产 产能出清 复盘 周期 启示'
+  mineru_state: not_needed
+  addresses:
+  - K3
+  rings:
+  - industry-mirror
+  confidence: 0.8
+  search_meta:
+    query: 光伏 2012 双反 尚德 破产 产能出清 复盘 周期 启示
+    url: https://news.sciencenet.cn/sbhtmlnews/2013/4/271390.shtm
+    domain: news.sciencenet.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:30:17.884519+00:00'
+    stale_at: '2026-12-01T12:30:17.884519+00:00'
+    expire_at: '2027-01-30T12:30:17.884519+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-46320e
+  filename: 2026-11-01_观点-周期洗牌与重整破局-中国光伏产业破产重整深度研究报告-破产重整-新浪财经-新浪网.md
+  source_type: web-search
+  added: '2026-11-01T12:30:18.029300+00:00'
+  processed: true
+  notes: query='光伏 2012 双反 尚德 破产 产能出清 复盘 周期 启示'
+  mineru_state: not_needed
+  addresses:
+  - K3
+  rings:
+  - industry-mirror
+  confidence: 0.8
+  search_meta:
+    query: 光伏 2012 双反 尚德 破产 产能出清 复盘 周期 启示
+    url: https://finance.sina.com.cn/roll/2026-04-15/doc-inhuqnau4059097.shtml
+    domain: finance.sina.com.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:30:17.990450+00:00'
+    stale_at: '2026-12-01T12:30:17.990450+00:00'
+    expire_at: '2027-01-30T12:30:17.990450+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-4bbba4
+  filename: 2026-11-01_周期洗牌与重整破局-中国光伏产业破产重整深度研究报告-legal-500.md
+  source_type: web-search
+  added: '2026-11-01T12:30:18.139387+00:00'
+  processed: true
+  notes: query='光伏 2012 双反 尚德 破产 产能出清 复盘 周期 启示'
+  mineru_state: not_needed
+  addresses:
+  - K3
+  rings:
+  - industry-mirror
+  confidence: 0.8
+  search_meta:
+    query: 光伏 2012 双反 尚德 破产 产能出清 复盘 周期 启示
+    url: https://www.legal500.com/intelligence/china/corporate-commercial-law/%E5%91%A8%E6%9C%9F%E6%B4%97%E7%89%8C%E4%B8%8E%E9%87%8D%E6%95%B4%E7%A0%B4%E5%B1%80%E2%80%94%E2%80%94%E4%B8%AD%E5%9B%BD%E5%85%89%E4%BC%8F%E4%BA%A7%E4%B8%9A%E7%A0%B4%E4%BA%A7%E9%87%8D%E6%95%B4%E6%B7%B1%E5%BA%A6%E7%A0%94%E7%A9%B6%E6%8A%A5%E5%91%8A
+    domain: legal500.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:30:18.100862+00:00'
+    stale_at: '2026-12-01T12:30:18.100862+00:00'
+    expire_at: '2027-01-30T12:30:18.100862+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-752554
+  filename: 2026-11-01_周期的力量-成长的锋芒.md
+  source_type: web-search
+  added: '2026-11-01T12:30:18.253480+00:00'
+  processed: true
+  notes: query='光伏 2012 双反 尚德 破产 产能出清 复盘 周期 启示'
+  mineru_state: not_needed
+  addresses:
+  - K3
+  rings:
+  - industry-mirror
+  confidence: 0.8
+  search_meta:
+    query: 光伏 2012 双反 尚德 破产 产能出清 复盘 周期 启示
+    url: http://pdf.dfcfw.com/pdf/H3_AP201909161359907793_1.pdf
+    domain: pdf.dfcfw.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:30:18.212278+00:00'
+    stale_at: '2026-12-01T12:30:18.212278+00:00'
+    expire_at: '2027-01-30T12:30:18.212278+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-96a9b4
+  filename: 2026-11-01_2026-114家光伏企业-谁在赚钱.md
+  source_type: web-search
+  added: '2026-11-01T12:33:09.921500+00:00'
+  processed: true
+  notes: query='光伏 硅料 硅片 电池 组件 2026年三季度 毛利率 盈利 分化 对比' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.7
+  search_meta:
+    query: 光伏 硅料 硅片 电池 组件 2026年三季度 毛利率 盈利 分化 对比
+    url: https://msolar.in-en.com/html/solar-2460585.shtml
+    domain: msolar.in-en.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:33:09.882842+00:00'
+    stale_at: '2026-12-01T12:33:09.882842+00:00'
+    expire_at: '2027-01-30T12:33:09.882842+00:00'
+    triggered_by: 00-deep-fetch
+  rings:
+  - arena-scoring-inputs
+- id: mat-bfbd23
+  filename: 2026-11-01_0-7元-w-到1元-w-光伏组件2026-年涨价40-的可能性有.md
+  source_type: web-search
+  added: '2026-11-01T12:33:10.147600+00:00'
+  processed: true
+  notes: query='光伏 硅料 硅片 电池 组件 2026年三季度 毛利率 盈利 分化 对比' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.7
+  search_meta:
+    query: 光伏 硅料 硅片 电池 组件 2026年三季度 毛利率 盈利 分化 对比
+    url: https://www.nationalee.com/newsinfo/8902860.html
+    domain: nationalee.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:33:10.108460+00:00'
+    stale_at: '2026-12-01T12:33:10.108460+00:00'
+    expire_at: '2027-01-30T12:33:10.108460+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-978c5f
+  filename: 2026-11-01_光伏行业从-规模扩张-到-效率竞争-的转折.md
+  source_type: web-search
+  added: '2026-11-01T12:33:10.263243+00:00'
+  processed: true
+  notes: query='光伏 硅料 硅片 电池 组件 2026年三季度 毛利率 盈利 分化 对比' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K4
+  confidence: 0.7
+  search_meta:
+    query: 多晶硅 TOPCon BC HJT 产能占比 2026 颗粒硅 渗透率
+    url: https://app.xinhuanet.com/news/article.html?articleId=20260729d420a304ed744f48b4a5c65015e5f893
+    domain: app.xinhuanet.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:33:10.630709+00:00'
+    stale_at: '2026-12-01T12:33:10.630709+00:00'
+    expire_at: '2027-01-30T12:33:10.630709+00:00'
+    triggered_by: 00-deep-fetch
+    prev_queries:
+    - 光伏 硅料 硅片 电池 组件 2026年三季度 毛利率 盈利 分化 对比
+- id: mat-303693
+  filename: 2026-11-01_光伏行业深度分析报告.md
+  source_type: web-search
+  added: '2026-11-01T12:33:10.396095+00:00'
+  processed: true
+  notes: query='多晶硅 TOPCon BC HJT 产能占比 2026 颗粒硅 渗透率' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: 多晶硅 TOPCon BC HJT 产能占比 2026 颗粒硅 渗透率
+    url: https://wap.eastmoney.com/a/202609073866197874.html
+    domain: wap.eastmoney.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:33:10.352619+00:00'
+    stale_at: '2026-12-01T12:33:10.352619+00:00'
+    expire_at: '2027-01-30T12:33:10.352619+00:00'
+    triggered_by: 00-deep-fetch
+  rings:
+  - arena-scoring-inputs
+- id: mat-3dd199
+  filename: 2026-11-01_新湖能源-多晶硅-专题-bc电池发展对硅料需求影响.md
+  source_type: web-search
+  added: '2026-11-01T12:33:10.512643+00:00'
+  processed: true
+  notes: query='多晶硅 TOPCon BC HJT 产能占比 2026 颗粒硅 渗透率' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: 多晶硅 TOPCon BC HJT 产能占比 2026 颗粒硅 渗透率
+    url: https://finance.sina.com.cn/money/future/fmnews/2026-09-08/doc-inirapze9667369.shtml
+    domain: finance.sina.com.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:33:10.472090+00:00'
+    stale_at: '2026-12-01T12:33:10.472090+00:00'
+    expire_at: '2027-01-30T12:33:10.472090+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-4d6957
+  filename: 2026-11-01_2025年全球光伏产业链深度解读.md
+  source_type: web-search
+  added: '2026-11-01T12:33:10.747077+00:00'
+  processed: true
+  notes: query='多晶硅 TOPCon BC HJT 产能占比 2026 颗粒硅 渗透率' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: 多晶硅 TOPCon BC HJT 产能占比 2026 颗粒硅 渗透率
+    url: https://www.chinasc.com.cn/article-103-234057.html
+    domain: chinasc.com.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:33:10.706581+00:00'
+    stale_at: '2026-12-01T12:33:10.706581+00:00'
+    expire_at: '2027-01-30T12:33:10.706581+00:00'
+    triggered_by: 00-deep-fetch
+  rings:
+  - arena-scoring-inputs
+- id: mat-72dc84
+  filename: 2026-11-01_光伏技术路线加速分化---人民日报.md
+  source_type: web-search
+  added: '2026-11-01T12:33:10.863497+00:00'
+  processed: true
+  notes: query='多晶硅 TOPCon BC HJT 产能占比 2026 颗粒硅 渗透率' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: 多晶硅 TOPCon BC HJT 产能占比 2026 颗粒硅 渗透率
+    url: https://paper.people.com.cn/zgnyb/pc/content/202508/18/content_30097384.html
+    domain: paper.people.com.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:33:10.822701+00:00'
+    stale_at: '2026-12-01T12:33:10.822701+00:00'
+    expire_at: '2027-01-30T12:33:10.822701+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-cf950e
+  filename: 2026-11-01_最新进展-通威股份回应并购润阳情况---太阳能光伏--ofweek.md
+  source_type: web-search
+  added: '2026-11-01T12:33:11.003849+00:00'
+  processed: true
+  notes: query='通威股份 回购 分红 逆周期 扩产 资本开支 2026 并购 润阳 终止' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: 通威股份 回购 分红 逆周期 扩产 资本开支 2026 并购 润阳 终止
+    url: https://solar.ofweek.com/2024-11/ART-260003-8460-30649960.html
+    domain: solar.ofweek.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:33:10.953368+00:00'
+    stale_at: '2026-12-01T12:33:10.953368+00:00'
+    expire_at: '2027-01-30T12:33:10.953368+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-4abddd
+  filename: 2026-11-01_通威股份终止收购润阳-光伏史上最大并购案黄了.md
+  source_type: web-search
+  added: '2026-11-01T12:33:11.125631+00:00'
+  processed: true
+  notes: query='通威股份 回购 分红 逆周期 扩产 资本开支 2026 并购 润阳 终止' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: 通威股份 回购 分红 逆周期 扩产 资本开支 2026 并购 润阳 终止
+    url: https://www.jiemian.com/article/12352730.html
+    domain: jiemian.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:33:11.083318+00:00'
+    stale_at: '2026-12-01T12:33:11.083318+00:00'
+    expire_at: '2027-01-30T12:33:11.083318+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-b3ffed
+  filename: 2026-11-01_财经分析-通威与润阳近50亿元-联姻-告吹-未来何去何从.md
+  source_type: web-search
+  added: '2026-11-01T12:33:11.251435+00:00'
+  processed: true
+  notes: query='通威股份 回购 分红 逆周期 扩产 资本开支 2026 并购 润阳 终止' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: 通威股份 回购 分红 逆周期 扩产 资本开支 2026 并购 润阳 终止
+    url: https://www.cnfin.com/gs-lb/detail/20250215/4187186_1.html
+    domain: cnfin.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:33:11.205087+00:00'
+    stale_at: '2026-12-01T12:33:11.205087+00:00'
+    expire_at: '2027-01-30T12:33:11.205087+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-3ecae4
+  filename: 2026-11-01_通威终止收购润阳-光伏产业扩张更加谨慎.md
+  source_type: web-search
+  added: '2026-11-01T12:33:11.372016+00:00'
+  processed: true
+  notes: query='通威股份 回购 分红 逆周期 扩产 资本开支 2026 并购 润阳 终止' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: 通威股份 回购 分红 逆周期 扩产 资本开支 2026 并购 润阳 终止
+    url: https://finance.sina.com.cn/roll/2025-02-15/doc-inekqiwa5505978.shtml
+    domain: finance.sina.com.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:33:11.329951+00:00'
+    stale_at: '2026-12-01T12:33:11.329951+00:00'
+    expire_at: '2027-01-30T12:33:11.329951+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-fe0f15
+  filename: 2026-11-01_信息披露--通威为了生活更美好.md
+  source_type: web-search
+  added: '2026-11-01T12:33:11.499705+00:00'
+  processed: true
+  notes: query='通威股份 回购 分红 逆周期 扩产 资本开支 2026 并购 润阳 终止' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: 通威股份 回购 分红 逆周期 扩产 资本开支 2026 并购 润阳 终止
+    url: https://www.tongwei.cn/information.html
+    domain: tongwei.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:33:11.452972+00:00'
+    stale_at: '2026-12-01T12:33:11.452972+00:00'
+    expire_at: '2027-01-30T12:33:11.452972+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-7912a5
+  filename: 2026-11-01_河南-136号文-方案征求意见-存量机制电价0-3779元-kwh-增量.md
+  source_type: web-search
+  added: '2026-11-01T12:33:11.639588+00:00'
+  processed: true
+  notes: query='136号文 机制电价 竞价 2026 结果 光伏 分布式 装机 影响' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: 136号文 机制电价 竞价 2026 结果 光伏 分布式 装机 影响
+    url: https://www.gdshe.org/article/26021.html
+    domain: gdshe.org
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:33:11.593299+00:00'
+    stale_at: '2026-12-01T12:33:11.593299+00:00'
+    expire_at: '2027-01-30T12:33:11.593299+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-0f6b94
+  filename: 2026-11-01_湖南省发展和改革委员会关于2026年度新能源机制电价竞价.md
+  source_type: web-search
+  added: '2026-11-01T12:33:11.769601+00:00'
+  processed: true
+  notes: query='136号文 机制电价 竞价 2026 结果 光伏 分布式 装机 影响' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: 136号文 机制电价 竞价 2026 结果 光伏 分布式 装机 影响
+    url: https://hunan.gov.cn/zqt/zcsd/202610/t20261030_34091337.html
+    domain: hunan.gov.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:33:11.721334+00:00'
+    stale_at: '2026-12-01T12:33:11.721334+00:00'
+    expire_at: '2027-01-30T12:33:11.721334+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-371010
+  filename: 2026-11-01_浙江-136号文-正式下发-存量0-4153元-kwh-机制比例90.md
+  source_type: web-search
+  added: '2026-11-01T12:33:11.892604+00:00'
+  processed: true
+  notes: query='136号文 机制电价 竞价 2026 结果 光伏 分布式 装机 影响' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: 136号文 机制电价 竞价 2026 结果 光伏 分布式 装机 影响
+    url: https://solar.in-en.com/html/solar-2455574.shtml
+    domain: solar.in-en.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:33:11.847954+00:00'
+    stale_at: '2026-12-01T12:33:11.847954+00:00'
+    expire_at: '2027-01-30T12:33:11.847954+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-f1c1b6
+  filename: 2026-11-01_中国分布式光伏韧性发展路径-2026与2027年展望报告.md
+  source_type: web-search
+  added: '2026-11-01T12:33:12.020802+00:00'
+  processed: true
+  notes: query='136号文 机制电价 竞价 2026 结果 光伏 分布式 装机 影响' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: 136号文 机制电价 竞价 2026 结果 光伏 分布式 装机 影响
+    url: https://rmi.org.cn/wp-content/uploads/2025/12/final-1217-%E4%B8%AD%E5%9B%BD%E5%88%86%E5%B8%83%E5%BC%8F%E5%85%89%E4%BC%8F%E9%9F%A7%E6%80%A7%E5%8F%91%E5%B1%95%E8%B7%AF%E5%BE%84%EF%BC%9A2026%E4%B8%8E2027%E5%B9%B4%E5%B1%95%E6%9C%9B%E6%8A%A5%E5%91%8A-1.pdf
+    domain: rmi.org.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:33:11.974163+00:00'
+    stale_at: '2026-12-01T12:33:11.974163+00:00'
+    expire_at: '2027-01-30T12:33:11.974163+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-7280f8
+  filename: 2026-11-01_对十四届全国人大四次会议第7258号建议的答复.md
+  source_type: web-search
+  added: '2026-11-01T12:33:12.148005+00:00'
+  processed: true
+  notes: query='136号文 机制电价 竞价 2026 结果 光伏 分布式 装机 影响' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: 136号文 机制电价 竞价 2026 结果 光伏 分布式 装机 影响
+    url: https://www.nea.gov.cn/20261016/1e9d063140d44340b1065a4b4c73234c/c.html
+    domain: nea.gov.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:33:12.102822+00:00'
+    stale_at: '2026-12-01T12:33:12.102822+00:00'
+    expire_at: '2027-01-30T12:33:12.102822+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-4081a4
+  filename: 2026-11-01_通威股份-600438-盈利预测-同花顺f10-截至2026-10-30.md
+  source_type: web-search
+  added: '2026-11-01T12:36:18.973937+00:00'
+  processed: true
+  notes: query='通威/大全 2027E 一致预期与目标价（同花顺F10）'
+  mineru_state: not_needed
+  addresses:
+  - K5
+  rings:
+  - consensus
+  - leader-valuation-anchor
+  confidence: 0.85
+  search_meta:
+    query: 通威/大全 2027E 一致预期与目标价（同花顺F10）
+    url: https://basic.10jqka.com.cn/600438/worth.html
+    domain: basic.10jqka.com.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:36:18.929404+00:00'
+    stale_at: '2026-12-01T12:36:18.929404+00:00'
+    expire_at: '2027-01-30T12:36:18.929404+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-7b6f7b
+  filename: 2026-11-01_大全能源-688303-盈利预测-同花顺f10-截至2026-11-01.md
+  source_type: web-search
+  added: '2026-11-01T12:36:19.096774+00:00'
+  processed: true
+  notes: query='通威/大全 2027E 一致预期与目标价（同花顺F10）'
+  mineru_state: not_needed
+  addresses:
+  - K5
+  rings:
+  - consensus
+  - leader-valuation-anchor
+  confidence: 0.85
+  search_meta:
+    query: 通威/大全 2027E 一致预期与目标价（同花顺F10）
+    url: https://basic.10jqka.com.cn/688303/worth.html
+    domain: basic.10jqka.com.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:36:19.052336+00:00'
+    stale_at: '2026-12-01T12:36:19.052336+00:00'
+    expire_at: '2027-01-30T12:36:19.052336+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-4c1fb9
+  filename: 2026-11-05_一边喊减产-一边忙去库-硅料行业减亏后的挺价两难---21经济网.md
+  source_type: web-search
+  added: '2026-11-05T23:31:57.534756+00:00'
+  processed: false
+  notes: query='多晶硅价格每上涨1万元/吨 硅料企业 净利润弹性 测算 2027 通威 大全 协鑫' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  - K5
+  rings:
+  - consensus
+  - valuation-anchor
+  confidence: 0.7
+  search_meta:
+    query: 多晶硅价格每上涨1万元/吨 硅料企业 净利润弹性 测算 2027 通威 大全 协鑫
+    url: https://www.21jingji.com/article/20261103/herald/9031c5f69d38d57285db1941b777998b.html
+    domain: 21jingji.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-05T23:31:57.491267+00:00'
+    stale_at: '2026-12-05T23:31:57.491267+00:00'
+    expire_at: '2027-02-03T23:31:57.491267+00:00'
+    triggered_by: 01-prescan
+- id: mat-1ce041
+  filename: 2026-11-05_通威股份2026年半年报点评-国联民生电新.md
+  source_type: web-search
+  added: '2026-11-05T23:31:57.657789+00:00'
+  processed: false
+  notes: query='多晶硅价格每上涨1万元/吨 硅料企业 净利润弹性 测算 2027 通威 大全 协鑫' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  - K5
+  rings:
+  - consensus
+  - valuation-anchor
+  confidence: 0.7
+  search_meta:
+    query: 多晶硅价格每上涨1万元/吨 硅料企业 净利润弹性 测算 2027 通威 大全 协鑫
+    url: https://finance.sina.com.cn/stock/relnews/cn/2026-09-01/doc-iniqixxq1514633.shtml
+    domain: finance.sina.com.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-05T23:31:57.613287+00:00'
+    stale_at: '2026-12-05T23:31:57.613287+00:00'
+    expire_at: '2027-02-03T23:31:57.613287+00:00'
+    triggered_by: 01-prescan
+- id: mat-2d7a5f
+  filename: 2026-11-05_硅料涨价催化不断-8股2027年净利暴增可期---东方财富网.md
+  source_type: web-search
+  added: '2026-11-05T23:31:57.782748+00:00'
+  processed: false
+  notes: query='多晶硅价格每上涨1万元/吨 硅料企业 净利润弹性 测算 2027 通威 大全 协鑫' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  - K5
+  rings:
+  - consensus
+  - valuation-anchor
+  confidence: 0.7
+  search_meta:
+    query: 多晶硅价格每上涨1万元/吨 硅料企业 净利润弹性 测算 2027 通威 大全 协鑫
+    url: https://finance.eastmoney.com/a/202610133893958970.html
+    domain: finance.eastmoney.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-05T23:31:57.738158+00:00'
+    stale_at: '2026-12-05T23:31:57.738158+00:00'
+    expire_at: '2027-02-03T23:31:57.738158+00:00'
+    triggered_by: 01-prescan
+- id: mat-2846ea
+  filename: 2026-11-05_通威股份有限公司2026-年跟踪评级报告.md
+  source_type: web-search
+  added: '2026-11-05T23:31:57.907736+00:00'
+  processed: false
+  notes: query='多晶硅价格每上涨1万元/吨 硅料企业 净利润弹性 测算 2027 通威 大全 协鑫' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  - K5
+  rings:
+  - consensus
+  - valuation-anchor
+  confidence: 0.7
+  search_meta:
+    query: 多晶硅价格每上涨1万元/吨 硅料企业 净利润弹性 测算 2027 通威 大全 协鑫
+    url: https://www.chinamoney.com.cn/dqs/cm-s-notice-query/fileDownLoad.do?contentId=3352378&priority=0&mode=save
+    domain: chinamoney.com.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-05T23:31:57.862531+00:00'
+    stale_at: '2026-12-05T23:31:57.862531+00:00'
+    expire_at: '2027-02-03T23:31:57.862531+00:00'
+    triggered_by: 01-prescan
+- id: mat-041e04
+  filename: 2026-11-05_通威股份-硅料价格一崩-饲料利润也填不上光伏的坑-为什么只值3-5分-zaker新闻.md
+  source_type: web-search
+  added: '2026-11-05T23:31:58.034496+00:00'
+  processed: false
+  notes: query='多晶硅价格每上涨1万元/吨 硅料企业 净利润弹性 测算 2027 通威 大全 协鑫' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  - K5
+  rings:
+  - consensus
+  - valuation-anchor
+  confidence: 0.7
+  search_meta:
+    query: 多晶硅价格每上涨1万元/吨 硅料企业 净利润弹性 测算 2027 通威 大全 协鑫
+    url: https://app.myzaker.com/news/article.php?pk=6addea8a8e9f094949322d50
+    domain: app.myzaker.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-05T23:31:57.987747+00:00'
+    stale_at: '2026-12-05T23:31:57.987747+00:00'
+    expire_at: '2027-02-03T23:31:57.987747+00:00'
+    triggered_by: 01-prescan
+- id: mat-3c1ff7
+  filename: 2026-11-05_通威股份拟并购丽豪清能-经济参考网-新华社-经济参考报-官方网站.md
+  source_type: web-search
+  added: '2026-11-05T23:31:58.173643+00:00'
+  processed: false
+  notes: query='通威股份 青海丽豪 重组 进展 草案 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K5
+  rings:
+  - mgmt-capital-alloc
+  confidence: 0.7
+  search_meta:
+    query: 通威股份 青海丽豪 重组 进展 草案 2026
+    url: http://jjckb.xinhuanet.com/20260225/1181130c1f604223aa7dc9f60721c9eb/c.html
+    domain: jjckb.xinhuanet.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-05T23:31:58.127161+00:00'
+    stale_at: '2026-12-05T23:31:58.127161+00:00'
+    expire_at: '2027-02-03T23:31:58.127161+00:00'
+    triggered_by: 01-prescan
+- id: mat-2c902a
+  filename: 2026-11-05_通威股份-发行股份购买丽豪清能100-股权进展公告-凤凰网.md
+  source_type: web-search
+  added: '2026-11-05T23:31:58.301650+00:00'
+  processed: false
+  notes: query='通威股份 青海丽豪 重组 进展 草案 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K5
+  rings:
+  - mgmt-capital-alloc
+  confidence: 0.7
+  search_meta:
+    query: 通威股份 青海丽豪 重组 进展 草案 2026
+    url: https://original.ifeng.com/c/8x5RpF4TW8F
+    domain: original.ifeng.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-05T23:31:58.255508+00:00'
+    stale_at: '2026-12-05T23:31:58.255508+00:00'
+    expire_at: '2027-02-03T23:31:58.255508+00:00'
+    triggered_by: 01-prescan
+- id: mat-b87759
+  filename: 2026-11-05_多晶硅日报-弱需求与高库存驱动-价格呈持续探底趋势-华泰期货-2026-11-04.md
+  source_type: web-search
+  added: '2026-11-05T23:31:58.442386+00:00'
+  processed: false
+  notes: query='多晶硅 期货 主力合约 基差 现货 2026年11月 库存' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K3
+  rings:
+  - valuation-anchor
+  confidence: 0.7
+  search_meta:
+    query: 多晶硅 期货 主力合约 基差 现货 2026年11月 库存
+    url: https://finance.sina.com.cn/money/future/fmnews/2026-11-04/doc-inixprpa6245956.shtml
+    domain: finance.sina.com.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-05T23:31:58.395307+00:00'
+    stale_at: '2026-12-05T23:31:58.395307+00:00'
+    expire_at: '2027-02-03T23:31:58.395307+00:00'
+    triggered_by: 01-prescan
+- id: mat-3310f2
+  filename: 2026-11-05_华泰期货工业硅多晶硅月报20261101-强预期与弱现实博弈.md
+  source_type: web-search
+  added: '2026-11-05T23:31:58.573687+00:00'
+  processed: false
+  notes: query='多晶硅 期货 主力合约 基差 现货 2026年11月 库存' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K3
+  rings:
+  - valuation-anchor
+  confidence: 0.7
+  search_meta:
+    query: 多晶硅 期货 主力合约 基差 现货 2026年11月 库存
+    url: https://www.smm.cn/report/detail/6551
+    domain: smm.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-05T23:31:58.525720+00:00'
+    stale_at: '2026-12-05T23:31:58.525720+00:00'
+    expire_at: '2027-02-03T23:31:58.525720+00:00'
+    triggered_by: 01-prescan
+- id: mat-122d98
+  filename: 2026-11-05_南华期货-工业硅-多晶硅期价延续下行-多晶硅高库存制约盘面.md
+  source_type: web-search
+  added: '2026-11-05T23:31:58.706099+00:00'
+  processed: false
+  notes: query='多晶硅 期货 主力合约 基差 现货 2026年11月 库存' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K3
+  rings:
+  - valuation-anchor
+  confidence: 0.7
+  search_meta:
+    query: 多晶硅 期货 主力合约 基差 现货 2026年11月 库存
+    url: https://goodsfu.10jqka.com.cn/20261103/c681387872.shtml
+    domain: goodsfu.10jqka.com.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-05T23:31:58.658228+00:00'
+    stale_at: '2026-12-05T23:31:58.658228+00:00'
+    expire_at: '2027-02-03T23:31:58.658228+00:00'
+    triggered_by: 01-prescan
+- id: mat-87253c
+  filename: 2026-11-05_工业硅-多晶硅周度行情分析.md
+  source_type: web-search
+  added: '2026-11-05T23:31:58.838692+00:00'
+  processed: false
+  notes: query='多晶硅 期货 主力合约 基差 现货 2026年11月 库存' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K3
+  rings:
+  - valuation-anchor
+  confidence: 0.7
+  search_meta:
+    query: 多晶硅 期货 主力合约 基差 现货 2026年11月 库存
+    url: https://www.hicend.com/ftpfile/static/file/upload/file/202604/03/Kvuvun4fqGtu3pEV.pdf
+    domain: hicend.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-05T23:31:58.790628+00:00'
+    stale_at: '2026-12-05T23:31:58.790628+00:00'
+    expire_at: '2027-02-03T23:31:58.790628+00:00'
+    triggered_by: 01-prescan
+- id: mat-621e2e
+  filename: 2026-11-17_硅业分会-光伏产业链价格传导不畅-下游环节预期仍将走弱-钛媒体-2026-11-13.md
+  source_type: web-search
+  added: '2026-11-17T03:06:58.598766+00:00'
+  processed: true
+  notes: query='多晶硅 硅业分会 本周 成交价 n型复投料 库存 11月' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K4
+  rings:
+  - bull-bear
+  - value-chain-profit-pool
+  confidence: 0.7
+  search_meta:
+    query: 多晶硅 硅业分会 本周 成交价 n型复投料 库存 11月
+    url: https://www.tmtpost.com/nictation/8204773.html
+    domain: tmtpost.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-17T03:06:58.549367+00:00'
+    stale_at: '2026-12-17T03:06:58.549367+00:00'
+    expire_at: '2027-02-15T03:06:58.549367+00:00'
+    triggered_by: 03-extract
+- id: mat-83f351
+  filename: 2026-11-17_安泰科-本周n型复投料成交价4-30万元-吨-环比持平---观点网-2026-11-11.md
+  source_type: web-search
+  added: '2026-11-17T03:06:58.741764+00:00'
+  processed: true
+  notes: query='多晶硅 硅业分会 本周 成交价 n型复投料 库存 11月' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K4
+  rings:
+  - bull-bear
+  - value-chain-profit-pool
+  confidence: 0.7
+  search_meta:
+    query: 多晶硅 硅业分会 本周 成交价 n型复投料 库存 11月
+    url: https://www.guandian.cn/article/20261111/626341.html
+    domain: guandian.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-17T03:06:58.688688+00:00'
+    stale_at: '2026-12-17T03:06:58.688688+00:00'
+    expire_at: '2027-02-15T03:06:58.688688+00:00'
+    triggered_by: 03-extract
+- id: mat-35fb0b
+  filename: 2026-11-17_silicon-industry-branch-polysilicon-prices-remaine.md
+  source_type: web-search
+  added: '2026-11-17T03:06:58.882351+00:00'
+  processed: true
+  notes: query='多晶硅 硅业分会 本周 成交价 n型复投料 库存 11月' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K4
+  rings:
+  - bull-bear
+  - value-chain-profit-pool
+  confidence: 0.7
+  search_meta:
+    query: 多晶硅 硅业分会 本周 成交价 n型复投料 库存 11月
+    url: https://gmteight.com/flash/detail/1567189
+    domain: gmteight.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-17T03:06:58.831645+00:00'
+    stale_at: '2026-12-17T03:06:58.831645+00:00'
+    expire_at: '2027-02-15T03:06:58.831645+00:00'
+    triggered_by: 03-extract

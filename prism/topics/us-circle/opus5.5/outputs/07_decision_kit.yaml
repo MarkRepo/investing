@@ -1,0 +1,141 @@
+slug: us-circle
+variant: opus5.5
+topic_type: company
+display_name: Circle Internet Group（CRCL, NYSE）
+ticker: US_CRCL
+generated: '2026-11-26T00:00:00+00:00'
+data_freshness: '2026-11-25'
+
+buy_box:
+  strong_buy_max: 28
+  accumulate_min: 28
+  accumulate_max: 43
+  hold_min: 43
+  hold_max: 55
+  current_price: 48.28
+  price_as_of: '2026-11-25'
+  current_zone: hold
+
+position_framework:
+  position_tier: 试探
+  sizing_rationale: 'EV 约 −2.9%（2 年，年化 −1.4%）跑不赢 4% 现金；判断高度依赖周期性极强的 USDC 流通量（Q4 已从 $73.9B 回落到约 $69B），且 ARC 代币收入带来会计噪音——即使进入买入框也只配试探档，加仓按触及时的条件概率重算'
+  initial_max_pct: null
+  full_max_pct: 5
+  add_ladder_prices: [28, 33, 43]
+  max_cluster_pct: 10
+
+valuation_models:
+  - name: forward_pe_recurring_eps
+    label: 2029E 经常性 EPS × 前瞻 PE（剔除 ARC，+代币/USYC 期权）；base 给收益率 3.8%/3.5% 两个子情形
+    bull_fair_value: [95, 105]
+    base_fair_value: [40, 47]
+    bear_fair_value: [null, null]
+  - name: ev_adj_ebitda
+    label: EV /（调整后 EBITDA − SBC）（熊市两法取中：谷底×15x 与正常化×10x；base 按收益率 3.8% 重算）
+    bull_fair_value: [93, 100]
+    base_fair_value: [40, 44]
+    bear_fair_value: [19, 28]
+  - name: scenario_probability_weighted
+    label: 四情景概率加权（熊 30% $23 / 基 40% $43 / 高利率 15% $52 / 牛 15% $100）；bull=乐观 20/35/20/25 → $54.7；bear=更悲观 40/35/15/10 → $42.3
+    bull_fair_value: [54, 55]
+    base_fair_value: [46, 47]
+    bear_fair_value: [42, 43]
+
+kill_criteria:
+  - id: usdc_observe_up
+    description: 观察升级——季末 USDC ≥ $76B 且份额 ≥ 27% → 牛市概率 15%→20%，规则线从 $43 上调到约 $47（比 K-up-1 早 2–3 个季度，熊市做不到）
+    status: pending
+    check_at: '2027-02'
+  - id: usdc_reaccel_up
+    description: 季末 USDC ≥ $85B 且份额（Circle 季报口径）≥ 29%，连续两个季度 → 牛市概率 25%，加权约 $54.2，年化约 6.0%，会跑赢现金，重估买入框
+    status: pending
+    check_at: '2027-08'
+  - id: recurring_other_rev_up
+    description: 单季经常性其他收入（剔除代币销售）≥ 总收入 10% → 平台化成立，倍数档位上调
+    status: pending
+    check_at: '2027-08'
+  - id: usdc_breakdown_down
+    description: 季末 USDC < $65B → 熊市兑现，按熊 55/基 30/高利 10/牛 5 重算（加权约 $35.75），规则线降至约 $33。当前约 $69B，距触发仅 6%
+    status: pending
+    check_at: '2027-05'
+  - id: distribution_ratio_down
+    description: 分销成本/储备收入 > 64%，或新增股权形式渠道激励 > $1 亿 → 净留存率恶化
+    status: pending
+    check_at: '2027-05'
+  - id: bank_consortium_down
+    description: 21 家银行联盟稳定币 2027-06-30 前上线且首季流通量 > $10B
+    status: pending
+    check_at: '2027-09'
+  - id: token_reliance_down
+    description: 再有单季代币销售收入 > $1 亿，同时储备收入同比 ≤ 0 → 盈利质量警报
+    status: pending
+    check_at: '2027-05'
+
+signposts:
+  - date: '2026-12'
+    event: FOMC 利率决议
+    bull_signal: 维持或继续加息 → 高利率情景（收益率 → 4.3%，价值 $52）权重上调
+    bear_signal: 转向降息 → 高利率情景权重下调，熊市情景（收益率 3.1%）权重上调
+    triggered: null
+  - date: '2027-01-18'
+    event: GENIUS Act 生效
+    bull_signal: 机构铸币加速，USDC 月增 > $3B
+    bear_signal: 无明显变化或资金流向银行系稳定币
+    triggered: null
+  - date: '2027-02'
+    event: Q4'26 财报 + 2027 指引
+    bull_signal: 期末 USDC ≥ $72B 且份额 ≥ 27%（只看量，不看受加息推动的储备收入同比）
+    bear_signal: 期末 USDC < $69B 或份额 < 25%
+    triggered: null
+  - date: '2027-H1'
+    event: 21 家银行联盟稳定币上线
+    bull_signal: 推迟或首季 < $3B
+    bear_signal: 如期上线且首季 > $10B
+    triggered: null
+  - date: '2027-05'
+    event: Q1'27 财报
+    bull_signal: 经常性其他收入 > $40M/季
+    bear_signal: 再次依赖代币销售填补核心盘
+    triggered: null
+  - date: '2027'
+    event: 币安国库协议续约（约 2026-11 到期）与 Coinbase 协议修订（8-K）
+    bull_signal: 续约条款不变或分成改善
+    bear_signal: 激励比例上调或新增股权对价
+    triggered: null
+  - date: '持续'
+    event: 稳定币供给的链间迁移（Ethereum 份额 54%→46% 为历史最低，Tron 27%→32%）
+    bull_signal: Ethereum 份额止跌回升，USDC 基数受益
+    bear_signal: 继续向 Tron 迁移，USDC 基数持续被拖
+    triggered: null
+
+cluster_tags: [crypto-stablecoin, us-fintech, rate-sensitive-float, crypto-beta]
+
+chain_links:
+  rings_present: [1, 2, 3, 4, 5, 6]
+  r4_anchors_r2: true
+  r6_takes_r4_ev: true
+  r5_has_kill_signpost: true
+honest_gaps:
+  - ring: 1
+    kind: training-estimate
+    note: Allaire 早期 track record（Poloniex、SPAC 流产）来自训练知识，未收一手资料
+  - ring: 2
+    kind: training-estimate
+    note: 熊市倍数（15x 谷底 / 10x 正常化）为判断取值，未现采同业 EV/EBITDA；卖方模型只拿到目标价汇总（$89–105），无模型假设——共识与我的 base 差 2 倍，是最容易被证伪的方向
+  - ring: 3
+    kind: data-missing
+    note: 分链数据已补齐（总盘子缩=周期、Ethereum 失血=结构性拖累、相对份额改善），但缺链级别以下的渠道归因（哪些交易所/钱包在流出）；Coinbase issuer portion 与币安激励条款仍未披露
+  - ring: 4
+    kind: judgment
+    note: 四情景的概率（30/40/15/15）是判断而非测算；牛市概率 15% 是本 case 最薄弱的一环——依据只有"USDC 从 $69B 到 $130B 需年化 +24%，历史上只在 2025 年做到过一次"，而环⑤ 镜鉴显示历史上每次触底都翻倍
+  - ring: 5
+    kind: training-estimate
+    note: Schwab 2023、Coinbase 2021–22 镜鉴的峰谷幅度与修复幅度、2023 年底 USDC 约 $24B 为训练知识；修复幅度虽已补入 case，但精确数字未经一手核验
+market_implied:
+  metric: usdc_circulation_end2028_bn
+  value: 106
+my_vs_market_delta:
+  metric: usdc_circulation_end2028_bn
+  my_value: 87
+  delta: '-19B（概率加权 $87B vs 市场隐含 $106B；基准 $85B）。4% 门槛需概率加权 $52.22，即牛市概率 ≥25%——只靠"利率不降"撑不起来'
+  direction: short

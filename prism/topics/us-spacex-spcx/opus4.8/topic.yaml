@@ -3,7 +3,7 @@ display_name: 'Space Exploration Technologies Corp. (SpaceX, NASDAQ: SPCX)'
 type: company
 created: '2026-07-17T13:44:10.451718+00:00'
 status: active
-stage: done
+stage: 05-critic-review
 canonical: true
 parent_topic: null
 monitoring_tier: watch
@@ -23,83 +23,174 @@ scope:
   - SpaceX 发射经济
 outputs_state:
   00_primer:
-    version: 1
-    last_updated: '2026-07-17T16:36:07.999771+00:00'
+    version: 3
+    last_updated: '2026-09-30T18:28:51.587948+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
+    - mat-02e419
+    - mat-13de72
     - mat-176f0f
     - mat-1cfb1b
     - mat-2a29ad
+    - mat-371778
+    - mat-38fceb
+    - mat-4308e0
+    - mat-45d32e
     - mat-49d253
+    - mat-4e7750
+    - mat-592e44
+    - mat-5a1393
     - mat-66e0b4
+    - mat-676323
+    - mat-691c6b
     - mat-6dda4b
     - mat-78d79b
+    - mat-827af3
     - mat-870816
     - mat-99bba4
+    - mat-a0139f
     - mat-a75a6f
+    - mat-a8ee7b
+    - mat-ba0450
     - mat-c2531d
     - mat-c44a07
+    - mat-c78fd0
+    - mat-da90c8
     - mat-e35913
     - mat-f05983
+    - mat-fcabbe
     last_error: null
     critic_passed: true
   c_investment_case:
-    version: 1
-    last_updated: '2026-07-17T16:43:03.463612+00:00'
+    version: 3
+    last_updated: '2026-09-30T18:28:51.617788+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
-    - mat-176f0f
-    - mat-1cfb1b
-    - mat-2a29ad
+    - mat-02e419
+    - mat-0afd8c
+    - mat-13de72
+    - mat-1dfcbe
+    - mat-338991
+    - mat-371778
+    - mat-38fceb
+    - mat-40839d
+    - mat-4308e0
+    - mat-45d32e
+    - mat-473838
     - mat-49d253
-    - mat-66e0b4
+    - mat-4e7750
+    - mat-52e56a
+    - mat-592e44
+    - mat-599b3a
+    - mat-5a1393
+    - mat-65e0cc
+    - mat-676323
+    - mat-691c6b
     - mat-6dda4b
-    - mat-78d79b
-    - mat-870816
-    - mat-99bba4
-    - mat-a75a6f
+    - mat-820e16
+    - mat-827af3
+    - mat-a0139f
+    - mat-a8ee7b
+    - mat-ab07e5
+    - mat-ba0450
+    - mat-c23ff0
     - mat-c2531d
-    - mat-c44a07
+    - mat-c6cc76
+    - mat-c78fd0
+    - mat-d1d772
+    - mat-da90c8
+    - mat-e10598
     - mat-e35913
+    - mat-efaf55
     - mat-f05983
+    - mat-f57e40
+    - mat-fcabbe
+    - mat-fd233e
+    - mat-ff9bc3
     last_error: null
   07_decision_kit:
-    version: 1
-    last_updated: '2026-07-17T16:43:03.483178+00:00'
+    version: 3
+    last_updated: '2026-09-30T18:28:51.644386+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
-    - mat-176f0f
-    - mat-1cfb1b
-    - mat-2a29ad
+    - mat-02e419
+    - mat-0afd8c
+    - mat-13de72
+    - mat-1dfcbe
+    - mat-338991
+    - mat-371778
+    - mat-38fceb
+    - mat-40839d
+    - mat-4308e0
+    - mat-45d32e
+    - mat-473838
     - mat-49d253
-    - mat-66e0b4
+    - mat-4e7750
+    - mat-52e56a
+    - mat-592e44
+    - mat-599b3a
+    - mat-5a1393
+    - mat-65e0cc
+    - mat-676323
+    - mat-691c6b
     - mat-6dda4b
-    - mat-78d79b
-    - mat-870816
-    - mat-99bba4
-    - mat-a75a6f
+    - mat-820e16
+    - mat-827af3
+    - mat-a0139f
+    - mat-a8ee7b
+    - mat-ab07e5
+    - mat-ba0450
+    - mat-c23ff0
     - mat-c2531d
-    - mat-c44a07
+    - mat-c6cc76
+    - mat-c78fd0
+    - mat-d1d772
+    - mat-da90c8
+    - mat-e10598
     - mat-e35913
+    - mat-efaf55
     - mat-f05983
+    - mat-f57e40
+    - mat-fcabbe
+    - mat-fd233e
+    - mat-ff9bc3
     last_error: null
   08_living_feed:
-    version: 3
-    last_updated: '2026-08-05T21:04:34.695119+00:00'
+    version: 6
+    last_updated: '2026-09-30T18:28:51.671202+00:00'
     status: fresh
     data_freshness: null
-    referenced_mat_ids: null
+    referenced_mat_ids:
+    - mat-02e419
+    - mat-0afd8c
+    - mat-13de72
+    - mat-338991
+    - mat-371778
+    - mat-4308e0
+    - mat-45d32e
+    - mat-473838
+    - mat-592e44
+    - mat-5a1393
+    - mat-676323
+    - mat-827af3
+    - mat-a8ee7b
+    - mat-ab07e5
+    - mat-ba0450
+    - mat-c23ff0
+    - mat-c78fd0
+    - mat-da90c8
+    - mat-e10598
+    - mat-fcabbe
+    - mat-ff9bc3
     last_error: null
 parent_materials: []
 next_actions:
-- 研究主题已闭环，下一步「监控 us-spacex-spcx」启动 06-daily-monitor
-- thesis_v1 已通过 critic-review
-- critic 评审：approve：AVOID/卖出主判断经独立多头反方对抗 + critic 补 web 校准双重考验后站得住。看空承重论断(命门2 xAI、命门3
-  Starship)被新料证实(IFT-13 2026-07-16 再 abort、xAI 利润率恶化至 −302%)，反方致命一击"时敏数据可能已翻转"被反驳。评分
-  4.25/5。待办：价格锚 $124.20→实盘~$131 由 06-monitor 刷新；Starship 乘数属性(命门1/命门3 公共乘数)已挂专项深挖。
+- case v3 已完成(回避·不追 中性偏空 4/10,EV≈-1%,独立bull上沿$135),可「评审 us-spacex-spcx」复评 05
+- 监控:10/9、10/24 解禁;Q3 财报(11月初)新租约单价→premium_rent_holds/rent_repricing;第四租户MW披露后折算单价;随后
+  1.3B 股解禁;Starship F15
 user_todos:
 - task: 核实 Connectivity/Starlink 分部收入·营业利润·订户·backlog 与现金穿透（FY25 $11.4B/$4.4B/10.3M/$27.6B）
   priority: P0
@@ -275,31 +366,69 @@ user_todos:
   fetch_status: unattempted
   fetch_attempts: 0
   disposition: undecided
+- task: 2026-09-30 增量更新完成:02-step0 入库24份+10-Q 4切片,case/sidecar/thesis v2 + primer
+    补丁
+  priority: P1
+  info_tier: public
+  addresses: []
+  source_hint: ''
+  status: done
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+- task: 2026-10-01 critic 定向重写完成:case/sidecar v3 + primer v3 补丁 + thesis/decomposition
+    v3(新入库8份)
+  priority: P1
+  info_tier: public
+  addresses: []
+  source_hint: ''
+  status: done
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
 suggested_drilldowns:
-- question: Starship 作为命门1(Starlink 单位经济)与命门3(新 TAM)的公共乘数——定型情景下 SOTP 该给多少乘数信用？现给
-    $100B 期权项是否低估一个数量级？
-  rationale: 05-critic 独立多头反方的致命一击，且是唯一未被 web 校准反驳的框架级洞见；case 只当 SOTP 第四行加数处理并自认"可能太保守"
+- question: SpaceX AI 算力出租的真实回报率:云合同(Anthropic/Google等)期限、不可撤销期、最低承诺;"<1年回本"口径;每GW收入/capex与GPU经济寿命,对比CoreWeave/Oracle
+    OCI
+  rationale: 命门A(新头号)的定价承重点,10-Q未披露合同条款;chain-critic判竞争壁垒维仅定性有据
   source: critic_weak_k
   related:
-  - 命门1
-  - 命门3
+  - K2
+  - K4
+  priority: P0
+  status: open
+  suggested_at: '2026-09-30T15:06:41.398639+00:00'
+- question: Starship 复用乘数:塔抓+复飞兑现后,Starlink每bit成本与V3部署节奏对Connectivity SOTP的敏感性
+  rationale: 命门B,v1 critic遗留深挖(公共乘数)已获F14实物证据,需量化
+  source: critic_weak_k
+  related:
+  - K3
+  - K1
   priority: P1
   status: open
-  suggested_at: '2026-07-18T00:47:08.539886+00:00'
+  suggested_at: '2026-09-30T15:06:41.398639+00:00'
+- question: SpaceX AI 算力出租单位经济:出租 vs 自用(Grok/X/Cursor)产能拆分;已签租约$/GW/年(Anthropic~$50B/GW)与capex/GW(~$40B)比;GPU经济寿命内续约租价回落30-50%情景下的回报
+  rationale: '05-critic: 命门A定价承重输入$8B/GW为训练估算且与已签单价矛盾;是重写AI SOTP的关键输入'
+  source: critic_weak_k
+  related:
+  - K2
+  - K4
+  priority: P0
+  status: open
+  suggested_at: '2026-09-30T16:06:21.308252+00:00'
 monitoring:
   enabled: true
   cadence: daily
 critic:
-  verdict: approve
-  summary: approve：AVOID/卖出主判断经独立多头反方对抗 + critic 补 web 校准双重考验后站得住。看空承重论断(命门2 xAI、命门3
-    Starship)被新料证实(IFT-13 2026-07-16 再 abort、xAI 利润率恶化至 −302%)，反方致命一击"时敏数据可能已翻转"被反驳。评分
-    4.25/5。待办：价格锚 $124.20→实盘~$131 由 06-monitor 刷新；Starship 乘数属性(命门1/命门3 公共乘数)已挂专项深挖。
-  at: '2026-07-18T00:46:59.367119+00:00'
-  thesis_version: 1
-  next_stage: done
+  verdict: request-rewrite
+  summary: request-rewrite 3.0/5：独立多头反方+critic web兜底发现 case v2 的三处同向偏空偏差——AI每GW收入$8B(训练估算)与已签租约单价(Anthropic~$50B/GW/年、年底已签~$3.4B/月)矛盾且漏9月第四租户$1.11B/月+合同期至2029+TD
+    Cowen首覆盖[mat-a8ee7b/e10598]；同业对标CRWV用P/S6.3x非EV/S12.3x；Starlink用当年非前瞻倍数。修正后独立bull上沿约$140-170，"现价高于独立bull
+    15%"与>$130减仓存疑。空头侧被坐实：CFO确认几乎全部算力合同可短期退出、TD预期FCF 2030前不转正+2027-29新债$225B。重写 c_investment_case+07_decision_kit，命门A改为"高租价能否撑过GPU经济寿命"，先复算框再看现价。
+  at: '2026-09-30T16:06:20.718612+00:00'
+  thesis_version: 2
+  next_stage: 04-synthesizing
 decomposition:
-  current_version: 1
-  last_updated: '2026-07-17T16:49:09.448549+00:00'
+  current_version: 3
+  last_updated: '2026-09-30T18:28:51.718036+00:00'
   history:
   - version: 0
     stage_set_at: 00-research-pending
@@ -313,9 +442,22 @@ decomposition:
     summary: 命门1 Starlink现金穿透(中低→中,坐实弱化)/命门2 AI吞噬vs期权(中,双向清晰)/命门3 Starship时钟(低,depth降级);内容级delta空、gap双轴绿、chain-critic放行→converged
     convergence_status: converged
     changelog: 命门无增删重排,仅置信度更新(命门1中低→中凭ARPU-18%+营业利润停滞+FCF-14.1B);入门目标11条无增删(终端补贴为子点完善);delta空+双轴绿+critic六环全通→converged,未走第二趟,无震荡;命门3与AI定价为本质未来不可知/公开未披露的诚实缺口,走depth降级+06监控,不capped
+  - version: 2
+    stage_set_at: 04-synthesizing
+    set_at: '2026-09-30T14:55:50.779134+00:00'
+    summary: 命门A=AI capex回报率(新增头号,中低)/命门B=Starship复用乘数(低→中)/命门C=Starlink现金穿透(降级,已证实偏多);横贯=供给3.1B股+治理Valor+宏观实际利率新高
+    convergence_status: open
+    changelog: 加命门A(凭mat-13de72/02e419/5a1393/ba0450,v1命门2由亏损维度重定义为capex回报率)/命门3重定义为复用乘数(凭mat-592e44/676323)/命门1降级(凭mat-13de72/4e7750证伪利润停滞)/primer新增入门目标12
+      neocloud经济学;对照全历史无震荡;待05 critic定稿
+  - version: 3
+    stage_set_at: 04-synthesizing
+    set_at: '2026-09-30T18:28:51.718045+00:00'
+    summary: 命门A重定义=高租价能否撑过GPU经济寿命(水平已证实,持续性未知)/命门B Starship复用乘数(中)/命门C Starlink(已证实地板);横贯新增融资($225B新债)
+    convergence_status: converged
+    changelog: 重定义命门A(凭mat-a8ee7b/e10598/fcabbe/da90c8:回报率水平已有证据,残留只在持续性);B/C不变;横贯新增融资;primer入门目标无增删(第12条由§4.5/§9.5补全);对照全历史无震荡;chain-critic一轮修订估值输入未触及命门结构→converged
 thesis:
-  current_version: 1
-  last_updated: '2026-07-17T16:49:09.422321+00:00'
+  current_version: 3
+  last_updated: '2026-09-30T18:28:51.685474+00:00'
   history:
   - version: 0
     stage_set_at: 01-roadmap-pending
@@ -327,6 +469,22 @@ thesis:
     stage_set_at: 04-post-synthesis
     set_at: '2026-07-17T16:49:09.422514+00:00'
     summary: AVOID/卖出(强度2.5/10)。现价$124.20/P/S84.8x把Starlink现金转化+AI止血+Starship万亿TAM三重奇迹同时定价;严格SOTP地板$20-40、慷慨版$50-90(中$70);EV约-16%(中信心);仅<$60建试探仓。
+  - version: 2
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-09-30T14:55:50.753046+00:00'
+    summary: HOLD/观望 4/10(中性偏空)@$149.24:Starlink(+79%营业利润)与Starship(F14入轨)地板被证实上移,v1两根半看空支柱推翻;但定价承重点移到AI
+      capex回报率(~$200B/年、云合同90天可解约、单一租户19.5%、Valor关联回租)。三模型base $45-90/慷慨$85-170,EV≈-1%;<$105试探,<$75强力买,>$150减。
+  - version: 2
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-09-30T15:05:35.048406+00:00'
+    summary: 回避·不追(偏空)3.5/10@$149.24:Starlink(营业利润+79%)与Starship(F14入轨)地板被证实上移,v1两根半看空支柱推翻;但定价承重点移到AI
+      capex回报率(~$200B/年、云合同90天可解约、单一租户19.5%、已签$14.1B仅覆盖FY26 capex~22%、Valor关联回租)。base
+      $40-80/独立bull $85-130,现价高于bull上沿~15%,EV≈-4%;<$85试探,<$60强力买,>$130减。
+  - version: 3
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-09-30T18:28:51.685481+00:00'
+    summary: 回避·不追(中性偏空)4/10@$151.23:05 critic纠正AI单价($8B/GW→已签约$50B/GW,CoreWeave约6倍),chain-critic纠正初稿锚定偏差(新增产能清零/bull股本/合同期内降租)。base
+      $50-90/独立bull $90-135(SOTP bull≈TD路径),现价高于bull上沿~12%、≈TD 2031 EBITDA $297B×13x全额兑现;EV≈-1%。命门A=新签批次租价能否守在$40B/GW;<$90试探,<$60强力买,>$135减。
 stage_history:
 - stage: 01-roadmap-pending
   entered_at: '2026-07-17T13:58:34.838216+00:00'
@@ -356,15 +514,42 @@ stage_history:
     empty_pending_decision: 0
 - stage: 05-critic-review
   entered_at: '2026-07-17T16:49:25.459739+00:00'
+  exited_at: '2026-09-30T14:35:18.807219+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 03-extracting
+  entered_at: '2026-09-30T14:35:18.807219+00:00'
+  exited_at: '2026-09-30T14:44:32.759596+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 04-synthesizing
+  entered_at: '2026-09-30T14:44:32.759596+00:00'
+  exited_at: '2026-09-30T15:06:41.464683+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-09-30T15:06:41.464683+00:00'
+  exited_at: '2026-09-30T18:29:08.957766+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-09-30T18:29:08.957766+00:00'
   exited_at: null
   gap_snapshot:
     uncovered_ks: []
     uncovered_ring_inputs: []
     autofetch_debt: 0
     empty_pending_decision: 0
-pending_thesis_review:
-  since: '2026-08-05T21:04:34.708810+00:00'
-  reason: 依赖的『条件偏松·信用利差历史地板·风险偏好亢奋但脆弱』已变『偏松但缓冲抽干·RRP近零·SOFR-IORB向0咬合·IG起步走阔·MOVE解压=没有减震器的宽松』(regime
-    v3→v4)
-  proposal_id: 77bccfddb7d7
-  locator: liquidity_us
+pending_thesis_review: null

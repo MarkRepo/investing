@@ -3,86 +3,91 @@ variant: opus4.8
 topic_type: company
 display_name: Momenta 魔门塔 (HKEX 06880)
 ticker: HKEX_06880
-generated: 2026-09-03 01:54:00+08:00
-data_freshness: 2026H1 (中期业绩公告) + 2026-09-02 收盘行情(200.00)
+generated: 2026-11-01 18:00:00+08:00
+data_freshness: 2026H1 中报 + 2026-10-30 收盘行情(129.20) + 9/10月车市 + 10月比亚迪压价报道
 buy_box:
-  strong_buy_max: 145
-  accumulate_min: 145
-  accumulate_max: 195
-  hold_min: 195
-  hold_max: 235
-  current_price: 200.0
-  price_as_of: '2026-09-02'
+  strong_buy_max: 88
+  accumulate_min: 88
+  accumulate_max: 119
+  hold_min: 119
+  hold_max: 142
+  current_price: 129.2
+  price_as_of: '2026-10-30'
   current_zone: hold
 position_framework:
   position_tier: 试探
-  sizing_rationale: 现价EV+5.3%(保守口径,收盘200;去下行权重不对称后~+8%):质地经H1财报验证(营收+75.9%、毛利率73.2%),价较发行价-32%至收盘200使估值落Base中枢中段、净现金占市值37%厚垫、现价贴accumulate上沿195。05-critic第2轮修正v2两处偏差(锚用盘中212.6致EV失真为-1%;32%下行权重全押0证据的退出倍数变量)。现价200(hold下沿)允许小额试探(≤2%),正式加仓待进accumulate(≤195)或结构改善(许可占比回45%+/ASP止跌);软硬拆分仍0证据故只小额不重仓
+  sizing_rationale: v4 EV≈-1%(E[目标]128 vs 现价129.2;独立反方口径-12%;仅贴街口营收才+12%)。同业去估值(MBLY EV/S 1.75x、地平线-21%)+车市零售-22%+比亚迪据报要求大幅降授权费,模型公允价从210降到128,跌幅大于股价。现价在hold区不建仓。触发后首仓≤1.5%(价≤119且≥2027-01-21解禁后)或≤2%(2026年报证实许可增速≥装机增速且客户A未流失);满仓上限由5%降到3%(份额第三/大客户摩擦/经营仍亏/流动性薄)。不设纯价格加仓阶梯。已持v3试探仓:持有不加,K-ASP/K-BYD/K-mix任一触发清仓
   initial_max_pct: null
-  full_max_pct: 5
-  add_ladder_prices:
-  - 185
-  - 170
-  - 150
+  full_max_pct: 3
+  add_ladder_prices: []
   max_cluster_pct: 10
 valuation_models:
 - name: peer_evs_crosssection
-  label: 同业EV/S横截面(实时peer锚9/2,汇率归一)
+  label: 同业EV/S横截面(2026E 37亿,锚MBLY 1.75x~地平线7.8x,10/30)
   bull_fair_value:
-  - 245
-  - 300
+  - 159
+  - 179
   base_fair_value:
-  - 165
-  - 205
+  - 113
+  - 126
   bear_fair_value:
-  - 105
-  - 145
+  - 88
+  - 97
 - name: base_plus_l4_option
-  label: 基本盘+L4期权拆解(EV口径)
+  label: 基本盘+L4期权(2027E 45亿,一年后现金133亿)
   bull_fair_value:
-  - 250
-  - 300
-  base_fair_value:
-  - 175
+  - 187
   - 210
-  bear_fair_value:
-  - 115
-  - 150
-- name: reverse_evs_growth
-  label: 逆向EV/S-增速反推
-  bull_fair_value:
-  - 270
-  - 320
   base_fair_value:
-  - 195
-  - 235
+  - 116
+  - 135
   bear_fair_value:
+  - 83
+  - 98
+- name: mobileye_anchor_floor
+  label: Mobileye锚地板(TTM 31亿×1.5-2.0x+今日现金147亿)
+  bull_fair_value:
   - 120
-  - 160
+  - 120
+  base_fair_value:
+  - 97
+  - 105
+  bear_fair_value:
+  - 83
+  - 83
 kill_criteria:
 - id: asp_spiral
-  description: 连续两期"许可收入增速-新增装机量增速"为负(隐含单车许可ASP同比-10%+),单价螺旋确立→命门1破退出倍数下压。2026H1已-8.8%逼近触发
+  description: 2026年报H2"许可收入增速-新增装机增速"<-10pct(隐含ASP同比-10%+连续两期);H1已-8.8%,比亚迪压价使其更可能触发
   status: pending
-  check_at: 2027-Q3
+  check_at: 2027-Q1
+- id: byd_price_cut
+  description: 比亚迪降授权费>30%被公告或可靠媒体确认,或2026年报客户A(~19%,推断比亚迪系)H2收入环比下滑>30%。10/5中银称据报比亚迪要求大幅下调、Momenta未接受(未官方确认)
+  status: pending
+  check_at: 2027-Q1
 - id: mix_regression
-  description: 2027H1许可收入占比未回到45%+(现37.9%、已从40.1%退步)→"软件化"叙事破、退出倍数被re-rate到工程服务档
+  description: 2026年报许可占比<37.9%(低于H1)→软件化继续倒退,按服务档以下估值
   status: pending
-  check_at: 2027-Q3
+  check_at: 2027-Q1
 - id: cash_quality
-  description: 经营现金流缺口÷经调整利润持续>10x(现27x)或应收/合同资产周转恶化→收入质量破(NRE先确认后收现)
+  description: 降级为观察项。中报显示缺口来自合同负债消化(2.70→0.85亿)+合同资产增加,应收反降(9.53→8.98亿);经营现金流年化<-12亿则警示NRE预收断档
   status: pending
   check_at: 2027-Q1
 - id: customer_self_research
-  description: 前五大某客户(比亚迪系/上汽)公开切自研或订单绝对额显著下滑(命门2破);比亚迪低价带天神之眼C已自研,B平台是下一个
+  description: 比亚迪官宣B平台切换自研/他家,或其他前五客户公开切换
   status: pending
-  check_at: 2026-Q4
-- id: valuation_floor_entry
-  description: 股价回落进accumulate(145-195,EV/S~4-5x,服务档也有安全边际)且结构无进一步恶化→赔率转正/加仓触发。现价200已在上沿、小额试探已可启动
+  check_at: 2027-Q1
+- id: entry_gate
+  description: 替代v3 valuation_floor_entry。价≤119且日期≥2027-01-21(解禁后2周)→试探≤1.5%;或2026年报证实许可增速≥装机增速且客户A未流失→≤142内试探≤2%
   status: pending
-  check_at: 2026-Q4
+  check_at: 2027-Q1
 - id: bull_upgrade
-  description: H1定点+49至219、累计装机破100万、毛利守73%已部分触发;下一步需许可占比回升+ASP止跌才升档
+  description: H1定点+49至219、累计装机破100万、毛利守73%已触发;v4起升档需比亚迪谈判以<15%降价收场被确认+H2许可增速≥装机增速
   status: triggered_bull
   check_at: 2026-Q3
+- id: valuation_floor_entry
+  description: v3条款(145-195可建仓)。2026-10价格跌入但同期基本面左尾兑现(同业去估值/车市-22%/比亚迪压价),条件"结构无进一步恶化"不满足;v4以entry_gate替代
+  status: expired
+  check_at: 2026-Q4
 signposts:
 - date: '2026-07-08'
   event: 港股上市首日
@@ -94,25 +99,40 @@ signposts:
   bull_signal: 毛利率守65%+且许可占比升
   bear_signal: 许可占比停滞或倒退、ASP下滑
   triggered: bear
+- date: 2026-Q4
+  event: 比亚迪单车授权费谈判结果
+  bull_signal: 小幅让价(<15%)收场且被确认,客户A保留
+  bear_signal: 降价>30%或比亚迪转向自研/他家
+  triggered: null
+- date: 2026-Q4
+  event: Robotaxi首款量产车投放 + 年底数百台部署
+  bull_signal: 年底部署≥数百台且有可量化单位经济
+  bear_signal: 部署<100台或延期
+  triggered: null
+- date: '2027-01-07'
+  event: 基石+pre-IPO+控股股东6个月锁定期解禁
+  bull_signal: 解禁后两周内跌幅<10%、未见大宗折价配售
+  bear_signal: 大宗折价配售或解禁后两周跌>20%
+  triggered: null
+- date: 2027-Q1
+  event: 2026年报——H2许可增速vs装机增速、客户A收入、许可占比(最关键)
+  bull_signal: 许可增速≥装机增速、客户A H2收入不降、许可占比≥40%
+  bear_signal: 隐含ASP同比-10%+、客户A H2环比-30%+、许可占比<37.9%
+  triggered: null
+- date: 2027-Q2
+  event: 港股通纳入(上市满6个月+20交易日,约2027-06)
+  bull_signal: 纳入港股通,南向净买入
+  bear_signal: 未纳入或纳入后南向净卖出
+  triggered: null
 - date: 2027-Q3
-  event: 2027中报——许可占比/ASP是否止跌(最关键证伪点)
+  event: 2027中报——许可占比/ASP是否止跌
   bull_signal: 许可占比回45%+且隐含ASP止跌
   bear_signal: 许可占比仍<40%或ASP继续两位数下滑
   triggered: null
-- date: 2026-12
-  event: 2026年报客户集中度 + 比亚迪B平台智驾动向
-  bull_signal: 比亚迪B平台续用/扩量Momenta算法、客户集中度可控
-  bear_signal: 比亚迪B平台启动自研替换、某大客户削单
-  triggered: null
-- date: 2026-Q4
-  event: Robotaxi四季度量产 + 数百台部署
-  bull_signal: 量产落地且有可量化单位经济
-  bear_signal: 延期/费用重启拖累经调整利润
-  triggered: null
 - date: '2027'
-  event: L4阿布扎比/慕尼黑商业化里程碑
-  bull_signal: 单位经济可量化改善+车队规模增长
-  bear_signal: 延期/股东OEM撤资(复刻Argo/Cruise)
+  event: L3量产(上汽奥迪E7X)+L4阿布扎比/慕尼黑商业化
+  bull_signal: L3按期量产且有订阅收费;L4车队扩到数千台
+  bear_signal: L3延期;L4延期或股东OEM撤资
   triggered: null
 cluster_tags:
 - adas-intelligent-driving
@@ -131,26 +151,28 @@ chain_links:
   r6_takes_r4_ev: true
   r5_has_kill_signpost: true
 honest_gaps:
+- ring: 4
+  kind: data-missing
+  note: 比亚迪压价仅有中银10/5"据报"转述,双方未官方确认;幅度未知。K-BYD与空档概率的承重输入
 - ring: 2
   kind: data-missing
-  note: 按客户/产品的毛利率软硬拆分——公司IPO后首份报告仍不披露,0证据,而它决定退出倍数落软件档还是服务档、进而决定终局符号。估值按三档并列不单押软件档
+  note: H2新增装机无季度披露,2026E 37亿/2027E 45亿为推算(街口40.5/65,写于9-10月车市数据之前)
+- ring: 2
+  kind: training-estimate
+  note: 一年后净现金133亿按年消耗~14亿估(H1经营现金流-3.81亿+算力capex未量化);独立反方估16-18亿/年
+- ring: 2
+  kind: data-missing
+  note: 软硬毛利拆分仍不披露,0证据
 - ring: 1
-  kind: data-missing
-  note: H1客户集中度/前五大逐个拆分半年报隐去,比亚迪系占比(2025 21.6%)升降未知
-- ring: 5
   kind: training-estimate
-  note: L4 cost-per-mile构成/盈亏平衡车队规模全行业披露稀薄,为同业类比+训练知识估算
-- ring: 2
-  kind: training-estimate
-  note: 隐含单车许可ASP 1891元为汇总倒算(许可收入÷新增装机),非按客户拆分,含阶梯定价噪声
-# 说明(v3,收盘200):两条被定价杠杆。增速杠杆(下方,同指标可比):现价保本隐含~30% 3yr CAGR,我判~40%→long,价跌到200后edge更清晰。
-# 退出倍数杠杆仍偏空(下行偏斜:可能re-rate到服务档EV/S 3x)+软硬拆分0证据(见honest_gaps),体现在valuation_models的bear档。
-# v3校正:锚价从盘中212.6→收盘200使EV -1%→+5.3%(保守口径),现价允许小额试探(≤2%)、正式加仓待accumulate(≤195)或结构改善。
+  note: 客户A=比亚迪系、B=奔驰系为推断(中报只给A-D代号)
+# 说明(v4,收盘129.2):现价EV/S 2027E~2.5x,市场已把软件档叙事完全拿掉。两条杠杆(2027营收、倍数)我都与市场大致同处,无edge。
+# 营收我给45亿(+22%),街口~65亿;市场隐含37-56亿(取决于给3x还是2x)。
 market_implied:
-  metric: implied_rev_cagr_3y
-  value: 30
+  metric: implied_rev_2027e_rmb_bn
+  value: 45
 my_vs_market_delta:
-  metric: implied_rev_cagr_3y
-  my_value: 40
-  delta: +10pct
-  direction: long
+  metric: implied_rev_2027e_rmb_bn
+  my_value: 45
+  delta: 0
+  direction: neutral

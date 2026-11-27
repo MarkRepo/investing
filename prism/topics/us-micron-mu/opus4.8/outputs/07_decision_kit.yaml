@@ -3,108 +3,114 @@ variant: opus4.8
 topic_type: company
 display_name: 美光科技 (Micron, MU)
 ticker: US_MU
-generated: 2026-07-15 00:00:00+00:00
-data_freshness: 2026-07-15
+generated: '2026-11-25 00:00:00+00:00'
+data_freshness: 2026-11-24
 buy_box:
-  strong_buy_max: 560
-  accumulate_min: 560
-  accumulate_max: 720
-  hold_min: 720
-  hold_max: 1000
-  current_price: 954
-  price_as_of: 2026-07-15
+  strong_buy_max: 490
+  accumulate_min: 490
+  accumulate_max: 590
+  hold_min: 590
+  hold_max: 640
+  current_price: 629.79
+  price_as_of: '2026-11-24'
   current_zone: hold
 position_framework:
   position_tier: 试探
-  sizing_rationale: Q3 FY26 证伪v1周期顶时点(GM74%->84.9%->指引86%)、16份take-or-pay SCA把下行厚尾从2027后移到2028+、EV由-10%修正到≈+3%(近打平);现价至多一枚token试探(理由是近端下行被锁定去险、不是便宜),真正建仓等回调至base带(<=$720);现价仍高于base中枢$620约50%,不加仓
+  sizing_rationale: v4(05评审后):默认口径(终值12x/权重25-30-30-15/合同上下限)期望年化~+0.7%,九格-7.5%~+8.4%,跑输现金概率55%,一年后价值加权约-11%→持有/观望,空仓者至多1%试探;升标准档(加到3%)须K-bull三条同时满足:FQ2指引≥$67B且GM≥86.5%、TrendForce
+    1月维持/上调2Q27≥+3%且2H27不下调、DDR5现货≥合约;价格加仓$560/$500各+1%须TrendForce下季预测≥+3%且现货≥合约
   initial_max_pct: 1.0
-  full_max_pct: 6
+  full_max_pct: 4
   add_ladder_prices:
-  - 700
-  - 600
-  - 520
+  - 500
+  - 560
   max_cluster_pct: 15
 valuation_models:
-- name: normalized_earnings_power
-  label: Normalized 盈利能力 (守纪律:normalized EPS~$45,非峰值外推)
+- name: path_fcf_terminal
+  label: 季度路径现金流+FY29末终值(毛利率38/45/50/58%,正常化EPS×12,SCA 35%比特含价格上下限;每股现值@11%)
   bull_fair_value:
-  - 700
-  - 950
+  - 864
+  - 930
   base_fair_value:
-  - 540
-  - 650
+  - 616
+  - 660
   bear_fair_value:
   - 300
-  - 450
-- name: pb_through_cycle
-  label: P/B 穿越周期带 (近端SCA窗口去险 vs 周期底正常化书值)
+  - 479
+- name: normalized_earnings_power
+  label: 正常化EPS×12(v2方法;下限=不计峰值超额利润,上限=加回FY27-29超额利润)
   bull_fair_value:
-  - 900
-  - 1100
+  - 575
+  - 830
   base_fair_value:
-  - 650
-  - 800
+  - 395
+  - 645
   bear_fair_value:
-  - 350
-  - 500
-- name: scenario_weighted_target
-  label: 情景加权目标价
-  bull_fair_value:
-  - 1300
-  - 1600
-  base_fair_value:
-  - 620
-  - 750
-  bear_fair_value:
+  - 211
   - 400
-  - 500
+- name: pb_trough_floor
+  label: 市净率底部校验(FY27末账面$276-290×1.0-1.3x,仅作下限参照)
+  bull_fair_value: null
+  base_fair_value: null
+  bear_fair_value:
+  - 276
+  - 377
 kill_criteria:
-- id: gm_rollover_contract_negative
-  description: 连续≥2季 GAAP 毛利率从~85%见顶下行 且 DRAM 合约价环比转负——周期顶确认(时点已从2026Q4后移,Q3反向扩张)
+- id: fq1_27_guide_weak
+  description: FQ1-27财报(~2026-12-17)FQ2营收指引<$64B或毛利率指引<85.5%——熊/崩盘权重上调,退出试探仓
   status: pending
-  check_at: 2027
-- id: hbm4_yield_share_lag
-  description: HBM4 量产良率/客户分配明确落后 SK Hynix 一代——命门②(护城河)证伪
+  check_at: 2026-12
+- id: leading_indicators_turn
+  description: 任两条同时出现即退出:TrendForce下调2Q27或2H27 DRAM合约价预测;DDR5现货持续≥4周低于合约;PC/手机OEM
+    DRAM库存周数续升(取代滞后的"合约价环比转负")
   status: pending
-  check_at: 2027
-- id: sca_break_or_capex_2027_cut
-  description: SCA违约/客户取消预付款/2027价格带明显下修,或2027 hyperscaler capex指引下修/首个卖方Sell——WMBT-3/5崩、退回v1空头
+  check_at: '2027'
+- id: sca_break_or_capex_cut
+  description: SCA重谈/取消/押金退还,或云厂2027 capex合计明显<$1T或任一家下调≥10%——退出
   status: pending
-  check_at: 2027
-- id: q4fy26_guide_miss
-  description: (近端)Q4 FY26(~2026-09)营收或GM明显不及$50B/86%指引——峰值拐点提前,EV立即转负
+  check_at: 2027-02
+- id: hbm_content_share_loss
+  description: Rubin Ultra HBM配置下调确认且美光HBM4E延期或份额<15%——牛情景作废
   status: pending
-  check_at: 2026-Q4
-- id: bull_runrate_holds
-  description: (反向/我偏保守)run-rate盈利连续≥3季维持 + HBM份额破20% + 2028 SCA续签上修——normalized应再上修、应加仓
+  check_at: '2027'
+- id: capex_arms_race
+  description: 2027年行业DRAM capex增长>40%——崩盘权重上调
   status: pending
-  check_at: 2028
+  check_at: '2027'
+- id: bull_confirm
+  description: (反向,三条同时满足升标准档至3%)FQ2指引≥$67B且GM≥86.5%;TrendForce 1月维持/上调2Q27≥+3%且2H27不下调;DDR5现货≥合约
+  status: pending
+  check_at: 2027-01
 signposts:
-- date: 2026-06-24
-  event: Q3 FY26 财报(已发布,试金石)
-  bull_signal: GM达指引+营收超预期+HBM进展
-  bear_signal: GM见顶下行+谨慎指引
+- date: '2026-12-17'
+  event: FQ1-27财报+FQ2指引
+  bull_signal: FQ2指引≥$67B且GM≥86.5%(仅基准/牛可达)
+  bear_signal: FQ2指引<$64B或GM<85.5%
+  triggered: null
+- date: 2027-01
+  event: TrendForce 1Q27结算+2Q27预测
+  bull_signal: 2Q27≥+3%且2H27不下调
+  bear_signal: 下调2Q27或2H27
+  triggered: null
+- date: 2027-01
+  event: DDR5现货vs合约价差(持续跟踪)
+  bull_signal: 现货≥合约
+  bear_signal: 现货持续≥4周低于合约
+  triggered: null
+- date: 2027-02
+  event: 云厂商2027 capex指引
+  bull_signal: ≥$1.1T
+  bear_signal: <$1T或任一家下调≥10%
+  triggered: null
+- date: 2027-06
+  event: BNP供需打平窗口
+  bull_signal: 合约价仍为正
+  bear_signal: 合约价转负
+  triggered: null
+- date: '2026-09-30'
+  event: Q4 FY26财报(v2试金石,已发布)
+  bull_signal: 营收达$50B+GM守86%
+  bear_signal: 不及指引
   triggered: bull
-- date: 2026-09
-  event: Q4 FY26 财报(最近试金石)
-  bull_signal: 营收达$50B + GM守86% + FY27指引强
-  bear_signal: 营收或GM明显不及指引($50B/86%)——峰值拐点提前
-  triggered: null
-- date: 2026
-  event: 2027 HBM4 SCA(供货协议)谈判 + HBM vs DDR5 单wafer经济性走向
-  bull_signal: 2027 HBM 合约价锁定上行、产能不回流(TrendForce:供应商掌握上风)
-  bear_signal: HBM 经济性继续被 DDR5 反超、产能回流标准 DRAM
-  triggered: bull
-- date: 2027
-  event: 命门交汇年——HBM/DRAM紧缺是否如CEO言延伸到2027后
-  bull_signal: 紧缺延续、SCA兑现、2027 HBM需求继续上修
-  bear_signal: hyperscaler capex 减速、HBM 售罄逆转
-  triggered: null
-- date: 2028
-  event: (新大尾部窗口)首批SCA到期后价格带是否维持
-  bull_signal: SCA续签上修、供给纪律保持
-  bear_signal: SCA到期价格带崩 + CXMT/三星产能击穿
-  triggered: null
 cluster_tags:
 - ai-compute
 - memory-semis
@@ -122,23 +128,23 @@ chain_links:
   r6_takes_r4_ev: true
   r5_has_kill_signpost: true
 honest_gaps:
-- ring: 1
-  kind: data-missing
-  note: 纯 HBM 营收/毛利无法从披露拆出,份额用第三方区间(TrendForce/Isaiah)替代
 - ring: 2
-  kind: data-missing
-  note: SK Hynix(HBM龙头)实时倍数未取到,同业横截面对标缺一角
-- ring: 4
   kind: training-estimate
-  note: normalized EPS 中枢~$45 为训练知识+历史弧线估算,非跨完整周期实证点值;EV正负号高度敏感($35即转负),critic判终局证据薄已挂P0深挖
+  note: 穿越周期毛利率(38/45/50/58%)与终值12x是判断参数,九格仅2格>4%
 - ring: 5
   kind: data-missing
-  note: 2028+ 正常化时点本质不可精确预测(命门③低信心);SCA到期后价格带走向未知
+  note: 领先指标(现货/合约价差、OEM库存周数)在2018/2022的领先性未回测
+- ring: 4
+  kind: data-missing
+  note: BNP报告原文未取到,谷底EPS$86为二手转述
+- ring: 1
+  kind: data-missing
+  note: 纯HBM营收无法拆出;SCA价格下限具体水平未披露
 market_implied:
-  metric: implied_sustained_eps
-  value: 78
+  metric: implied_sustained_eps_from_fy28
+  value: 43
 my_vs_market_delta:
-  metric: implied_sustained_eps
-  my_value: 45
-  delta: -33 (我判 normalized ~$45 vs 市场隐含 ~$75-80;裂口与v1的$40vs$90几乎一样大——v2真正改变的是下行时点后移2028+,不是估值裂口收窄)
-  direction: short_valuation_but_timing_deferred
+  metric: implied_sustained_eps_from_fy28
+  my_value: 30
+  delta: 市场:FY28起常态~$43立即生效;我:FY28/29~$150/$120后常态~$30,但25%崩盘+30%熊——概率加权后与市场几乎等价(期望年化+0.7%)
+  direction: near_fair_no_edge

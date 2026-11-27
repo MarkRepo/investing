@@ -35,3 +35,22 @@ verdict=request-rewrite，c_investment_case 标 stale 待重写。方向（回�
 **产出更新**：c_investment_case v2 / 00_primer v2 / 07_decision_kit v2 / thesis_v2 / decomposition_v1(capped)。
 
 **当前判断更新**：现价 $1,260 大致公允，不建仓不做空；$850 以下试探、$700 以下较好赔率、$550 深度恐慌重仓。命门1（NBM 覆盖）披露前 EV ~0% 视为 band 中枢。
+
+---
+
+## 2026-11-23 拆股 + 重估 → case v3（观望；拆后框 强力≤$58(事件闸门)/标准$58-77/观望$77-84）
+
+**来源**：用户报「拆股后 buy 区间异常」→ 本对话 web 重估（FQ1 FY27 财报/slides、TrendForce 11/19、拆股 8-K、一致预期）+ 独立 chain-critic
+
+**关键信息**：
+- **8:1 拆股**，11/19 收盘后生效，11/20 起拆后交易（收 $79.24 = 拆前 $634）。v2 sidecar 还是拆前框（强力≤550），dashboard 用拆后价比较，误判成「强力买入 −86%」。
+- **kill 触发（已在 v3 吸收，并从 sidecar 换成新 kill）**：`nbm_coverage_thick_upgrade` → **triggered_bull**（一手披露 FY27 ~1/2、FY28 ~2/3 bits 锁定，floor 最低合同额 $93.9B，floor 价下毛利 ~80%，担保 $16.5B）；`nbm_coverage_thin_downgrade` → expired。
+- **偏空新证据**：TrendForce 把合约价转跌提前到 1Q27（0~−5%），2Q27 起全品类下行；spot 跌超 20%；2027 bit 供给 +25-30%。`nand_contract_price_rollover` 目前只是预测，没有兑现，仍为 pending。
+- FQ1 营收 $11.03B，毛利 85.1%，FQ2 指引 EPS 拆后 ~$7.0；高位回购均价拆后约 $195（毁值已兑现）。
+
+**对已有判断的影响**：
+- 估值主模型从「正常化 EPS × 倍数」改成「EPS 路径 DCF + 终值回到周期中枢」，因为合同有期限。概率加权价值 **$84**（区间 84-94），EV +6%，2 年年化 +2.8%，低于 4% 门槛 → **观望**。
+- critic 修正：终值毛利、折现率 11%→12%、下行期 FCF 转换率、概率（Bull 20→15，Super 10→15）、强力档改成事件闸门。critic 说的「多扣 Q1」被驳回（初稿已经扣掉）。E 从 $127 修正到 $84。
+- 贴共识版（FY28 用一致预期 $35.9）：E $94，标准上沿 $86.5。**结论取决于信 TrendForce 还是信卖方。**
+
+**下一个检查点**：2027-01 下旬 FQ2 财报（RPO ≥ $80B？NBM 修订？FQ3 毛利指引 ≥75%？）

@@ -1,0 +1,201 @@
+{% extends "base.html" %}
+{% block title %}行业雷达{% endblock %}
+{% block content %}
+{% set veto_labels = {"priced_in": "已被定价", "no_pure_smallcap": "无小市值纯标的", "macro_headwind_financing": "宏观逆风×依赖融资", "hk_only": "纯标的只在港股"} %}
+<nav class="breadcrumb"><a href="/prism">研究主题</a> / <span>行业雷达</span></nav>
+
+<div class="rd-head">
+  <h1>📡 行业雷达</h1>
+  {% if scans %}
+  <div class="rd-scans">扫描期：
+    {% for s in scans %}<a href="/prism/radar?scan={{ s }}" class="{% if s == scan_date %}on{% endif %}">{{ s }}</a>{% endfor %}
+  </div>
+  {% endif %}
+</div>
+
+<p class="rd-premise">1–2 年 5 倍的基础概率约 1–3%。雷达的目标是把候选命中率提到 15–25%，并让错的候选尽快被淘汰；它不承诺找到 5 倍股。立项要你在对话里确认。</p>
+
+{% if not scan_date %}
+<p class="hint">还没有扫描。在对话里说「雷达月扫」跑第一期。</p>
+{% else %}
+
+<div class="rd-fresh">
+  <span class="pill {% if sealed %}ok{% else %}bad{% endif %}">驱动力 {% if sealed %}已封印 {{ sealed.sealed_at|shanghai }}{% else %}未封印{% endif %}</span>
+  {% if macro.stale %}<span class="pill warn">宏观 topic 过期 {{ macro.age_days or '?' }} 天</span>{% else %}<span class="pill ok">宏观 {{ macro.age_days }} 天前</span>{% endif %}
+  {% if surf %}<span class="pill {% if surf.stale %}warn{% else %}ok{% endif %}">surf {{ surf.date }}（{{ surf.age_days }} 天前）</span>{% else %}<span class="pill">surf 无可读扫描</span>{% endif %}
+  <span class="pill">打分 {{ counts.scored }} · 否决 {{ counts.vetoed }} · 未深评 {{ counts.not_evaluated }}</span>
+</div>
+
+{% if top5 %}
+<h2>本期 Top 5 <small class="hint">满分 30 · 本期最高 {{ top5[0].total }}</small></h2>
+{% if top5_note %}<p class="hint">{{ top5_note }}</p>{% endif %}
+<table class="rd-table">
+  <thead><tr><th>#</th><th>行业</th><th>原型</th><th>总分</th>{% for k in score_items %}<th>{{ item_labels[k] }}</th>{% endfor %}<th>为什么可能不是 5 倍</th></tr></thead>
+  <tbody>
+  {% for t in top5 %}
+  <tr>
+    <td>{{ loop.index }}</td>
+    <td><b>{{ t.name }}</b><br><code class="slug">{{ t.slug }}</code></td>
+    <td>{{ archetype_labels.get(t.archetype, t.archetype or '') }}</td>
+    <td class="tot">{{ t.total }}</td>
+    {% for k in score_items %}{% set it = t["items"][k] %}<td class="s s{{ it.score }}" title="{{ it.evidence }}">{{ it.score }}{% if it.proxy %}<sup>p</sup>{% endif %}</td>{% endfor %}
+    <td class="ce"><details><summary>{{ t.counter_evidence|truncate(70, True, "…") }}</summary>{{ t.counter_evidence }}</details></td>
+  </tr>
+  {% endfor %}
+  </tbody>
+</table>
+<p class="hint">鼠标停在分数上看证据；<sup>p</sup> = 代理判断（无现成指标，推断打分）。</p>
+{% endif %}
+
+<h2>候选状态</h2>
+<div class="rd-strip">
+  {% for st in ["watch", "heating", "promoted", "dropped"] %}<span class="rd-st rd-st-{{ st }}">{{ status_labels[st] }} <b>{{ board[st]|length }}</b></span>{% endfor %}
+</div>
+{% for st in ["heating", "promoted", "watch", "dropped"] %}{% if board[st] %}
+<div class="rd-group-h">{{ status_labels[st] }}</div>
+<div class="rd-cards">
+  {% for c in board[st] %}
+  <div class="rd-card rd-{{ st }}">
+    <div class="rd-card-t">
+      <b>{{ c.name }}</b>
+      {% if c.total is not none %}<span class="score">{{ c.total }}<small>/30</small></span>{% endif %}
+    </div>
+    <div class="rd-meta">
+      {% if c.archetype %}<span class="tag">{{ archetype_labels.get(c.archetype, c.archetype) }}</span>{% endif %}
+      <span>{{ status_labels[st] }}自 {{ c.since }}</span>
+      {% if c.topic_slug %}<a href="/prism/{{ c.topic_slug }}">→ prism topic</a>{% endif %}
+    </div>
+    {% if c.indicators %}
+    <ul class="rd-ind">
+      {% for i in c.indicators %}
+      <li>
+        <div class="rd-ind-n">{{ i.name }}</div>
+        {% if i.latest %}<div class="rd-ind-v">{{ i.latest.value }} <small>{{ i.latest.as_of }}{% if i.latest.url %} · <a href="{{ i.latest.url }}" target="_blank" rel="noopener">来源</a>{% endif %}</small></div>
+        {% else %}<div class="rd-ind-v hint">暂无读数</div>{% endif %}
+        <details class="rd-ind-r"><summary>升温 / 淘汰条件</summary><span class="up">升温</span> {{ i.heat_rule }}<br><span class="down">淘汰</span> {{ i.drop_rule }}</details>
+      </li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+    <code class="slug">{{ c.slug }}</code>
+  </div>
+  {% endfor %}
+</div>
+{% endif %}{% endfor %}
+
+{% if scored %}
+<details class="rd-sec">
+  <summary>全部打分（{{ scored|length }}）</summary>
+  <table class="rd-table compact">
+    <thead><tr><th>行业</th><th>原型</th><th>总分</th>{% for k in score_items %}<th>{{ item_labels[k] }}</th>{% endfor %}</tr></thead>
+    <tbody>
+    {% for t in scored %}
+    <tr>
+      <td>{{ t.name }} <code class="slug">{{ t.slug }}</code></td>
+      <td>{{ archetype_labels.get(t.archetype, t.archetype or '') }}</td>
+      <td class="tot">{{ t.total }}</td>
+      {% for k in score_items %}{% set it = t["items"][k] %}<td class="s s{{ it.score }}" title="{{ it.evidence }}">{{ it.score }}{% if it.proxy %}<sup>p</sup>{% endif %}</td>{% endfor %}
+    </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</details>
+{% endif %}
+
+{% if vetoed %}
+<details class="rd-sec">
+  <summary>否决（{{ vetoed|length }}）—— 热门但不合格的方向在这里</summary>
+  <table class="rd-table compact">
+    <thead><tr><th>行业</th><th>否决原因</th><th>说明</th></tr></thead>
+    <tbody>
+    {% for v in vetoed %}
+    <tr><td>{{ v.name }}<br><code class="slug">{{ v.slug }}</code></td><td><span class="tag veto">{{ veto_labels.get(v.veto, v.veto) }}</span></td><td class="ce">{{ v.reason }}</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</details>
+{% endif %}
+
+{% if report_html %}
+<details class="rd-sec" open>
+  <summary>本期报告</summary>
+  <div class="markdown-body">{{ report_html|safe }}</div>
+</details>
+{% endif %}
+
+{% if drivers_html %}
+<details class="rd-sec">
+  <summary>驱动力清单（看行情前写、已封印）</summary>
+  <div class="markdown-body">{{ drivers_html|safe }}</div>
+</details>
+{% endif %}
+
+{% if log_html %}
+<details class="rd-sec">
+  <summary>前向日志</summary>
+  <div class="markdown-body">{{ log_html|safe }}</div>
+</details>
+{% endif %}
+{% endif %}
+
+<style>
+  .breadcrumb { font-size: 0.85em; color: #888; margin-bottom: 1em; }
+  .breadcrumb a { color: #555; }
+  .rd-head { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 0.6em; }
+  .rd-head h1 { font-size: 1.5em; margin: 0.2em 0; }
+  .rd-scans { font-size: 0.85em; color: #888; }
+  .rd-scans a { margin-left: 0.5em; color: #2a5db0; text-decoration: none; padding: 0.1em 0.4em; border-radius: 3px; }
+  .rd-scans a.on { background: #2a5db0; color: #fff; }
+  .rd-premise { background: #fffaf0; border-left: 3px solid #e0a800; padding: 0.6em 0.9em; color: #6b5200; font-size: 0.9em; }
+  .rd-fresh { display: flex; flex-wrap: wrap; gap: 0.5em; margin: 0.8em 0 1.4em; }
+  .pill { font-size: 0.8em; padding: 0.2em 0.6em; border-radius: 10px; background: #f1f3f5; color: #555; }
+  .pill.ok { background: #e6f4ea; color: #1e7b34; }
+  .pill.warn { background: #fff4e5; color: #a35a00; }
+  .pill.bad { background: #fdecea; color: #b42318; }
+  h2 { font-size: 1.15em; margin: 1.4em 0 0.6em; }
+  .rd-strip { display: flex; gap: 0.5em; margin-bottom: 0.6em; }
+  .rd-st { font-size: 0.85em; padding: 0.2em 0.7em; border-radius: 4px; background: #f1f3f5; color: #666; }
+  .rd-st b { color: #222; margin-left: 0.2em; }
+  .rd-st-watch { background: #eef3ff; } .rd-st-heating { background: #fff1e6; } .rd-st-promoted { background: #e6f4ea; }
+  .rd-group-h { font-size: 0.9em; font-weight: 600; color: #555; margin: 0.8em 0 0.4em; }
+  .rd-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 0.7em; }
+  .rd-watch { border-top: 3px solid #8aa4d6 !important; }
+  .rd-heating { border-top: 3px solid #e8833a !important; }
+  .rd-promoted { border-top: 3px solid #2f9e44 !important; }
+  .rd-dropped { border-top: 3px solid #adb5bd !important; opacity: 0.75; }
+  .rd-card { background: #fff; border: 1px solid #e6e8eb; border-radius: 6px; padding: 0.6em 0.8em; }
+  .rd-card-t { display: flex; justify-content: space-between; align-items: baseline; }
+  .score { font-size: 1.2em; font-weight: 700; color: #2a5db0; }
+  .score small { font-size: 0.6em; color: #999; font-weight: 400; }
+  .rd-meta { font-size: 0.78em; color: #888; display: flex; gap: 0.6em; flex-wrap: wrap; margin: 0.3em 0 0.4em; }
+  .tag { background: #eef3ff; color: #2a5db0; padding: 0 0.4em; border-radius: 3px; }
+  .tag.veto { background: #fdecea; color: #b42318; white-space: nowrap; }
+  .rd-ind { list-style: none; padding: 0; margin: 0.4em 0; }
+  .rd-ind li { border-top: 1px dashed #eee; padding: 0.35em 0; font-size: 0.82em; }
+  .rd-ind-n { color: #333; font-weight: 600; }
+  .rd-ind-v { color: #111; margin: 0.1em 0; }
+  .rd-ind-v small { color: #999; }
+  .rd-ind-r { color: #777; font-size: 0.92em; line-height: 1.45; }
+  .rd-ind-r summary { cursor: pointer; color: #999; font-size: 0.95em; }
+  .rd-ind-r .up { color: #e8833a; font-weight: 600; }
+  .rd-ind-r .down { color: #b42318; font-weight: 600; }
+  .slug { font-size: 0.72em; color: #aaa; background: #f6f6f6; padding: 0 0.3em; border-radius: 3px; }
+  .rd-table { border-collapse: collapse; width: 100%; font-size: 0.85em; }
+  .rd-table th, .rd-table td { border-bottom: 1px solid #eee; padding: 0.45em 0.5em; text-align: left; vertical-align: top; }
+  .rd-table th { background: #fafafa; font-weight: 600; color: #555; white-space: nowrap; }
+  .rd-table td.tot { font-weight: 700; color: #2a5db0; }
+  .rd-table td.s { text-align: center; cursor: help; }
+  .rd-table td.s0 { color: #ccc; } .rd-table td.s1 { background: #f7f9fc; }
+  .rd-table td.s2 { background: #eef3fb; } .rd-table td.s3 { background: #dde8f8; }
+  .rd-table td.s4 { background: #c5d8f3; } .rd-table td.s5 { background: #a9c4ee; font-weight: 700; }
+  .rd-table td.ce { color: #555; font-size: 0.92em; max-width: 34em; }
+  .rd-table td.ce summary { cursor: pointer; list-style: none; }
+  .rd-table td.ce details[open] summary { display: none; }
+  .rd-table td.s { vertical-align: middle; }
+  .rd-table.compact td.ce { max-width: 48em; }
+  .rd-table sup { color: #a35a00; font-size: 0.7em; }
+  .rd-sec { margin: 1em 0; border: 1px solid #eee; border-radius: 6px; padding: 0.4em 0.9em; }
+  .rd-sec > summary { cursor: pointer; font-weight: 600; padding: 0.3em 0; }
+  .hint { color: #888; font-size: 0.85em; }
+</style>
+{% endblock %}

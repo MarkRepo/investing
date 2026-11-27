@@ -3,82 +3,129 @@ variant: opus4.8
 topic_type: company
 display_name: Moderna (MRNA, NASDAQ)
 ticker: US_MRNA
-generated: 2026-08-26T04:30:00Z
-data_freshness: 2026-08-25
+generated: 2026-11-09T16:30:00Z
+data_freshness: 2026-11-06
 
 buy_box:
   strong_buy_max: 47
   accumulate_min: 47
-  accumulate_max: 75
-  hold_min: 75
-  hold_max: 110
-  current_price: 154.90
-  price_as_of: 2026-08-25
+  accumulate_max: 85
+  hold_min: 85
+  hold_max: 164
+  current_price: 254.19
+  price_as_of: 2026-11-06
   current_zone: above_hold
 
 position_framework:
   position_tier: 试探
-  sizing_rationale: "终局吃 W1(跨癌种外推)概率判断+P3 HR 结构性空窗(信息不完备)+EV 虽负但 Bull 尾部真实(并购/NSCLC),不支持标准/重仓级方向下注;纪律是减持非做空"
+  sizing_rationale: "内在EV -67%(=Base $85 vs $254;现价高于全成右尾$223约14%),交易EV≈0到微正(-5%~+8%,窗口内至少一个强阳性读出约45%);ESMO HR 0.58落v2规则空档→按本意重算框→现价在强制减仓区→剩余仓位逢强减到底仓(≤原仓1/4)押读出右尾,底仓去留只听RCC/膀胱/NSCLC kill;读出后先重算框再决定回补;当前价不建新多、不做空;满仓上限3%与加仓阶梯仅在价格进入可建仓区以下适用"
   initial_max_pct: null
   full_max_pct: 3
-  add_ladder_prices: [47, 40, 34]
+  add_ladder_prices: [29, 38, 47]
   max_cluster_pct: null
 
 valuation_models:
   - name: rnpv_sotp
-    label: rNPV 分部加总(主锚,利润50/50口径)
-    bull_fair_value: [117, 117]
-    base_fair_value: [66, 75]
-    bear_fair_value: [34, 34]
+    label: rNPV 分部加总(主锚,利润50/50,跨癌种逐瘤种Σp·V,含总部负项,股本4.05亿)
+    bull_fair_value: [164, 223]
+    base_fair_value: [85, 85]
+    bear_fair_value: [29, 29]
   - name: ev_revenue_regression
-    label: EV/Revenue 板块回归(下行地板锚)
-    bull_fair_value: [58, 58]
-    base_fair_value: [47, 58]
-    bear_fair_value: [38, 47]
-  - name: relative_vs_bntx
-    label: 相对 BioNTech 同构对标
-    bull_fair_value: [null, null]
-    base_fair_value: [60, 90]
-    bear_fair_value: [40, 60]
+    label: EV/Revenue 板块回归(下行地板锚,4.4-8x×2026营收指引中值~$23.3亿;正文 Bear条件$37/中点$47/Bull条件$57)
+    bull_fair_value: [57, 57]
+    base_fair_value: [47, 47]
+    bear_fair_value: [37, 37]
+  - name: sell_side_distribution
+    label: 卖方目标分布(外部校验锚,11月web校验:均值~$140,最高~$250;Morningstar FV $163)
+    bull_fair_value: [163, 250]
+    base_fair_value: [120, 140]
+    bear_fair_value: [80, 80]
 
 kill_criteria:
-  - id: nsclc_readout_success
-    description: "INTerpath-002(NSCLC辅助)主要终点达标且 HR<=0.65 → 跨癌种从期权变基本情形,平仓看空(市场价大概率冲 $220-260,内在 Bull 价值约 $120,不与已兑现动量对抗)"
+  - id: esmo_hr_two_way
+    description: "ESMO 2026 LBA1:实际ITT RFS HR 0.58(落在v2规则≤0.55与0.60-0.65之间的空档)、mITT 0.51、DMFS 0.62。按规则本意(好于共识~0.65→停手重算框)执行重算,未事后改阈值;新框右尾$223<现价→强制减仓区接管,剩余仓位减到底仓。v3起所有HR规则须首尾相接"
+    status: triggered_bull
+    check_at: 2026-10-24
+  - id: rcc_p2_readout
+    description: "RCC P2(INTerpath-004)主要终点DFS:HR≤0.70→RCC 35%→80%、膀胱35%→45%、NSCLC+5pt、Base约+$10,停止减持、持底仓、重算框;0.70<HR≤0.85→不变;HR>0.85或未达标→RCC→5%、膀胱→20%、NSCLC-5pt、Base约-$8,清底仓"
     status: pending
     check_at: 2027-06-30
-  - id: cold_tumor_fail_or_weak_hr
-    description: "任一冷/中间瘤种(RCC/膀胱)读出失败,或 ESMO 2026 披露 P3 RFS HR>0.65/DMFS与RFS背离 → 加速看空 $45-60"
+  - id: bladder_readout
+    description: "膀胱INT读出(结构同RCC):HR≤0.70→膀胱35%→80%、RCC35%→45%、NSCLC+5pt、Base约+$10;0.70-0.85→不变;>0.85或未达标→膀胱→5%、RCC→20%、NSCLC-5pt、Base约-$8"
     status: pending
-    check_at: 2026-10-31
+    check_at: 2027-12-31
+  - id: nsclc_readout_success
+    description: "INTerpath-002(NSCLC辅助,含中期):HR≤0.65→跨癌种变基本情形,停止看空(市场价大概率$350+,内在Bull自$164重算);0.65<HR≤0.80且达标→NSCLC成功价值减半,维持减持;HR>0.80或未达标→外推崩塌,Base下修至~$60"
+    status: pending
+    check_at: 2027-12-31
+  - id: bla_regulatory
+    description: "BLA 2026年底前未提交,或FDA拒绝受理/CRL/标签收窄(如排除IIB-IIC期)→黑色素瘤分部按Bear口径($50亿)"
+    status: pending
+    check_at: 2027-12-31
   - id: merck_buyout
-    description: "Merck 溢价买断 INT 权益或整体收购 → 一次性重估(注意作价可能低于市场隐含期权值)"
+    description: "Merck 溢价买断 INT 权益或整体收购 → 一次性重估;作价高于现价则接受并结束本case(作价大概率低于市场隐含INT价值~$949亿)"
+    status: pending
+    check_at: 2027-12-31
+  - id: merck_5050_exception
+    description: "披露Merck合作'某些例外'使Moderna实得显著高于利润50/50 → 上修INT各分部"
     status: pending
     check_at: 2027-12-31
   - id: dilution_below_guidance
-    description: "季度现金跌破 $4.7-5.2B 年末指引且高位增发 → 稀释坐实,维持看空"
-    status: pending
+    description: "(已过时)季度现金跌破指引且高位增发→稀释坐实;2026-08-28改以$30亿0%可转债融资,9/30现金$80亿、年末指引$81-83亿,未触发即结项"
+    status: expired
     check_at: 2027-03-31
 
 signposts:
-  - date: 2026-10-31
-    event: "ESMO 2026 披露 INTerpath-001 P3 完整数据(RFS/DMFS 的 HR/CI/亚组)"
-    bull_signal: "RFS HR<=0.55 且 DMFS 方向一致 → 黑色素瘤价值上限打开"
-    bear_signal: "HR>0.65 或 DMFS 与 RFS 背离 → 加速看空"
+  - date: 2026-10-24
+    event: "ESMO 2026 LBA1:INTerpath-001 P3 完整数据(10/22泄露提前公布)"
+    bull_signal: "RFS HR 0.58(好于共识~0.65)、DMFS 0.62、6个月后HR 0.42——机制证据强"
+    bear_signal: "对比P2b(HR 0.51/DMFS 0.41)读成衰减,当日-17.6%"
+    triggered: bull
+  - date: 2026-11-06
+    event: "Q3 2026 财报:营收$13.1亿(一致~$8.9亿)、GAAP盈利、全年指引+15-25%、研发降至$27亿、年末现金$81-83亿"
+    bull_signal: "呼吸道企稳、成本纪律兑现"
+    bear_signal: "Q3为季节性峰值,全年仍亏损"
+    triggered: bull
+  - date: 2026-12-12
+    event: "ASH:mRNA-2808(全资,骨髓瘤)口头报告更新数据"
+    bull_signal: "缓解率随剂量/随访提升 → 平台外延上修"
+    bear_signal: "缓解不持久或安全性恶化"
     triggered: null
   - date: 2026-12-31
-    event: "Q3/Q4 2026 财报:现金余额 vs $4.7-5.2B 指引 + mRESVIA/呼吸道销售"
-    bull_signal: "现金稳在指引上沿 + 呼吸道企稳"
-    bear_signal: "现金跌破指引 / RSV 续降验证归零"
+    event: "intismeran BLA 提交(公司称年内)→ FDA 受理/优先审评"
+    bull_signal: "按时提交并获优先审评 → 2027上市路径确定"
+    bear_signal: "延迟提交 → 触发 bla_regulatory"
+    triggered: null
+  - date: 2027-02-28
+    event: "Q4 2026 财报:全年营收指引(+15-25%)兑现度 + 2027 指引"
+    bull_signal: "全年落在指引上沿、2027 指引正增长"
+    bear_signal: "Q4 回落、2027 指引转负 → 呼吸道下修"
     triggered: null
   - date: 2027-06-30
-    event: "INTerpath-002(NSCLC辅助)读出 —— 跨癌种外推总开关"
-    bull_signal: "主终点达标 HR<=0.65 → 翻多"
-    bear_signal: "失败 → 外推叙事崩塌"
+    event: "RCC P2(INTerpath-004)读出(事件驱动)—— 首个非黑色素瘤随机对照"
+    bull_signal: "DFS HR≤0.70 → 中间瘤种概率上调"
+    bear_signal: "HR>0.85或未达标 → 清底仓"
     triggered: null
   - date: 2027-12-31
-    event: "2027 欧洲市场重开(竞品欧委会排他合同2026年底到期)后 Moderna 订单"
+    event: "INTerpath-002(NSCLC辅助)读出(含中期分析)—— 跨癌种外推总开关"
+    bull_signal: "HR≤0.65 → 停止看空"
+    bear_signal: "HR>0.80或未达标 → 外推叙事崩塌"
+    triggered: null
+
+  - date: 2027-09-30
+    event: "膀胱INT读出(Jefferies:14个月内3+个可注册读出之一)"
+    bull_signal: "HR≤0.70 → 中间瘤种概率上调"
+    bear_signal: "HR>0.85或未达标 → 中间瘤种下修"
+    triggered: null
+  - date: 2027-10-31
+    event: "FDA 批准 intismeran(黑色素瘤辅助)+ 标签 + 美国定价"
+    bull_signal: "全标签(IIB-IV)且定价≥$30万"
+    bear_signal: "CRL/标签收窄/定价<$20万"
+    triggered: null
+  - date: 2027-12-31
+    event: "2027 欧洲市场重开后 Moderna 订单"
     bull_signal: "拿到有意义的欧洲政府/商业订单 → 呼吸道地板抬高"
-    bear_signal: "被 Pfizer/BioNTech 渠道锁死,份额微弱"
+    bear_signal: "被 Pfizer/BioNTech 渠道锁死"
     triggered: null
 
 cluster_tags: [mrna-platform, cancer-immunotherapy, us-biotech, keytruda-ecosystem]
@@ -90,22 +137,25 @@ chain_links:
   r5_has_kill_signpost: true
 
 honest_gaps:
-  - ring: 4
-    kind: data-missing
-    note: "INTerpath-001 P3 具体 HR/CI/亚组公开无源(用户已 waive,等 ESMO 2026);Base/Bull 用 P2b HR=0.51 做上下界"
+  - ring: 2
+    kind: training-estimate
+    note: "跨癌种各瘤种'成功条件价值'(NSCLC $170亿/RCC·膀胱各$55亿,v3随黑色素瘤同步上调)为患者池×定价×时滞的训练知识估算,无逐瘤种拆解(第2、3轮critic方向,P0深挖未做)"
   - ring: 1
     kind: data-missing
-    note: "INT 个体化生产实际 COGS/产能上限公开无源;命门2 单位经济方向未定,用 Provenge/CAR-T 类比边界框定"
+    note: "INT 个体化生产实际 COGS/产能上限与美国定价公开无源(2027上市前不可得)"
   - ring: 4
     kind: data-missing
-    note: "Merck 50/50 的'某些例外'条款未披露(需协议原件);实得经济按纯利润50/50估,不排除小幅偏差"
+    note: "Merck 50/50 的'某些例外'条款未披露(需协议原件)"
+  - ring: 2
+    kind: training-estimate
+    note: "卖方11月分布(均值~$140/最高~$250)为web校验,未入库;股本4.05亿由yfinance市值/价反推"
 
 market_implied:
   metric: implied_cross_tumor_option_value_usd_bn
-  value: 455
+  value: 86.4
 
 my_vs_market_delta:
   metric: implied_cross_tumor_option_value_usd_bn
-  my_value: 105
-  delta: "-350亿(市场约$455亿 vs 我Base约$105亿;差在跨癌种概率:我~30% vs 价~70%+)"
+  my_value: 17.8
+  delta: "-$68.6bn(市场约$86.4bn≈INT峰值年销$27-38bn,与Keytruda相当或更高 vs 我Base约$17.8bn;Bull成功面全开$41.5bn,全成右尾~$62bn仍低于市场;本轮我+$3.3bn、市场+$21.6bn。v2的648/145同样是'亿'误标为usd_bn)"
   direction: short

@@ -1,0 +1,43 @@
+slug: cn-polysilicon-cycle
+display_name: 多晶硅周期（硅料出清与清算价重估）
+type: arena
+created: '2026-11-20T01:13:03.153623+00:00'
+status: active
+stage: 00-init
+canonical: true
+parent_topic: cn-pv-anti-involution
+monitoring_tier: dormant
+concepts: []
+scope:
+  geo: CN
+  question: 多晶硅 arena：强制能耗国标锁复产与4.3万底价失效的夹缝里，硅料龙头的清算价与修复弹性如何定价？港股PB 0.14-0.42 是价值还是陷阱？
+  depth: deep
+  terminal: 在候选标的里选出 shortlist——谁是赢家、介入纪律
+  short_name: 多晶硅周期
+  search_terms:
+  - 多晶硅 现金成本
+  - 硅料 库存 去化
+  - 港股 硅料 估值
+  - 能耗国标 硅料
+outputs_state: {}
+parent_materials: []
+next_actions:
+- 运行 workflow 01-build-roadmap
+user_todos: []
+suggested_drilldowns: []
+monitoring:
+  enabled: false
+  cadence: daily
+critic: null
+decomposition:
+  current_version: null
+  last_updated: null
+  history: []
+thesis:
+  current_version: 0
+  last_updated: '2026-11-20T01:13:38.983939+00:00'
+  history:
+  - version: 0
+    stage_set_at: 00-init-from-parent
+    set_at: '2026-11-20T01:13:38.984102+00:00'
+    summary: 强度2.5/10：硅料估值已到清算价(港股PB0.14-0.42)+唯一行政抓手(2027能耗国标锁复产)+上游议价力已恢复，但底价已破(大全Q3成交3.14万含税<4.3万)、期货贴水20%，且龙头可能先缺钱

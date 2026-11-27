@@ -1,0 +1,65 @@
+candidates:
+  cn-pv-anti-involution:
+    history:
+    - date: '2026-11-01'
+      from: null
+      to: watch
+      driver: P3 反内卷 / G4 光伏技术出口管制
+      reason: 首期月扫 Top5，总分 20/30，原型 turnaround
+    status: watch
+    since: '2026-11-01'
+    reason: 首期月扫 Top5，总分 20/30，原型 turnaround
+  cn-satellite-internet:
+    history:
+    - date: '2026-11-01'
+      from: null
+      to: watch
+      driver: P1 十五五科技自立 / T3 国家算力网
+      reason: 首期月扫 Top5，总分 19/30，原型 policy_geo
+    status: watch
+    since: '2026-11-01'
+    reason: 首期月扫 Top5，总分 19/30，原型 policy_geo
+  us-nuclear-uranium:
+    history:
+    - date: '2026-11-01'
+      from: null
+      to: watch
+      driver: T2 电力瓶颈（Google 核电增容）/ G1 能源安全
+      reason: 首期月扫 Top5，总分 19/30，原型 supply_demand
+    - date: '2026-11-01'
+      from: watch
+      to: heating
+      driver: 用户指令 2026-11-01
+      reason: 用户在对话中确认立项（08-radar Step 5 提前推进）
+    - date: '2026-11-01'
+      from: heating
+      to: promoted
+      driver: 用户指令 2026-11-01
+      reason: 已建 prism industry topic global-uranium-supply/opus5.5（thesis_v0 强度 6/10，prescan
+        94%）
+    status: promoted
+    since: '2026-11-01'
+    reason: 已建 prism industry topic global-uranium-supply/opus5.5（thesis_v0 强度 6/10，prescan
+      94%）
+    topic_slug: global-uranium-supply
+  cn-chip-design:
+    history:
+    - date: '2026-11-01'
+      from: null
+      to: watch
+      driver: P1 十五五科技自立 / T3 国产算力
+      reason: 首期月扫 Top5，总分 18/30，原型 policy_geo
+    status: watch
+    since: '2026-11-01'
+    reason: 首期月扫 Top5，总分 18/30，原型 policy_geo
+  cn-innovative-drug:
+    history:
+    - date: '2026-11-01'
+      from: null
+      to: watch
+      driver: T5 中国创新药 BD
+      reason: 首期月扫 Top5，总分 18/30，原型 catalyst
+    status: watch
+    since: '2026-11-01'
+    reason: 首期月扫 Top5，总分 18/30，原型 catalyst
+updated: '2026-11-01T13:35:29.690119+00:00'

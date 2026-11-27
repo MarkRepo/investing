@@ -3,89 +3,113 @@ variant: opus4.8
 topic_type: company
 display_name: 百利天恒
 ticker: SSE_688506
-generated: 2026-07-03T00:00:00+00:00
-data_freshness: 2026-Q1
-data_freshness_basis: mat-006a17 (2026Q1季报) + market_data 2026-07-03 实时倍数
+generated: 2026-11-25T00:00:00+00:00
+supersedes: v1 (2026-07-03, 340元/PS55.1x/1404亿)
+data_freshness: 2026-Q3
+data_freshness_basis: 2026三季报(2026-10-31) + market_data 2026-11-24 实时倍数
 
 buy_box:
-  strong_buy_max: 200
-  accumulate_min: 200
-  accumulate_max: 260
-  hold_min: 260
-  hold_max: 300
-  current_price: 340
-  price_as_of: 2026-07-03
-  current_zone: above_hold
+  strong_buy_max: 190
+  accumulate_min: 190
+  accumulate_max: 235
+  hold_min: 235
+  hold_max: 305
+  current_price: 249.78
+  price_as_of: 2026-11-24
+  current_zone: hold
+  note: 现价落在"持有/观察"区上沿；按4年年化4%门槛，建仓须≤235，理想210-220
 
 position_framework:
   position_tier: 试探
-  sizing_rationale: 双抗ADC核心壁垒未发表=黑箱+终局证据部分定性(海外峰值/里程碑data-missing)+当前340高于我方公允(PS42x≈259)约31%、EV≈-11%(负)；当前不建仓,已持有者偏减/不加,回调至200-260(我方公允下)再按试探档起步
+  sizing_rationale: >-
+    EV≈+14.4%、期望公允285元，现价折价仅12%；3年年化4.6%(勉强过)、4年3.4%/5年2.7%(不过)。
+    叠加康方CRL后海外III期OS风险重定价、长期借款26→52亿、H股推到2027、iza-bren首季仅约0.3亿。
+    现价不建仓；≤235按1-2%起步，≤210可加到3%；封顶4%。
   initial_max_pct: null
   full_max_pct: 4
-  add_ladder_prices: [200, 260]
+  add_ladder_prices: [230, 210]
   max_cluster_pct: 10
 
+fair_value:
+  expected: 285
+  method: 情景rNPV加权（中国峰值+海外分成+剩余里程碑+管线+净现金）
+  range: [97, 533]
+
 valuation_models:
-  - name: peer_ps_cross_section
-    label: 同业PS横截面(实时2026-07-03,全ADC宇宙最高55.1x;我方公允42x≈259)
-    bull_fair_value: [340, null]
-    base_fair_value: [240, 300]
-    bear_fair_value: [155, 240]
-  - name: sellside_rnpv_dcf
-    label: 卖方rNPV/DCF一致目标价(华泰336/国投386,押海外峰值)
-    bull_fair_value: [386, null]
-    base_fair_value: [336, 386]
+  - name: scenario_rnpv
+    label: 情景rNPV加权（主用，期望公允285元；中性242/温和多327/大牛533/温和空170/大空97）
+    bull_fair_value: [533, 533]
+    base_fair_value: [242, 327]
+    bear_fair_value: [97, 170]
+  - name: implied_from_price
+    label: 现价1031亿隐含（中国峰值90亿+海外$5B+剩余里程碑兑现35%+管线150亿+净现金10亿）
+    bull_fair_value: [null, null]
+    base_fair_value: [1085, 1085]
     bear_fair_value: [null, null]
-  - name: implied_scenario
-    label: 简化情景(当前市值隐含需百亿级营收支撑;base=我方公允259)
-    bull_fair_value: [450, null]
-    base_fair_value: [259, 259]
-    bear_fair_value: [155, 265]
+  - name: sellside_consensus
+    label: 卖方一致目标价336.12（华泰2026-04-28，仅3家覆盖且过期，参考价值低）
+    bull_fair_value: [336.12, null]
+    base_fair_value: [336.12, 336.12]
+    bear_fair_value: [null, null]
+  - name: realized_cash_anchor
+    label: 市值/已到账BD现金=11.1x（13亿美元已收，占84亿的15.5%）
+    bull_fair_value: [null, null]
+    base_fair_value: [null, null]
+    bear_fair_value: [null, null]
 
 kill_criteria:
   - id: pivotal_p3_fail_or_nda_reject
-    description: iza-bren任一大适应症(TNBC/ESCC/NSCLC)III期正式失败或NDA被拒
+    description: iza-bren任一大适应症(TNBC/ESCC/NSCLC)III期失败或NDA被拒
     status: pending
     check_at: 2027
+  - id: overseas_p3_os_not_significant
+    description: IZABRIGHT任一全球III期OS未达统计学显著（重演康方依沃西CRL）
+    status: pending
+    check_at: 2027
+    note: 本期新增，当前最大单点风险
+  - id: launch_ramp_weak_post_nrdl
+    description: 医保执行(2027-01-01)后连续2-3个季度，iza-bren单季销售仍<3亿元
+    status: pending
+    check_at: 2027-Q3
   - id: bms_milestone_stall_or_terminate
-    description: BMS终止核心iza-bren项目,或后续里程碑显著延迟(超12个月无新触发)
+    description: BMS终止核心项目，或超18个月无新里程碑（已连续两笔按期兑现，风险下降）
     status: pending
-    check_at: 2027
-  - id: launch_ramp_weak_or_nrdl_gut
-    description: iza-bren获批2-3季后季度销售仍微弱,或医保国谈降幅>75%且未换来放量
+    check_at: 2028
+  - id: deleverage_fail
+    description: 长期借款继续上升且H股2027年仍未落地，净资产继续两位数下滑
     status: pending
-    check_at: 2027-Q1
+    check_at: 2027-04
   - id: ps_derate_break_key_level
-    description: PS向科伦48.9x/荣昌25x持续回落,股价跌破260元(合理买入区上沿)
+    description: 股价跌破190元而基本面未同步恶化
     status: pending
     check_at: 2026-Q4
 
 signposts:
-  - date: 2027
-    event: iza-bren TNBC/ESCC NDA获批时点+定价
-    bull_signal: 2026H2-2027快速获批+定价坚挺
-    bear_signal: 审评延迟或获批后定价疲弱
-    triggered: null
-  - date: 2026-Q4
-    event: iza-bren鼻咽癌上市后首1-2季销售
-    bull_signal: 放量斜率陡,超市场预期
-    bear_signal: 小适应症起步微弱,验证放量平缓
+  - date: 2027-01-01
+    event: iza-bren医保正式执行（NPC 3L，协议至2028年底）
+    bull_signal: 院内准入快速铺开，2027Q1销售环比翻倍以上
+    bear_signal: 准入缓慢/CDE配合不足，销售仍个位数千万
     triggered: null
   - date: 2027
-    event: BMS下一笔里程碑触发公告
-    bull_signal: 按临床/销售节点持续触发(87.5%未兑现开始兑现)
-    bear_signal: 12个月以上无新触发或项目中止
-    triggered: null
-  - date: 2026
-    event: 2026年底医保国谈iza-bren是否纳入+降幅
-    bull_signal: 纳入且降幅温和,换来放量
-    bear_signal: 降幅>75%(重演PD-1 70-85%剧本)
+    event: TNBC / HR+HER2-乳腺癌 / EGFRm NSCLC 三个NDA获批
+    bull_signal: 2027年内全部获批，适应症数到5
+    bear_signal: 审评延迟或发补
     triggered: null
   - date: 2027
-    event: 第二梯队BL-M14D1全球III期/T-Bren III期数据读出
-    bull_signal: 优效读出,平台复用(WMBT-3)强化
-    bear_signal: 数据不及/延迟,平台叙事受挫
+    event: IZABRIGHT-Breast01 / Lung01 全球III期读出（OS是生死线）
+    bull_signal: OS达统计学显著
+    bear_signal: 仅PFS阳性、OS未达显著（康方剧本）
     triggered: null
+  - date: 2027
+    event: H股上市定价（第四次递表，证监会已于2026-11-06要求补充材料）
+    bull_signal: 折价<15%且发行顺利
+    bear_signal: 深度折价或再度延期
+    triggered: null
+  - date: 2026-11-17
+    event: 第二笔2.5亿美元里程碑到账（IZABRIGHT-Lung02触发），累计13亿美元
+    bull_signal: 已兑现
+    bear_signal: —
+    triggered: bull
 
 cluster_tags: [china-innovative-drug, adc, bispecific-adc, cn-adc]
 
@@ -96,21 +120,29 @@ chain_links:
   r5_has_kill_signpost: true
 
 honest_gaps:
+  - ring: 1
+    kind: data-missing
+    note: iza-bren Q3单季销售未单独披露，约0.3亿为"营收减里程碑"推算，误差可能±0.2亿
   - ring: 2
-    kind: data-missing
-    note: 海外峰值销售/BMS里程碑分层无实证,卖方DCF目标价336-386对假设极敏感
+    kind: method-fix
+    note: v1用PS(TTM)42x当公允锚是错的——TTM营收87%为一次性BD；v2改用情景rNPV
   - ring: 4
-    kind: data-missing
-    note: iza-bren大适应症放量斜率无历史锚,靠卖方DCF+训练估算
+    kind: judgment
+    note: 情景概率（15/28/32/17/8）为我方判断，非市场隐含分布；康方CRL后应下调海外成功率但无量化锚
   - ring: 5
     kind: data-missing
-    note: K5(BMS里程碑)目前单源(manual-note mat-97a852),待05 critic核是否真独立
+    note: 剩余71亿美元里程碑的分层结构（开发/注册/销售各档）仍未公开
 
 market_implied:
-  metric: ps_ttm
-  value: 55.1
+  metric: market_cap_cny_100m
+  value: 1031
+  ps_ttm: 40.5
+  pb: 18.9
+  note: PS(TTM)分母失真，仅作参考
+
 my_vs_market_delta:
-  metric: ps_ttm
-  my_value: 42
-  delta: "-13x/约-24%"
-  direction: short
+  metric: fair_value_per_share
+  my_value: 285
+  market_value: 249.78
+  delta: "+14.1%"
+  direction: long

@@ -3,118 +3,146 @@ variant: opus4.8
 topic_type: company
 display_name: Structure Therapeutics (GPCR)
 ticker: GPCR
-generated: 2026-07-22T17:20:00Z
-data_freshness: 2026-07
-data_freshness_basis: market_data/consensus 现采 2026-07-21；10-Q Q1'26 现金/摊薄 [mat-a58944]；竞品获批上市 web 2026-07 [mat-824874, mat-11e96d]
+generated: 2026-11-16T09:00:00Z
+data_freshness: 2026-11
+data_freshness_basis: market_data 价截至 2026-11-13 收盘 $20.00（11-14/15 周末；11-16 为周一，盘中未取）；Q3 10-Q + 8-K（2026-11-09）一手数已入 [mat-582960, mat-8eeef0]；amylin 竞争补料 [mat-f56aa4, mat-a00e81, mat-7cfd86, mat-4b4fb2]
 
-# ── company type 字段（v2 翻案：观望）─────────────
+# ── company type 字段（v5：小仓建仓 0.5%）─────────────
 buy_box:
-  strong_buy_max: 35
-  accumulate_min: 35
-  accumulate_max: 45
-  hold_min: 45
-  hold_max: 65
-  current_price: 49.35
-  price_as_of: 2026-07-21
-  current_zone: hold
+  strong_buy_max: 19.9
+  accumulate_min: 19.9
+  accumulate_max: 22.7
+  hold_min: 22.7
+  hold_max: 24.4
+  current_price: 20.0
+  price_as_of: 2026-11-13
+  current_zone: accumulate
 
 position_framework:
-  position_tier: 观望
+  position_tier: 试探
   sizing_rationale: >-
-    v2 方向翻案（05-critic + web 揭示两个口服玩家已获批上市）：Structure 疗效仅打平梯队
-    （核心11.3%≈orforglipron全随机11.1%、<口服司美13.6%）、晚3-4身位、估值坐诚实rNPV base($45-52)中枢
-    无折价、接管地板是伪地板、EV≈−9%。现价$49无边际优势→观望不建仓。非做空(IP真实+Bull尾部22%真实+
-    二元事件不可择时)。仅在跌破$35(赔率修复)或三期显示对已上市玩家真差异化后，才以试探仓(full_max 2-3%)介入。
-  initial_max_pct: 0
-  full_max_pct: 3
-  add_ladder_prices: [35, 30]
+    v5（05-critic v2 request-rewrite 后重写）：顶线(2H2028)五档概率加权每 ADS $24.4
+    （并购 8%/$65.1、Bull 自售 11%/$51.3、Base 38%/$27.5、Bear 23%/$8.3、Disaster 20%/$5.9；
+    需融资分支 $6亿@$18 → 110.2M 稀释股、顶线现金 $690M；并购分支不摊薄 → 76.9M 股；股权成本 11.5%），
+    相对 11-13 收盘 $20.00 总回报 +22%、年化 +11.1%，在标准买入区 $19.9-22.7 内且距强买线 $19.88 仅 0.6%。
+    v4→v5 的 +$6.7 拆解：并购独立成支(8%/$5.0B，框架修正) +3.0、bull 概率 10→11% +2.0、
+    base 峰值 $1.2→$1.45B($179 非稳态) +1.4、bull 峰值 $2.5→$2.70B(货架区分) +0.4、bear 峰值 +0.0。
+    关键诚实点：翻转主要来自"并购该不该独立成支"这一方法论判断，不是新硬数据；
+    即使回到 v4 峰值与概率、只留并购分支，年化仍 ~+8%。43% 概率亏 50%+。
+    翻转需两条件同时成立：并购权重归 0 且 base 峰值回 $1.2B。
+    不做空：并购+bull 合计 19% 不可择时、13.7% 空头在新低附近有轧空风险、悲观来自判断项。
+  initial_max_pct: 0.5
+  full_max_pct: 1.5
+  add_ladder_prices: []
   max_cluster_pct: 6
 
-# 估值模型汇总（v2 用诚实峰值锚重算，fair_value=每 ADS 价口径）
 valuation_models:
-  - name: rnpv_pipeline
-    label: rNPV 管线折现（诚实峰值$1.5-1.8B base=4th-mover现实，含有效净现金~$0.7B扣摊薄）
-    bull_fair_value: [80, 87]
-    base_fair_value: [45, 52]
-    bear_fair_value: [21, 27]
-  - name: ev_comps_vs_viking
-    label: EV 同类横截面（vs Viking，折价可能合理——Viking双剂型GIP/GLP上限更高，不独立看多锚）
+  - name: topline_scenario_value
+    label: 顶线时点(2H2028)五档情景值，每 ADS（需融资分支 110.2M 稀释股含顶线前$6亿@$18；并购分支 76.9M 不摊薄；融资/合作折价20% 仅对自售分支）
+    bull_fair_value: [51, 65]
+    base_fair_value: [23, 33]
+    bear_fair_value: [6, 11]
+  - name: market_implied_peak
+    label: 现价反推——按烧钱+融资+11.5%股权成本调整后，市场隐含风险前峰值约 $1.25B（v5 修正 v4 的 $0.16B 算术错误）；我的 base $1.45B 高出市场 16%
     bull_fair_value: [null, null]
     base_fair_value: [null, null]
     bear_fair_value: [null, null]
-  - name: takeout_floor
-    label: 并购/接管地板——降格为伪地板（me-too迟到者去风险后才成立，不作数据点前缓冲）
-    bull_fair_value: [null, null]
+  - name: mna_reference
+    label: 并购参照——Roche-Carmot(2023-12) $2.7B 首付+$0.4B CVR 买 3 个资产（含 Phase 1 口服 CT-996）→ 单资产早期锚 $0.9-1.0B；三期阳性口服资产按 3-5x 溢价 → $4-6B，取中 $5.0B
+    bull_fair_value: [4.0, 6.0]
     base_fair_value: [null, null]
+    bear_fair_value: [null, null]
+  - name: sell_side_reference
+    label: 卖方参照——最低目标价 HCW $70、共识 ~$105（17 家）/MS $117（OW），隐含峰值 $5.8-6.3B、PoS 65-75%，本 case 不采信，仅作上沿对照
+    bull_fair_value: [null, null]
+    base_fair_value: [70, 117]
     bear_fair_value: [null, null]
 
-# ── 所有 type 字段 ─────────────────────────────────
 kill_criteria:
   - id: phase3_efficacy_miss
-    description: ACCOMPLISH-2 三期顶线核心剂量安慰剂调整减重 <10%，或高剂量因耐受无法落地 → 疗效证伪
+    description: ACCOMPLISH 三期顶线 180mg 安慰剂调整减重 <12%，或停药率 >10% → 落 bear/disaster，清仓
+    status: pending
+    check_at: 2028-12-31
+  - id: safety_signal
+    description: 三期出现肝毒/心血管等 material 安全信号或临床暂停 → 清仓
+    status: pending
+    check_at: 2028-12-31
+  - id: q4_readouts_bidirectional
+    description: >-
+      Q4'26 三项读数，v5 改为双向计分：负面（任一）——T2D 180mg 显著落后竞品 / 瘦体重丢失 >25% /
+      SWITCH 12 周反弹 >3% → 清仓；正面（三项均干净）→ bull 概率 11%→15%、并购权重 8%→9%、重估买入框
+    status: pending
+    check_at: 2027-01-31
+  - id: dilution_distress
+    description: 顶线前在 <$15 增发 >$4亿（ATM 上限已于 2026-05 取消，无额度约束）或连续两季 opex >$1.8亿 → 重算股本（每多10M股 E 约−$1.8）
+    status: pending
+    check_at: 2028-06-30
+  - id: oral_realized_price_decline
+    description: >-
+      v5 改为相对指标：连续两季"已实现每张处方收入"同比降幅 >10% → base 峰值 $1.45B→$1.1B、
+      并购价 $5.0B→$4.0B，年化跌破 4% → 清仓。（v4 的"跌破 $150 绝对价位"作废——离促销价仅 16%，会假触发）
     status: pending
     check_at: 2027-12-31
-  - id: install_base_crush
-    description: >-
-      orforglipron/口服司美上市首年 TRx 陡峭放量 + 支付方明确表态不纳第3-4个口服GLP-1 →
-      装机碾压兑现，Structure 2029/30 窗口关闭（v2 新增，因两竞品已获批上市）
-    status: pending
-    check_at: 2027-06-30
-  - id: safety_signal
-    description: 出现 material 安全性信号（心血管/胰腺/肝）致临床暂停或剂量封顶
-    status: pending
-    check_at: 2027-06-30
-  - id: dilution_distress
-    description: 被迫在远低于 $40 的价深度增发（摊薄失控+隐含数据不利）/ Roche 终止授权 / 第三方专利可信挑战获初步不利裁决
-    status: pending
-    check_at: 2027-06-30
 
 signposts:
-  - date: 2026-09-30
-    event: aleniglipron 三期 ACCOMPLISH-2 启动（剂量臂/主终点/是否头对头 orforglipron 揭晓）
-    bull_signal: 保留高剂量维持臂 + 头对头 orforglipron + 早期差异化信号
-    bear_signal: 被迫仅用低剂量（放弃高剂量疗效）
+  - date: 2026-11-17
+    event: Jefferies 全球医疗大会（伦敦）fireside chat + 1x1 —— 近期唯一管理层窗口
+    bull_signal: 管理层强化 commercial readiness / 维持定位表述
+    bear_signal: 回避商业化路径问题
+    triggered: null
+  - date: 2026-12-31
+    event: Q4 三项读数——身体成分(44周)、T2D(首用180mg)、SWITCH(注射换口服，12周)；K-kill-3 双向触发点
+    bull_signal: 三项均干净 → 机械触发 bull 15%、加仓至 1%
+    bear_signal: 任一负面 → K-kill-3，清仓
     triggered: null
   - date: 2027-06-30
-    event: orforglipron / 口服司美上市首年 TRx 斜率 + 支付覆盖（v2 最关键近端信号——验装机碾压）
-    bull_signal: 两竞品放量慢坡 + 支付方仍愿纳新口服药（窗口未关）
-    bear_signal: 竞品 TRx 陡峭 + 支付方排斥后来者（装机碾压兑现）
+    event: ACCG-2671 amylin 12 周 MAD 数据 + 三期入组进度
+    bull_signal: 12 周减重 ≥6% 且耐受好；入组按期
+    bear_signal: 疗效平平；入组落后
     triggered: null
-  - date: 2027-06-30
-    event: ATM 增发节奏与价位（摊薄监控）
-    bull_signal: 仅在数据利好后小额、合理价增发
-    bear_signal: 数据点前大额低价增发
+  - date: 2027-12-31
+    event: 三期入组完成 + 口服 GLP-1 实现单价/份额年度追踪 + AZ/Roche/Viking 口服竞品数据
+    bull_signal: 入组按期；实现单价企稳或上升；竞品三期疗效 <13%
+    bear_signal: 入组延迟/顶线推迟；实现单价连续两季同比降 >10%；下一代口服双靶点提前上市
     triggered: null
-  - date: 2028-06-30
-    event: 三期 ACCOMPLISH-2 顶线（最大二元事件）
-    bull_signal: 守住核心≥13% + 高剂量差异化落地 + 耐受好
-    bear_signal: 疗效回落<10% / 高剂量被耐受封顶
+  - date: 2028-09-30
+    event: 三期 ACCOMPLISH-1/-2 顶线（终端二元事件；76 周主要终点）
+    bull_signal: 180mg 安慰剂调整 ≥15%、停药 <5%、肝安全干净
+    bear_signal: <12% 或停药 >10% 或安全信号
     triggered: null
 
 cluster_tags: [glp1-obesity, oral-small-molecule, biotech-binary]
 
-# ── 可观测层字段 ──
 chain_links:
   rings_present: [1, 2, 3, 4, 5, 6]
   r4_anchors_r2: true
   r6_takes_r4_ev: true
   r5_has_kill_signpost: true
 honest_gaps:
-  - ring: 1
-    kind: data-thin
-    note: 高剂量16.3%+低停药率对两个已上市玩家(orforglipron/口服司美)的真差异化未经三期验证——本case观望方向的核心不确定
   - ring: 2
     kind: training-estimate
-    note: rNPV 诚实峰值($1.5-1.8B base)与 PoS(~50%)为 obesity 三期经验区间估算，非公司披露
-  - ring: 3
+    note: >-
+      v5 最大新增不确定——并购权重 8% 与 $5.0B 价格是纯先例外推（Roche-Carmot 单资产早期锚 $0.9-1.0B × 3-5x），
+      无任何接触实证；管理口径是"自己上市"、已补齐 CCO/COO。首个体现实证可能 2 年后才出现，也可能永不出现。
+  - ring: 2
+    kind: training-estimate
+    note: 峰值份额(5/8/15%)、2034-35 口服市场与净价、资产倍数(0.5/2.0/2.25x)为区间估算；E 的 85% 压在这些判断项上
+  - ring: 1
     kind: data-missing
-    note: 三期 ACCOMPLISH-2 剂量臂/主终点/样本量未披露（2026 Q3 启动时揭晓）；竞品上市首季实际TRx/支付覆盖待观察
+    note: Q4'26 三项读数（身体成分/T2D/SWITCH）未公布，为近端最大未知；期权/RSU/PSU 实际股数为估算
+  - ring: 4
+    kind: data-thin
+    note: >-
+      结论翻转需两条件同时成立（并购权重归 0 且 base 峰值回 $1.2B）；任一单独成立仍为正。
+      但若只保留并购分支、其余回 v4 口径，年化仍 ~+8% → 翻转主要来自方法论判断而非硬数据
 market_implied:
-  metric: implied_rnpv_peak_sales_usd_b
-  value: 1.2
+  metric: implied_risk_unadjusted_peak_sales_usd_b
+  value: 1.25
 my_vs_market_delta:
-  metric: implied_rnpv_peak_sales_usd_b
-  value: 1.65
+  metric: implied_risk_unadjusted_peak_sales_usd_b
+  value: 1.45
   note: >-
-    v2：市场隐含~$1.2B 对一个疗效打平、晚3-4身位的me-too迟到者是合理甚至偏慷慨的定价，非偏空。
-    我判诚实峰值锚~$1.5-1.8B与市场$1.2B无可靠正向delta；v1的+70-120% delta建在已证伪的"疗效领先"+循环rNPV上。
+    我的 base $1.45B 比市场隐含 $1.25B 高 16%（v4 是 $1.2B 略低于隐含）。但真正的分歧不在 base——
+    而在"市场几乎没给并购退出付钱"：现价对应 EV $1.9亿 / PB 0.93 / 净现金覆盖市值 87%，
+    这个结构本身就在指向资产出售。按 v5 结构，E=$20 只需 base 峰值 $0.65B。
+    不采信卖方 $5.8-6.3B（隐含 20%+ 份额 + 高于实测的净价）。

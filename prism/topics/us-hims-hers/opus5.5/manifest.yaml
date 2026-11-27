@@ -1,0 +1,796 @@
+slug: us-hims-hers
+variant: opus5.5
+updated: '2026-11-25T15:10:40.097667+00:00'
+materials:
+- id: mat-a3d079
+  filename: 2025_HIMS_10-K_2026-02-23.htm
+  source_type: annual-report
+  added: '2026-11-25T12:03:22.285330+00:00'
+  processed: true
+  notes: 'early-ingest: 自动登记 topic 家底（元数据，未读正文）'
+  mineru_state: not_needed
+- id: mat-e97373
+  filename: 2026-05-26_hims-hers-announces-strategic-shift-for-us-weight-.md
+  source_type: web-search
+  added: '2026-11-25T12:03:22.286147+00:00'
+  processed: false
+  notes: 'early-ingest: 自动登记 web-search 料（仅读 frontmatter 元数据）'
+  mineru_state: not_needed
+  confidence: 0.9
+  search_meta:
+    query: Hims Hers compounded GLP-1 semaglutide business 2025 2026 transition
+    url: https://investors.hims.com/news/news-details/2026/Hims--Hers-Announces-Strategic-Shift-for-US-Weight-Loss-Business/default.aspx
+    searched_at: '2026-05-26T05:27:04.635161+00:00'
+- id: mat-3bcc7d
+  filename: 2026-05-26_novo-nordisk-drops-hims-hers-inside-the-compounded.md
+  source_type: web-search
+  added: '2026-11-25T12:03:22.287108+00:00'
+  processed: false
+  notes: 'early-ingest: 自动登记 web-search 料（仅读 frontmatter 元数据）'
+  mineru_state: not_needed
+  confidence: 0.85
+  search_meta:
+    query: Hims Hers compounded GLP-1 semaglutide business 2025 2026 transition
+    url: https://www.pharmacytimes.com/view/novo-nordisk-drops-hims-hers-inside-the-compounded-glp-1-crisis
+    searched_at: '2026-05-26T05:27:04.659248+00:00'
+- id: mat-504847
+  filename: 2026-07-21_hims-hers-q1-2026-earnings-net-loss-weak-guidance.md
+  source_type: web-search
+  added: '2026-11-25T12:03:22.288361+00:00'
+  processed: false
+  notes: 'early-ingest: 自动登记 web-search 料（仅读 frontmatter 元数据）'
+  mineru_state: not_needed
+  confidence: 0.7
+  search_meta:
+    query: HIMS Hers 2026 GLP-1 strategy shift weight loss revenue
+    url: https://qz.com/hims-hers-net-loss-weight-loss-drug-pivot-051226
+    searched_at: '2026-07-21T16:15:11.796752+00:00'
+- id: mat-b18085
+  filename: 2026-07-21_hims-hers-swings-to-a-loss-in-q1-amid-shift-in-glp.md
+  source_type: web-search
+  added: '2026-11-25T12:03:22.289932+00:00'
+  processed: false
+  notes: 'early-ingest: 自动登记 web-search 料（仅读 frontmatter 元数据）'
+  mineru_state: not_needed
+  confidence: 0.7
+  search_meta:
+    query: HIMS Hers 2026 GLP-1 strategy shift weight loss revenue
+    url: https://www.fiercehealthcare.com/health-tech/hims-hers-posts-92m-loss-q1-it-shifts-branded-glp-1-medications
+    searched_at: '2026-07-21T16:15:11.850003+00:00'
+- id: mat-60c3c7
+  filename: 2026_HIMS_10-Q_2026-05-11.htm
+  source_type: annual-report
+  added: '2026-11-25T12:03:22.291886+00:00'
+  processed: false
+  notes: 'early-ingest: 自动登记 topic 家底（元数据，未读正文）'
+  mineru_state: not_needed
+- id: mat-098527
+  filename: 2026-11-25_hims-inc---hims-hers-health-inc-reports-third-quar.md
+  source_type: web-search
+  added: '2026-11-25T12:08:22.446979+00:00'
+  processed: false
+  notes: query='Hims & Hers Q3 2026 earnings results revenue guidance'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.95
+  search_meta:
+    query: Hims & Hers Q3 2026 earnings results revenue guidance
+    url: https://investors.hims.com/news/news-details/2026/Hims--Hers-Health-Inc--Reports-Third-Quarter-2026-Financial-Results/default.aspx
+    domain: investors.hims.com
+    domain_tier: whitelist
+    searched_at: '2026-11-25T12:08:22.444960+00:00'
+    stale_at: '2026-12-25T12:08:22.444960+00:00'
+    expire_at: '2027-02-23T12:08:22.444960+00:00'
+    triggered_by: 00-prescan
+- id: mat-b801fb
+  filename: 2026-11-25_hims-hers-health-inc-reports-third-quarter-2026-fi.md
+  source_type: web-search
+  added: '2026-11-25T12:08:22.453582+00:00'
+  processed: true
+  notes: query='Hims & Hers Q3 2026 earnings results revenue guidance'
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K2
+  - scope
+  confidence: 0.8
+  search_meta:
+    query: Hims & Hers Q3 2026 earnings results revenue guidance
+    url: https://www.nasdaq.com/press-release/hims-hers-health-inc-reports-third-quarter-2026-financial-results-2026-11-09
+    domain: nasdaq.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-25T12:08:22.451718+00:00'
+    stale_at: '2026-12-25T12:08:22.451718+00:00'
+    expire_at: '2027-02-23T12:08:22.451718+00:00'
+    triggered_by: 00-prescan
+  rings:
+  - biz-moat-unit-econ
+  - financial-arc
+- id: mat-3be75d
+  filename: 2026-11-25_hims-hers-health-hims-q2-2026-earnings-results-cal.md
+  source_type: web-search
+  added: '2026-11-25T12:08:22.460905+00:00'
+  processed: false
+  notes: query='Hims & Hers Q2 2026 earnings results' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Hims & Hers Q2 2026 earnings results
+    url: https://www.marketbeat.com/earnings/reports/2026-8-10-hims-hers-health-inc-stock
+    domain: marketbeat.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-25T12:08:22.458787+00:00'
+    stale_at: '2026-12-25T12:08:22.458787+00:00'
+    expire_at: '2027-02-23T12:08:22.458787+00:00'
+    triggered_by: 00-prescan
+- id: mat-25fb03
+  filename: 2026-11-25_hims-hers-health-hims-q2-2026-earnings-mixed-resul.md
+  source_type: web-search
+  added: '2026-11-25T12:08:22.467122+00:00'
+  processed: false
+  notes: query='Hims & Hers Q2 2026 earnings results' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.55
+  search_meta:
+    query: Hims & Hers Q2 2026 earnings results
+    url: https://www.opencapital.sh/stocks/hims/earnings/q2-2026
+    domain: opencapital.sh
+    domain_tier: other
+    searched_at: '2026-11-25T12:08:22.464518+00:00'
+    stale_at: '2026-12-25T12:08:22.464518+00:00'
+    expire_at: '2027-02-23T12:08:22.464518+00:00'
+    triggered_by: 00-prescan
+- id: mat-c4d44c
+  filename: 2026-11-25_hims-hers-health-inc-hims-stock-historical-prices-.md
+  source_type: web-search
+  added: '2026-11-25T12:08:22.477473+00:00'
+  processed: false
+  notes: query='HIMS stock price November 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.6
+  search_meta:
+    query: HIMS stock price November 2026
+    url: https://finance.yahoo.com/quote/HIMS/history
+    domain: finance.yahoo.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-25T12:08:22.474555+00:00'
+    stale_at: '2026-12-25T12:08:22.474555+00:00'
+    expire_at: '2027-02-23T12:08:22.474555+00:00'
+    triggered_by: 00-prescan
+- id: mat-4422cd
+  filename: 2026-11-25_hims-hers-tightens-2026-outlook-after-q3-misses.md
+  source_type: web-search
+  added: '2026-11-25T12:08:22.487971+00:00'
+  processed: false
+  notes: query='Hims Hers 2026 revenue guidance revised'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.85
+  search_meta:
+    query: Hims Hers 2026 revenue guidance revised
+    url: https://www.fiercehealthcare.com/finance/hims-hers-reports-8904m-q3-revenue-tightens-2026-outlook
+    domain: fiercehealthcare.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-25T12:08:22.484788+00:00'
+    stale_at: '2026-12-25T12:08:22.484788+00:00'
+    expire_at: '2027-02-23T12:08:22.484788+00:00'
+    triggered_by: 00-prescan
+- id: mat-85cb29
+  filename: 2026-11-25_hims-hers-health-nyse-hims-posts-q3-2026-sales-in-.md
+  source_type: web-search
+  added: '2026-11-25T12:08:22.498534+00:00'
+  processed: false
+  notes: query='Hims Hers 2026 revenue guidance revised' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Hims Hers 2026 revenue guidance revised
+    url: https://stockstory.org/us/stocks/nyse/hims/news/earnings/hims-and-hers-health-nysehims-posts-q3-2026-sales-in-line-with-estimates-but-full-year-sales-guidance-misses-expectations
+    domain: stockstory.org
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-25T12:08:22.495056+00:00'
+    stale_at: '2026-12-25T12:08:22.495056+00:00'
+    expire_at: '2027-02-23T12:08:22.495056+00:00'
+    triggered_by: 00-prescan
+- id: mat-525087
+  filename: 2026-11-25_hims-hers-hims-earnings-show-subscribers-falling-t.md
+  source_type: web-search
+  added: '2026-11-25T12:08:22.510916+00:00'
+  processed: false
+  notes: query='Hims Hers subscriber count 2026'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.8
+  search_meta:
+    query: Hims Hers subscriber count 2026
+    url: https://www.stocktitan.net/articles/hims-hers-q3-2026-earnings-subscribers-fall-to-2-79-million
+    domain: stocktitan.net
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-25T12:08:22.507111+00:00'
+    stale_at: '2026-12-25T12:08:22.507111+00:00'
+    expire_at: '2027-02-23T12:08:22.507111+00:00'
+    triggered_by: 00-prescan
+- id: mat-8341a8
+  filename: 2026-11-25_hims-hers-raises-2026-outlook-as-subscribers-near-.md
+  source_type: web-search
+  added: '2026-11-25T12:08:22.521082+00:00'
+  processed: false
+  notes: query='Hims Hers subscriber count 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.5
+  search_meta:
+    query: Hims Hers subscriber count 2026
+    url: https://www.subscriptioninsider.com/blog/hims-hers-raises-2026-revenue-outlook-as-subscribers-near-2-9-million
+    domain: subscriptioninsider.com
+    domain_tier: other
+    searched_at: '2026-11-25T12:08:22.517108+00:00'
+    stale_at: '2026-12-25T12:08:22.517108+00:00'
+    expire_at: '2027-02-23T12:08:22.517108+00:00'
+    triggered_by: 00-prescan
+- id: mat-aa306e
+  filename: 2026-11-25_brand-name-glp-1s-pressure-hims-q1-margins.md
+  source_type: web-search
+  added: '2026-11-25T12:08:22.534968+00:00'
+  processed: false
+  notes: query='Hims Hers branded GLP-1 gross margin 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Hims Hers branded GLP-1 gross margin 2026
+    url: https://www.emarketer.com/content/hims--weight-loss-drug-pivot-brand-name-glp-1s-squeezes-margins
+    domain: emarketer.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-25T12:08:22.530679+00:00'
+    stale_at: '2026-12-25T12:08:22.530679+00:00'
+    expire_at: '2027-02-23T12:08:22.530679+00:00'
+    triggered_by: 00-prescan
+- id: mat-a3c457
+  filename: 2026-11-25_hims-hers-health-addresses-scrutiny-of-glp-1-compo.md
+  source_type: web-search
+  added: '2026-11-25T12:08:22.548766+00:00'
+  processed: false
+  notes: query='Hims Hers branded GLP-1 gross margin 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.75
+  search_meta:
+    query: Hims Hers branded GLP-1 gross margin 2026
+    url: https://www.statnews.com/2026/02/23/him-hers-earnings-2026-outlook-compounded-semaglutide
+    domain: statnews.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-25T12:08:22.543963+00:00'
+    stale_at: '2026-12-25T12:08:22.543963+00:00'
+    expire_at: '2027-02-23T12:08:22.543963+00:00'
+    triggered_by: 00-prescan
+- id: mat-6ecd16
+  filename: 2026-11-25_hims-hers-hims-raised-guidance-can-growth-survive-.md
+  source_type: web-search
+  added: '2026-11-25T12:08:22.563298+00:00'
+  processed: false
+  notes: query='Hims Hers branded GLP-1 gross margin 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.6
+  search_meta:
+    query: Hims Hers branded GLP-1 gross margin 2026
+    url: https://finance.yahoo.com/healthcare/articles/hims-hers-hims-raised-guidance-151415471.html
+    domain: finance.yahoo.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-25T12:08:22.558360+00:00'
+    stale_at: '2026-12-25T12:08:22.558360+00:00'
+    expire_at: '2027-02-23T12:08:22.558360+00:00'
+    triggered_by: 00-prescan
+- id: mat-c93bae
+  filename: 2026-11-25_hims-hers-stock-skyrockets-as-landmark-settlement-.md
+  source_type: web-search
+  added: '2026-11-25T12:08:22.580022+00:00'
+  processed: false
+  notes: query='Hims Hers Novo Nordisk settlement terms 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.6
+  search_meta:
+    query: Hims Hers Novo Nordisk settlement terms 2026
+    url: https://markets.financialcontent.com/wral/article/marketminute-2026-3-11-hims-and-hers-stock-skyrockets-as-landmark-settlement-with-novo-nordisk-ends-weight-loss-drug-war
+    domain: markets.financialcontent.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-25T12:08:22.574747+00:00'
+    stale_at: '2026-12-25T12:08:22.574747+00:00'
+    expire_at: '2027-02-23T12:08:22.574747+00:00'
+    triggered_by: 00-prescan
+- id: mat-65e729
+  filename: 2026-11-25_hims-hers-stock-rises-after-settlement-with-novo-n.md
+  source_type: web-search
+  added: '2026-11-25T12:08:22.594413+00:00'
+  processed: false
+  notes: query='Hims Hers Novo Nordisk settlement terms 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.5
+  search_meta:
+    query: Hims Hers Novo Nordisk settlement terms 2026
+    url: https://intellectia.ai/news/stock/hims-hers-stock-rises-after-settlement-with-novo-nordisk
+    domain: intellectia.ai
+    domain_tier: other
+    searched_at: '2026-11-25T12:08:22.588815+00:00'
+    stale_at: '2026-12-25T12:08:22.588815+00:00'
+    expire_at: '2027-02-23T12:08:22.588815+00:00'
+    triggered_by: 00-prescan
+- id: mat-f6f670
+  filename: 2026-11-25_hims-hers-health-inc-ftc-v-federal-trade-commissio.md
+  source_type: web-search
+  added: '2026-11-25T12:08:22.611124+00:00'
+  processed: true
+  notes: query='Hims Hers FTC investigation outcome 2026'
+  mineru_state: not_needed
+  addresses:
+  - K4
+  - scope
+  confidence: 0.95
+  search_meta:
+    query: Hims Hers FTC investigation outcome 2026
+    url: https://www.ftc.gov/legal-library/browse/cases-proceedings/x260029-hims-hers-health-inc-ftc-v
+    domain: ftc.gov
+    domain_tier: whitelist
+    searched_at: '2026-11-25T12:08:22.605156+00:00'
+    stale_at: '2026-12-25T12:08:22.605156+00:00'
+    expire_at: '2027-02-23T12:08:22.605156+00:00'
+    triggered_by: 00-prescan
+  rings:
+  - risk-tail
+- id: mat-79dddc
+  filename: 2026-11-25_hims-inc---hims-hers-responds-to-ftc-lawsuit.md
+  source_type: web-search
+  added: '2026-11-25T12:08:22.627149+00:00'
+  processed: false
+  notes: query='Hims Hers FTC investigation outcome 2026'
+  mineru_state: not_needed
+  addresses:
+  - K4
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: Hims Hers FTC investigation outcome 2026
+    url: https://investors.hims.com/news/news-details/2026/Hims--Hers-Responds-to-FTC-Lawsuit
+    domain: investors.hims.com
+    domain_tier: whitelist
+    searched_at: '2026-11-25T12:08:22.620882+00:00'
+    stale_at: '2026-12-25T12:08:22.620882+00:00'
+    expire_at: '2027-02-23T12:08:22.620882+00:00'
+    triggered_by: 00-prescan
+  rings:
+  - risk-tail
+- id: mat-a5fd27
+  filename: 2026-11-25_ftc-adds-az-fl-ne-oh-wi-in-suit-against-hims-her-i.md
+  source_type: web-search
+  added: '2026-11-25T12:08:22.645738+00:00'
+  processed: true
+  notes: query='Hims Hers FTC investigation outcome 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Hims Hers FTC investigation outcome 2026
+    url: https://natlawreview.com/article/seven-plaintiffs-and-counting-what-expanded-hims-hers-lawsuit-means-online
+    domain: natlawreview.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-25T12:08:22.639195+00:00'
+    stale_at: '2026-12-25T12:08:22.639195+00:00'
+    expire_at: '2027-02-23T12:08:22.639195+00:00'
+    triggered_by: 00-prescan
+  rings:
+  - risk-tail
+- id: mat-62e3e1
+  filename: 2026-11-25_hims-hers-faces-ftc-lawsuit-board-investigation-as.md
+  source_type: web-search
+  added: '2026-11-25T12:08:22.663201+00:00'
+  processed: false
+  notes: query='Hims Hers FTC investigation outcome 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  - scope
+  confidence: 0.55
+  search_meta:
+    query: Hims Hers FTC investigation outcome 2026
+    url: https://telehealth.org/news/hims-hers-faces-ftc-lawsuit-board-investigation-as-it-expands-globally
+    domain: telehealth.org
+    domain_tier: other
+    searched_at: '2026-11-25T12:08:22.656449+00:00'
+    stale_at: '2026-12-25T12:08:22.656449+00:00'
+    expire_at: '2027-02-23T12:08:22.656449+00:00'
+    triggered_by: 00-prescan
+  rings:
+  - risk-tail
+- id: mat-43aee3
+  filename: 2026-11-25_hims-inc---hims-hers-health-inc-prices-upsized-350.md
+  source_type: web-search
+  added: '2026-11-25T12:08:22.683778+00:00'
+  processed: false
+  notes: query='Hims Hers cash position convertible notes 2026'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.95
+  search_meta:
+    query: Hims Hers cash position convertible notes 2026
+    url: https://investors.hims.com/news/news-details/2026/Hims--Hers-Health-Inc--Prices-Upsized-350-Million-Convertible-Senior-Notes-Offering-to-Support-International-Expansion-and-Accelerate-AI-Driven-Platform-Investment/default.aspx
+    domain: investors.hims.com
+    domain_tier: whitelist
+    searched_at: '2026-11-25T12:08:22.676299+00:00'
+    stale_at: '2026-12-25T12:08:22.676299+00:00'
+    expire_at: '2027-02-23T12:08:22.676299+00:00'
+    triggered_by: 00-prescan
+- id: mat-18d860
+  filename: 2026-11-25_hims-20260930.md
+  source_type: web-search
+  added: '2026-11-25T12:08:22.704655+00:00'
+  processed: true
+  notes: query='Hims Hers cash position convertible notes 2026'
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K3
+  - scope
+  confidence: 0.95
+  search_meta:
+    query: Hims Hers cash position convertible notes 2026
+    url: https://www.sec.gov/Archives/edgar/data/1773751/000177375126000246/hims-20260930.htm
+    domain: sec.gov
+    domain_tier: whitelist
+    searched_at: '2026-11-25T12:08:22.696432+00:00'
+    stale_at: '2026-12-25T12:08:22.696432+00:00'
+    expire_at: '2027-02-23T12:08:22.696432+00:00'
+    triggered_by: 00-prescan
+  rings:
+  - biz-moat-unit-econ
+  - financial-arc
+- id: mat-3a5a50
+  filename: 2026-11-25_hims-inc---hims-hers-announces-plans-to-acquire-za.md
+  source_type: web-search
+  added: '2026-11-25T12:08:22.728629+00:00'
+  processed: false
+  notes: query='Hims Hers Zava acquisition international revenue 2026'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: Hims Hers Zava acquisition international revenue 2026
+    url: https://investors.hims.com/news/news-details/2025/Hims--Hers-Announces-Plans-to-Acquire-ZAVA-Accelerating-Major-European-Growth-Across-the-UK-Germany-France-and-Ireland/default.aspx
+    domain: investors.hims.com
+    domain_tier: whitelist
+    searched_at: '2026-11-25T12:08:22.720096+00:00'
+    stale_at: '2026-12-25T12:08:22.720096+00:00'
+    expire_at: '2027-02-23T12:08:22.720096+00:00'
+    triggered_by: 00-prescan
+- id: mat-069325
+  filename: 2026-11-25_hims-hers-to-acquire-european-health-tech-company-.md
+  source_type: web-search
+  added: '2026-11-25T12:08:22.751793+00:00'
+  processed: false
+  notes: query='Hims Hers Zava acquisition international revenue 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Hims Hers Zava acquisition international revenue 2026
+    url: https://www.fiercehealthcare.com/telehealth/hims-hers-acquires-european-health-tech-company-zava-all-cash-deal
+    domain: fiercehealthcare.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-25T12:08:22.743573+00:00'
+    stale_at: '2026-12-25T12:08:22.743573+00:00'
+    expire_at: '2027-02-23T12:08:22.743573+00:00'
+    triggered_by: 00-prescan
+- id: mat-0f7b9e
+  filename: 2026-11-25_hims-hers-health-inc-target-price-consensus-and-an.md
+  source_type: web-search
+  added: '2026-11-25T12:08:22.778296+00:00'
+  processed: true
+  notes: query='HIMS analyst price target consensus 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K5
+  - scope
+  confidence: 0.75
+  search_meta:
+    query: HIMS 一致预期 2027 EBITDA 目标价 consensus
+    url: https://www.marketscreener.com/quote/stock/HIMS-HERS-HEALTH-INC-65220697/consensus
+    domain: marketscreener.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-25T12:20:49.120765+00:00'
+    stale_at: '2026-12-25T12:20:49.120765+00:00'
+    expire_at: '2027-02-23T12:20:49.120765+00:00'
+    triggered_by: 03-extract
+    prev_queries:
+    - HIMS analyst price target consensus 2026
+- id: mat-c9c863
+  filename: 2026-11-25_barclays-lowers-its-price-target-on-hims-hers-heal.md
+  source_type: web-search
+  added: '2026-11-25T12:08:22.802914+00:00'
+  processed: false
+  notes: query='HIMS analyst price target consensus 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.6
+  search_meta:
+    query: HIMS analyst price target consensus 2026
+    url: https://finance.yahoo.com/news/barclays-lowers-price-target-hims-202822156.html
+    domain: finance.yahoo.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-25T12:08:22.794018+00:00'
+    stale_at: '2026-12-25T12:08:22.794018+00:00'
+    expire_at: '2027-02-23T12:08:22.794018+00:00'
+    triggered_by: 00-prescan
+- id: mat-bf6bc3
+  filename: 2026-11-25_hims-hers-stock-fell-32-as-profit-slipped.md
+  source_type: web-search
+  added: '2026-11-25T12:08:22.830832+00:00'
+  processed: false
+  notes: query='Hims Hers stock drops November 2026 why' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.75
+  search_meta:
+    query: Hims Hers stock drops November 2026 why
+    url: https://finance.yahoo.com/markets/stocks/articles/hims-hers-stock-fell-32-112945424.html
+    domain: finance.yahoo.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-25T12:08:22.821823+00:00'
+    stale_at: '2026-12-25T12:08:22.821823+00:00'
+    expire_at: '2027-02-23T12:08:22.821823+00:00'
+    triggered_by: 00-prescan
+- id: mat-2df25e
+  filename: 2026-11-25_why-hims-hers-health-hims-shares-are-getting-oblit.md
+  source_type: web-search
+  added: '2026-11-25T12:08:22.856874+00:00'
+  processed: false
+  notes: query='Hims Hers stock drops November 2026 why' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Hims Hers stock drops November 2026 why
+    url: https://stockstory.org/us/stocks/nyse/hims/news/why-up-down/why-hims-and-hers-health-hims-shares-are-getting-obliterated-today-3
+    domain: stockstory.org
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-25T12:08:22.847479+00:00'
+    stale_at: '2026-12-25T12:08:22.847479+00:00'
+    expire_at: '2027-02-23T12:08:22.847479+00:00'
+    triggered_by: 00-prescan
+- id: mat-78a9ba
+  filename: 2026-11-25_hims-inc---lilly-and-hims-hers-expand-access-to-fd.md
+  source_type: web-search
+  added: '2026-11-25T12:08:22.884587+00:00'
+  processed: false
+  notes: query='Hims & Hers Lilly Foundayo Zepbound partnership November 2026'
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K3
+  - scope
+  confidence: 0.95
+  search_meta:
+    query: Hims & Hers Lilly Foundayo Zepbound partnership November 2026
+    url: https://investors.hims.com/news/news-details/2026/Lilly-and-Hims--Hers-expand-access-to-FDA-approved-Lilly-medicines/default.aspx
+    domain: investors.hims.com
+    domain_tier: whitelist
+    searched_at: '2026-11-25T12:08:22.874943+00:00'
+    stale_at: '2026-12-25T12:08:22.874943+00:00'
+    expire_at: '2027-02-23T12:08:22.874943+00:00'
+    triggered_by: 00-prescan
+  rings:
+  - value-chain-profit-pool
+- id: mat-21b54f
+  filename: 2026-11-25_hims-hers-partners-with-eli-lilly-to-sell-zepbound.md
+  source_type: web-search
+  added: '2026-11-25T12:08:22.912157+00:00'
+  processed: false
+  notes: query='Hims & Hers Lilly Foundayo Zepbound partnership November 2026'
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K3
+  - scope
+  confidence: 0.8
+  search_meta:
+    query: Hims & Hers Lilly Foundayo Zepbound partnership November 2026
+    url: https://www.fiercehealthcare.com/health-tech/hims-hers-inks-deal-eli-lilly-offer-branded-weight-loss-drugs
+    domain: fiercehealthcare.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-25T12:08:22.902195+00:00'
+    stale_at: '2026-12-25T12:08:22.902195+00:00'
+    expire_at: '2027-02-23T12:08:22.902195+00:00'
+    triggered_by: 00-prescan
+  rings:
+  - value-chain-profit-pool
+- id: mat-2ac6e7
+  filename: 2026-11-25_lilly-and-hims-hers-expand-access-to-fda-approved-.md
+  source_type: web-search
+  added: '2026-11-25T12:08:22.938836+00:00'
+  processed: true
+  notes: query='Hims & Hers Lilly Foundayo Zepbound partnership November 2026'
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K3
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: Hims & Hers Lilly Foundayo Zepbound partnership November 2026
+    url: https://news.hims.com/newsroom/lilly-and-hims-hers-expand-access-to-fda-approved-lilly-medicines
+    domain: news.hims.com
+    domain_tier: whitelist
+    searched_at: '2026-11-25T12:08:22.928584+00:00'
+    stale_at: '2026-12-25T12:08:22.928584+00:00'
+    expire_at: '2027-02-23T12:08:22.928584+00:00'
+    triggered_by: 00-prescan
+  rings:
+  - value-chain-profit-pool
+- id: mat-ecbdb8
+  filename: 2026-11-25_a-deep-dive-on-hims-hers-hims-riyado-sofian.md
+  source_type: web-search
+  added: '2026-11-25T12:19:34.841452+00:00'
+  processed: true
+  notes: query='HIMS bull bear deep dive valuation margin CAC retention' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K2
+  - K5
+  rings:
+  - biz-moat-unit-econ
+  - bull-bear
+  - historical-mirror
+  - mgmt-capital-alloc
+  confidence: 0.5
+  search_meta:
+    query: HIMS bull bear deep dive valuation margin CAC retention
+    url: https://rscapital.substack.com/p/a-deep-dive-on-hims-and-hers-hims
+    domain: rscapital.substack.com
+    domain_tier: other
+    searched_at: '2026-11-25T12:19:34.829603+00:00'
+    stale_at: '2026-12-25T12:19:34.829603+00:00'
+    expire_at: '2027-02-23T12:19:34.829603+00:00'
+    triggered_by: 01-prescan
+- id: mat-529a3e
+  filename: 2026-11-25_hims-hers-2026-platform-or-distributor-of-glp-1-dr.md
+  source_type: web-search
+  added: '2026-11-25T12:19:34.871090+00:00'
+  processed: true
+  notes: query='HIMS bull bear deep dive valuation margin CAC retention' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K2
+  - K4
+  - K5
+  rings:
+  - biz-moat-unit-econ
+  - bull-bear
+  - historical-mirror
+  - mgmt-capital-alloc
+  - value-chain-profit-pool
+  confidence: 0.6
+  search_meta:
+    query: HIMS bull bear deep dive valuation margin CAC retention
+    url: https://mmarw.com/intelligence/finance/hims-2026-platform-or-distributor
+    domain: mmarw.com
+    domain_tier: other
+    searched_at: '2026-11-25T12:19:34.859522+00:00'
+    stale_at: '2026-12-25T12:19:34.859522+00:00'
+    expire_at: '2027-02-23T12:19:34.859522+00:00'
+    triggered_by: 01-prescan
+- id: mat-32e736
+  filename: 2026-11-25_hims-2026-2027-一致预期与目标价-tikr-yahoo-汇总.md
+  source_type: web-search
+  added: '2026-11-25T12:20:49.084394+00:00'
+  processed: true
+  notes: query='HIMS 一致预期 2027 EBITDA 目标价 consensus' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K5
+  rings:
+  - consensus
+  confidence: 0.75
+  search_meta:
+    query: HIMS 一致预期 2027 EBITDA 目标价 consensus
+    url: https://finance.yahoo.com/markets/stocks/articles/hims-hers-sinks-9-ebitda-145733149.html
+    domain: finance.yahoo.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-25T12:20:49.071991+00:00'
+    stale_at: '2026-12-25T12:20:49.071991+00:00'
+    expire_at: '2027-02-23T12:20:49.071991+00:00'
+    triggered_by: 03-extract
+- id: mat-a4cc57
+  filename: 2026-11-25_hims-stock-forecast-analyst-price-targets-stockana.md
+  source_type: web-search
+  added: '2026-11-25T12:20:49.157625+00:00'
+  processed: true
+  notes: query='HIMS 一致预期 2027 EBITDA 目标价 consensus' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K5
+  rings:
+  - consensus
+  confidence: 0.7
+  search_meta:
+    query: HIMS 一致预期 2027 EBITDA 目标价 consensus
+    url: https://stockanalysis.com/stocks/hims/forecast/
+    domain: stockanalysis.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-25T12:20:49.145353+00:00'
+    stale_at: '2026-12-25T12:20:49.145353+00:00'
+    expire_at: '2027-02-23T12:20:49.145353+00:00'
+    triggered_by: 03-extract
+- id: mat-7e867a
+  filename: 2026-11-25_hims-内部人-机构持仓变动汇总-quiver.md
+  source_type: web-search
+  added: '2026-11-25T15:10:40.017833+00:00'
+  processed: true
+  notes: query='HIMS 内部人交易 机构持仓 集体诉讼 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  - K5
+  rings:
+  - mgmt-capital-alloc
+  - risk-tail
+  confidence: 0.6
+  search_meta:
+    query: HIMS 内部人交易 机构持仓 集体诉讼 2026
+    url: https://www.quiverquant.com/news/Insider+Purchase%3A+Director+at+%24HIMS+Buys+48%2C400+Shares
+    domain: quiverquant.com
+    domain_tier: other
+    searched_at: '2026-11-25T15:10:40.004029+00:00'
+    stale_at: '2026-12-25T15:10:40.004029+00:00'
+    expire_at: '2027-02-23T15:10:40.004029+00:00'
+    triggered_by: 05-critic
+- id: mat-df9e72
+  filename: 2026-11-25_hims-证券集体诉讼与-ftc-案并行-classaction-zlk-prnewswire.md
+  source_type: web-search
+  added: '2026-11-25T15:10:40.052811+00:00'
+  processed: true
+  notes: query='HIMS 内部人交易 机构持仓 集体诉讼 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  - K5
+  rings:
+  - mgmt-capital-alloc
+  - risk-tail
+  confidence: 0.55
+  search_meta:
+    query: HIMS 内部人交易 机构持仓 集体诉讼 2026
+    url: https://zlk.com/cases/hims-hers-health-inc-class-action-lawsuit-hims
+    domain: zlk.com
+    domain_tier: other
+    searched_at: '2026-11-25T15:10:40.039233+00:00'
+    stale_at: '2026-12-25T15:10:40.039233+00:00'
+    expire_at: '2027-02-23T15:10:40.039233+00:00'
+    triggered_by: 05-critic

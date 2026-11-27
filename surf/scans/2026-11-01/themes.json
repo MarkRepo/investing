@@ -1,0 +1,184 @@
+[
+  {
+    "代码": "sz159905",
+    "名称": "红利ETF工银",
+    "theme": null,
+    "is_trend_carrier": false,
+    "reason": "按股息率/低波动选股，成分跨行业，驱动力是利率与risk-off，不是产业变化"
+  },
+  {
+    "代码": "sz159837",
+    "名称": "生物科技ETF易方达",
+    "theme": "医药·A股",
+    "is_trend_carrier": true,
+    "reason": "A股生物科技，与医药/化学制药指数成分重叠，合为一个主题"
+  },
+  {
+    "代码": "sz159750",
+    "名称": "港股科技50ETF招商",
+    "theme": "科技·港股",
+    "is_trend_carrier": true,
+    "reason": "港股科技综合，成分跨半导体/互联网/硬件，属市场内科技整体"
+  },
+  {
+    "代码": "sz159718",
+    "名称": "港股医药ETF平安",
+    "theme": "医药·港股",
+    "is_trend_carrier": true,
+    "reason": "港股医药，与创新药/医疗/生物科技指数成分高度重叠，合为一个"
+  },
+  {
+    "代码": "sz159638",
+    "名称": "航空航天ETF嘉实",
+    "theme": "航天航空",
+    "is_trend_carrier": true,
+    "reason": "按产业聚合，成分属航空航天制造"
+  },
+  {
+    "代码": "sz159633",
+    "名称": "ZZ1000",
+    "theme": null,
+    "is_trend_carrier": false,
+    "reason": "中证1000宽基指数，不带行业暴露"
+  },
+  {
+    "代码": "sz159629",
+    "名称": "1000ETF",
+    "theme": null,
+    "is_trend_carrier": false,
+    "reason": "中证1000宽基指数，不带行业暴露"
+  },
+  {
+    "代码": "sz159581",
+    "名称": "红利ETF万家",
+    "theme": null,
+    "is_trend_carrier": false,
+    "reason": "按股息率选股，跨行业聚合，属收益型产品"
+  },
+  {
+    "代码": "sz159305",
+    "名称": "储能电池ETF广发",
+    "theme": "储能",
+    "is_trend_carrier": true,
+    "reason": "储能产业链，与锂电池主题不同（下游系统vs上游材料）"
+  },
+  {
+    "代码": "sz159258",
+    "名称": "机器人ETF南方",
+    "theme": "机器人",
+    "is_trend_carrier": true,
+    "reason": "机器人产业链，与另外两只机器人ETF成分重叠，同一主题"
+  },
+  {
+    "代码": "sz159050",
+    "名称": "机器人ETF广发",
+    "theme": "机器人",
+    "is_trend_carrier": true,
+    "reason": "机器人产业链，与南方/华安两只同主题"
+  },
+  {
+    "代码": "sz159039",
+    "名称": "机器人ETF华安",
+    "theme": "机器人",
+    "is_trend_carrier": true,
+    "reason": "机器人产业链，与南方/广发两只同主题"
+  },
+  {
+    "代码": "sh589160",
+    "名称": "科创芯片ETF广发",
+    "theme": "半导体",
+    "is_trend_carrier": true,
+    "reason": "科创板芯片，按产业聚合，归入半导体大主题"
+  },
+  {
+    "代码": "sh516820",
+    "名称": "医疗创新ETF平安",
+    "theme": "医药·A股",
+    "is_trend_carrier": true,
+    "reason": "A股医药，与生物科技/医药指数成分重叠，合为一个主题"
+  },
+  {
+    "代码": "sh513970",
+    "名称": "恒生消费ETF景顺",
+    "theme": "消费·港股",
+    "is_trend_carrier": true,
+    "reason": "港股消费，按产业聚合"
+  },
+  {
+    "代码": "sh510150",
+    "名称": "消费ETF招商",
+    "theme": "消费",
+    "is_trend_carrier": true,
+    "reason": "A股消费综合，按产业聚合"
+  },
+  {
+    "代码": "sh510140",
+    "名称": "上证综指ETF华夏",
+    "theme": null,
+    "is_trend_carrier": false,
+    "reason": "上证综指宽基，不带行业暴露"
+  },
+  {
+    "代码": "FDIS",
+    "名称": "Fidelity MSCI Consumer Discretionary Index ETF",
+    "theme": "可选消费",
+    "is_trend_carrier": true,
+    "reason": "按产业聚合，与IYC同主题"
+  },
+  {
+    "代码": "FTXN",
+    "名称": "First Trust Nasdaq Oil & Gas ETF",
+    "theme": "油气勘探",
+    "is_trend_carrier": true,
+    "reason": "油气勘探与生产，与IEO/XOP同主题"
+  },
+  {
+    "代码": "IDNA",
+    "名称": "iShares Genomics Immunology and Infectious Disease ETF",
+    "theme": "生物科技",
+    "is_trend_carrier": true,
+    "reason": "基因组/免疫/biotech，按产业聚合，与IBB/XBI同主题"
+  },
+  {
+    "代码": "IDRV",
+    "名称": "iShares Self-Driving EV and Tech ETF",
+    "theme": "新能源车",
+    "is_trend_carrier": true,
+    "reason": "电动车与自动驾驶产业链，按产业聚合"
+  },
+  {
+    "代码": "IEO",
+    "名称": "iShares U.S. Oil & Gas Exploration & Production ETF",
+    "theme": "油气勘探",
+    "is_trend_carrier": true,
+    "reason": "油气勘探生产，与FTXN/XOP同主题"
+  },
+  {
+    "代码": "IYC",
+    "名称": "iShares U.S. Consumer Discretionary ETF",
+    "theme": "可选消费",
+    "is_trend_carrier": true,
+    "reason": "按产业聚合，与FDIS同主题"
+  },
+  {
+    "代码": "IYG",
+    "名称": "iShares U.S. Financial Services ETF",
+    "theme": "金融",
+    "is_trend_carrier": true,
+    "reason": "按产业聚合，与IYF/XLF同主题"
+  },
+  {
+    "代码": "POWR",
+    "名称": "iShares U.S. Power Infrastructure ETF",
+    "theme": "电网设备",
+    "is_trend_carrier": true,
+    "reason": "电力基础设施与电气设备，与智能电网/电网设备同主题"
+  },
+  {
+    "代码": "SRVR",
+    "名称": "Pacer Data & Infrastructure Real Estate ETF",
+    "theme": "数据中心REIT",
+    "is_trend_carrier": true,
+    "reason": "数据中心与通信基础设施REIT，驱动力是算力基建需求，按产业聚合"
+  }
+]

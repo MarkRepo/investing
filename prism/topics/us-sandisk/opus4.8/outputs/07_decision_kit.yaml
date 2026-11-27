@@ -3,86 +3,88 @@ variant: opus4.8
 topic_type: company
 display_name: SanDisk (SNDK, Nasdaq)
 ticker: US_SNDK
-generated: 2026-08-07T00:00:00Z
-data_freshness: 2026-08-06
+generated: 2026-11-23T00:00:00Z
+data_freshness: 2026-11-20
+data_freshness_basis: FQ1 FY27 财报/slides(2026-10-29) + TrendForce 2026-11-19 + 2026-11-20 收盘(拆后)
 
+# 全部为拆后口径(2026-11-19 收盘后 8:1 拆股)
 buy_box:
-  strong_buy_max: 550
-  accumulate_min: 550
-  accumulate_max: 850
-  hold_min: 850
-  hold_max: 1300
-  current_price: 1260.27
-  price_as_of: 2026-08-06
+  strong_buy_max: 58
+  accumulate_min: 58
+  accumulate_max: 77
+  hold_min: 77
+  hold_max: 84
+  current_price: 79.24
+  price_as_of: 2026-11-20
   current_zone: hold
 
 position_framework:
   position_tier: 试探
-  sizing_rationale: 商品周期股+命门1(NBM覆盖比例1/3-vs-60%)未公司披露+P/B13.5x周期高位;EV经05评审上修至中性(~0%,band -12%~+8%),现价大致公允,首仓为0系无安全边际(非看空),到试探区亦仅试探
+  sizing_rationale: 周期刚转向(TrendForce 1Q27转跌)、下行深度与NBM floor可执行性(担保仅覆盖floor收入17.6%)待2027验证、beta极高;概率加权$84(区间84-94)、现价年化+2.8%<4%现金门槛→观望首仓0;$77下分批首仓≤1.5%,FQ2(2027-01)RPO≥$80B且FQ3毛利指引≥75%后加至3%;强力档$58须同时过该事件闸门(价格触发=逆向选择)
   initial_max_pct: null
   full_max_pct: 4
-  add_ladder_prices: [850, 700, 550]
+  add_ladder_prices: [58, 68, 77]
   max_cluster_pct: 10
 
 valuation_models:
+  - name: scenario_path_dcf
+    label: 情景EPS路径DCF(FY27-31显式+终值回周期中枢,12%折现,拆后)
+    bull_fair_value: [150, 180]
+    base_fair_value: [90, 105]
+    bear_fair_value: [31, 60]
   - name: normalized_eps
-    label: 正常化/穿越周期EPS(中枢~$65-85) × 13-16x
-    bull_fair_value: [1800, 2200]
-    base_fair_value: [1000, 1300]
-    bear_fair_value: [600, 850]
-  - name: peer_multiple
-    label: 同业横比(vs Micron PE19.7x;纯NAND应折价但NBM/HBF溢价部分抵消)
-    bull_fair_value: [1600, 2200]
-    base_fair_value: [1000, 1400]
-    bear_fair_value: [650, 900]
+    label: 10年加权正常化EPS(合同期~$17/合同后~$5.5→$9-11) × 9-10x
+    bull_fair_value: [150, 170]
+    base_fair_value: [85, 105]
+    bear_fair_value: [40, 55]
   - name: pb_cycle_position
-    label: P/B周期位(现13.5x vs 周期底~1x;最硬看空信号)
-    bull_fair_value: [1200, 1700]
-    base_fair_value: [700, 1000]
-    bear_fair_value: [400, 600]
+    label: P/B周期位(FY28账面~$35 × 中周期2-3x;现5.0x)
+    bull_fair_value: [130, 150]
+    base_fair_value: [70, 105]
+    bear_fair_value: [30, 45]
 
 kill_criteria:
   - id: nand_contract_price_rollover
-    description: 连续2季TrendForce NAND合约价环比转跌,或SanDisk财报bit出货+ASP同时环比走弱、库存DIO续升
+    description: TrendForce 1Q27/2Q27 实际合约价连续2季环比转跌,且SanDisk ASP+bit出货同时环比走弱(11/19 已有预测、未兑现)
     status: pending
-    check_at: 2026-Q4
-  - id: nbm_customer_attrition
-    description: 任一大客户退出/削减NBM,或RPO环比下降
+    check_at: 2027-Q2
+  - id: nbm_renegotiation_or_attrition
+    description: 任何NBM修订/价格重开/客户流失披露,或RPO环比下降(Q1 $88.9B,FQ2跌破$80B即触发)→Bear权重上调、标准上沿降至~$65
     status: pending
     check_at: 2027-Q1
-  - id: nbm_coverage_thin_downgrade
-    description: 下修触发(转偏空)——10-K/电话会披露NBM覆盖仅~1/3(印证Morningstar)且floor毛利率<25%,正常化中枢下修
+  - id: floor_margin_breach
+    description: FQ3指引非GAAP毛利<75%(floor价下应~80%)→floor保护弱于模型
     status: pending
-    check_at: 2026-Q4
-  - id: nbm_coverage_thick_upgrade
-    description: 上修触发(转偏多)——披露覆盖≥1/2且floor毛利率≥40%(印证Bernstein侧),EV升至+8%以上,$900-1000即可建仓
+    check_at: 2027-Q1
+  - id: upgrade_to_consensus_path
+    description: 上修——FQ2 RPO不降+新签NBM+毛利指引≥80%,且TrendForce 1Q27实际合约价持平或上涨→改用贴共识版(标准上沿$86.5)
     status: pending
-    check_at: 2026-Q4
-  - id: samsung_countercyclical_capacity
-    description: 三星宣布逆周期加速扩产/YMTC制裁放松/CXMT提前放量,供给曲线右移
+    check_at: 2027-Q2
+  - id: supply_shock
+    description: CXMT量产NAND/三星逆周期加速扩产/2027行业capex上修超+27%,供给曲线右移
     status: pending
     check_at: 2027-Q2
 
 signposts:
-  - date: 2026-Q4
-    event: SanDisk FY2026完整10-K披露(NBM覆盖比例/floor毛利率线索/capex指引)
-    bull_signal: NBM覆盖≥1/2、floor毛利率≥40%、capex纪律
-    bear_signal: 覆盖仅~1/3、floor仅略高现货、非NBM占比大、顺周期扩产
-    triggered: null
-  - date: 2026-Q4
-    event: TrendForce Q4 2026 NAND合约价方向
-    bull_signal: 合约价维持正增长
-    bear_signal: 环比转跌(周期见顶铁证)
+  - date: 2027-01
+    event: SanDisk FQ2 FY27 财报(RPO/NBM数量与修订/FQ3毛利与营收指引)——最高优先事件闸门
+    bull_signal: RPO≥$88.9B、新签NBM、FQ3毛利指引≥80%
+    bear_signal: RPO跌破$80B、NBM修订披露、毛利指引<75%
     triggered: null
   - date: 2027-Q1
-    event: hyperscaler(微软/亚马逊/Google/Meta)FY2027 capex指引
-    bull_signal: capex增速维持高位
-    bear_signal: 增速大幅放缓(验证UBS 76%→25%→6%)
+    event: TrendForce 1Q27 NAND 合约价实际值
+    bull_signal: 持平或上涨(转跌预测落空)
+    bear_signal: 跌幅≥5%或spot续跌
     triggered: null
   - date: 2027-Q1
-    event: HBF(NAND+HBM,SK海力士MoU/OCP标准化)进展与首个量产客户
-    bull_signal: OCP标准化推进+获量产客户,结构性技术位坐实
-    bear_signal: 标准化停滞/无客户,HBF期权归零
+    event: hyperscaler FY2027 capex 指引 + 中国CSP eSSD去库存节奏
+    bull_signal: 北美capex上修、中国CSP库存去化快
+    bear_signal: 北美capex放缓、中国CSP续砍单
+    triggered: null
+  - date: 2027
+    event: HBF 送样与首个量产客户
+    bull_signal: 送样准时+获量产客户
+    bear_signal: 延期/无客户
     triggered: null
 
 cluster_tags: [ai-compute, memory-storage, nand-flash, semiconductor-cyclical, us-tech]
@@ -95,18 +97,21 @@ chain_links:
 
 honest_gaps:
   - ring: 4
-    kind: data-missing
-    note: NBM floor覆盖比例(Morningstar 1/3 vs Bernstein 60%)+绝对毛利率未公司披露,直接决定正常化EPS中枢落$65还是$100——命门1最后拼图,待FY26完整10-K;现被外部分析师区间夹住
-  - ring: 2
     kind: training-estimate
-    note: 穿越周期倍数13-16x为训练知识估算(存储改善后商品股),非精确锚
+    note: 终值毛利率(合同到期后周期中枢,Base 50-60%)为估算,约占V的1/3;升到65%则E约+$8
+  - ring: 3
+    kind: data-missing
+    note: NBM floor 绝对价位、volume flex 条款、客户是否含中国CSP均未披露;floor≈当前ASP 0.6x 系由RPO与80%毛利口径反推
+  - ring: 4
+    kind: data-missing
+    note: 2027 NAND下行深度只有TrendForce预测(1Q27 0~-5%),实际值待2027-Q1/Q2
 
 market_implied:
-  metric: implied_normalized_eps
-  value: 110
+  metric: implied_fy28_eps
+  value: 16
 
 my_vs_market_delta:
-  metric: implied_normalized_eps
-  my_value: 75
-  delta: "-32pct"
-  direction: short
+  metric: implied_fy28_eps
+  my_value: 16.4
+  delta: "+2.5pct"
+  direction: long

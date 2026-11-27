@@ -158,3 +158,12 @@ def test_render_dashboard_shows_stale_and_coverage():
     md = dashboard._render_dashboard([], [], banner)
     assert "过期持仓" in md and "pdd" in md and "贬压重来" in md
     assert "3/5" in md and "futu" in md and "xpev" in md
+
+
+def test_render_dashboard_header_has_last_updated_timestamp():
+    """dashboard 头部带页面级「最后更新」时间戳（YYYY-MM-DD HH:MM），供用户判断整页数据新旧。"""
+    import re
+    md = dashboard._render_dashboard([], [], None)
+    header = md.splitlines()[2]
+    assert header.startswith("> 最后更新：")
+    assert re.match(r"^> 最后更新：\d{4}-\d{2}-\d{2} \d{2}:\d{2}　", header), header

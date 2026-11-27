@@ -1,0 +1,357 @@
+slug: us-hims-hers
+display_name: Hims & Hers (HIMS, NYSE)
+type: company
+created: '2026-11-25T12:02:59.554799+00:00'
+status: active
+stage: 02-gather-materials
+canonical: true
+parent_topic: null
+monitoring_tier: dormant
+concepts: []
+scope:
+  geo: US
+  question: Hims & Hers (HIMS)，美股 deep 深度，不含期权/一级市场。复方 GLP-1 的监管红利在 2025-2026 被FDA
+    短缺名单终结 + Novo 终止合作/诉讼打断后，公司被迫从「低价复方减重药」转向品牌药合作、个性化剂型与男性/女性/心理健康订阅。核心赌注：现价是否已把转型失败充分定价——赌买/卖/中性？命门是复方退潮后订阅数与
+    ARPU 能否靠非减重业务守住、以及新增长引擎（品牌 GLP-1、TRT、皮肤、加拿大/英国）的单位经济;目标价区间与介入纪律的赌注是什么？
+  depth: deep
+  terminal: 买/卖/持有 + 期望收益(EV) + 目标价/介入纪律
+  ticker: US_HIMS
+  market: US
+  short_name: Hims & Hers
+  search_terms:
+  - HIMS 财报 指引
+  - Hims Hers GLP-1
+  - HIMS subscriber
+  - HIMS 目标价评级
+outputs_state:
+  00_primer:
+    version: 1
+    last_updated: '2026-11-25T14:30:54.367999+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-18d860
+    - mat-2ac6e7
+    - mat-32e736
+    - mat-529a3e
+    - mat-a3d079
+    - mat-a5fd27
+    - mat-b801fb
+    - mat-ecbdb8
+    - mat-f6f670
+    last_error: null
+    critic_passed: true
+  c_investment_case:
+    version: 3
+    last_updated: '2026-11-25T15:18:08.656280+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-18d860
+    - mat-2ac6e7
+    - mat-32e736
+    - mat-529a3e
+    - mat-7e867a
+    - mat-a3d079
+    - mat-a5fd27
+    - mat-b801fb
+    - mat-df9e72
+    - mat-ecbdb8
+    - mat-f6f670
+    last_error: null
+    critic_passed: true
+  07_decision_kit:
+    version: 3
+    last_updated: '2026-11-25T15:18:08.665343+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids: null
+    last_error: null
+  05-critic-review:
+    version: 1
+    last_updated: '2026-11-25T15:18:08.673763+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids: null
+    last_error: null
+parent_materials: []
+next_actions:
+- 说「prism 推进 us-hims-hers」回到 02-gather-materials，先跑 web-search prescan
+- critic 评审：单线承重：退出倍数缺前瞻锚。v3 已修正 base margin 8.5%、倍数 14x、公允价 $11.8、买入框 $11.1；仍需同业
+  NTM EV/EBITDA 与 churn/分品类拆分方可 approve。
+user_todos:
+- task: 2026Q3 10-Q 全文抽取：分部收入/毛利、应收出售、可转债与 Eucalyptus 对价
+  priority: P0
+  info_tier: public
+  addresses:
+  - K3
+  - K5
+  source_hint: https://www.sec.gov/Archives/edgar/data/1773751/000177375126000246/hims-20260930.htm
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 0
+  disposition: undecided
+  covered_by:
+  - mat-60c3c7
+- task: 2026Q3 财报电话会纪要/逐字稿：毛利率指引、Foundayo 上架节奏、营销预算
+  priority: P0
+  info_tier: half_public
+  addresses:
+  - K1
+  - K2
+  source_hint: ''
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  last_fetch_note: Q3 transcript 已获取（Motley Fool），毛利率/Foundayo/营销口径确认
+- task: 品牌 GLP-1 单位经济：Lilly/Novo 供货价、WAC 折扣、返点与库存归属
+  priority: P0
+  info_tier: hard
+  addresses:
+  - K3
+  source_hint: ''
+  status: pending
+  fetch_status: empty
+  fetch_attempts: 1
+  disposition: undecided
+  last_fetch_note: 已搜：公司未披露 weight-loss 收入/毛利拆分；供货条款不公开
+- task: FTC + 6 州诉讼案卷与同意令先例（negative-option/健康数据）
+  priority: P0
+  info_tier: public
+  addresses:
+  - K4
+  source_hint: https://www.ftc.gov/legal-library/browse/cases-proceedings/x260029-hims-hers-health-inc-ftc-v
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-79dddc
+  - mat-a5fd27
+  - mat-f6f670
+  last_fetch_note: FTC 案卷页 + 公司回应 + 六州追加已入库
+- task: Eucalyptus 交割 8-K/S-3：对价现金/股权比例与稀释幅度
+  priority: P1
+  info_tier: public
+  addresses:
+  - K5
+  source_hint: ''
+  status: pending
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  last_fetch_note: IR 公告：上限 $1.15B，交割现金约 $240M，其余递延/earn-out 可股权支付
+- task: 2027 卖方一致预期：revenue/adj EBITDA/EPS 与目标价明细
+  priority: P1
+  info_tier: half_public
+  addresses:
+  - K5
+  source_hint: ''
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  last_fetch_note: TIKR/Yahoo：2026 共识 EBITDA $294M、2027 约 $400M
+- task: 历史镜鉴：Teladoc/Livongo、Ro、WW、Peloton 与 Amazon Prime negative-option 案
+  priority: P1
+  info_tier: public
+  addresses:
+  - K4
+  - K5
+  source_hint: ''
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 2
+  disposition: undecided
+  covered_by:
+  - mat-529a3e
+  - mat-ecbdb8
+  last_fetch_note: Teladoc/Livongo + MMARW 平台vs分销框架 + 多头 CAC 深挖
+- task: 管理层资本配置史：Dudum 历次并购/增发/回购与兑现记录
+  priority: P1
+  info_tier: half_public
+  addresses:
+  - K5
+  source_hint: ''
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  last_fetch_note: Dudum 并购/减持记录已检索
+- task: 分品类订阅与 churn：核心四品类 vs 减重的新增占比与留存
+  priority: P0
+  info_tier: half_public
+  addresses:
+  - K2
+  source_hint: ''
+  status: pending
+  fetch_status: empty
+  fetch_attempts: 1
+  disposition: undecided
+  last_fetch_note: 已搜：公司仅披露总订阅数与 ARPU，无分品类拆分
+- task: 口服 GLP-1（Foundayo/orforglipron）定价、产能、HIMS 分成与上架节奏
+  priority: P1
+  info_tier: half_public
+  addresses:
+  - K3
+  - K1
+  source_hint: ''
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-2ac6e7
+  - mat-78a9ba
+  last_fetch_note: Lilly 新闻稿：2026-04-01 获批，$149 自付起
+- task: roadmap 需补 K6：thesis v2 升版后 K6 在 L4-hunting + tier-material 中未闭环
+  priority: P1
+  info_tier: public
+  addresses:
+  - K6
+  source_hint: auto-generated by set_thesis reverse-check (v2)
+  status: pending
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+suggested_drilldowns:
+- question: 补齐 HIMS 与同业（TDOC/GDRX/LFMD/AMZN）的 NTM 前瞻 EV/EBITDA 与卖方 2027 EBITDA 模型明细，给退出倍数一个前瞻锚
+  rationale: 05-critic 判定「单线承重」：目标价唯一承重维度是倍数，现仅有 TTM 口径
+  source: critic_weak_k
+  related:
+  - K5
+  - K6
+  priority: P0
+  status: open
+  suggested_at: '2026-11-25T15:18:08.677256+00:00'
+- question: 取订阅 cohort/churn 与分品类（减重 vs 核心四品类）收入毛利拆分
+  rationale: 命门 1/2 至今无法定性，是 margin 判断的最大缺口
+  source: critic_weak_k
+  related:
+  - K1
+  - K2
+  - K3
+  priority: P0
+  status: open
+  suggested_at: '2026-11-25T15:18:08.677256+00:00'
+- question: 核实 Eucalyptus $734M 对价的最终结算方式（8-K/S-3），确定用现金口径还是股权口径
+  rationale: 同一模型两种口径差 $1.1-1.5/股
+  source: critic_weak_k
+  related:
+  - K5
+  priority: P1
+  status: open
+  suggested_at: '2026-11-25T15:18:08.677256+00:00'
+monitoring:
+  enabled: false
+  cadence: daily
+critic:
+  verdict: request-more
+  summary: 单线承重：退出倍数缺前瞻锚。v3 已修正 base margin 8.5%、倍数 14x、公允价 $11.8、买入框 $11.1；仍需同业 NTM
+    EV/EBITDA 与 churn/分品类拆分方可 approve。
+  at: '2026-11-25T15:18:08.699074+00:00'
+  thesis_version: 2
+  next_stage: 02-gather-materials
+decomposition:
+  current_version: 0
+  last_updated: '2026-11-25T12:12:34.882211+00:00'
+  history:
+  - version: 0
+    stage_set_at: 00-research-pending
+    set_at: '2026-11-25T12:12:34.882224+00:00'
+    summary: 命门1=品牌GLP-1单位经济(中低):25%毛利还是负毛利获客; 命门2=减重钩子消失后核心业务CAC/留存是否被拖累(低); 命门3=股权稀释真实幅度(低)
+    convergence_status: open
+thesis:
+  current_version: 2
+  last_updated: '2026-11-25T15:18:08.610936+00:00'
+  history:
+  - version: 0
+    stage_set_at: 01-roadmap-pending
+    set_at: '2026-11-25T12:12:34.865605+00:00'
+    summary: 中性偏空(3/10)：监管与竞争把 HIMS 改造成营销驱动的低毛利分销平台，毛利率74%→57%未见底、订阅环比下滑、年内三砍指引；$14.74
+      对应 EV/EBITDA 16x 不便宜。公允价$11，买入框≤$10且须连续两季毛利率止跌。
+    prescan_status: partial
+    prescan_failure_reason: prescan 校准率 87%（13/15，含 0 条已覆盖跳过），低于满分但高于失败阈值 50%
+  - version: 0
+    stage_set_at: 01-roadmap-pending
+    set_at: '2026-11-25T12:15:16.418394+00:00'
+    summary: 中性(4/10)：HIMS 已被改造成营销驱动的低毛利分销平台，毛利率74%→57%、订阅环比-10.3万、年内三砍指引；但$14.74已把这些定价进去(概率加权$14.3)。不买不裸空，买入框≤$10或毛利率连续两季≥55%+订阅转正。
+    prescan_status: partial
+    prescan_failure_reason: prescan 校准率 87%（13/15）
+  - version: 1
+    stage_set_at: 05-critic-review
+    set_at: '2026-11-25T14:30:54.396811+00:00'
+    summary: 回避(3/10)：市场按街口共识定价（12x 隐含 2027 EBITDA $404M≈共识$400M，要求同比增长50%），我判 $285M(margin
+      7.5%)、低29%。无经营杠杆+指引三砍+净义务$1.39B杠杆股权。公允价$9.0(现金$8.0/股权$9.2/P-S$10.3)，买入框≤$8.5，>$11.5高估。
+    prescan_status: partial
+    prescan_failure_reason: prescan 校准率 87%（13/15）
+  - version: 2
+    stage_set_at: 05-critic-review
+    set_at: '2026-11-25T15:17:37.986834+00:00'
+    summary: 略贵(4/10)：现价$14.74已把"毛利见底+收入续增"定价进去，无安全边际。公允价$11.8($9.6-13.1)，买入框≤$11.1。看空主要押"倍数17.9x→14x"这一低信心假设，非"EBITDA会崩"；不裸空。
+    prescan_status: partial
+    prescan_failure_reason: prescan 校准率 87%（13/15）
+  - version: 2
+    stage_set_at: 05-critic-review
+    set_at: '2026-11-25T15:18:08.611074+00:00'
+    summary: 略贵(4/10)：现价$14.74已把"毛利见底+收入续增"定价进去，无安全边际。公允价$11.8($9.6-13.1)，买入框≤$11.1。看空主要押"倍数17.9x→14x"这一低信心假设，非"EBITDA会崩"；不裸空。
+    prescan_status: partial
+    prescan_failure_reason: prescan 校准率 87%（13/15）
+stage_history:
+- stage: 01-roadmap-pending
+  entered_at: '2026-11-25T12:13:17.942059+00:00'
+  exited_at: '2026-11-25T12:19:46.755485+00:00'
+  gap_snapshot:
+    uncovered_ks:
+    - K1
+    - K2
+    - K3
+    - K4
+    - K5
+    uncovered_ring_inputs:
+    - biz-moat-unit-econ
+    - mgmt-capital-alloc
+    - consensus
+    - bull-bear
+    - historical-mirror
+    autofetch_debt: 9
+    empty_pending_decision: 0
+- stage: 03-extracting
+  entered_at: '2026-11-25T12:19:46.755485+00:00'
+  exited_at: '2026-11-25T12:22:37.572604+00:00'
+  gap_snapshot:
+    uncovered_ks:
+    - K3
+    - K4
+    uncovered_ring_inputs:
+    - biz-moat-unit-econ
+    - consensus
+    - bull-bear
+    autofetch_debt: 0
+    empty_pending_decision: 2
+- stage: 04-synthesize
+  entered_at: '2026-11-25T12:22:37.572604+00:00'
+  exited_at: '2026-11-25T14:30:54.432428+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 2
+- stage: 05-critic-review
+  entered_at: '2026-11-25T14:30:54.432428+00:00'
+  exited_at: '2026-11-25T15:17:38.023647+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 2
+- stage: 01-roadmap-reopen
+  entered_at: '2026-11-25T15:17:38.023647+00:00'
+  exited_at: null
+  gap_snapshot:
+    uncovered_ks:
+    - K6
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 2

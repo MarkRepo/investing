@@ -1,0 +1,130 @@
+# roadmap.yaml — 研究路线图（workflow 01 生成）
+slug: us-hims-hers
+variant: opus5.5
+created: '2026-11-25'
+thesis_version: 0
+
+primer_scope: >-
+  DTC 远程医疗的商业模式（订阅+履约）、复方药 503A/503B 与 FDA 短缺名单机制、
+  GLP-1 价值链与原研自营 DTC、negative-option 订阅与 FTC 执法框架、
+  可转债/并购对价的每股稀释机制、DTC 订阅健康度五指标。背景交 00_primer。
+
+learning_track:
+  l3_debates:
+    - question: 品牌 GLP-1 对 HIMS 到底是"过路费生意（25%+ 毛利）"还是"负毛利获客"？这决定毛利率还有没有下探空间
+      source_hint: 10-K 分部披露、电话会措辞、Lilly/Novo 供货条款、LifeMD 同类披露
+      addresses: [K1, K3]
+    - question: 减重钩子消失后，核心四品类（性健康/脱发/皮肤/心理）能否独立支撑新增？CAC 是否系统性上升？
+      source_hint: 分品类订阅与 CAC、营销费用/新增订阅比、第三方流量数据
+      addresses: [K2]
+    - question: 2027 调整后 EBITDA 是 street 的 $400M 还是我 basе 的 $304M？差在 margin 扩张能否兑现
+      source_hint: 卖方模型、公司 margin 桥、Q4 指引隐含值
+      addresses: [K5]
+    - question: FTC + 6 州诉讼会不会动到 negative-option 计费这个地基？罚款与整改的量级
+      source_hint: 起诉书、Amazon Prime 案先例、州 AG 联合行动
+      addresses: [K4]
+    - question: 国际化（Eucalyptus/Zava）是第二增长曲线，还是低毛利收入摊薄 + 商誉风险？
+      source_hint: Eucalyptus 交割文件、澳洲/英国/德国单位经济、Teladoc/Livongo 镜鉴
+      addresses: [K5]
+
+  l4_hunting:
+    - question: 2026Q4 与 2027Q1 毛利率能否连续两季站在 55% 以上？市场当前隐含的是继续下滑还是止跌？
+      addresses: [K1]
+      search_keywords: [HIMS gross margin Q4, branded GLP-1 margin, 毛利率 指引]
+      source_hint: 季报 + 电话会 + 卖方 margin 模型
+    - question: 美国订阅数能否在 2027Q1 回到 2.85M 以上（Q4 CFO 已预告仍逆风）？
+      addresses: [K2]
+      search_keywords: [HIMS subscribers Q4 2026, net subscriber additions, 订阅 环比]
+      source_hint: 季报 Key Business Metrics + 第三方 App/流量数据
+    - question: 公司或供应链是否披露 weight-loss 收入/毛利拆分，证实该品类毛利率 ≥25%？
+      addresses: [K3]
+      search_keywords: [HIMS weight loss revenue share, Lilly supply terms, 减重 毛利]
+      source_hint: 10-K 分部、Lilly/Novo 合同、LifeMD 对比披露
+    - question: FTC 案的下一步——是否进入同意令谈判、是否涉及民事罚款、是否强制改取消流程？
+      addresses: [K4]
+      search_keywords: [Hims FTC consent order, negative option ruling, FTC 罚款]
+      source_hint: FTC 案卷 docket、法院排期、Amazon Prime 案判决
+    - question: FY2027 EBITDA 落在 $304M（我）还是 $400M（street）？对应合理倍数是多少？
+      addresses: [K5]
+      search_keywords: [HIMS 2027 EBITDA consensus, HIMS forward multiple, 目标价 下修]
+      source_hint: 卖方模型汇总、TIKR/MarketScreener 一致预期
+
+material_priority:
+  tier1:
+    - title: Hims & Hers 2026Q3 10-Q（分部/应收出售/可转债/Eucalyptus 对价）
+      type: quarterly-report
+      ticker: HIMS
+      source: SEC EDGAR
+      why: 毛利率拆分、递延对价与稀释口径的唯一一手来源
+      addresses: ['K1', 'K3', 'K5']
+    - title: Hims & Hers 2025 10-K（全年分部、风险因素、复方合规）
+      type: annual-report
+      ticker: HIMS
+      source: SEC EDGAR
+      why: 复方业务历史规模与风险披露基线
+      addresses: ['K1', 'K3']
+    - title: 2026Q3 财报电话会逐字稿（毛利率指引、Foundayo 上架、营销预算）
+      type: web-article
+      source: Motley Fool / IR
+      why: 管理层对 margin 拐点与订阅逆风的原话，是 K1/K2 的直接证据
+      addresses: ['K1', 'K2']
+    - title: Lilly Foundayo（orforglipron）FDA 获批与定价公告
+      type: policy
+      source: Lilly IR
+      why: $149/$25/$50 三档定价决定减重市场扩容与 HIMS 的分销毛利
+      addresses: ['K3', 'K1']
+    - title: FTC v. Hims & Hers 起诉书 + 六州追加
+      type: policy
+      source: ftc.gov
+      why: K4 的诉由、救济请求与时间表
+      addresses: ['K4']
+  tier2:
+    - title: Eucalyptus 收购协议与交割 8-K（现金 $240M + 递延/earn-out）
+      type: policy
+      source: HIMS IR / SEC
+      why: 稀释与现金支出测算
+      addresses: ['K5']
+    - title: 2027 卖方一致预期汇总（revenue / adj EBITDA / EPS）
+      type: sell-side-note
+      source: TIKR / MarketScreener / MarketBeat
+      why: 校准我的 base 与 street 的 $400M 分歧
+      addresses: ['K5']
+    - title: Teladoc/Livongo 并购减值复盘
+      type: industry-research
+      source: Business Insider / Teladoc filings
+      why: 环⑤ 历史镜鉴：并购驱动增长的远程医疗如何被重估
+      addresses: ['K5']
+    - title: 分品类订阅与 churn 第三方数据（Consumer Edge / Similarweb / App 数据）
+      type: data
+      source: 第三方数据商公开摘要
+      why: 公司不拆品类，只能用外部代理指标验证 K2
+      addresses: ['K2']
+  tier3:
+    - title: HIMS 深度多头/空头报告（Substack / 卖方）
+      type: sell-side-note
+      source: rscapital.substack.com 等
+      why: 反方论据与不同估值框架
+      addresses: ['K1', 'K5']
+    - title: 管理层资本配置史（Dudum 并购、增发、减持）
+      type: data
+      source: Form 4 / 8-K / 招股书
+      why: 环① 治理与资本配置折价
+      addresses: ['K5']
+
+key_risks_to_monitor:
+  - 毛利率跌破 52%（bear 触发）
+  - FTC 同意令强制修改取消流程 → churn 上升
+  - Eucalyptus 对价以股权支付导致稀释 >10%
+  - 美国订阅数连续第三个季度环比下滑
+  - 可转债转股价 $29.53 在股价回升时的稀释
+
+analogies_to_study:
+  - case: Teladoc / Livongo（美国远程医疗，2020-2022）
+    similar: 并购驱动收入增长 + 高估值成长股叙事
+    different: Teladoc 是 B2B2C 保险付费，HIMS 是纯自费 DTC，定价权不同
+  - case: WW International（美国减重订阅，2018-2024）
+    similar: 单一减重钩子 + 订阅制 + GLP-1 冲击
+    different: WW 无处方权与药房，HIMS 有履约与处方能力
+  - case: Amazon Prime negative-option（美国，2023-2025 FTC 案）
+    similar: 取消流程与自动续费的执法框架与整改先例
+    different: Amazon 体量与政治资源远大于 HIMS

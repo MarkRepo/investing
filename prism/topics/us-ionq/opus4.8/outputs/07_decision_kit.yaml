@@ -3,100 +3,98 @@ variant: opus4.8
 topic_type: company
 display_name: IonQ (IONQ, NYSE)
 ticker: NYSE_IONQ
-generated: 2026-08-06T00:00:00Z
-data_freshness: 2026-Q2
+generated: 2026-11-25T00:00:00Z
+data_freshness: 2026-Q3
 
 buy_box:
-  strong_buy_max: 18
-  accumulate_min: 18
-  accumulate_max: 26
-  hold_min: 26
-  hold_max: 42
-  current_price: 39.93
-  price_as_of: 2026-08-05
+  strong_buy_max: 14
+  accumulate_min: 14
+  accumulate_max: 21.3
+  hold_min: 21.3
+  hold_max: 33
+  current_price: 22.4
+  price_as_of: 2026-11-24
   current_zone: hold
 
 position_framework:
-  position_tier: 试探
-  sizing_rationale: EV≈+4.3%(上行概率上修4-8pt即达+7~+11%试探做多区,是最敏感杠杆) + 05-critic重写后承认原估值用错尺子(增长尺子模型G地板$23,现价离G-bull $36仅11%) + 盈利质量未证(GM停25%,判成熟vs增长尺子谁对的决定性证据=Q2 10-Q分部毛利待披露) + 主题股高波动/squeeze尾部 + 管理层资本运作型——方向温和看空但edge薄、离转多仅一两个signpost,不建多仓也不裸空
-  initial_max_pct: null
+  position_tier: 观察
+  sizing_rationale: '现价 $22.40 = 两条基本面中轴(A SOTP $23.2 / B 合并EV/S $22.7)本身，概率加权公允 $23.0、EV 仅 +2.9%，低于用户规则门槛(现金 4.0% + 4pt = 年化 8%)，故 current_zone=hold 而非 accumulate——不因"四态框无试探档"就拉宽 accumulate 覆盖现价。下方有四道托底($7.99/股现金 + RPO $1.2B + 2027 产能售罄 + DARPA Stage C)，上方受制于每半年一次大额增发(4个月股本+24%)、CFO 突换原因不明、利率加息重启(10Y 5.15%)与板块去泡沫。$21.3 是"刚好过门槛"的价格。'
+  initial_max_pct: 1
   full_max_pct: 2
-  add_ladder_prices: [26, 18, 13]
-  max_cluster_pct: 10
+  add_ladder_prices: [21, 18, 14]
+  max_cluster_pct: 6
 
 valuation_models:
-  - name: reverse_multiple_regression
-    label: 成熟倍数回归(可信有机营收×15-30x fwd P/S;与B共用成熟尺子·非独立)
-    bull_fair_value: [20, 23]
-    base_fair_value: [11, 13]
-    bear_fair_value: [4, 6]
-  - name: base_plus_option
-    label: 基本盘+期权价值拆解(FTQC成功概率12-18%;基本盘腿与A同尺子)
-    bull_fair_value: [21, 23]
-    base_fair_value: [12, 14]
-    bear_fair_value: [4, 6]
-  - name: rpo_growth_adjusted_floor
-    label: RPO-aware增长调整地板锚(半独立·与A同机器同营收基·G-base≡A-bull;真实贡献=RPO托底bear把地板从$5抬到$11)
-    bull_fair_value: [32, 36]
+  - name: sotp_segment_sum
+    label: SOTP 分部加总(Platform FY27E × 9-20x + SkyWater FY27E × 1.5-3.5x + 净现金 $3.0B)·主模型
+    bull_fair_value: [33, 35]
     base_fair_value: [22, 24]
-    bear_fair_value: [10, 12]
+    bear_fair_value: [14, 16]
+  - name: consolidated_ev_s
+    label: 合并 EV/S 增长调整(FY27E $940M × 4.5-11x + 净现金)·交叉验证=A基几乎重合
+    bull_fair_value: [30, 33]
+    base_fair_value: [21, 23]
+    bear_fair_value: [13, 15]
+  - name: rpo_cash_floor
+    label: RPO/现金地板锚(RPO $1.2B × 折算 0.6-0.7 × 3-4x + 净现金)·下行硬地板
+    bull_fair_value: [16, 18]
+    base_fair_value: [13, 14]
+    bear_fair_value: [10, 11]
   - name: peer_cross_section
-    label: 同业横截面(主题溢价维持,IONQ相对最便宜)
-    bull_fair_value: [55, 60]
-    base_fair_value: [40, 44]
-    bear_fair_value: [22, 26]
+    label: 同业横截面(RGTI 203x/QBTS 194x/QNT ~300x vs IONQ 27x；主题溢价情景)
+    bull_fair_value: [38, 42]
+    base_fair_value: [26, 30]
+    bear_fair_value: [17, 19]
 
 kill_criteria:
+  - id: q4_platform_growth
+    description: Q4'26 + FY2027 初始指引显示 Platform 增速 ≥40% 且合并毛利不再低于 20% → base 上修、EV 转正到可买区(配合价格 ≤$21)
+    status: pending
+    check_at: 2027-02
+  - id: delivery_gap
+    description: Q4'26 营收 miss 指引下沿，或明确出现系统交付延期(Rigetti 3Q26 已演示) → 下调至 A-bear $15
+    status: pending
+    check_at: 2027-02
+  - id: another_mega_raise
+    description: 6 个月内再宣布 ≥$1.5B 股权融资且发行价 <$25 → 每股价值下修一档、bear 权重上调
+    status: pending
+    check_at: rolling
+  - id: cfo_red_flag
+    description: 新 CFO(Gary Merrill, 12月初到岗)首季出现会计口径调整/重述/审计保留意见 → 立即作废本 case
+    status: pending
+    check_at: 2027-Q1
   - id: logical_qubit_demo
-    description: 交付经独立/同行评审的数十逻辑比特below-threshold纠错demo(K3兑现)→kill空头转中性/看多
+    description: 交付经独立评审的数十逻辑比特 below-threshold demo → 上修 bull 权重(不改 12 个月结论；对手 Quantinuum 已 48 逻辑比特)
     status: pending
     check_at: 2027
-  - id: gross_margin_floor_falsified
-    description: 【最早证伪点·看空独柱】Q2完整10-Q分部毛利显示Tempo/QCaaS云部署增量毛利健康(>50%)、24.9%整体毛利主因硬件lumpy拖累→"25%是稳态"被证伪、"投资期谷底"被证实→看空唯一承重柱塌,回避翻多。无需等两季数据,最低成本翻案触发
+  - id: rate_regime_relief
+    description: 联储停止加息 + 10Y 回落至 4.5% 以下 → 模型 F 权重上修，可容忍更高买价
     status: pending
-    check_at: 2026-Q3
-  - id: organic_margin_quality_turn
-    description: 有机经常性商业营收(剔一次性硬件)连续两季>$120M年化且毛利率回升至35%+(K1质量腿/K3兑现)→kill空头。Q2有机已证高增,焦点转质量能否跟上
-    status: pending
-    check_at: 2026-Q4
-  - id: skywater_integration
-    description: SkyWater整合顺利+半导体基产能2027 H1如期commissioning→kill空头转看多
-    status: pending
-    check_at: 2027-H1
-  - id: big_miss_theme_retreat
-    description: 某季营收大幅miss上调后指引+毛利进一步恶化+主题资金退潮(板块ETF转负)+再启大额ATM→转看空/参与做空
-    status: pending
-    check_at: 2026-Q3
+    check_at: rolling
 
 signposts:
-  - date: 2026-08-05
-    event: Q2 2026 财报
-    bull_signal: 有机拆分佳/毛利率回升/上调FY指引/客户集中度下降
-    bear_signal: 有机成色差/毛利续恶化(<24%)/客户更集中/烧钱加速
-    triggered: bull_and_bear_mixed
-    outcome: 有机+132%超100%指引+RPO+297%+上调指引至280-290M(利空看空方);但毛利停24.9%未回升+调整后EBITDA-120.3M翻3倍+(利多看空方)。净效应=看空最强论据(增长靠买)被部分证伪,强度3/10→2/10
-  - date: 2026-Q3
-    event: Q2 2026 完整10-Q(收入disaggregation+分部毛利+客户集中度)
-    bull_signal: QCaaS经常性占比升/分部毛利健康/有机高质量
-    bear_signal: 有机增长全是一次性硬件部署/QCaaS毛利仍低
+  - date: 2027-02
+    event: Q4'26 财报 + FY2027 初始指引
+    bull_signal: Platform 2027 指引 ≥$500M / 合并毛利企稳 ≥20% / 不再增发 / Q4 达指引上沿
+    bear_signal: 指引低于共识 $874M / 毛利再降 / 同时宣布融资 / 交付延期
+    triggered: null
+  - date: 2026-12
+    event: Reagan National Defense Forum(12/4-5) + Quantinuum 解禁
+    bull_signal: DARPA Stage C 转正式合同 / QNT 稳价
+    bear_signal: 无进展 / QNT 崩盘拖累板块
     triggered: null
   - date: 2027-H1
-    event: SkyWater整合+客户commissioning
-    bull_signal: 半导体基产能如期兑现/垂直整合成
-    bear_signal: 跨行业整合受阻/延期/再消耗现金
+    event: SkyWater 半导体基产能 commissioning
+    bull_signal: 如期兑现、垂直整合成立
+    bear_signal: 延期/超支/商誉减值
     triggered: null
-  - date: 2026
-    event: Quantinuum IPO 定价落地
-    bull_signal: '>$20B高估值抬高离子阱板块锚'
-    bear_signal: 相近/更低P/S定价+技术公认更强→压制IONQ估值
-    triggered: null
-  - date: 2026
-    event: 逻辑比特里程碑/256-比特系统演示
-    bull_signal: 含逻辑比特/纠错系统级独立评审实测
-    bear_signal: 仅物理比特单指标/延期
+  - date: 2026-2027
+    event: 逻辑比特里程碑 / 256+ 比特系统
+    bull_signal: 独立评审逻辑比特实测
+    bear_signal: 继续缺席、对手领先扩大
     triggered: null
 
-cluster_tags: [quantum-computing, thematic-momentum, us-tech, trapped-ion]
+cluster_tags: [quantum-computing, thematic-momentum, us-tech, trapped-ion, foundry]
 
 chain_links:
   rings_present: [1, 2, 3, 4, 5, 6]
@@ -107,21 +105,21 @@ chain_links:
 honest_gaps:
   - ring: 1
     kind: data-missing
-    note: Q2完整10-Q收入disaggregation+分部毛利未出——判"有机132%加速是否高质量(经常性vs一次性硬件)"的最后一块,现成一手件待发布
+    note: CFO Inder Singh 11/13 即刻离任的真实原因未披露，公司仅称"leadership evolution"——这是本版最大单一不确定，无法证伪任何解读
   - ring: 2
     kind: data-missing
-    note: Quantinuum IPO最终定价未落地,K4估值对标关键变量待补(post-Q2 consensus已现采:PT $70.71/Moderate Buy,街面仍站主题溢价世界观)
+    note: Quantinuum(QNT)最新精确市值未取(约 $9-10B 按 $35-40 × 261M 股)；另 FY2027 公司自身指引尚未发布，共识 $874.13M 为卖方数字
   - ring: 3
     kind: data-missing
-    note: 无独立同行评审的逻辑比特实测+SkyWater整合兑现待验证,K3技术兑现待观察
+    note: 无独立同行评审的逻辑比特实测(IonQ)，且对手 Quantinuum 已演示 48 逻辑比特——技术叙事处于相对下风
 
 market_implied:
-  metric: implied_fwd_ps
-  value: 52
+  metric: ev_s_fy2027
+  value: 7.6
 
 my_vs_market_delta:
-  metric: implied_fwd_ps
-  my_value: 35
-  delta: -17x
-  direction: short
-  note: 重写后用增长调整尺子(模型G 30-40x)而非成熟尺子(15-25x)——delta由原-30x收窄至-17x,即"温和高估~30-40%"而非"该腰斩"。成熟尺子下my_value仍为20/delta-32x,但那把尺子对hypergrowth系统性偏低
+  metric: ev_s_fy2027
+  my_value: 8.0
+  delta: 0.4
+  direction: neutral
+  note: 倍数上我几乎不与市场分歧(与 v4 的 30-40% 差距根本不同)。真正分歧在概率分配——市场几乎不给"再融资+增速断档"权重(全街 PT $54)，我给 20%+8%。EV +2.9%，不够 8% 门槛，等 $21.3 以下。

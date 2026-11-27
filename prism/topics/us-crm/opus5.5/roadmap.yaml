@@ -1,0 +1,154 @@
+# roadmap.yaml — 研究路线图 (workflow 01)
+slug: us-crm
+variant: opus5.5
+created: '2026-09-24T00:00:00Z'
+thesis_version: 0
+
+# L1/L2 已坍缩（S2）：背景理解层全权交给 00_primer
+primer_scope: >
+  primer 该覆盖：Salesforce 的收入模型（席位×版本×云、多年期年付）与 FY27 新业务口径（Agentforce Apps /
+  Data 360 & Headless & Other / Slack / Informatica）；RPO/cRPO/NNAOV/ARR/AWU 的定义与各自可被口径、并表、汇率
+  美化的地方；CRM 作为 system of record 的切换成本机理；AI agent 对席位计费的四种力量（席位压缩 / 单价升级 /
+  消费计费 / 按结果计费）；Agentforce 三种计价 vs AI-native 按结果计价；数据层产品地图（Data 360 / Informatica /
+  MuleSoft / Headless 360 / Claudeforce-AIforce）；GAAP vs non-GAAP 与经常性 EPS 的自算方法；ASR 机制与举债回购的
+  财务后果；竞争地图（Microsoft / ServiceNow / HubSpot / Oracle / SAP / Sierra / Decagon）；并购史与 2023 激进投资者事件；
+  Siebel→Salesforce 的本地→云迁移时序。
+
+learning_track:
+  l3_debates:
+    - question: cRPO +14% 到底是 AI 带动的需求再加速，还是 Informatica 并表（约 3-4pt）+ 大单/多年期合同提前签约 + 汇率的叠加？剥离后有机 cRPO 是 ~10% 还是 ~12%？分歧落点在"有机 NNAOV"。
+      source_hint: Q1/Q2 FY27 电话会（已入库 mat-978d39 / mat-d4d38a）+ 10-Q MD&A RPO 附注 + 卖方有机拆解
+    - question: 席位压缩是"尚未发生"还是"被多年期合同滞后 1-3 年"？Salesforce 自己砍 4,000 客服岗是示范效应还是个案？共识在 Q2 后转向"熊市论被杀死"，可能错在把订单滞后当成需求韧性。
+      source_hint: CIO 调研 + 招聘数据 + Siebel 历史时序 + 10-K 风险因素中关于席位的表述
+    - question: Agentforce ARR $1.5B+ / 组合 ARR $3.9B 的口径扩大（Q2 起并入 Slackbot、Headless 360）是否在制造"AI 收入"幻觉？真正新增、非从旧 SKU 迁移的 AI 收入有多大？
+      source_hint: 电话会问答 + 定价材料 + Agentforce One / for Apps 席位包的 SKU 迁移说明
+    - question: 14x 前瞻 P/E 是真便宜还是会计便宜？剔除约 $2.6B 投资收益、计入 $25B 举债 ASR 的利息与 SBC（约 9% 营收）后，经常性 EPS 与 SBC 调整后 FCF yield 是多少？
+      source_hint: 10-Q 其他收入 / 利息费用附注 + 投资者日框架 + 票据发行公告（mat-06ab32）
+    - question: 一年三笔并购（Informatica $8B / Fin $3.6B / Contentful）+ 举债回购，是"AI 时代必要的数据与 agent 能力补齐"，还是 2023 年激进投资者之前"用并购买增长"的旧剧本复辟？
+      source_hint: 资本配置史材料（mat-c7fbd8 / mat-0f264a）+ proxy 薪酬指标 + 并购后分业务增速
+
+  l4_hunting:
+    - question: H2 FY27 有机营收再加速能否兑现（剔除 Informatica / Fin / Contentful 后 ≥9-10%）？Q3 指引 +11-12% 含 4pt+ Informatica，隐含有机约 7-8%——市场是否已按"再加速"定价？
+      addresses: [K1]
+      search_keywords: [Salesforce organic revenue growth, Salesforce ex-Informatica growth, CRM second half reacceleration]
+      source_hint: Q3 FY27 财报（2026-12 初）+ 卖方有机拆解
+    - question: 「Agentforce Apps」（核心应用云）按 CC 增速 Q1 7% / 上季 6%——Q2 是多少？是否出现改善或继续放缓？客服云是否先行恶化？
+      addresses: [K2]
+      search_keywords: [Agentforce Apps growth, Salesforce core clouds growth, Service Cloud growth 2026]
+      source_hint: 10-Q 分业务收入表 + Q2 电话会
+    - question: Agentforce ARR 的口径迁移有多大？若按旧口径，Q2 FY27 Agentforce ARR 同比增速是多少？Q4 FY27 能否守住 >100%？
+      addresses: [K3]
+      search_keywords: [Agentforce ARR definition change, Agentforce ARR growth, Slackbot Headless 360 ARR]
+      source_hint: Q2 电话会 CFO 口径说明 + 卖方 note
+    - question: FY28 一致预期（营收 / 有机增速 / non-GAAP EPS / FCF）是多少？相对管理层 FY30 $63B+ 路径是保守还是激进？FY28 指引（2027-02）的市场门槛在哪？
+      addresses: [K4]
+      search_keywords: [Salesforce fiscal 2028 estimates, CRM FY28 EPS consensus, Salesforce FCF 2028 forecast]
+      source_hint: stockanalysis / TIKR / 卖方投资者日后 note
+    - question: $25B ASR 最终结算（2026-10）后实际股本减少多少？债务利息每年多少？管理层薪酬是否与每股指标挂钩（激励扭曲风险）？还有无新的大额并购信号？
+      addresses: [K5]
+      search_keywords: [Salesforce ASR final settlement, Salesforce senior notes interest, Salesforce proxy compensation metrics]
+      source_hint: 8-K ASR 结算 + DEF 14A 薪酬讨论 + 并购新闻
+
+material_priority:
+  tier1:
+    - title: Salesforce FY26 10-K（2026-03-02，已切 Item 1/1A/7/7A/8）
+      type: annual-report
+      ticker: CRM
+      source: SEC EDGAR（已入库 mat-a12354）
+      why: 分业务收入、RPO 附注、风险因素、并购会计、债务与回购——环①/② 基础
+      addresses: [K1, K2, K5]
+      rings: [financial-arc, biz-moat-unit-econ]
+    - title: Salesforce Q2 FY27 10-Q（2026-08-27）
+      type: quarterly-report
+      ticker: CRM
+      source: SEC EDGAR（已入库 mat-4a7487）
+      why: 最新分业务口径、Informatica 贡献、ASR 与票据、投资收益
+      addresses: [K1, K2, K4, K5]
+      rings: [financial-arc, biz-moat-unit-econ]
+    - title: Q1 / Q2 FY27 财报电话会全文
+      type: sell-side-note
+      source: Motley Fool / q4cdn（已入库 mat-978d39 / mat-d4d38a）
+      why: 有机增速、ARR 口径、NNAOV 管理层表述
+      addresses: [K1, K3]
+    - title: Dreamforce Investor Day 2026 演示 + 8-K 附件
+      type: industry-research
+      source: q4cdn / SEC（已入库 mat-0983f9 / mat-eed673）
+      why: FY30 $63B+ 财务框架与资本回报承诺——环④ EV 输入
+      addresses: [K4, K5]
+      rings: [consensus]
+    - title: 卖方一致预期与目标价流水
+      type: data
+      source: stockanalysis / TIKR / MarketScreener（已入库 mat-362c65 / mat-a91774 / mat-f9544e）
+      why: 环② 反推对照基准
+      addresses: [K4]
+      rings: [consensus]
+  tier2:
+    - title: 2026 DEF 14A 委托书（高管薪酬指标、董事会结构、关联交易）
+      type: annual-report
+      ticker: CRM
+      source: SEC EDGAR
+      why: A 合同 mgmt-capital-alloc 的"激励治理"项，00 未收；验证薪酬是否绑定每股指标
+      addresses: [K5]
+      rings: [mgmt-capital-alloc]
+    - title: Q3 / Q4 FY26 电话会（口径切换前后的分业务增速与 Agentforce ARR 旧口径基数）
+      type: sell-side-note
+      source: Motley Fool / q4cdn
+      why: 建立 Agentforce ARR 与核心云增速的旧口径时间序列，拆解口径迁移
+      addresses: [K2, K3]
+    - title: 有机增速 / 口径拆解的卖方或独立分析（剔除 Informatica 后的营收与 cRPO）
+      type: sell-side-note
+      source: 卖方 note 转载 / 独立研究
+      why: L3-1 与 K1 的直接证据
+      addresses: [K1, K3]
+    - title: 多空深度（已入库 mat-a975fe / mat-670220 / mat-0c702d / mat-86fe55 / mat-a8f9ef）
+      type: sell-side-note
+      source: Seeking Alpha / TIKR / 独立长文
+      why: 环④ 多空交锋
+      addresses: [K2, K4]
+      rings: [bull-bear]
+    - title: 资本配置史 + $25B 票据条款（已入库 mat-c7fbd8 / mat-0f264a / mat-129398 / mat-e7b3a0 / mat-06ab32）
+      type: industry-research
+      source: The CFO / BI / GeekWire / IR
+      why: 环① 资本配置 + 命门3
+      addresses: [K5]
+      rings: [mgmt-capital-alloc]
+  tier3:
+    - title: Oracle / SAP 云迁移期估值压缩与订单滞后复盘
+      type: industry-research
+      source: 历史报道 / 长文复盘
+      why: 第二个历史镜鉴（00 只收到 Siebel），喂环⑤
+      addresses: [K2]
+      rings: [historical-mirror]
+    - title: Fin（Intercom）与 Contentful 交易经济学（收购价 / ARR / 增速 / 倍数）
+      type: industry-research
+      source: 公司公告 / Constellation / The Information 转载
+      why: 评估并购纪律与 FY27 指引中 $200M 并购贡献的来源
+      addresses: [K1, K5]
+      rings: [mgmt-capital-alloc]
+    - title: 历史估值区间与 peer 估值（已入库 mat-57d7f3 / mat-df0f34 / mat-f23d58 / mat-bed04c）
+      type: data
+      source: FinanceCharts / Public / GuruFocus
+      why: 环② 估值水位
+      addresses: [K4]
+      rings: [valuation-percentile]
+
+key_risks_to_monitor:
+  - 核心应用云（Agentforce Apps）CC 增速跌破 6%
+  - Agentforce ARR 口径再次扩大或停止披露
+  - 软件板块二次传染（如 ServiceNow / Workday 暴雷）
+  - 再宣布 >$5B 收购；ASR 结算后股本减少 <10%
+  - AI-native 客服 agent（Sierra / Decagon）或模型厂商原生 agent 抢下 Salesforce 大客户的公开案例
+
+analogies_to_study:
+  - name: Siebel Systems 2001-2005（美国 CRM，本地→SaaS 迁移）
+    logic: 龙头在颠覆期订单与收入滞后于客户流失，管理层用并购与成本削减维持利润，估值先于财务崩塌
+    limits: Siebel 缺少自己的云产品，Salesforce 已有 Agentforce 与数据层；且 Siebel 当年 IT 预算整体收缩
+    todo: 已入库 mat-4a24bf / mat-ca2be7
+  - name: Oracle / SAP 2012-2018（本地→云迁移期）
+    logic: 在位者转向新计费模式时，收入增速先降后升、估值压缩数年；成功转型者最终重估
+    limits: 迁移是许可证→订阅（收入单价上升），而 agent 化可能是席位→消费（单价路径不确定）
+    todo: tier3 Oracle / SAP 复盘
+  - name: IBM 2012-2020（用回购与并购维持每股指标）
+    logic: 有机增长停滞时用举债回购抬 EPS、用并购补收入，股价长期跑输
+    limits: IBM 的有机增长为负，Salesforce 仍有约 8% 的有机增长和 34% 利润率
+    todo: 由训练知识在环⑤ 粗述，标"镜鉴待补实证"

@@ -1,0 +1,514 @@
+slug: us-coreweave
+display_name: CoreWeave (US CRWV)
+type: company
+created: '2026-11-18T15:13:28.673586+00:00'
+status: active
+stage: 05-critic-review
+canonical: true
+parent_topic: null
+monitoring_tier: dormant
+concepts: []
+scope:
+  geo: US
+  question: CoreWeave (deep/US/GPU 云算力租赁)：赌 AI 训练与推理算力租赁的成长能否覆盖高杠杆债务与 GPU 折旧——买/卖/持有
+    + EV + 目标价；核心命门=超大厂自建算力对租赁需求的挤压、客户集中度(微软/OpenAI)、GPU 残值与再融资成本
+  depth: deep
+  terminal: 买/卖/持有 + 期望收益(EV) + 目标价/介入纪律
+  ticker: US_CRWV
+  market: US
+  short_name: CoreWeave
+  search_terms:
+  - GPU 云租赁
+  - 客户集中度
+  - GPU 折旧残值
+  - 债务杠杆
+outputs_state:
+  00_primer:
+    version: 1
+    last_updated: '2026-11-20T05:11:52.021393+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-0a8506
+    - mat-0ab2c5
+    - mat-13f9f3
+    - mat-1da566
+    - mat-1fc965
+    - mat-271d68
+    - mat-338df3
+    - mat-41d110
+    - mat-468689
+    - mat-47d7c0
+    - mat-56ccff
+    - mat-5896b6
+    - mat-5aa330
+    - mat-66a6dd
+    - mat-6bd4f6
+    - mat-6d7df9
+    - mat-83b468
+    - mat-8ce6a4
+    - mat-8d546d
+    - mat-90b804
+    - mat-91b3bc
+    - mat-9523be
+    - mat-998107
+    - mat-9cc9d8
+    - mat-9d9f85
+    - mat-a86a4f
+    - mat-ae829a
+    - mat-af3843
+    - mat-b1d444
+    - mat-b26b2a
+    - mat-b48f14
+    - mat-bb8622
+    - mat-c39514
+    - mat-c6b319
+    - mat-cc5ca9
+    - mat-cf633f
+    - mat-d9e614
+    - mat-df3bf0
+    - mat-e2bd36
+    - mat-e5b9c3
+    - mat-ec4780
+    - mat-f362ae
+    - mat-f86d0e
+    - mat-fac6fa
+    - mat-ff1985
+    last_error: null
+    critic_passed: true
+  c_investment_case:
+    version: 2
+    last_updated: '2026-11-20T08:45:37.312418+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-0a8506
+    - mat-0ab2c5
+    - mat-1da566
+    - mat-271d68
+    - mat-338df3
+    - mat-41d110
+    - mat-56ccff
+    - mat-5896b6
+    - mat-5aa330
+    - mat-6bd4f6
+    - mat-8ce6a4
+    - mat-8d546d
+    - mat-90b804
+    - mat-9523be
+    - mat-998107
+    - mat-9d9f85
+    - mat-a86a4f
+    - mat-ae829a
+    - mat-b26b2a
+    - mat-b48f14
+    - mat-bb8622
+    - mat-c39514
+    - mat-c6b319
+    - mat-d9e614
+    - mat-e5b9c3
+    - mat-f362ae
+    - mat-f86d0e
+    - mat-ff1985
+    last_error: null
+  07_decision_kit:
+    version: 2
+    last_updated: '2026-11-20T08:45:37.340544+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-0a8506
+    - mat-0ab2c5
+    - mat-1da566
+    - mat-271d68
+    - mat-338df3
+    - mat-41d110
+    - mat-56ccff
+    - mat-5896b6
+    - mat-5aa330
+    - mat-6bd4f6
+    - mat-8ce6a4
+    - mat-8d546d
+    - mat-90b804
+    - mat-9523be
+    - mat-998107
+    - mat-9d9f85
+    - mat-a86a4f
+    - mat-ae829a
+    - mat-b26b2a
+    - mat-b48f14
+    - mat-bb8622
+    - mat-c39514
+    - mat-c6b319
+    - mat-d9e614
+    - mat-e5b9c3
+    - mat-f362ae
+    - mat-f86d0e
+    - mat-ff1985
+    last_error: null
+  08_living_feed:
+    version: 1
+    last_updated: '2026-11-20T08:16:46.096996+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids: null
+    last_error: null
+parent_materials: []
+next_actions:
+- 评审 us-coreweave（case rev 3 复评：重点查四情形算式、p1 CDS 换算、成交条件框）
+- 2026-12~2027-01 观察下一笔 IG 级 DDTL 定价
+user_todos:
+- task: CoreWeave FY2025 10-K 全文：GPU 折旧政策附注、残值假设、revenue backlog/RPO 定义与交付条件、take-or-pay
+    条款、>10% 客户明细
+  priority: P0
+  info_tier: public
+  addresses:
+  - K2
+  - K3
+  source_hint: SEC EDGAR CRWV 10-K FY2025 + 10-Q Q3 2026
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-1726df
+  - mat-4f47df
+  last_fetch_note: fetch_report_prism 自动下载 FY2025 10-K + Q3 2026 10-Q
+- task: CoreWeave Q3 2026 电话会完整逐字稿（Intrator/Kress/Nebi 问答段）：2027 capex 融资结构、预付款会计处理、delayed-draw
+    条款、2027 营收指引口径
+  priority: P0
+  info_tier: half_public
+  addresses:
+  - K1
+  - K4
+  source_hint: CoreWeave IR events / Motley Fool / Seeking Alpha 转录
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 2
+  disposition: undecided
+  covered_by:
+  - mat-0ab2c5
+  - mat-13f9f3
+  - mat-6d7df9
+  - mat-8df279
+  coverage_note: Motley Fool 全文 60KB
+  last_fetch_note: Motley Fool 全文 60KB
+- task: 第三方 GPU 折旧与二手残值证据：stateof.ai Compute Index、theCUBE 折旧对比、GPU 租赁/转售价格曲线
+  priority: P0
+  info_tier: half_public
+  addresses:
+  - K3
+  source_hint: stateof.ai / thecuberesearch / SemiAnalysis / GPU 二级市场
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 2
+  disposition: undecided
+  covered_by:
+  - mat-0a8506
+  - mat-1726df
+  - mat-177053
+  - mat-1fc965
+  - mat-530048
+  - mat-b26b2a
+  - mat-bb64c1
+  - mat-d1dd3a
+  - mat-d9e614
+  - mat-db9be0
+  coverage_note: stateof.ai 全文+H100 租价指数；二手转售价序列公开无源（stateof.ai 明言无）
+  last_fetch_note: stateof.ai 全文+H100 租价指数；二手转售价序列公开无源（stateof.ai 明言无）
+- task: 管理层与资本配置史（A 合同 hard）：Intrator/Venturo/McBee 履历、IPO 以来融资动作（发债/股权/SPV）全表、内部人减持、薪酬激励结构
+  priority: P0
+  info_tier: half_public
+  addresses: []
+  source_hint: SEC Form 4 / DEF 14A / 8-K 融资公告汇总
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 2
+  disposition: undecided
+  covered_by:
+  - mat-1726df
+  - mat-a86a4f
+  - mat-b48f14
+  - mat-cc5ca9
+  coverage_note: 减持全文+治理/投票权/定增(sec-api 基于 DEF 14A)；薪酬细节未展开
+  last_fetch_note: 减持全文+治理/投票权/定增(sec-api 基于 DEF 14A)；薪酬细节未展开
+- task: 一致预期与 2027 营收口径校准（A 合同 hard）：investing.com $148亿 vs 卖方 $250亿 分歧来源；EV/EBITDA
+    而非 P/E 的横比表
+  priority: P0
+  info_tier: half_public
+  addresses:
+  - K4
+  source_hint: investing.com consensus / Zacks / Visible Alpha / 各券商模型摘要
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 2
+  disposition: undecided
+  covered_by:
+  - mat-0ab2c5
+  - mat-66a6dd
+  - mat-67a456
+  - mat-a012aa
+  - mat-a4bd8a
+  - mat-bb8622
+  - mat-d387ae
+  - mat-ef0ee2
+  coverage_note: 退出 ARR $20-21B(非 2027 预测)+聚合页；卖方模型原文公开无源
+  last_fetch_note: 退出 ARR $20-21B(非 2027 预测)+聚合页；卖方模型原文公开无源
+- task: 历史失败镜鉴（A 合同 hard）：电信 capex 泡沫(WCOM/Global Crossing)、页岩油高杠杆(Chesapeake)、航运高杠杆、光伏产能过剩——需求真实但股东归零的剧本
+  priority: P0
+  info_tier: public
+  addresses: []
+  source_hint: 学术/深度复盘文章 + 破产案例
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 2
+  disposition: undecided
+  covered_by:
+  - mat-ae829a
+  - mat-c39514
+  - mat-e5b9c3
+  - mat-ff1985
+  coverage_note: 电信泡沫+Chesapeake；航运/飞机租赁未收，环⑤须标训练知识
+  last_fetch_note: 电信泡沫+Chesapeake；航运/飞机租赁未收，环⑤须标训练知识
+- task: 同业横比：Nebius / IREN / Lambda / Applied Digital 的收入、毛利、负债率、折旧年限、EV/EBITDA、客户结构
+  priority: P1
+  info_tier: public
+  addresses:
+  - K5
+  source_hint: 各家 10-Q + Zacks neocloud 对比
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 2
+  disposition: undecided
+  covered_by:
+  - mat-4c2f64
+  - mat-69f3ec
+  - mat-998107
+  - mat-9d9f85
+  - mat-c6b319
+  - mat-df3bf0
+  - mat-f86d0e
+  coverage_note: Nebius 全文：EV/合同承诺 1.56x vs CRWV 0.75x
+  last_fetch_note: Nebius 全文：EV/合同承诺 1.56x vs CRWV 0.75x
+- task: hyperscaler 自建与挤压证据：Microsoft 转自建披露、Oracle OCI 抢单、AWS/GCP 算力租赁定价、2028 数据中心容量延后(UBS
+    30%)
+  priority: P1
+  info_tier: half_public
+  addresses:
+  - K5
+  source_hint: hyperscaler 财报电话会 + UBS/大行研报摘要
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 2
+  disposition: undecided
+  covered_by:
+  - mat-e2bd36
+  - mat-ec4780
+  - mat-fac6fa
+  coverage_note: MSFT 退出 Oracle/Nscale/IREN 全文(未点名 CRWV)
+  last_fetch_note: MSFT 退出 Oracle/Nscale/IREN 全文(未点名 CRWV)
+- task: 债务结构全图：$416亿 recourse + $52.7亿 non-recourse 的分层、到期阶梯、利率重定价点、covenant、CDS 最新水平、评级动作
+  priority: P0
+  info_tier: half_public
+  addresses:
+  - K1
+  source_hint: 10-Q 债务附注 + S&P/Moody's 报告 + CBonds
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-4f47df
+  - mat-6bd4f6
+  - mat-cf633f
+  coverage_note: 10-Q 一手：到期阶梯/recourse 分层/DDTL 条款/票据清单/covenant 合规
+  last_fetch_note: SEC 债务附表 + $8.5B DDTL 4.0 投资级
+- task: OpenAI/Meta/Microsoft 合同条款：期限、金额口径（$142亿 vs $210亿）、提前终止权、SLA、对手方信用评估
+  priority: P0
+  info_tier: half_public
+  addresses:
+  - K2
+  source_hint: 8-K 合同披露 + 新闻交叉核实
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 2
+  disposition: undecided
+  covered_by:
+  - mat-468689
+  - mat-83b468
+  - mat-91b3bc
+  coverage_note: OpenAI/Meta 8-K 一手：仅 for cause 终止；Microsoft 合同无公开 8-K
+  last_fetch_note: OpenAI/Meta 8-K 一手：仅 for cause 终止；Microsoft 合同无公开 8-K
+- task: NVIDIA 生态与黄仁勋辞职后续：$63亿兜底条款原文、Kress 11-17 电话会全文、NVIDIA $1645亿担保簿结构、新增担保节奏
+  priority: P1
+  info_tier: half_public
+  addresses:
+  - K1
+  - K2
+  source_hint: NVIDIA 10-Q + 8-K + Fortune/Bernstein 摘要
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 2
+  disposition: undecided
+  covered_by:
+  - mat-0a61d3
+  - mat-41d110
+  - mat-8d546d
+  - mat-9523be
+  - mat-aab822
+  - mat-d142b0
+  - mat-d3a2c6
+  coverage_note: Fortune/Bloomberg/AInvest 全文；NVIDIA 10-Q 担保附注未抓
+  last_fetch_note: Fortune/Bloomberg/AInvest 全文；NVIDIA 10-Q 担保附注未抓
+- task: 需求侧政策与物理约束：2026-11 中期选举后数据中心审批变化、地方反对案例库、电力并网排队、出口管制对 neocloud 影响
+  priority: P2
+  info_tier: public
+  addresses:
+  - K5
+  source_hint: Data Center Watch / 州级监管公告 / 行业媒体
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 2
+  disposition: undecided
+  covered_by:
+  - mat-47d7c0
+  - mat-90b804
+  - mat-af3843
+  - mat-b1d444
+  coverage_note: Trepp 全文；UBS 30% 无原文
+  last_fetch_note: Trepp 全文；UBS 30% 无原文
+- task: 资料提取完成：90 份全部处理完毕
+  priority: P1
+  info_tier: public
+  addresses: []
+  source_hint: ''
+  status: done
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+- task: 04 合成完成：primer + c_investment_case + 07_decision_kit + thesis_v1 + decomposition_v1；chain-critic
+    1 轮已修订
+  priority: P1
+  info_tier: public
+  addresses: []
+  source_hint: ''
+  status: done
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+suggested_drilldowns:
+- question: CDS 855bp 隐含的风险中性违约约 51%，如何换算成真实世界 p1？同类高收益发行人的风险溢价倍数？
+  rationale: 05 反方：18% 归零未对 CDS 校准
+  source: critic_weak_k
+  related:
+  - K1
+  priority: P0
+  status: open
+  suggested_at: '2026-11-20T08:16:46.101576+00:00'
+- question: 高密度机柜（GB300/Rubin）capex/MW 实际多少？与新签 $20-25M/MW 匹配后的单位回本期
+  rationale: 05 反方：P2 反转算术混代际口径
+  source: critic_weak_k
+  related:
+  - K3
+  - K5
+  priority: P1
+  status: open
+  suggested_at: '2026-11-20T08:16:46.101576+00:00'
+monitoring:
+  enabled: false
+  cadence: daily
+critic:
+  verdict: request-rewrite
+  summary: 情形③每股值算错($9.2非$40)、②应为0非12；修正后10%折现公允价约$34.7，现价偏贵约25%；买入框须按成交条件EV重画、p1按CDS重估
+  at: '2026-11-20T08:16:46.078375+00:00'
+  thesis_version: 1
+  next_stage: 04-synthesizing
+decomposition:
+  current_version: 1
+  last_updated: '2026-11-20T05:17:39.720050+00:00'
+  history:
+  - version: 0
+    stage_set_at: 00-research-pending
+    set_at: '2026-11-18T15:28:04.266135+00:00'
+    summary: 命门1=融资闭环/2026 capex $370-390亿+2027到期债$110亿(中); 命门2=GPU 6年折旧真实性(中低); 命门3=backlog质量/前二客户占54%(中)
+    convergence_status: open
+  - version: 1
+    stage_set_at: 04-synthesizing
+    set_at: '2026-11-20T05:17:39.720060+00:00'
+    summary: 4 命门：①折旧真实性（现金口径+.5亿/季 vs 会计口径-.7亿/季，差额全为折旧）②融资闭环（无票据墙，2027 是 DDTL 摊还+OEM
+      摊还流，风险转为对手方付款）③客户集中度（前二 54%，亿合同变可取消）④新增「跑步机」（停建即死，稳态股权现金流为负）
+    convergence_status: open
+    changelog: 命门1升为第一(凭mat-271d68/mat-f362ae 两口径差额)；命门2改为摊还流(凭mat-f362ae 票据2030到期)；新增命门4(模型B稳态现金流为负)；砍「现价已定价危机」(三模型显示≈base合理价)；primer目标12补写(critic首轮判不够)。对照全历史无震荡。
+thesis:
+  current_version: 1
+  last_updated: '2026-11-20T05:17:39.690526+00:00'
+  history:
+  - version: 0
+    stage_set_at: 01-roadmap-pending
+    set_at: '2026-11-18T15:27:26.388462+00:00'
+    summary: 审慎看多(6/10)：需求侧强(backlog $1323亿/2027售罄)，命门在融资闭环(2027到期债$110亿+capex延续)与6年GPU折旧真实性；v0未建模不给目标价，现价$48已定价危机但左尾归零
+    prescan_status: partial
+    prescan_failure_reason: prescan 校准率 88%（14/16，含 0 条已覆盖跳过），低于满分但高于失败阈值 50%
+  - version: 1
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-11-20T05:17:39.690532+00:00'
+    summary: 审慎看多 5.5/10：需求真实、融资结构改善，但经济学上是「跑起来才活」的跑步机（混合 $8.6M/MW vs capex $37M/MW，稳态不赚回折旧）。现价
+      $44.91 ≈ base $55 按 10% 折现，不是危机价。EV +47%（区间 +9~+75%），左尾归零 18% → 试探档 ≤2.5%；标准档等
+      ≤$36，≤$30 强买。
+stage_history:
+- stage: 01-roadmap-pending
+  entered_at: '2026-11-18T15:28:31.184066+00:00'
+  exited_at: '2026-11-19T16:19:38.293737+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs:
+    - biz-moat-unit-econ
+    - mgmt-capital-alloc
+    - consensus
+    - bull-bear
+    - historical-mirror
+    autofetch_debt: 12
+    empty_pending_decision: 0
+- stage: 03-extracting
+  entered_at: '2026-11-19T16:19:38.293737+00:00'
+  exited_at: '2026-11-20T01:02:11.395914+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 04-synthesizing
+  entered_at: '2026-11-20T01:02:11.395914+00:00'
+  exited_at: '2026-11-20T05:33:50.658813+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 04-post-synthesis
+  entered_at: '2026-11-20T05:33:50.658813+00:00'
+  exited_at: '2026-11-20T05:34:03.670750+00:00'
+  gap_snapshot:
+    uncovered_ks:
+    - K9
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-11-20T05:34:03.670750+00:00'
+  exited_at: '2026-11-20T08:45:37.353893+00:00'
+  gap_snapshot:
+    uncovered_ks:
+    - K9
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-11-20T08:45:37.353893+00:00'
+  exited_at: null
+  gap_snapshot:
+    uncovered_ks:
+    - K9
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0

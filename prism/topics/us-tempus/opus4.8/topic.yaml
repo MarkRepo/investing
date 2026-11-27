@@ -43,8 +43,8 @@ outputs_state:
     last_error: null
     critic_passed: true
   c_investment_case:
-    version: 1
-    last_updated: '2026-08-03T16:01:35.036362+00:00'
+    version: 2
+    last_updated: '2026-11-25T08:50:20.916455+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
@@ -73,8 +73,8 @@ outputs_state:
     - mat-f29ed2
     last_error: null
   07_decision_kit:
-    version: 1
-    last_updated: '2026-08-03T16:01:35.056235+00:00'
+    version: 2
+    last_updated: '2026-11-25T08:50:20.925298+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
@@ -86,7 +86,9 @@ outputs_state:
     last_error: null
 parent_materials: []
 next_actions:
-- 说「prism 推进 us-tempus」走决策链合成（00_primer + c_investment_case + 07_decision_kit）
+- 等 2026-11-30 Personalis 股东投票 + 2027-01-01 ADLT 定价生效
+- 2027-02 Q4 财报后按 kill_criteria 复核：Q4 Data≥$125M / 2027 adj EBITDA≥$150M
+- 股价 ≤$50 时重算框并考虑试探仓（≤$46.5 更稳），≥$62 考虑减仓
 user_todos:
 - task: 下载 Tempus 最新年报 10-K (FY2025) + 最新季报 10-Q (Q1/Q2 2026)——分部营收/毛利/现金流/股本
   priority: P0
@@ -267,8 +269,8 @@ monitoring:
   cadence: daily
 critic: null
 decomposition:
-  current_version: 1
-  last_updated: '2026-08-03T16:04:19.890666+00:00'
+  current_version: 2
+  last_updated: '2026-11-25T00:00:00+00:00'
   history:
   - version: 0
     stage_set_at: 00-research-pending
@@ -283,8 +285,8 @@ decomposition:
     convergence_status: converged
     changelog: 重构命门1(凭market_data实时倍数证零AI溢价,非砍是前提翻转)/强化命门2(凭mat-b837e8 Ambry$1.8M净利)/维持命门3/新增primer目标13稀释全景;无砍除,对照全历史无震荡
 thesis:
-  current_version: 1
-  last_updated: '2026-08-03T16:04:19.859058+00:00'
+  current_version: 2
+  last_updated: '2026-11-25T00:00:00+00:00'
   history:
   - version: 0
     stage_set_at: 01-roadmap-pending
@@ -297,6 +299,11 @@ thesis:
     set_at: '2026-08-03T16:04:19.859282+00:00'
     summary: 中性偏空/回避不追(强度4/10)。现价$47无正edge:真25%有机增长但三漏损(持续稀释+Data绑关联方Pathos+真FCF未证)吃增长;市场零AI溢价(P/S
       5.9x折价同业);EV≈-5%。强力买入$28-32
+  - version: 2
+    stage_set_at: 05-critic-review
+    set_at: '2026-11-25T00:00:00+00:00'
+    summary: 中性/观望(强度5/10)。现价$54.83 EV≈-4%(年化-3.5%),低于"年化≥4%跑赢现金"门槛但不做空。Q3两命门实质改善(Data剔相关方+71.4%、Q3
+      OCF首次转正、adj EBITDA$25.6M),但价格从$47涨到$54.83把改善吃掉;PSNL亏损并表加重命门②。赢率加权价$52.4。买入≤$50(4%门槛)/≤$46.5(10%)/≤$42(强力)
 stage_history:
 - stage: 01-roadmap-pending
   entered_at: '2026-08-03T13:57:37.673628+00:00'

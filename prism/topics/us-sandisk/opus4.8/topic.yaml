@@ -47,8 +47,8 @@ outputs_state:
     last_error: null
     critic_passed: true
   c_investment_case:
-    version: 2
-    last_updated: '2026-08-07T03:25:09.974910+00:00'
+    version: 3
+    last_updated: '2026-11-23T03:03:19.057620+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
@@ -69,8 +69,8 @@ outputs_state:
     - mat-f13cc1
     last_error: null
   07_decision_kit:
-    version: 2
-    last_updated: '2026-08-07T03:25:09.987130+00:00'
+    version: 3
+    last_updated: '2026-11-23T03:03:19.069417+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
@@ -99,10 +99,9 @@ outputs_state:
     last_error: null
 parent_materials: []
 next_actions:
-- 04 重写完成(05-critic request-rewrite):c_investment_case v2 + 00_primer v2 + 07_decision_kit
-  v2 + thesis_v2(3/5,EV≈0%中性) + decomposition_v1(capped,命门1踢drilldown)
-- 立场 回避/趋卖(-20%) → 中性/持有(≈0%):正常化EPS $35-50→$65-85、Bear $400→$720
-- 说「评审 us-sandisk」对 v2 再跑一轮 05 复评;或「深挖 us-sandisk 的 NBM覆盖」推进命门1 drilldown
+- 2027-01 下旬 FQ2 财报=事件闸门：RPO≥$80B / NBM 修订 / FQ3 毛利指引≥75% → 决定是否启用标准/强力档
+- 2027-Q1 TrendForce 1Q27 合约价实际值 → 主版本 vs 贴共识版
+- macro_stamp 重盖章(regime v4→v5)
 user_todos:
 - task: 下载 SanDisk 分拆后首份 10-K 年报(FY2026,财年6月底结束)——重点 NBM 合同条款/风险因子/资本开支
   priority: P0

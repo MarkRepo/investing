@@ -1,6 +1,6 @@
 ---
 name: prism
-description: LLM 驱动的投资研究系统。触发词：研究 X / prism / 开始研究 / 研究主题 / 推进研究 / 更新产出 / 查看研究进度。用于对行业、竞技场、公司开展结构化投资研究，产出决策链 case + 配套 sidecar，可在 /prism 查看。
+description: LLM 驱动的投资研究系统。触发词：研究 X / prism / 开始研究 / 研究主题 / 推进研究 / 更新产出 / 查看研究进度 / 雷达 / 雷达月扫 / 行业筛选 / 帮我找行业。用于对行业、竞技场、公司开展结构化投资研究，产出决策链 case + 配套 sidecar，可在 /prism 查看。
 allowed-tools: Bash Read Write
 ---
 
@@ -20,6 +20,10 @@ allowed-tools: Bash Read Write
 | 「深挖 {slug} 的 {问题}」 | 读 `prism/workflows/07-drilldown.md` |
 | 「关联 {slug}」/「relink {slug}」 | 跑 `topic.suggest_relatives('{slug}','{variant}')` 出机械候选（geo/cluster_tags/ticker 跨 sidecar/slug-token 加权打分），把候选完整贴对话→**LLM 判读谁是真父/子**→调 `topic.set_parent('{slug}','{variant}', parent_slug)` 确认。可随时重跑（双向、顺序无关）。建链后合成路径 Step 1 亲属 hook 自动复用亲属成稿产出 |
 | 「查看 {slug} 进度」 | 直接读 `topic.yaml` 输出当前状态表格 |
+| 「prism 雷达」/「雷达周扫」 | 读 `prism/workflows/08-radar.md`，跑周扫 Step 1→3（驱动力→封印→状态机推进） |
+| 「雷达月扫」/「行业筛选」/「帮我找行业」 | 读 `prism/workflows/08-radar.md`，跑月扫 Step 1→5（含全宇宙漏斗打分 + 立项建议） |
+| 「雷达加扫 {事件}」 | 读 `prism/workflows/08-radar.md`，Step 1 只扫该事件 → Step 3 |
+| 「雷达立项 {行业}」 | 读 `prism/workflows/08-radar.md` Step 5（须用户确认后才 create_topic） |
 
 ## Prism Root
 

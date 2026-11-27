@@ -1,0 +1,536 @@
+slug: us-circle
+display_name: Circle Internet Group（CRCL, NYSE）
+type: company
+created: '2026-11-25T15:27:03.653810+00:00'
+status: active
+stage: 04-post-synthesis
+canonical: true
+parent_topic: null
+monitoring_tier: dormant
+concepts: []
+scope:
+  geo: US
+  question: 'Circle Internet Group（NYSE: CRCL，deep/US，只切稳定币主业这一刀：USDC 储备收入+分发成本为现金牛，Arc/CPN/支付网络为期权，不拆其他边缘业务）：先验赌注偏空/观望——降息周期+Coinbase
+    等分发方分成刚性下，储备收入的经济性被 USDC 流通量增长抵不过，市场却按「支付网络」而非「利率敏感的现金管理生意」给倍数；命门是 USDC 流通量增速能否在降息中撑住净储备收入、以及
+    Coinbase 分成重谈是否恶化；目标价区间待 prescan 校准（对比共识「稳定币赢家通吃」叙事）'
+  depth: deep
+  terminal: 买/卖/持有 + 期望收益(EV) + 目标价/介入纪律
+  ticker: US_CRCL
+  market: US
+  short_name: Circle
+  search_terms:
+  - Circle USDC
+  - CRCL 股价
+  - USDC 储备收入
+  - GENIUS 稳定币法案
+outputs_state:
+  00_primer:
+    version: 1
+    last_updated: '2026-11-26T02:22:34.313131+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-22df0e
+    - mat-285613
+    - mat-2b7ee2
+    - mat-2d2587
+    - mat-2e9e83
+    - mat-3b4113
+    - mat-3e06f2
+    - mat-454ad0
+    - mat-4958e2
+    - mat-4f9b94
+    - mat-4ff330
+    - mat-67aa4d
+    - mat-6cb8a1
+    - mat-795d82
+    - mat-88e5c4
+    - mat-8c9df7
+    - mat-94c1d4
+    - mat-997b9e
+    - mat-9aedb9
+    - mat-9d5dd4
+    - mat-a36ecf
+    - mat-a975bf
+    - mat-b8bc59
+    - mat-bbeef9
+    - mat-c00a84
+    - mat-c0a378
+    - mat-d20caf
+    - mat-deaab3
+    - mat-e17fbd
+    - mat-e680e5
+    - mat-ed892f
+    - mat-f033b2
+    - mat-f6dba0
+    - mat-fb1d4f
+    last_error: null
+    critic_passed: true
+  c_investment_case:
+    version: 1
+    last_updated: '2026-11-26T03:35:27.767317+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-22df0e
+    - mat-285613
+    - mat-2b7ee2
+    - mat-2d2587
+    - mat-2e9e83
+    - mat-3b4113
+    - mat-3e06f2
+    - mat-454ad0
+    - mat-4958e2
+    - mat-4f9b94
+    - mat-4ff330
+    - mat-67aa4d
+    - mat-6cb8a1
+    - mat-795d82
+    - mat-88e5c4
+    - mat-8c9df7
+    - mat-94c1d4
+    - mat-997b9e
+    - mat-9aedb9
+    - mat-9d5dd4
+    - mat-a36ecf
+    - mat-a975bf
+    - mat-b8bc59
+    - mat-bbeef9
+    - mat-c00a84
+    - mat-c0a378
+    - mat-d20caf
+    - mat-deaab3
+    - mat-e17fbd
+    - mat-e680e5
+    - mat-ed892f
+    - mat-f033b2
+    - mat-f6dba0
+    - mat-fb1d4f
+    last_error: null
+  07_decision_kit:
+    version: 1
+    last_updated: '2026-11-26T03:35:27.781271+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-22df0e
+    - mat-285613
+    - mat-2b7ee2
+    - mat-2d2587
+    - mat-2e9e83
+    - mat-3b4113
+    - mat-3e06f2
+    - mat-454ad0
+    - mat-4958e2
+    - mat-4f9b94
+    - mat-4ff330
+    - mat-67aa4d
+    - mat-6cb8a1
+    - mat-795d82
+    - mat-88e5c4
+    - mat-8c9df7
+    - mat-94c1d4
+    - mat-997b9e
+    - mat-9aedb9
+    - mat-9d5dd4
+    - mat-a36ecf
+    - mat-a975bf
+    - mat-b8bc59
+    - mat-bbeef9
+    - mat-c00a84
+    - mat-c0a378
+    - mat-d20caf
+    - mat-deaab3
+    - mat-e17fbd
+    - mat-e680e5
+    - mat-ed892f
+    - mat-f033b2
+    - mat-f6dba0
+    - mat-fb1d4f
+    last_error: null
+parent_materials: []
+next_actions:
+- 'critic 标 stale: c_investment_case, 07_decision_kit'
+- 主 agent 即将在本对话续跑 04（见 workflow 05 Step 7.5）
+- critic 评审：第2轮独立多头反方打中"利率情景在模型里整体缺席"（环⑤把加息列为头号风险、环④收益率却全部≤3.8%）；已新增第4情景"高利率"(USDC
+  $80B×4.3%→$52, 权重15%)、补镜鉴修复面、base 微调至$43；加权价值$46.9不变，规则线$43
+user_todos:
+- task: 抓 Circle（CRCL）2025 年报 10-K + 2026 Q3 10-Q（含 MD&A、分部与关联交易披露）
+  priority: P0
+  info_tier: public
+  addresses:
+  - K1
+  - K2
+  - K4
+  source_hint: SEC EDGAR / fetch_report_prism
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-4958e2
+  - mat-795d82
+  - mat-9aedb9
+  - mat-c0a378
+  - mat-e17fbd
+  - mat-ed892f
+  - mat-f033b2
+  last_fetch_note: auto-fetch
+- task: USDC 流通量、分链供给、市场份额的周度/月度数据与竞争币增量归因
+  priority: P0
+  info_tier: public
+  addresses:
+  - K1
+  source_hint: DefiLlama stablecoins / Circle 官方透明度页 / Allium
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-4958e2
+  - mat-795d82
+  - mat-8db362
+  - mat-a975bf
+  - mat-f033b2
+  - mat-f6dba0
+  last_fetch_note: auto-fetch
+- task: 储备资产构成、久期与利率敏感性披露（Circle Reserve Fund 持仓、10-Q 敏感性段落）
+  priority: P0
+  info_tier: half_public
+  addresses:
+  - K2
+  source_hint: 10-Q / BlackRock 基金披露
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-f033b2
+  last_fetch_note: auto-fetch
+- task: Coinbase 分成协议条款、历史分成率与续约机制（10-K exhibit / 关联交易）
+  priority: P1
+  info_tier: half_public
+  addresses:
+  - K4
+  source_hint: SEC EDGAR exhibit 10.x
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-e17fbd
+  last_fetch_note: auto-fetch
+- task: 卖方共识与目标价明细（均值 $89-105、区间 $34-235 的分布与核心假设）
+  priority: P1
+  info_tier: public
+  addresses:
+  - K1
+  - K2
+  source_hint: Benzinga / MarketBeat / Chartmill / 券商研报
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-9d5dd4
+  - mat-b8bc59
+  last_fetch_note: auto-fetch
+- task: Q3 2026 业绩电话会纪要：其他收入（Arc/CPN/订阅）拆分、增速与 2027 指引
+  priority: P1
+  info_tier: public
+  addresses:
+  - K3
+  source_hint: Circle IR / Seeking Alpha transcript
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-32b644
+  - mat-4958e2
+  - mat-795d82
+  - mat-f033b2
+  last_fetch_note: auto-fetch
+- task: 21 家银行联盟稳定币进展：出资、成员行、2027H1 发行时间表与技术路线
+  priority: P1
+  info_tier: public
+  addresses:
+  - K5
+  source_hint: 联盟公告 / Reuters / Finextra
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-0c38fc
+  - mat-6cb8a1
+  - mat-c0a942
+  last_fetch_note: auto-fetch
+- task: 历史镜鉴：利率敏感「浮存金」生意在降息期的估值压缩（保险 float、货基分销）与稳定币失败案例（Basis/Libra/Terra）
+  priority: P2
+  info_tier: public
+  addresses:
+  - K1
+  - K2
+  source_hint: 学术/卖方复盘
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-0c38fc
+  - mat-285613
+  - mat-2e9e83
+  - mat-4f9b94
+  - mat-6cb8a1
+  - mat-a975bf
+  - mat-c0a942
+  - mat-e680e5
+  last_fetch_note: auto-fetch
+- task: 管理层资本配置与减持史：Allaire 等内部人交易、SBC 规模、增发/回购、锁定期解禁后的股本变化
+  priority: P2
+  info_tier: half_public
+  addresses:
+  - K2
+  source_hint: SEC Form 4 / 10-Q 股本表
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-3e06f2
+  - mat-a36ecf
+  - mat-c00a84
+  last_fetch_note: auto-fetch
+- task: Q3 2026 业绩电话会纪要（ARC 预售一次性、其他收入指引、净储备率）
+  priority: P1
+  info_tier: public
+  addresses:
+  - K2
+  - K3
+  source_hint: ''
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 0
+  disposition: undecided
+  covered_by:
+  - mat-454ad0
+- task: Circle Reserve Fund（USDXX）持仓、久期与收益率披露。
+  priority: P1
+  info_tier: half_public
+  addresses:
+  - K2
+  source_hint: ''
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 0
+  disposition: undecided
+  covered_by:
+  - mat-de4473
+  - mat-62ecc5
+- task: Coinbase–Circle 合作协议原文（EX-10.1）与分成/续约条款。
+  priority: P1
+  info_tier: half_public
+  addresses:
+  - K4
+  source_hint: ''
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 0
+  disposition: undecided
+- task: USDC 分链供给与 30 天净赎回（DefiLlama/稳定币供给快照）。
+  priority: P0
+  info_tier: public
+  addresses:
+  - K1
+  source_hint: ''
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 0
+  disposition: undecided
+  covered_by:
+  - mat-b2f71e
+  - mat-1aafa6
+  - mat-472294
+- task: DBS 与 Circle 的 USDC 亚洲机构接入合作（2026-11）。
+  priority: P2
+  info_tier: public
+  addresses:
+  - K1
+  source_hint: ''
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 0
+  disposition: undecided
+  covered_by:
+  - mat-c115b0
+  - mat-f8c35b
+  - mat-26877a
+  - mat-e1b983
+  - mat-ad89a7
+- task: 资料提取完成：21 份 finding（SEC 5 节 + 电话会 + 内部人 + 镜鉴）
+  priority: P1
+  info_tier: public
+  addresses: []
+  source_hint: ''
+  status: done
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+- task: 04 合成完成：00_primer + c_investment_case + 07_decision_kit + thesis_v1
+  priority: P1
+  info_tier: public
+  addresses: []
+  source_hint: ''
+  status: done
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+suggested_drilldowns:
+- question: USDC 流通量停滞的周期 vs 结构归因：分链供给、交易所余额、竞争币(USDT/USAT/TMMF/银行币)增量拆解
+  rationale: 命门1决定牛市概率(EV敏感性每5pp≈8pp)，现只能用份额与期末数间接判断
+  source: critic_weak_k
+  related:
+  - K1
+  - K2
+  priority: P0
+  status: open
+  suggested_at: '2026-11-26T01:43:45.374105+00:00'
+- question: Coinbase issuer portion 比例与平台持有份额、币安激励条款：交叉 Coinbase 财报推算 Circle 净留存率路径
+  rationale: 命门2 分成刚性的量化缺口
+  source: critic_weak_k
+  related:
+  - K4
+  priority: P1
+  status: open
+  suggested_at: '2026-11-26T01:43:45.374105+00:00'
+- question: USDC 存量份额用「全球稳定币」还是「合规美元市场」作分母？两种口径下 2024-2026 的份额曲线各是什么形状？
+  rationale: 05-critic 第1条强质疑：若全球份额是错的分母，W1 支持度应从「低」上调，牛市概率 20% 需重估；已入库分链料可作起点，但缺历史口径对照
+  source: critic_weak_k
+  related:
+  - K1
+  priority: P0
+  status: open
+  suggested_at: '2026-11-26T02:03:13.133285+00:00'
+- question: 卖方模型假设还原（$89-105 均值背后的 USDC 增速、收益率、退出倍数三参数）
+  rationale: 05-critic 第6条：case 自评承认只有目标价没有模型，环④ 给零权重；这是唯一的独立第三方锚
+  source: critic_weak_k
+  related:
+  - K1
+  - K3
+  priority: P1
+  status: open
+  suggested_at: '2026-11-26T02:03:13.133285+00:00'
+- question: Coinbase 2027 分成续约的实际谈判筹码与可能区间（含商标转让条款被触发的门槛）
+  rationale: 05-critic 第4条半成立：62% 是混合滞后值，续约是唯一可能显著改变 RLDC 的事件，目前全靠推断
+  source: critic_weak_k
+  related:
+  - K4
+  priority: P1
+  status: open
+  suggested_at: '2026-11-26T02:03:13.133285+00:00'
+monitoring:
+  enabled: false
+  cadence: daily
+critic:
+  verdict: request-rewrite
+  summary: 第2轮独立多头反方打中"利率情景在模型里整体缺席"（环⑤把加息列为头号风险、环④收益率却全部≤3.8%）；已新增第4情景"高利率"(USDC
+    $80B×4.3%→$52, 权重15%)、补镜鉴修复面、base 微调至$43；加权价值$46.9不变，规则线$43
+  at: '2026-11-26T03:35:27.749528+00:00'
+  thesis_version: 2
+  next_stage: 04-synthesizing
+decomposition:
+  current_version: 1
+  last_updated: '2026-11-26T01:43:45.369250+00:00'
+  history:
+  - version: 0
+    stage_set_at: 00-research-pending
+    set_at: '2026-11-25T15:34:27.492617+00:00'
+    summary: 命门1=USDC流通量下滑是周期还是结构性(低); 命门2=净息差地板/分成刚性(中); 命门3=其他收入+Arc能否改收入结构(低)
+    convergence_status: open
+  - version: 1
+    stage_set_at: 04-synthesizing
+    set_at: '2026-11-26T01:43:45.369264+00:00'
+    summary: 命门1=USDC停滞周期vs结构(中低,P0 drilldown); 命门2=分成刚性+渠道成本股权化(中高); 命门3=其他收入平台化/ARC盈利质量(中,证据偏空)
+    convergence_status: open
+    changelog: 命门2由「降息+分成」改写为「分成刚性+渠道成本股权化」(凭Fed 9-17加息/mat-4958e2/mat-454ad0)；命门1低→中低(mat-f033b2,mat-1aafa6)；命门3低→中；ARC盈利质量并入命门3；primer目标新增#5利率双刃、#9剔除一次性；无复活项；待05
+      critic定稿
+thesis:
+  current_version: 3
+  last_updated: '2026-11-26T03:35:27.795419+00:00'
+  history:
+  - version: 0
+    stage_set_at: 01-roadmap-pending
+    set_at: '2026-11-25T15:34:27.486751+00:00'
+    summary: CRCL 是「USDC 流通量×短端利率×(1−渠道分成)」的储备息差生意而非支付网络；2026 量价同弱、份额 29%→24.2%，现价仍按网络化叙事定价。不买，等流通量拐点；买入框≤$33且流通量连续两季回升。
+    prescan_status: partial
+    prescan_failure_reason: prescan 校准率 76%（16/21，含 0 条已覆盖跳过），低于满分但高于失败阈值 50%
+  - version: 1
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-11-26T01:43:45.334644+00:00'
+    summary: CRCL 是「USDC 流通量×短端利率×(1−约62%分成)」的浮存金息差生意，却按支付网络定价(经常性PE 38x/EV/EBITDA
+      18x)；现价隐含2028年USDC约$106B vs 我概率加权$87B，EV约−6%跑不赢现金→观望；≤$42试探(USDC≥$72B)、≤$28强力买入。
+  - version: 2
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-11-26T02:19:19.814194+00:00'
+    summary: 现价 $48.28 vs 概率加权 $46.95，年化 −1.4% 跑不赢 4% 现金 → 观望；base 收益率修正后从 $39 上移到
+      $42，规则线 $43/$39/$34（当前适用 $39）
+  - version: 3
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-11-26T03:35:27.795429+00:00'
+    summary: 观望：四情景加权 $46.9 vs 现价 $48.28，年化 −1.4% 跑不赢 4% 现金；新增"高利率"情景（$52, 15%）修正建模漏洞——即使利率不降也需牛市概率≥25%才够门槛；规则线
+      $47/$43/$33
+stage_history:
+- stage: 01-roadmap-pending
+  entered_at: '2026-11-25T15:34:57.610822+00:00'
+  exited_at: '2026-11-25T15:49:04.962384+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs:
+    - biz-moat-unit-econ
+    - mgmt-capital-alloc
+    - consensus
+    - bull-bear
+    - historical-mirror
+    autofetch_debt: 9
+    empty_pending_decision: 0
+- stage: 03-extracting
+  entered_at: '2026-11-25T15:49:04.962384+00:00'
+  exited_at: '2026-11-26T01:16:52.876455+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 04-synthesizing
+  entered_at: '2026-11-26T01:16:52.876455+00:00'
+  exited_at: '2026-11-26T01:43:56.102684+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-11-26T01:43:56.102684+00:00'
+  exited_at: '2026-11-26T02:19:38.655802+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 04-post-synthesis
+  entered_at: '2026-11-26T02:19:38.655802+00:00'
+  exited_at: '2026-11-26T03:35:27.827303+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 04-post-synthesis
+  entered_at: '2026-11-26T03:35:27.827303+00:00'
+  exited_at: null
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0

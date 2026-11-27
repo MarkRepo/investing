@@ -1,0 +1,22 @@
+as_of_regime_version: 5
+regime_composite: 美再紧缩(Fed 9-17加息至3.75-4.00%)+流动性由松转紧+加密偏弱:储备单价回升但流通量停滞,估值受实际利率压制
+depends_on_states:
+- conclusion: rates_us
+  state: 重启加息(3.75-4.00%)
+  role: load_bearing
+- conclusion: liquidity_us
+  state: 由松转紧第一阶段
+  role: load_bearing
+- conclusion: fragility
+  state: high
+  role: confirming
+discount_rate:
+  risk_free: 10Y实际2.63%+通胀约2.5%≈名义5.1%
+  applied_wacc: 0.1
+  rate_sensitivity: 情景估值用10%贴现,±50bp约影响现值±1%(2年期)
+  source_input: global-macro-rates-liquidity v5 m_regime_read
+slug: us-circle
+variant: opus5.5
+stamped_at: '2026-11-26T01:27:17.414499+00:00'
+stale: false
+stale_reason: null

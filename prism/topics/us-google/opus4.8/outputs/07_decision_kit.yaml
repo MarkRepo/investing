@@ -3,109 +3,152 @@ variant: opus4.8
 topic_type: company
 display_name: Alphabet 谷歌 (GOOGL, NASDAQ)
 ticker: US_GOOGL
-generated: 2026-07-24T00:00:00Z
-data_freshness: 2026-Q2
-
+generated: 2026-11-01 21:00:00+00:00
+data_freshness: 2026-Q3
 buy_box:
-  strong_buy_max: 300
-  accumulate_min: 300
-  accumulate_max: 360
-  hold_min: 360
-  hold_max: 430
-  current_price: 322.03
-  price_as_of: 2026-07-23
-  current_zone: accumulate
-
+  strong_buy_max: 229
+  accumulate_min: 229
+  accumulate_max: 259
+  hold_min: 259
+  hold_max: 282
+  current_price: 279.84
+  price_as_of: 2026-10-30
+  current_zone: hold
 position_framework:
-  position_tier: 标准
-  sizing_rationale: EV +8%(v3 bear权重压力测试后诚实值,较v2 +13%回落:v2高估源于强多权重偏乐观+把股价下跌纯当更好入场)正但薄+业务命门Q2强验证需求侧→够标准仓下沿;但H3的capex ROI至今无直接证据(backlog=RPO证需求不证ROI)+Q2单季FCF转负已亮fcf_negative预警+EV对权重敏感(强多<15%/空>42%即转负)→只到标准仓下沿、首仓压回2.5%、Q3若FCF连负则暂停加仓
-  initial_max_pct: 2.5
-  full_max_pct: 6
-  add_ladder_prices: [322, 300, 280]
+  position_tier: 试探
+  sizing_rationale: v3自设fcf_negative kill已触发(FCF连两季负)→清仓、仓位0；修订后(一致预期-10%进基准、9.5%股权成本、强多去掉'capex
+    2027见顶')加权年化+0.4%远低于现金门槛4%，现价比三模型中枢~$250高约10%。再入场靠事件不靠价格：2027-02-02若capex指引≤$320B且backlog环比≥+5%且Search≥+10%→≤$299买标准仓3%；纯价格<$229且无基本面恶化最多1%（$299为事件后4%框上沿，非价格阶梯）
+  initial_max_pct: 0
+  full_max_pct: 3
+  add_ladder_prices:
+  - 229
+  - 299
   max_cluster_pct: 25
-
 valuation_models:
-  - name: sotp
-    label: SOTP 分部估值(Services净利×PE + Cloud收入×PS[Q2年化] + Waymo期权 + 净现金)
-    bull_fair_value: [386, 418]
-    base_fair_value: [318, 346]
-    bear_fair_value: [228, 236]
-  - name: peer_relative
-    label: 同业相对(清洁PE，不给激进溢价因FCF质量拖累 vs MSFT 23.2/META 22.2)
-    bull_fair_value: [400, 400]
-    base_fair_value: [350, 350]
-    bear_fair_value: [250, 250]
-  - name: reverse_dcf
-    label: 反向DCF情景(capex 2027见顶→FCF复苏 vs 延续负值→结构黑洞)
-    bull_fair_value: [470, 470]
-    base_fair_value: [360, 380]
-    bear_fair_value: [230, 250]
-
+- name: forward_eps_pe
+  label: 2028E EPS×退出PE（基准=一致预期−10%；情景内增速与倍数同向，含稀释与累计股息；2.2年后价值）
+  bull_fair_value:
+  - 470
+  - 520
+  base_fair_value:
+  - 290
+  - 320
+  bear_fair_value:
+  - 140
+  - 230
+- name: sotp
+  label: SOTP 2027E折今（Services税后OI×PE + Cloud收入[backlog隐含$150B]×PS + Waymo + 净现金$104B，9.5%折1年）
+  bull_fair_value:
+  - 315
+  - 345
+  base_fair_value:
+  - 270
+  - 295
+  bear_fair_value:
+  - 195
+  - 215
+- name: fcf_dcf
+  label: FCF折现（9.5%股权成本、4%永续；2027 −$75B→2028 −$35B→2029 +$40B→2030 +$120B→2031 情景）
+  bull_fair_value:
+  - 295
+  - 325
+  base_fair_value:
+  - 215
+  - 245
+  bear_fair_value:
+  - 105
+  - 130
 kill_criteria:
-  - id: fcf_negative
-    description: FCF 连续 2 季为负 或 FY2026 全年 FCF 为负(经营现金流未覆盖capex的硬证据)。Q2'26单季负已亮预警→收紧仓位,Q3连负即触发
-    status: warning
-    check_at: 2026-Q3
-  - id: fcf_roi_structural
-    description: FY2027全年FCF仍为负 或 折旧正常化后实测增量ROIC<资本成本(时间有界、不依赖backlog,替换v2循环条款)
-    status: pending
-    check_at: 2027
-  - id: search_decel
-    description: Search 广告增速连续 2 季跌破 +8%(AI 分流实体化)
-    status: pending
-    check_at: 2026-Q3
-  - id: adtech_divest
-    description: 广告技术案终判强制剥离广告交易所
-    status: pending
-    check_at: 2026
-  - id: cloud_margin_break
-    description: Cloud 经营利润率连续 2 季回落至 <30%(阈值随Q2 35.6%上调)
-    status: pending
-    check_at: 2026-Q3
-  - id: capex_roi_proven
-    description: capex见顶回落 + FCF恢复同比增长 + 实测增量ROIC>WACC + Cloud有机增速站稳40%+(上修信号)
-    status: pending
-    check_at: 2027
-
+- id: fcf_negative
+  description: FCF 连续 2 季为负（Q2 −$5.86B、Q3 −$9.07B）——已触发；按 v3 规则执行：v3 买入论点作废、清仓
+  status: triggered_bear
+  check_at: 2026-Q3
+- id: fcf_trough_breach
+  description: 2027 Q4 之前 TTM FCF 跌破 −$80B（一致预期谷底），或 12 个月股本净增 >2% → 再入场闸门锁死到 2027
+    年报
+  status: pending
+  check_at: 2027-Q4
+- id: capex_outruns_backlog
+  description: 2027 capex 指引 >$320B 或 Cloud backlog 环比 <+3% → 不再入场（初稿 >$350B 且 <5%
+    被 critic 判为放宽，已收紧）
+  status: pending
+  check_at: 2027-02-02
+- id: search_decel
+  description: Search 同比连续 2 季 <+8% → 不再入场（Q3 同比 +12%、环比 +0.1% 对比去年同段 +4.5%，预警）
+  status: pending
+  check_at: 2027-Q1
+- id: cloud_margin_break
+  description: Cloud 经营利润率连续 2 季 <30% → 不再入场（Q3 36.2%）
+  status: pending
+  check_at: 2027-Q1
+- id: backlog_concentration
+  description: 头部 AI 客户（Anthropic 约 22% backlog）付款/融资困难或大额合同被砍 → 不再入场
+  status: pending
+  check_at: 2027
+- id: capex_guide_disciplined
+  description: 再入场信号：2027 capex 指引 ≤$320B 且 backlog 环比 ≥+5% 且 Search 同比 ≥+10% → 价格
+    ≤$299 时买入标准仓 3%
+  status: pending
+  check_at: 2027-02-02
+- id: adtech_divest
+  description: 广告技术案强制剥离广告交易所——2026-09-02 Brinkema 驳回剥离、仅行为救济，已出清
+  status: expired
+  check_at: 2026
 signposts:
-  - date: 2026-Q3
-    event: Q3'26 财报(下一 catalyst · 最关键)
-    bull_signal: Search 维持中双位数 + Cloud 利润率站稳 35%+ + FCF 转正/收窄
-    bear_signal: FCF 连续第二季为负(fcf_negative 触发) + capex 再上调 + Search 掉速
-    triggered: null
-  - date: 2026
-    event: 广告技术案 remedy 终审
-    bull_signal: 行为救济(不剥离广告交易所)
-    bear_signal: 结构性剥离广告交易所
-    triggered: null
-  - date: 2027
-    event: 2027 capex 指引 + FCF 拐点 + 实测增量 ROIC(时点/结构分水岭)
-    bull_signal: capex 见顶 + FCF 转正回升 + 实测 ROIC > WACC
-    bear_signal: capex 继续超预期 + FCF 延续负值(fcf_roi_structural 坐实)
-    triggered: null
-
-cluster_tags: [ai-compute, us-megacap-tech, cloud, digital-advertising, antitrust]
-
+- date: 2027-02-02
+  event: Q4'26 财报——2027 capex 正式指引（决定性）、Cloud backlog、Search 增速、回购是否恢复
+  bull_signal: 2027 capex ≤$320B + backlog 环比 ≥+5% + Search 同比 ≥+10% + 恢复回购
+  bear_signal: 2027 capex >$320B 或 backlog 环比 <+3%；Search 同比掉到 +8% 以下
+  triggered: null
+- date: 2027-Q1
+  event: 季度折旧增幅 vs Cloud 经营利润增量（增量 ROIC 是否被折旧吃掉）
+  bull_signal: Cloud 经营利润季度增量 > 折旧季度增量
+  bear_signal: 折旧增速连续两季超过经营利润增速
+  triggered: null
+- date: 2027
+  event: Anthropic 等头部 AI 客户的融资与付款能力（backlog 质量）
+  bull_signal: 客户融资顺利、合同按期执行
+  bear_signal: 客户融资受阻或合同重谈
+  triggered: null
+cluster_tags:
+- ai-compute
+- us-megacap-tech
+- cloud
+- digital-advertising
+- capex-supercycle
 chain_links:
-  rings_present: [1, 2, 3, 4, 5, 6]
+  rings_present:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
   r4_anchors_r2: true
   r6_takes_r4_ev: true
   r5_has_kill_signpost: true
 honest_gaps:
-  - ring: 3
-    kind: data-missing
-    note: capex 实测增量 ROIC 无数据——H3 命门的直接证据缺失(本case最大缺口);backlog=RPO 只证需求不证ROI
-  - ring: 1
-    kind: data-missing
-    note: AI 界面每次查询货币化 vs 传统蓝链的 ARPU 对比无量化(K1 长期命门黑箱)
-  - ring: 5
-    kind: data-missing
-    note: Waymo 单周订单量/单位经济未披露，期权价值无法精确定价
+- ring: 3
+  kind: data-missing
+  note: 2027 capex 正式指引未出（管理层只说"显著增加"，卖方 $300-350B），要到 2027-02-02 才有
+- ring: 1
+  kind: data-missing
+  note: AI 界面单次查询货币化 vs 传统蓝链的 ARPU 无量化；Q3 Search +12% 而查询量增速为 5 年最高，只可推断货币化在降
+- ring: 5
+  kind: data-missing
+  note: Cloud backlog 客户集中度只有 Scotiabank 估计（Anthropic 约 22%）；表外承诺 $924B/$152B 转引自电话会报道，未逐条核对
+    10-Q 附注
+- ring: 3
+  kind: training-estimate
+  note: 干净 EPS（FY26E ~$11.4）、增量 ROIC（约 23% 税前）均为作者推算，非披露数
+- ring: 1
+  kind: data-missing
+  note: Search Q3 环比 +0.1%（去年同段 +4.5%），原因无法拆分：单次查询货币化下降 / 汇率 / 2026 世界杯抬高 Q2 基数
 market_implied:
-  metric: implied_clean_earnings_cagr_3y
-  value: 11
+  metric: implied_2031_fcf_usd_bn
+  value: 275
 my_vs_market_delta:
-  metric: implied_clean_earnings_cagr_3y
-  my_value: 14
-  delta: "+3pct"
-  direction: long
+  metric: implied_2031_fcf_usd_bn
+  my_value: 225
+  delta: -50bn
+  direction: short

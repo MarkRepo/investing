@@ -1,6 +1,6 @@
 slug: us-spacex-spcx
 variant: opus4.8
-updated: '2026-07-18T00:44:15.587258+00:00'
+updated: '2026-09-30T17:47:43.691788+00:00'
 materials:
 - id: mat-06c603
   filename: 2026-07-15_space-exploration-technologies---424-b-4.md
@@ -1303,3 +1303,709 @@ materials:
     stale_at: '2026-08-17T00:44:15.521385+00:00'
     expire_at: '2026-10-16T00:44:15.521385+00:00'
     triggered_by: 05-critic
+- id: mat-040362
+  filename: 2026_SPCX_10-Q_2026-08-04.htm
+  source_type: quarterly-report
+  added: '2026-09-30T14:29:15.048586+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — SPACE EXPLORATION TECHNOLOGIES CORP
+  mineru_state: not_needed
+  rings:
+  - financial-arc
+- id: mat-5a1393
+  filename: sec/2026_SPCX_10-Q_2026-08-04/item_1_financial.md
+  source_type: sec-section
+  added: '2026-09-30T14:29:15.381029+00:00'
+  processed: true
+  notes: split from 2026_SPCX_10-Q_2026-08-04.htm (PartI_1)
+  mineru_state: not_needed
+  addresses:
+  - Q1
+  - valuation
+  parent_mat: mat-040362
+  sec_section: item_1_financial
+- id: mat-ab07e5
+  filename: sec/2026_SPCX_10-Q_2026-08-04/item_2_mda.md
+  source_type: sec-section
+  added: '2026-09-30T14:29:15.421379+00:00'
+  processed: true
+  notes: split from 2026_SPCX_10-Q_2026-08-04.htm (PartI_2)
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K5
+  - Q1
+  parent_mat: mat-040362
+  sec_section: item_2_mda
+- id: mat-c6cc76
+  filename: sec/2026_SPCX_10-Q_2026-08-04/item_3_quant_risk.md
+  source_type: sec-section
+  added: '2026-09-30T14:29:15.461777+00:00'
+  processed: true
+  notes: split from 2026_SPCX_10-Q_2026-08-04.htm (PartI_3)
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - risk
+  parent_mat: mat-040362
+  sec_section: item_3_quant_risk
+- id: mat-02e419
+  filename: sec/2026_SPCX_10-Q_2026-08-04/item_1a_risk.md
+  source_type: sec-section
+  added: '2026-09-30T14:29:15.502510+00:00'
+  processed: true
+  notes: split from 2026_SPCX_10-Q_2026-08-04.htm (PartII_1A)
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K6
+  - risk
+  parent_mat: mat-040362
+  sec_section: item_1a_risk
+- id: mat-13de72
+  filename: 2026-09-30_earningsreleaseq22608042.md
+  source_type: web-search
+  added: '2026-09-30T14:35:04.495377+00:00'
+  processed: true
+  notes: query='SpaceX second quarter 2026 results Starlink revenue 10-Q'
+  mineru_state: not_needed
+  addresses:
+  - K1@2026Q2-earnings
+  - K2@2026Q2-earnings
+  confidence: 0.9
+  search_meta:
+    query: SpaceX second quarter 2026 results Starlink revenue 10-Q
+    url: https://www.sec.gov/Archives/edgar/data/1181412/000162828026052515/earningsreleaseq22608042.htm
+    domain: sec.gov
+    domain_tier: whitelist
+    searched_at: '2026-09-30T14:35:04.468700+00:00'
+    stale_at: '2026-10-30T14:35:04.468700+00:00'
+    expire_at: '2026-12-29T14:35:04.468700+00:00'
+    triggered_by: 02-step0
+- id: mat-ba0450
+  filename: 2026-09-30_spacex-stock-hits-new-all-time-low-as-ai-capex-jum.md
+  source_type: web-search
+  added: '2026-09-30T14:35:04.569822+00:00'
+  processed: true
+  notes: query='SpaceX second quarter 2026 results Starlink revenue 10-Q'
+  mineru_state: not_needed
+  addresses:
+  - K1@2026Q2-earnings
+  - K2@2026Q2-earnings
+  confidence: 0.9
+  search_meta:
+    query: SpaceX second quarter 2026 results Starlink revenue 10-Q
+    url: https://finance.yahoo.com/technology/article/spacex-stock-hits-new-all-time-low-as-ai-capex-jumps-in-q2-132323178.html
+    domain: finance.yahoo.com
+    domain_tier: whitelist
+    searched_at: '2026-09-30T14:35:04.543239+00:00'
+    stale_at: '2026-10-30T14:35:04.543239+00:00'
+    expire_at: '2026-12-29T14:35:04.543239+00:00'
+    triggered_by: 02-step0
+- id: mat-38fceb
+  filename: 2026-09-30_spacex-revenue-jumps-in-debut-results-as-satellite.md
+  source_type: web-search
+  added: '2026-09-30T14:35:04.645940+00:00'
+  processed: true
+  notes: query='SpaceX second quarter 2026 results Starlink revenue 10-Q'
+  mineru_state: not_needed
+  addresses:
+  - K1@2026Q2-earnings
+  - K2@2026Q2-earnings
+  confidence: 0.9
+  search_meta:
+    query: SpaceX second quarter 2026 results Starlink revenue 10-Q
+    url: https://www.reuters.com/business/media-telecom/spacex-quarterly-revenue-surges-debut-results-strong-growth-its-starlink-2026-08-04/
+    domain: reuters.com
+    domain_tier: whitelist
+    searched_at: '2026-09-30T14:35:04.618669+00:00'
+    stale_at: '2026-10-30T14:35:04.618669+00:00'
+    expire_at: '2026-12-29T14:35:04.618669+00:00'
+    triggered_by: 02-step0
+- id: mat-efaf55
+  filename: 2026-09-30_spacex-spcx-q2-2026-earnings-report-live-updates.md
+  source_type: web-search
+  added: '2026-09-30T14:35:04.726076+00:00'
+  processed: true
+  notes: query='SpaceX third quarter earnings date November 2026'
+  mineru_state: not_needed
+  addresses:
+  - K1@2026Q2-earnings
+  - K2@2026Q2-earnings
+  confidence: 0.9
+  search_meta:
+    query: SpaceX third quarter earnings date November 2026
+    url: https://www.cnbc.com/2026/08/04/spacex-spcx-earnings-live-updates-q2-2026.html
+    domain: cnbc.com
+    domain_tier: whitelist
+    searched_at: '2026-09-30T14:35:04.697595+00:00'
+    stale_at: '2026-10-30T14:35:04.697595+00:00'
+    expire_at: '2026-12-29T14:35:04.697595+00:00'
+    triggered_by: 02-step0
+- id: mat-c78fd0
+  filename: 2026-09-30_spacex-just-guided-for-a-100-billion-run-rate.md
+  source_type: web-search
+  added: '2026-09-30T14:35:04.808990+00:00'
+  processed: true
+  notes: query='SpaceX earnings call Musk $100 billion revenue run-rate AI compute
+    payback' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2@2026Q2-earnings
+  - K4
+  confidence: 0.7
+  search_meta:
+    query: SpaceX earnings call Musk $100 billion revenue run-rate AI compute payback
+    url: https://www.fool.com/investing/2026/08/05/spacex-just-guided-for-a-usd100b-run-rate-by-december-and-usd1-trillion-of-revenue-by-2030-here-s-why-the-stock-is-getting-crushed-anyway/
+    domain: fool.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-30T14:35:04.781175+00:00'
+    stale_at: '2026-10-30T14:35:04.781175+00:00'
+    expire_at: '2026-12-29T14:35:04.781175+00:00'
+    triggered_by: 02-step0
+- id: mat-45d32e
+  filename: 2026-09-30_starship-s-thirteenth-flight-test.md
+  source_type: web-search
+  added: '2026-09-30T14:35:04.892290+00:00'
+  processed: true
+  notes: query='Starship flight test V3 launch result August 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K3@IFT-13
+  - K3@IFT-14
+  confidence: 0.7
+  search_meta:
+    query: Starship flight test V3 launch result August 2026
+    url: https://www.spacex.com/launches/starship-flight-13
+    domain: spacex.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-30T14:35:04.864513+00:00'
+    stale_at: '2026-10-30T14:35:04.864513+00:00'
+    expire_at: '2026-12-29T14:35:04.864513+00:00'
+    triggered_by: 02-step0
+- id: mat-592e44
+  filename: 2026-09-30_spacex-s-starship-makes-orbital-debut-deploying-st.md
+  source_type: web-search
+  added: '2026-09-30T14:35:04.971894+00:00'
+  processed: true
+  notes: query='Starship flight test V3 launch result August 2026'
+  mineru_state: not_needed
+  addresses:
+  - K3@IFT-13
+  - K3@IFT-14
+  confidence: 0.9
+  search_meta:
+    query: Starship flight test V3 launch result August 2026
+    url: https://www.reuters.com/business/media-telecom/spacexs-starship-launches-14th-flight-first-headed-orbit-2026-09-28/
+    domain: reuters.com
+    domain_tier: whitelist
+    searched_at: '2026-09-30T14:35:04.943115+00:00'
+    stale_at: '2026-10-30T14:35:04.943115+00:00'
+    expire_at: '2026-12-29T14:35:04.943115+00:00'
+    triggered_by: 02-step0
+- id: mat-676323
+  filename: 2026-09-30_starship-reaches-orbit-releases-26-v3-starlink-sat.md
+  source_type: web-search
+  added: '2026-09-30T14:35:05.060046+00:00'
+  processed: true
+  notes: query='Starship orbital flight deploys Starlink V3 satellites September 2026'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K3@IFT-14
+  confidence: 0.7
+  search_meta:
+    query: Starship orbital flight deploys Starlink V3 satellites September 2026
+    url: https://www.lightreading.com/satellite/starship-reaches-orbit-releases-26-high-capacity-v3-starlink-satellites
+    domain: lightreading.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-30T14:35:05.030421+00:00'
+    stale_at: '2026-10-30T14:35:05.030421+00:00'
+    expire_at: '2026-12-29T14:35:05.030421+00:00'
+    triggered_by: 02-step0
+- id: mat-a0139f
+  filename: 2026-09-30_spacex-lockup-expires-today-with-stock-bucking-hig.md
+  source_type: web-search
+  added: '2026-09-30T14:35:05.145321+00:00'
+  processed: true
+  notes: query='SPCX lockup expiration insider share sales'
+  mineru_state: not_needed
+  addresses:
+  - K4@lockup-2026-08-06
+  confidence: 0.9
+  search_meta:
+    query: SPCX lockup expiration insider share sales
+    url: https://finance.yahoo.com/markets/stocks/article/spacex-lockup-expires-today-with-stock-bucking-higher-100000039.html
+    domain: finance.yahoo.com
+    domain_tier: whitelist
+    searched_at: '2026-09-30T14:35:05.115763+00:00'
+    stale_at: '2026-10-30T14:35:05.115763+00:00'
+    expire_at: '2026-12-29T14:35:05.115763+00:00'
+    triggered_by: 02-step0
+- id: mat-65e0cc
+  filename: 2026-09-30_spacex-s-lockup-expires-on-aug-6-here-s-why-911-5.md
+  source_type: web-search
+  added: '2026-09-30T14:35:05.231426+00:00'
+  processed: true
+  notes: query='SPCX lockup expiration insider share sales' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4@lockup-2026-08-06
+  confidence: 0.7
+  search_meta:
+    query: SPCX lockup expiration insider share sales
+    url: https://www.fool.com/investing/2026/08/05/spacexs-lockup-expires-on-aug-6-heres-why-9115-mil/
+    domain: fool.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-30T14:35:05.201492+00:00'
+    stale_at: '2026-10-30T14:35:05.201492+00:00'
+    expire_at: '2026-12-29T14:35:05.201492+00:00'
+    triggered_by: 02-step0
+- id: mat-4308e0
+  filename: 2026-09-30_spacex-fell-3-9-on-its-third-lockup-release-since.md
+  source_type: web-search
+  added: '2026-09-30T14:35:05.321313+00:00'
+  processed: true
+  notes: query='SpaceX SPCX stock news September 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  - K4@lockup-2026-09-09
+  confidence: 0.7
+  search_meta:
+    query: SpaceX SPCX stock news September 2026
+    url: https://www.fool.com/investing/2026/09/11/spacex-fell-3-9-on-its-third-lockup-release-since-the-ipo-i-d-wait-to-buy-the-stock/
+    domain: fool.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-30T14:35:05.291532+00:00'
+    stale_at: '2026-10-30T14:35:05.291532+00:00'
+    expire_at: '2026-12-29T14:35:05.291532+00:00'
+    triggered_by: 02-step0
+- id: mat-40839d
+  filename: 2026-09-30_spacex-is-poised-to-reclaim-a-190-share-price-by.md
+  source_type: web-search
+  added: '2026-09-30T14:35:05.406962+00:00'
+  processed: true
+  notes: query='SpaceX SPCX stock news September 2026'
+  mineru_state: not_needed
+  addresses:
+  - K4
+  - K4@lockup-2026-09-09
+  confidence: 0.9
+  search_meta:
+    query: SpaceX SPCX stock news September 2026
+    url: https://finance.yahoo.com/markets/stocks/articles/spacex-poised-reclaim-190-share-165200154.html
+    domain: finance.yahoo.com
+    domain_tier: whitelist
+    searched_at: '2026-09-30T14:35:05.376208+00:00'
+    stale_at: '2026-10-30T14:35:05.376208+00:00'
+    expire_at: '2026-12-29T14:35:05.376208+00:00'
+    triggered_by: 02-step0
+- id: mat-1dfcbe
+  filename: 2026-09-30_spacex-has-huge-unusual-put-options-volume---is-sp.md
+  source_type: web-search
+  added: '2026-09-30T14:35:05.495282+00:00'
+  processed: true
+  notes: query='SpaceX SPCX stock news September 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  - K4@lockup-2026-09-09
+  confidence: 0.7
+  search_meta:
+    query: SpaceX SPCX stock news September 2026
+    url: https://www.barchart.com/story/news/4715854/spacex-has-huge-unusual-put-options-volume-is-spcx-set-to-fall-or-rise-from-here
+    domain: barchart.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-30T14:35:05.464405+00:00'
+    stale_at: '2026-10-30T14:35:05.464405+00:00'
+    expire_at: '2026-12-29T14:35:05.464405+00:00'
+    triggered_by: 02-step0
+- id: mat-f57e40
+  filename: 2026-09-30_spacex-stock-falls-back-to-below-ipo-price-spcx-na.md
+  source_type: web-search
+  added: '2026-09-30T14:35:05.581867+00:00'
+  processed: true
+  notes: query='SpaceX SPCX stock news September 2026'
+  mineru_state: not_needed
+  addresses:
+  - K4
+  - K4@lockup-2026-09-09
+  confidence: 0.9
+  search_meta:
+    query: SpaceX SPCX stock news September 2026
+    url: https://seekingalpha.com/news/4635626-spacex-stock-falls-back-to-below-ipo-price
+    domain: seekingalpha.com
+    domain_tier: whitelist
+    searched_at: '2026-09-30T14:35:05.550647+00:00'
+    stale_at: '2026-10-30T14:35:05.550647+00:00'
+    expire_at: '2026-12-29T14:35:05.550647+00:00'
+    triggered_by: 02-step0
+- id: mat-fd233e
+  filename: 2026-09-30_spacex-upgraded-trade-desk-downgraded-wall-street-.md
+  source_type: web-search
+  added: '2026-09-30T14:35:05.672104+00:00'
+  processed: true
+  notes: query='SpaceX analyst price target downgrade upgrade SPCX'
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.9
+  search_meta:
+    query: SpaceX analyst price target downgrade upgrade SPCX
+    url: https://finance.yahoo.com/markets/stocks/articles/spacex-initiation-apple-downgrade-among-133025602.html
+    domain: finance.yahoo.com
+    domain_tier: whitelist
+    searched_at: '2026-09-30T14:35:05.640551+00:00'
+    stale_at: '2026-10-30T14:35:05.640551+00:00'
+    expire_at: '2026-12-29T14:35:05.640551+00:00'
+    triggered_by: 02-step0
+- id: mat-0afd8c
+  filename: 2026-09-30_spacex-spcx-stock-forecast-and-price-target-2026.md
+  source_type: web-search
+  added: '2026-09-30T14:35:05.764065+00:00'
+  processed: true
+  notes: query='SpaceX analyst price target downgrade upgrade SPCX' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.7
+  search_meta:
+    query: SpaceX analyst price target downgrade upgrade SPCX
+    url: https://www.marketbeat.com/stocks/NASDAQ/SPCX/forecast/
+    domain: marketbeat.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-30T14:35:05.732357+00:00'
+    stale_at: '2026-10-30T14:35:05.732357+00:00'
+    expire_at: '2026-12-29T14:35:05.732357+00:00'
+    triggered_by: 02-step0
+- id: mat-820e16
+  filename: 2026-09-30_analyst-drops-jaw-dropping-spacex-stock-price-targ.md
+  source_type: web-search
+  added: '2026-09-30T14:35:05.856227+00:00'
+  processed: true
+  notes: query='SpaceX analyst price target downgrade upgrade SPCX' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.7
+  search_meta:
+    query: SpaceX analyst price target downgrade upgrade SPCX
+    url: https://www.tradingview.com/news/gurufocus:d7a3c13c0094b:0-analyst-drops-jaw-dropping-spacex-stock-price-target/
+    domain: tradingview.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-30T14:35:05.823967+00:00'
+    stale_at: '2026-10-30T14:35:05.823967+00:00'
+    expire_at: '2026-12-29T14:35:05.823967+00:00'
+    triggered_by: 02-step0
+- id: mat-599b3a
+  filename: 2026-09-30_spacex-60-per-share-would-be-a-mega-fat-pitch.md
+  source_type: web-search
+  added: '2026-09-30T14:35:05.946888+00:00'
+  processed: true
+  notes: query='SpaceX analyst price target downgrade upgrade SPCX'
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.9
+  search_meta:
+    query: SpaceX analyst price target downgrade upgrade SPCX
+    url: https://seekingalpha.com/article/4945120-spacex-60-per-share-would-be-a-mega-fat-pitch-rating-downgrade
+    domain: seekingalpha.com
+    domain_tier: whitelist
+    searched_at: '2026-09-30T14:35:05.914106+00:00'
+    stale_at: '2026-10-30T14:35:05.914106+00:00'
+    expire_at: '2026-12-29T14:35:05.914106+00:00'
+    triggered_by: 02-step0
+- id: mat-691c6b
+  filename: 2026-09-30_spacex-can-t-join-the-s-p-500-before-june-2027----.md
+  source_type: web-search
+  added: '2026-09-30T14:35:06.042525+00:00'
+  processed: true
+  notes: query='SpaceX S&P 500 addition September 2026'
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.9
+  search_meta:
+    query: SpaceX S&P 500 addition September 2026
+    url: https://finance.yahoo.com/markets/stocks/articles/spacex-cant-join-p-500-010701707.html?fr=sycsrp_catchall
+    domain: finance.yahoo.com
+    domain_tier: whitelist
+    searched_at: '2026-09-30T14:35:06.008642+00:00'
+    stale_at: '2026-10-30T14:35:06.008642+00:00'
+    expire_at: '2026-12-29T14:35:06.008642+00:00'
+    triggered_by: 02-step0
+- id: mat-52e56a
+  filename: 2026-09-30_spacex-has-joined-the-nasdaq-100-here-s-what-that.md
+  source_type: web-search
+  added: '2026-09-30T14:35:06.138280+00:00'
+  processed: true
+  notes: query='SpaceX SPCX index inclusion Nasdaq-100 S&P 500'
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.9
+  search_meta:
+    query: SpaceX SPCX index inclusion Nasdaq-100 S&P 500
+    url: https://finance.yahoo.com/markets/stocks/articles/spacex-joined-nasdaq-100-heres-221606789.html
+    domain: finance.yahoo.com
+    domain_tier: whitelist
+    searched_at: '2026-09-30T14:35:06.104965+00:00'
+    stale_at: '2026-10-30T14:35:06.104965+00:00'
+    expire_at: '2026-12-29T14:35:06.104965+00:00'
+    triggered_by: 02-step0
+- id: mat-c23ff0
+  filename: 2026-09-30_spacex-s-60-billion-acquisition-of-cursor-just-clo.md
+  source_type: web-search
+  added: '2026-09-30T14:35:06.234893+00:00'
+  processed: true
+  notes: query='SpaceX Cursor acquisition closed shares $60 billion'
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K5
+  confidence: 0.9
+  search_meta:
+    query: SpaceX Cursor acquisition closed shares $60 billion
+    url: https://ca.finance.yahoo.com/news/spacexs-60-billion-acquisition-cursor-142939211.html
+    domain: ca.finance.yahoo.com
+    domain_tier: whitelist
+    searched_at: '2026-09-30T14:35:06.201058+00:00'
+    stale_at: '2026-10-30T14:35:06.201058+00:00'
+    expire_at: '2026-12-29T14:35:06.201058+00:00'
+    triggered_by: 02-step0
+- id: mat-338991
+  filename: 2026-09-30_elon-musk-is-teasing-a-tesla-spacex-merger-again.md
+  source_type: web-search
+  added: '2026-09-30T14:35:06.332231+00:00'
+  processed: true
+  notes: query='Tesla SpaceX merger talks September 2026'
+  mineru_state: not_needed
+  addresses:
+  - K5
+  confidence: 0.9
+  search_meta:
+    query: Tesla SpaceX merger talks September 2026
+    url: https://finance.yahoo.com/technology/ai/articles/elon-musk-teasing-tesla-spacex-111832696.html
+    domain: finance.yahoo.com
+    domain_tier: whitelist
+    searched_at: '2026-09-30T14:35:06.298644+00:00'
+    stale_at: '2026-10-30T14:35:06.298644+00:00'
+    expire_at: '2026-12-29T14:35:06.298644+00:00'
+    triggered_by: 02-step0
+- id: mat-4e7750
+  filename: 2026-09-30_prediction-spacex-s-starlink-doubles-again-to-24-m.md
+  source_type: web-search
+  added: '2026-09-30T14:35:06.435773+00:00'
+  processed: true
+  notes: query='Starlink subscribers million September 2026 announcement' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  confidence: 0.7
+  search_meta:
+    query: Starlink subscribers million September 2026 announcement
+    url: https://www.fool.com/investing/2026/09/16/prediction-spacex-s-starlink-doubles-again-to-24-million-subscribers-before-2027-ends/
+    domain: fool.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-30T14:35:06.400962+00:00'
+    stale_at: '2026-10-30T14:35:06.400962+00:00'
+    expire_at: '2026-12-29T14:35:06.400962+00:00'
+    triggered_by: 02-step0
+- id: mat-d1d772
+  filename: 2026-09-30_forecast-47m-starlink-subs-by-2028-advanced-televi.md
+  source_type: web-search
+  added: '2026-09-30T14:35:06.534639+00:00'
+  processed: true
+  notes: query='Starlink subscribers million September 2026 announcement' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  confidence: 0.7
+  search_meta:
+    query: Starlink subscribers million September 2026 announcement
+    url: https://www.advanced-television.com/2026/09/24/forecast-47m-starlink-subs-by-2028/
+    domain: advanced-television.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-30T14:35:06.499869+00:00'
+    stale_at: '2026-10-30T14:35:06.499869+00:00'
+    expire_at: '2026-12-29T14:35:06.499869+00:00'
+    triggered_by: 02-step0
+- id: mat-e10598
+  filename: 2026-09-30_spacex-stock-higher-as-td-cowen-initiates-at-buy-s.md
+  source_type: web-search
+  added: '2026-09-30T16:03:08.533095+00:00'
+  processed: true
+  notes: 'query=''SpaceX AI compute lease contracts per GW / 4th tenant $1.11B/mo
+    / TD Cowen (05-critic gap: case $8B/GW input)'''
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K4
+  confidence: 0.9
+  search_meta:
+    query: 'SpaceX AI compute lease contracts per GW / 4th tenant $1.11B/mo / TD Cowen
+      (05-critic gap: case $8B/GW input)'
+    url: https://finance.yahoo.com/markets/stocks/article/spacex-stock-higher-as-td-cowen-initiates-at-buy-sees-ai-compute-driving-majority-of-revenue-193713033.html
+    domain: finance.yahoo.com
+    domain_tier: whitelist
+    searched_at: '2026-09-30T16:03:08.496676+00:00'
+    stale_at: '2026-10-30T16:03:08.496676+00:00'
+    expire_at: '2026-12-29T16:03:08.496676+00:00'
+    triggered_by: 05-critic
+- id: mat-ff9bc3
+  filename: 2026-09-30_spcx-presents-at-goldman-sachs-communacopia-techno.md
+  source_type: web-search
+  added: '2026-09-30T16:03:08.642032+00:00'
+  processed: true
+  notes: 'query=''SpaceX AI compute lease contracts per GW / 4th tenant $1.11B/mo
+    / TD Cowen (05-critic gap: case $8B/GW input)'''
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K4
+  confidence: 0.9
+  search_meta:
+    query: 'SpaceX AI compute lease contracts per GW / 4th tenant $1.11B/mo / TD Cowen
+      (05-critic gap: case $8B/GW input)'
+    url: https://seekingalpha.com/article/4945259-space-exploration-technologies-corp-spcx-presents-at-goldman-sachs-communacopia-technology
+    domain: seekingalpha.com
+    domain_tier: whitelist
+    searched_at: '2026-09-30T16:03:08.606400+00:00'
+    stale_at: '2026-10-30T16:03:08.606400+00:00'
+    expire_at: '2026-12-29T16:03:08.606400+00:00'
+    triggered_by: 05-critic
+- id: mat-a8ee7b
+  filename: 2026-09-30_spacex-signs-1-1b-per-month-ai-computing-deal-quar.md
+  source_type: web-search
+  added: '2026-09-30T16:03:29.752253+00:00'
+  processed: true
+  notes: query='SpaceX 4th AI tenant $1.11B/mo + contract durations + CFO exit-clause
+    quote (05-critic rescue)' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K4
+  confidence: 0.7
+  search_meta:
+    query: SpaceX 4th AI tenant $1.11B/mo + contract durations + CFO exit-clause quote
+      (05-critic rescue)
+    url: https://qz.com/spacex-ai-computing-deal-billion-revenue-target-091126
+    domain: qz.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-30T16:03:29.715363+00:00'
+    stale_at: '2026-10-30T16:03:29.715363+00:00'
+    expire_at: '2026-12-29T16:03:29.715363+00:00'
+    triggered_by: 05-critic
+- id: mat-473838
+  filename: 2026-09-30_coreweave-crwv-q4-2025-earnings-2026-revenue-guide.md
+  source_type: web-search
+  added: '2026-09-30T17:42:18.886724+00:00'
+  processed: true
+  notes: 'query=''neocloud revenue per MW / CoreWeave exit run-rate & capex (04 rewrite:
+    AI per-GW comps)'''
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K4
+  confidence: 0.9
+  search_meta:
+    query: 'neocloud revenue per MW / CoreWeave exit run-rate & capex (04 rewrite:
+      AI per-GW comps)'
+    url: https://www.cnbc.com/2026/02/26/coreweave-crwv-q4-earnings-report-2025.html
+    domain: cnbc.com
+    domain_tier: whitelist
+    searched_at: '2026-09-30T17:42:18.848397+00:00'
+    stale_at: '2026-10-30T17:42:18.848397+00:00'
+    expire_at: '2026-12-29T17:42:18.848397+00:00'
+    triggered_by: 04-synth
+- id: mat-827af3
+  filename: 2026-09-30_neocloud-economics-app-economy-insights-coreweave-.md
+  source_type: web-search
+  added: '2026-09-30T17:42:18.998847+00:00'
+  processed: true
+  notes: 'query=''neocloud revenue per MW / CoreWeave exit run-rate & capex (04 rewrite:
+    AI per-GW comps)'' | 待用户确认'
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K4
+  confidence: 0.7
+  search_meta:
+    query: 'neocloud revenue per MW / CoreWeave exit run-rate & capex (04 rewrite:
+      AI per-GW comps)'
+    url: https://www.appeconomyinsights.com/p/neocloud-economics
+    domain: appeconomyinsights.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-30T17:42:18.960981+00:00'
+    stale_at: '2026-10-30T17:42:18.960981+00:00'
+    expire_at: '2026-12-29T17:42:18.960981+00:00'
+    triggered_by: 04-synth
+- id: mat-371778
+  filename: 2026-09-30_qumulusai-nasdaq-debut-neocloud-revenue-per-mw-fut.md
+  source_type: web-search
+  added: '2026-09-30T17:42:19.114653+00:00'
+  processed: true
+  notes: 'query=''neocloud revenue per MW / CoreWeave exit run-rate & capex (04 rewrite:
+    AI per-GW comps)'' | 待用户确认'
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K4
+  confidence: 0.7
+  search_meta:
+    query: 'neocloud revenue per MW / CoreWeave exit run-rate & capex (04 rewrite:
+      AI per-GW comps)'
+    url: https://futurumgroup.com/insights/qumulusai-lists-on-nasdaq-the-speed-advantage-of-a-distributed-path-to-multi-gigawatt-scale
+    domain: futurumgroup.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-30T17:42:19.073317+00:00'
+    stale_at: '2026-10-30T17:42:19.073317+00:00'
+    expire_at: '2026-12-29T17:42:19.073317+00:00'
+    triggered_by: 04-synth
+- id: mat-fcabbe
+  filename: 2026-09-30_why-anthropic-is-now-paying-its-biggest-competitor.md
+  source_type: web-search
+  added: '2026-09-30T17:47:43.442238+00:00'
+  processed: true
+  notes: 'query=''Anthropic Colossus 1 lease 220k GPU 300MW $/GPU-hr (04 rewrite:
+    per-GW price vs market)'''
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K4
+  confidence: 0.9
+  search_meta:
+    query: 'Anthropic Colossus 1 lease 220k GPU 300MW $/GPU-hr (04 rewrite: per-GW
+      price vs market)'
+    url: https://finance.yahoo.com/sectors/technology/articles/why-anthropic-now-paying-biggest-171854528.html
+    domain: finance.yahoo.com
+    domain_tier: whitelist
+    searched_at: '2026-09-30T17:47:43.404207+00:00'
+    stale_at: '2026-10-30T17:47:43.404207+00:00'
+    expire_at: '2026-12-29T17:47:43.404207+00:00'
+    triggered_by: 04-synth
+- id: mat-da90c8
+  filename: 2026-09-30_anthropic-rents-colossus-1-for-1-25-billion-month-.md
+  source_type: web-search
+  added: '2026-09-30T17:47:43.554145+00:00'
+  processed: true
+  notes: 'query=''Anthropic Colossus 1 lease 220k GPU 300MW $/GPU-hr (04 rewrite:
+    per-GW price vs market)'' | 待用户确认'
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K4
+  confidence: 0.7
+  search_meta:
+    query: 'Anthropic Colossus 1 lease 220k GPU 300MW $/GPU-hr (04 rewrite: per-GW
+      price vs market)'
+    url: https://www.actuia.com/en/news/anthropic-rents-colossus-1-for-125-billionmonth-on-an-xai-park-capped-at-11-capacity
+    domain: actuia.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-30T17:47:43.515467+00:00'
+    stale_at: '2026-10-30T17:47:43.515467+00:00'
+    expire_at: '2026-12-29T17:47:43.515467+00:00'
+    triggered_by: 04-synth

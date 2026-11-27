@@ -1,6 +1,6 @@
 slug: us-micron-mu
 variant: opus4.8
-updated: '2026-07-15T13:47:10.664299+00:00'
+updated: '2026-11-25T08:36:01.988701+00:00'
 materials:
 - id: mat-f03161
   filename: 2026-06-12_micron-mu-q2-fy2026-earnings-report.md
@@ -999,3 +999,659 @@ materials:
     stale_at: '2026-08-14T13:47:10.586424+00:00'
     expire_at: '2026-10-13T13:47:10.586424+00:00'
     triggered_by: 04-synth
+- id: mat-4a9ff7
+  filename: 2026-11-25_micron-reports-record-fiscal-q4-and-fy2026-results.md
+  source_type: web-search
+  added: '2026-11-25T07:09:35.929387+00:00'
+  processed: true
+  notes: query='Micron fiscal Q4 2026 results Q1 FY2027 guidance HBM SCA'
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K4
+  - K5
+  rings:
+  - ring2
+  - ring4
+  - ring5
+  confidence: 0.9
+  search_meta:
+    query: Micron fiscal Q4 2026 results Q1 FY2027 guidance HBM SCA
+    url: https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/a2026q4ex991-pressrelease.htm
+    domain: sec.gov
+    domain_tier: whitelist
+    searched_at: '2026-11-25T07:09:50.268515+00:00'
+    stale_at: '2026-12-25T07:09:50.268515+00:00'
+    expire_at: '2027-02-23T07:09:50.268515+00:00'
+    triggered_by: 04-synth
+- id: mat-dcb6e0
+  filename: 2026-11-25_micron-fiscal-q4-2026-earnings-call-prepared-remar.md
+  source_type: web-search
+  added: '2026-11-25T07:09:35.991709+00:00'
+  processed: true
+  notes: query='Micron fiscal Q4 2026 results Q1 FY2027 guidance HBM SCA'
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K4
+  - K5
+  rings:
+  - ring2
+  - ring4
+  - ring5
+  confidence: 0.9
+  search_meta:
+    query: Micron fiscal Q4 2026 results Q1 FY2027 guidance HBM SCA
+    url: https://s25.q4cdn.com/621799436/files/doc_financials/2026/q4/Q4-FY26-Prepared-Remarks.pdf
+    domain: s25.q4cdn.com
+    domain_tier: whitelist
+    searched_at: '2026-11-25T07:09:50.321520+00:00'
+    stale_at: '2026-12-25T07:09:50.321520+00:00'
+    expire_at: '2027-02-23T07:09:50.321520+00:00'
+    triggered_by: 04-synth
+- id: mat-cc918e
+  filename: 2026-11-25_nand-flash-prices-set-to-decline-in-2027-as-chines.md
+  source_type: web-search
+  added: '2026-11-25T07:09:36.163363+00:00'
+  processed: true
+  notes: query='TrendForce DRAM NAND contract price outlook 4Q26 1Q27 2027 November
+    2026'
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K3
+  rings:
+  - ring4
+  - ring5
+  confidence: 0.9
+  search_meta:
+    query: TrendForce DRAM NAND contract price outlook 4Q26 1Q27 2027 November 2026
+    url: https://www.trendforce.com/presscenter/news/20261119-13314.html
+    domain: trendforce.com
+    domain_tier: whitelist
+    searched_at: '2026-11-25T07:09:51.323970+00:00'
+    stale_at: '2026-12-25T07:09:51.323970+00:00'
+    expire_at: '2027-02-23T07:09:51.323970+00:00'
+    triggered_by: 04-synth
+- id: mat-3dbbd3
+  filename: 2026-11-25_memory-outlook-chinese-csp-cuts-slow-2027-revenue-.md
+  source_type: web-search
+  added: '2026-11-25T07:09:36.213555+00:00'
+  processed: true
+  notes: query='TrendForce DRAM NAND contract price outlook 4Q26 1Q27 2027 November
+    2026'
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K3
+  rings:
+  - ring4
+  - ring5
+  confidence: 0.9
+  search_meta:
+    query: TrendForce DRAM NAND contract price outlook 4Q26 1Q27 2027 November 2026
+    url: https://www.trendforce.com/research/download/RP261120IT
+    domain: trendforce.com
+    domain_tier: whitelist
+    searched_at: '2026-11-25T07:09:51.386537+00:00'
+    stale_at: '2026-12-25T07:09:51.386537+00:00'
+    expire_at: '2027-02-23T07:09:51.386537+00:00'
+    triggered_by: 04-synth
+- id: mat-cb8b3d
+  filename: 2026-11-25_mounting-finished-goods-inventories-prompt-some-pc.md
+  source_type: web-search
+  added: '2026-11-25T07:09:36.275805+00:00'
+  processed: true
+  notes: query='TrendForce DRAM NAND contract price outlook 4Q26 1Q27 2027 November
+    2026'
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K3
+  rings:
+  - ring4
+  - ring5
+  confidence: 0.9
+  search_meta:
+    query: TrendForce DRAM NAND contract price outlook 4Q26 1Q27 2027 November 2026
+    url: https://www.trendforce.com/presscenter/news/20261111-13303.html
+    domain: trendforce.com
+    domain_tier: whitelist
+    searched_at: '2026-11-25T07:09:51.597743+00:00'
+    stale_at: '2026-12-25T07:09:51.597743+00:00'
+    expire_at: '2027-02-23T07:09:51.597743+00:00'
+    triggered_by: 04-synth
+- id: mat-7993d0
+  filename: 2026-11-25_nvidia-announces-financial-results-for-third-quart.md
+  source_type: web-search
+  added: '2026-11-25T07:09:36.455194+00:00'
+  processed: true
+  notes: query='hyperscaler capex 2027 guidance Q3 2026 earnings Nvidia Q3 FY27 results'
+  mineru_state: not_needed
+  addresses:
+  - K4
+  rings:
+  - ring4
+  - ring5
+  confidence: 0.9
+  search_meta:
+    query: hyperscaler capex 2027 guidance Q3 2026 earnings Nvidia Q3 FY27 results
+    url: https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027
+    domain: investor.nvidia.com
+    domain_tier: whitelist
+    searched_at: '2026-11-25T07:09:52.346046+00:00'
+    stale_at: '2026-12-25T07:09:52.346046+00:00'
+    expire_at: '2027-02-23T07:09:52.346046+00:00'
+    triggered_by: 04-synth
+- id: mat-1db119
+  filename: 2026-11-25_ai-buildout-hits-snag-as-google-and-microsoft-hold.md
+  source_type: web-search
+  added: '2026-11-25T07:09:36.515213+00:00'
+  processed: true
+  notes: query='hyperscaler capex 2027 guidance Q3 2026 earnings Nvidia Q3 FY27 results'
+  mineru_state: not_needed
+  addresses:
+  - K4
+  rings:
+  - ring4
+  - ring5
+  confidence: 0.9
+  search_meta:
+    query: hyperscaler capex 2027 guidance Q3 2026 earnings Nvidia Q3 FY27 results
+    url: https://www.cnbc.com/2026/10/29/microsoft-google-ai-capex-estimates.html
+    domain: cnbc.com
+    domain_tier: whitelist
+    searched_at: '2026-11-25T07:09:52.424561+00:00'
+    stale_at: '2026-12-25T07:09:52.424561+00:00'
+    expire_at: '2027-02-23T07:09:52.424561+00:00'
+    triggered_by: 04-synth
+- id: mat-4252da
+  filename: 2026-11-25_micron-pauses-work-on-4-5-billion-taiwan-plant-aft.md
+  source_type: web-search
+  added: '2026-11-25T07:09:36.656584+00:00'
+  processed: true
+  notes: query='Micron Taiwan Taoyuan plant suspended labor dispute November 2026'
+  mineru_state: not_needed
+  addresses:
+  - K3
+  - K5
+  rings:
+  - ring5
+  confidence: 0.9
+  search_meta:
+    query: Micron Taiwan Taoyuan plant suspended labor dispute November 2026
+    url: https://www.bloomberg.com/news/articles/2026-11-05/micron-pauses-work-on-4-5-billion-taiwan-plant-after-labor-spat
+    domain: bloomberg.com
+    domain_tier: whitelist
+    searched_at: '2026-11-25T07:09:52.719139+00:00'
+    stale_at: '2026-12-25T07:09:52.719139+00:00'
+    expire_at: '2027-02-23T07:09:52.719139+00:00'
+    triggered_by: 04-synth
+- id: mat-f30c69
+  filename: 2026-11-25_micron-q4-ai-demand-drives-record-profits---levera.md
+  source_type: web-search
+  added: '2026-11-25T07:09:50.385662+00:00'
+  processed: true
+  notes: query='Micron fiscal Q4 2026 results Q1 FY2027 guidance HBM SCA' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K4
+  - K5
+  rings:
+  - ring2
+  - ring4
+  - ring5
+  confidence: 0.7
+  search_meta:
+    query: Micron fiscal Q4 2026 results Q1 FY2027 guidance HBM SCA
+    url: https://leverageshares.com/de/insights/micron-q4-ai-demand-drives-record-profits
+    domain: leverageshares.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-25T07:09:50.364083+00:00'
+    stale_at: '2026-12-25T07:09:50.364083+00:00'
+    expire_at: '2027-02-23T07:09:50.364083+00:00'
+    triggered_by: 04-synth
+- id: mat-33a10f
+  filename: 2026-11-25_micron-peer-enthusiasm-entices-me-to-buy-again-24-.md
+  source_type: web-search
+  added: '2026-11-25T07:09:50.451495+00:00'
+  processed: true
+  notes: query='Micron fiscal Q4 2026 results Q1 FY2027 guidance HBM SCA' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K4
+  - K5
+  rings:
+  - ring2
+  - ring4
+  - ring5
+  confidence: 0.7
+  search_meta:
+    query: Micron fiscal Q4 2026 results Q1 FY2027 guidance HBM SCA
+    url: https://finance.yahoo.com/markets/stocks/articles/micron-peer-enthusiasm-entices-buy-164543655.html
+    domain: finance.yahoo.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-25T07:09:50.429801+00:00'
+    stale_at: '2026-12-25T07:09:50.429801+00:00'
+    expire_at: '2027-02-23T07:09:50.429801+00:00'
+    triggered_by: 04-synth
+- id: mat-8077e3
+  filename: 2026-11-25_is-micron-stock-worth-holding-after-its-solid-q4-e.md
+  source_type: web-search
+  added: '2026-11-25T07:09:50.520894+00:00'
+  processed: true
+  notes: query='Micron fiscal Q4 2026 results Q1 FY2027 guidance HBM SCA' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K4
+  - K5
+  rings:
+  - ring2
+  - ring4
+  - ring5
+  confidence: 0.7
+  search_meta:
+    query: Micron fiscal Q4 2026 results Q1 FY2027 guidance HBM SCA
+    url: https://finance.yahoo.com/markets/stocks/articles/micron-stock-worth-holding-solid-132500025.html
+    domain: finance.yahoo.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-25T07:09:50.498147+00:00'
+    stale_at: '2026-12-25T07:09:50.498147+00:00'
+    expire_at: '2027-02-23T07:09:50.498147+00:00'
+    triggered_by: 04-synth
+- id: mat-8a5bb3
+  filename: 2026-11-25_why-micron-stock-dove-today-motley-fool-via-yahoo.md
+  source_type: web-search
+  added: '2026-11-25T07:09:50.773845+00:00'
+  processed: true
+  notes: query='Micron stock selloff November 2026 BNP downgrade memory peak oversupply'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K3
+  - K5
+  rings:
+  - ring2
+  - ring4
+  - ring5
+  confidence: 0.7
+  search_meta:
+    query: Micron stock selloff November 2026 BNP downgrade memory peak oversupply
+    url: https://finance.yahoo.com/markets/stocks/articles/why-micron-stock-dove-today-164752382.html
+    domain: finance.yahoo.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-25T07:09:50.750447+00:00'
+    stale_at: '2026-12-25T07:09:50.750447+00:00'
+    expire_at: '2027-02-23T07:09:50.750447+00:00'
+    triggered_by: 04-synth
+- id: mat-7c3ea4
+  filename: 2026-11-25_micron-target-cut-from-1-700-to-775---is-the-bull-.md
+  source_type: web-search
+  added: '2026-11-25T07:09:50.844133+00:00'
+  processed: true
+  notes: query='Micron stock selloff November 2026 BNP downgrade memory peak oversupply'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K3
+  - K5
+  rings:
+  - ring2
+  - ring4
+  - ring5
+  confidence: 0.7
+  search_meta:
+    query: Micron stock selloff November 2026 BNP downgrade memory peak oversupply
+    url: https://www.youtube.com/watch?v=pPBEGwBJwkM
+    domain: youtube.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-25T07:09:50.819904+00:00'
+    stale_at: '2026-12-25T07:09:50.819904+00:00'
+    expire_at: '2027-02-23T07:09:50.819904+00:00'
+    triggered_by: 04-synth
+- id: mat-e45319
+  filename: 2026-11-25_micron-stock-fell-more-than-40-from-its-june-recor.md
+  source_type: web-search
+  added: '2026-11-25T07:09:50.916440+00:00'
+  processed: true
+  notes: query='Micron stock selloff November 2026 BNP downgrade memory peak oversupply'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K3
+  - K5
+  rings:
+  - ring2
+  - ring4
+  - ring5
+  confidence: 0.7
+  search_meta:
+    query: Micron stock selloff November 2026 BNP downgrade memory peak oversupply
+    url: https://finance.yahoo.com/markets/stocks/articles/micron-stock-fell-more-40-103702555.html
+    domain: finance.yahoo.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-25T07:09:50.891289+00:00'
+    stale_at: '2026-12-25T07:09:50.891289+00:00'
+    expire_at: '2027-02-23T07:09:50.891289+00:00'
+    triggered_by: 04-synth
+- id: mat-30fec5
+  filename: 2026-11-25_micron-technology-mu-stock-falls--35-in-30-days-am.md
+  source_type: web-search
+  added: '2026-11-25T07:09:50.989825+00:00'
+  processed: true
+  notes: query='Micron stock selloff November 2026 BNP downgrade memory peak oversupply'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K3
+  - K5
+  rings:
+  - ring2
+  - ring4
+  - ring5
+  confidence: 0.7
+  search_meta:
+    query: Micron stock selloff November 2026 BNP downgrade memory peak oversupply
+    url: https://tickeron.com/blogs/micron-technology-mu-stock-falls-35-in-30-days-amid-ai-selloff-key-factors-at-play-44263
+    domain: tickeron.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-25T07:09:50.965410+00:00'
+    stale_at: '2026-12-25T07:09:50.965410+00:00'
+    expire_at: '2027-02-23T07:09:50.965410+00:00'
+    triggered_by: 04-synth
+- id: mat-25dd5e
+  filename: 2026-11-25_2026-semiconductor-stock-selloff-the-long-term-out.md
+  source_type: web-search
+  added: '2026-11-25T07:09:51.062572+00:00'
+  processed: true
+  notes: query='Micron stock selloff November 2026 BNP downgrade memory peak oversupply'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K3
+  - K5
+  rings:
+  - ring2
+  - ring4
+  - ring5
+  confidence: 0.7
+  search_meta:
+    query: Micron stock selloff November 2026 BNP downgrade memory peak oversupply
+    url: https://www.vaneck.com/us/en/blogs/thematic-investing/2026-semiconductor-stock-selloff-the-long-term-outlook
+    domain: vaneck.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-25T07:09:51.038144+00:00'
+    stale_at: '2026-12-25T07:09:51.038144+00:00'
+    expire_at: '2027-02-23T07:09:51.038144+00:00'
+    triggered_by: 04-synth
+- id: mat-b22e00
+  filename: 2026-11-25_micron-s-president-says-memory-has-been-tight-acro.md
+  source_type: web-search
+  added: '2026-11-25T07:09:51.459721+00:00'
+  processed: true
+  notes: query='TrendForce DRAM NAND contract price outlook 4Q26 1Q27 2027 November
+    2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K3
+  rings:
+  - ring4
+  - ring5
+  confidence: 0.7
+  search_meta:
+    query: TrendForce DRAM NAND contract price outlook 4Q26 1Q27 2027 November 2026
+    url: https://www.tikr.com/blog/microns-president-says-memory-has-been-tight-across-really-multiple-years-trendforce-sees-dram-prices-rising-through-2027
+    domain: tikr.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-25T07:09:51.435142+00:00'
+    stale_at: '2026-12-25T07:09:51.435142+00:00'
+    expire_at: '2027-02-23T07:09:51.435142+00:00'
+    triggered_by: 04-synth
+- id: mat-b5519c
+  filename: 2026-11-25_nand-spot-prices-slide-as-forecasts-point-to-2027-.md
+  source_type: web-search
+  added: '2026-11-25T07:09:51.533271+00:00'
+  processed: true
+  notes: query='TrendForce DRAM NAND contract price outlook 4Q26 1Q27 2027 November
+    2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K3
+  rings:
+  - ring4
+  - ring5
+  confidence: 0.7
+  search_meta:
+    query: TrendForce DRAM NAND contract price outlook 4Q26 1Q27 2027 November 2026
+    url: https://mezha.net/eng/news/mezha-4e80bbd4d0f5c75131097a6d_nand_spot_prices
+    domain: mezha.net
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-25T07:09:51.508629+00:00'
+    stale_at: '2026-12-25T07:09:51.508629+00:00'
+    expire_at: '2027-02-23T07:09:51.508629+00:00'
+    triggered_by: 04-synth
+- id: mat-d07d9c
+  filename: 2026-11-25_bernstein-samsung-topples-sk-hynix-in-hbm-revenue-.md
+  source_type: web-search
+  added: '2026-11-25T07:09:51.875980+00:00'
+  processed: true
+  notes: query='HBM competition Q3 2026 SK hynix Samsung HBM4 share LTAs 2027 2028'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K3
+  rings:
+  - ring1
+  - ring4
+  confidence: 0.7
+  search_meta:
+    query: HBM competition Q3 2026 SK hynix Samsung HBM4 share LTAs 2027 2028
+    url: https://finance.biggo.com/news/1ffbaefa-0cb8-4e00-afbe-25b197ffadcd
+    domain: finance.biggo.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-25T07:09:51.850906+00:00'
+    stale_at: '2026-12-25T07:09:51.850906+00:00'
+    expire_at: '2027-02-23T07:09:51.850906+00:00'
+    triggered_by: 04-synth
+- id: mat-a0ea75
+  filename: 2026-11-25_samsung-says-memory-shortages-will-get-worse-in-20.md
+  source_type: web-search
+  added: '2026-11-25T07:09:51.950519+00:00'
+  processed: true
+  notes: query='HBM competition Q3 2026 SK hynix Samsung HBM4 share LTAs 2027 2028'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K3
+  rings:
+  - ring1
+  - ring4
+  confidence: 0.7
+  search_meta:
+    query: HBM competition Q3 2026 SK hynix Samsung HBM4 share LTAs 2027 2028
+    url: https://wccftech.com/samsung-memory-shortages-worse-in-2027-supply-constraints-persist-into-2028
+    domain: wccftech.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-25T07:09:51.925264+00:00'
+    stale_at: '2026-12-25T07:09:51.925264+00:00'
+    expire_at: '2027-02-23T07:09:51.925264+00:00'
+    triggered_by: 04-synth
+- id: mat-e55f5e
+  filename: 2026-11-25_hbm4-shortage-sk-hynix-locks-50-of-2027-28-capacit.md
+  source_type: web-search
+  added: '2026-11-25T07:09:52.027250+00:00'
+  processed: true
+  notes: query='HBM competition Q3 2026 SK hynix Samsung HBM4 share LTAs 2027 2028'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K3
+  rings:
+  - ring1
+  - ring4
+  confidence: 0.7
+  search_meta:
+    query: HBM competition Q3 2026 SK hynix Samsung HBM4 share LTAs 2027 2028
+    url: https://shattered.io/hbm4-shortage-sk-hynix-locks-50-percent-2027-28-capacity
+    domain: shattered.io
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-25T07:09:52.001199+00:00'
+    stale_at: '2026-12-25T07:09:52.001199+00:00'
+    expire_at: '2027-02-23T07:09:52.001199+00:00'
+    triggered_by: 04-synth
+- id: mat-7fe008
+  filename: 2026-11-25_dram-prices-pc-rise-slows-to-13-18-shattered-count.md
+  source_type: web-search
+  added: '2026-11-25T07:09:52.104872+00:00'
+  processed: true
+  notes: query='HBM competition Q3 2026 SK hynix Samsung HBM4 share LTAs 2027 2028'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K3
+  rings:
+  - ring1
+  - ring4
+  confidence: 0.7
+  search_meta:
+    query: HBM competition Q3 2026 SK hynix Samsung HBM4 share LTAs 2027 2028
+    url: https://shattered.io/dram-prices-pc-contract-13-18-percent-power-semiconductors-allocation-nov-25
+    domain: shattered.io
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-25T07:09:52.078620+00:00'
+    stale_at: '2026-12-25T07:09:52.078620+00:00'
+    expire_at: '2027-02-23T07:09:52.078620+00:00'
+    triggered_by: 04-synth
+- id: mat-8bd3dd
+  filename: 2026-11-25_hyperscaler-capex-explained-ai-spending-data-vista.md
+  source_type: web-search
+  added: '2026-11-25T07:09:52.504500+00:00'
+  processed: true
+  notes: query='hyperscaler capex 2027 guidance Q3 2026 earnings Nvidia Q3 FY27 results'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  rings:
+  - ring4
+  - ring5
+  confidence: 0.7
+  search_meta:
+    query: hyperscaler capex 2027 guidance Q3 2026 earnings Nvidia Q3 FY27 results
+    url: https://www.vistashares.com/hyperscaler-capex-explained
+    domain: vistashares.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-25T07:09:52.477774+00:00'
+    stale_at: '2026-12-25T07:09:52.477774+00:00'
+    expire_at: '2027-02-23T07:09:52.477774+00:00'
+    triggered_by: 04-synth
+- id: mat-035173
+  filename: 2026-11-25_micron-s-record-earnings-how-long-can-the-memory-b.md
+  source_type: web-search
+  added: '2026-11-25T08:36:01.551834+00:00'
+  processed: true
+  notes: query='Micron SCA price floors coverage FY2027 committed volume' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K4
+  - K5
+  rings:
+  - ring3
+  - ring5
+  confidence: 0.7
+  search_meta:
+    query: Micron SCA price floors coverage FY2027 committed volume
+    url: https://www.stocktitan.net/articles/micron-q4-fy2026-earnings-memory-cycle
+    domain: stocktitan.net
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-25T08:36:01.523517+00:00'
+    stale_at: '2026-12-25T08:36:01.523517+00:00'
+    expire_at: '2027-02-23T08:36:01.523517+00:00'
+    triggered_by: 05-critic
+- id: mat-a3a025
+  filename: 2026-11-25_micron-is-44-below-its-high-with-over-75-of-its-20.md
+  source_type: web-search
+  added: '2026-11-25T08:36:01.632815+00:00'
+  processed: true
+  notes: query='Micron SCA price floors coverage FY2027 committed volume' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K4
+  - K5
+  rings:
+  - ring3
+  - ring5
+  confidence: 0.7
+  search_meta:
+    query: Micron SCA price floors coverage FY2027 committed volume
+    url: https://www.tikr.com/blog/micron-is-44-below-its-high-with-over-75-of-its-2027-output-already-committed
+    domain: tikr.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-25T08:36:01.604901+00:00'
+    stale_at: '2026-12-25T08:36:01.604901+00:00'
+    expire_at: '2027-02-23T08:36:01.604901+00:00'
+    triggered_by: 05-critic
+- id: mat-527ad9
+  filename: 2026-11-25_micron-mu-q4-fy2026-earnings-call-memory-supply-ti.md
+  source_type: web-search
+  added: '2026-11-25T08:36:01.715348+00:00'
+  processed: true
+  notes: query='Micron SCA price floors coverage FY2027 committed volume' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K4
+  - K5
+  rings:
+  - ring3
+  - ring5
+  confidence: 0.7
+  search_meta:
+    query: Micron SCA price floors coverage FY2027 committed volume
+    url: https://www.tradingkey.com/news/transcripts/262195863-tradingkey
+    domain: tradingkey.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-25T08:36:01.686485+00:00'
+    stale_at: '2026-12-25T08:36:01.686485+00:00'
+    expire_at: '2027-02-23T08:36:01.686485+00:00'
+    triggered_by: 05-critic
+- id: mat-2355d8
+  filename: 2026-11-25_micron-says-75-of-2027-memory-output-already-sold-.md
+  source_type: web-search
+  added: '2026-11-25T08:36:01.804080+00:00'
+  processed: true
+  notes: query='Micron SCA price floors coverage FY2027 committed volume' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K4
+  - K5
+  rings:
+  - ring3
+  - ring5
+  confidence: 0.7
+  search_meta:
+    query: Micron SCA price floors coverage FY2027 committed volume
+    url: https://finance.biggo.com/news/d4be91cf-8374-4c52-a3e1-4d69d8d15423
+    domain: finance.biggo.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-25T08:36:01.774304+00:00'
+    stale_at: '2026-12-25T08:36:01.774304+00:00'
+    expire_at: '2027-02-23T08:36:01.774304+00:00'
+    triggered_by: 05-critic

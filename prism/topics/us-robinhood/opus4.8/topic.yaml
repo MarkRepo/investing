@@ -3,7 +3,7 @@ display_name: Robinhood (HOOD, NASDAQ)
 type: company
 created: '2026-06-04T03:58:47.030177+00:00'
 status: active
-stage: 04-post-synthesis
+stage: done
 parent_topic: null
 monitoring_tier: dormant
 concepts: []
@@ -57,53 +57,55 @@ outputs_state:
     last_error: null
     critic_passed: true
   c_investment_case:
-    version: 4
-    last_updated: '2026-08-06T02:58:59.818409+00:00'
+    version: 9
+    last_updated: '2026-11-25T08:38:35.531150+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
-    - mat-0ea800
-    - mat-151402
-    - mat-1dd165
-    - mat-402035
+    - mat-2cdee4
     - mat-470dc6
-    - mat-4ff346
-    - mat-51f1da
-    - mat-7089e3
-    - mat-84ccf5
-    - mat-aba43c
+    - mat-889378
+    - mat-915dce
     - mat-b47f3b
-    - mat-b8d336
-    - mat-c9a2c5
-    - mat-d0a459
-    - mat-d76b19
     - mat-e43ce5
-    - mat-ffdbb4
+    - mat-ec8618
     last_error: null
   07_decision_kit:
-    version: 4
-    last_updated: '2026-08-06T02:58:59.839145+00:00'
+    version: 9
+    last_updated: '2026-11-25T08:38:35.572892+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
+    - mat-2cdee4
     - mat-470dc6
-    - mat-51f1da
+    - mat-889378
+    - mat-915dce
+    - mat-b47f3b
     - mat-e43ce5
+    - mat-ec8618
     last_error: null
   08_living_feed:
-    version: 7
-    last_updated: '2026-08-06T02:11:38.347794+00:00'
+    version: 12
+    last_updated: '2026-11-25T08:38:35.598842+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
+    - mat-2cdee4
+    - mat-470dc6
+    - mat-889378
+    - mat-915dce
+    - mat-b47f3b
     - mat-e43ce5
+    - mat-ec8618
     last_error: null
 parent_materials: []
 next_actions:
-- 'critic 标 stale: c_investment_case'
-- 主 agent 即将在本对话续跑 04（见 workflow 05 Step 7.5）
-- critic 评审：v3 case 整体 4 分、证据充分，但环④ EV 存在"倍数收敛×clean增速"双重计价漏洞（对复合器二者正相关）+ 概率左偏（右尾多期权仅给强牛12%）；窄范围重写
-  c_investment_case 环④/环⑤盲点，补联合右尾情景+显式概率论证。
+- Q4 财报(2027-02-08/16，决定性)：营收≥$1.55B→框升至$67.5/$72.7/$90.4(现价年化10.8%)；<$1.45B→降至$50.1/$54.0/$67.2(-4.5%)
+- 2027-01 街口前瞻修正：2027E下修至<$2.85 → 复合熊档概率上调、压缩档概率上调
+- 十一月运营数据(~12-11)：事件合约ADV≥190M 偏多 / 加密成交<$14B 偏空
+- 2026-12-09 FOMC：停止加息且VIX回落→压缩档概率下调(35%→25%)；50bp落地→上调
+- 2027-01 最高法院会议：是否受理新泽西 cert (No.26-299)
+- 现价$65.5：市价年化5.0%可建≤2%首仓；限价单需等$65.3以下。第一年预期仅+1.6%，钱在第二年
 user_todos:
 - task: 确认 PFOF / Order Competition Rule / Reg Best Execution 在 Atkins SEC 下的最新状态（撤回/搁置/仍在）
   priority: P0
@@ -274,23 +276,23 @@ user_todos:
   info_tier: public
   addresses: []
   source_hint: ''
-  status: pending
+  status: done
   fetch_status: unattempted
   fetch_attempts: 0
   disposition: undecided
+  coverage_note: 已被 v6 case + 用户 2026-11-01 确认「年化≥4%跑赢现金」规则取代；现价 $84.99 观望区，不建仓不加仓。
 monitoring:
   enabled: false
   cadence: daily
 critic:
-  verdict: request-rewrite
-  summary: v3 case 整体 4 分、证据充分，但环④ EV 存在"倍数收敛×clean增速"双重计价漏洞（对复合器二者正相关）+ 概率左偏（右尾多期权仅给强牛12%）；窄范围重写
-    c_investment_case 环④/环⑤盲点，补联合右尾情景+显式概率论证。
-  at: '2026-08-06T02:11:38.333366+00:00'
-  thesis_version: 2
-  next_stage: 04-synthesizing
+  verdict: approve
+  summary: 两轮评审各修一处真实错误(共识口径→时点口径)后收敛：v9市价年化5.0%窄幅过4%门槛，主承重是倍数档位判断(无外部锚)，Q4为决定性分叉。残留缺口已挂drilldown，不再加评审轮
+  at: '2026-11-25T08:38:35.670740+00:00'
+  thesis_version: 6
+  next_stage: done
 decomposition:
-  current_version: 2
-  last_updated: '2026-08-05T21:22:12.560909+00:00'
+  current_version: 6
+  last_updated: '2026-11-25T08:38:35.654950+00:00'
   history:
   - version: 0
     stage_set_at: 00-research-pending
@@ -310,9 +312,33 @@ decomposition:
     summary: Q2 2026重拆:命门1(平滑论)升结构性成立;命门2新增headline质量瑕疵;命门3(监管)迁移到增长引擎本身(预测市场~12%)-K7升头号kill.业务6→7,买入框上移.
     convergence_status: converged
     changelog: 'v1→v2: 命门1置信度跃升(2季连续验证,P0缺口已解);命门2新增一次性粉饰维度(clean+15% vs headline+48%),base倍数28x→31x;命门3结构性迁移(监管从旁支→增长引擎),K7升头号kill;业务评分6→7有Q2硬数据支撑.'
+  - version: 3
+    stage_set_at: 04-synthesize
+    set_at: '2026-10-31T17:04:31.689788+00:00'
+    summary: 命门1=体育合约法院路径;命门2=2027 EPS;命门3=盈利质量
+    convergence_status: converged
+    changelog: 平滑器降为背景;44x收敛撤销;监管靶点移至法院
+  - version: 4
+    stage_set_at: 04-synthesizing
+    set_at: '2026-11-25T01:26:32.130491+00:00'
+    summary: 命门1新增并升为首位=退出倍数regime(23x vs 今日21.5x);命门2降为2027营收;命门3体育合约法院路径维持。倍数敏感性17.6pp是EPS分歧3.9pp的4.5倍
+    convergence_status: open
+    changelog: 命门1新增升首位(凭2026-11-24行情+街口2027E上调10%的对照,非主观重排);命门2降次;命门3维持;未复活历史命门,无震荡
+  - version: 5
+    stage_set_at: 04-synthesizing
+    set_at: '2026-11-25T06:46:38.666476+00:00'
+    summary: 命门1=共识是否滞后(作者EPS低于共识6-9%，决定前瞻倍数读数21.5x还是25.2x)；命门2=退出倍数regime(A60/B40，但结论对其不敏感)；命门3=体育合约法院路径(下行尾厚)
+    convergence_status: open
+    changelog: 05-critic后重排：新增命门1「共识滞后」(凭反方致命一击+作者自家2026E/Q4拼算)并升首位；倍数regime降为命门2(敏感性表证明P(A)50-70%结论不变)；命门3维持并改判下行尾厚。无历史命门复活
+  - version: 6
+    stage_set_at: 04-synthesizing
+    set_at: '2026-11-25T08:38:35.654968+00:00'
+    summary: 命门1=2028-10的TTM倍数档位(35/45/20，结论对压缩概率敏感)；命门2=Q4营收落点(拼算$1.40B vs 街口$1.546B)；命门3=事件合约单位经济与州级切割(数据缺失)。三轮评审收敛
+    convergence_status: converged
+    changelog: 命门1从"共识是否滞后"改写为"TTM倍数档位"(时点口径对齐后真正决定收益的是终点倍数)；命门2降为第二(仍决定性但通过情景概率作用)；命门3新增(事件合约单位经济+州级切割，凭2026-11判决与gap新增)；无历史命门复活、无震荡
 thesis:
-  current_version: 2
-  last_updated: '2026-08-05T21:22:12.526348+00:00'
+  current_version: 6
+  last_updated: '2026-11-25T08:38:35.612676+00:00'
   history:
   - version: 0
     stage_set_at: 01-roadmap-pending
@@ -329,6 +355,23 @@ thesis:
     set_at: '2026-08-05T21:22:12.526503+00:00'
     summary: '中性偏多7/10(业务,v1 6→7)+现价$92.80 EV≈-10%(价格). Q2 2026 blowout: 加密-38%但总营收+32%,平滑论2季连续验证,13线$100M+,费用指引下调;但EPS含$0.14一次性RVI收益(clean+15%),增长引擎=监管最脆弱的预测市场.
       edge=街口44x溢价过头(我30-33x). 买入框上移:强力$70-80/标准$80-88.'
+  - version: 3
+    stage_set_at: 04-synthesize
+    set_at: '2026-10-31T17:04:31.662883+00:00'
+    summary: 中性偏多7/10+现价$84.99 EV≈-1%大致合理,回报低于现金不加仓.44x收敛edge作废;分歧在2027营收且很薄;法院路径转差.标准框$70-77(含规则收紧,v4规则下$80-85).
+  - version: 4
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-11-25T01:26:32.097299+00:00'
+    summary: 中性偏多7/10(业务)+现价便宜但还差2%才进框(EV+6.1%~+10.0%,中值+7.5%/年化3.7%)。三周里EPS预期+10%、股价-23%,差额全落在倍数:28x→21.6x。承重假设从2027营收迁移到退出倍数regime。框-64(观望-79),动作=不建新仓,等或Q4财报二选一
+  - version: 5
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-11-25T06:46:38.617867+00:00'
+    summary: 中性偏多7/10(业务)+价格中性无edge+不建新仓。作者自家EPS下前瞻25.2x(>IBKR 23.1x)，倍数不修复时E恰=现价$65.5；混合60/40
+      E $68.5、年化2.3%<4%门槛，P(A)50-70%结论不变。框$57.5/$62/$77；等Q4二元分叉(≥$1.55B框升至$63/$68；<$1.45B降至$50/$54)
+  - version: 6
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-11-25T08:38:35.612695+00:00'
+    summary: 中性偏多7/10(业务)+价格窄幅过门槛+可建2%首仓。倍数时点对齐后三档TTM(压缩20x35%/维持24x45%/扩张28x20%)，混合E$72.3、24个月EV+10.3%、市价年化5.0%(高门槛1pp)。框$60.6/$65.3/$81.2；第一年仅+1.6%钱在第二年；Q4(2027-02)是唯一开关：>=1.55B→框升$67.5/$72.7，<1.45B→$50.1/$54.0
 prescan_log:
 - round_at: '2026-06-04T06:27:45.326440+00:00'
   status: full
@@ -349,6 +392,32 @@ suggested_drilldowns:
   priority: P0
   status: open
   suggested_at: '2026-08-06T02:11:51.097975+00:00'
+- question: 退出倍数 regime 的历史分位：HOOD 在不同利率/波动环境下（2019-2026）的前瞻 PE 分布，按 VIX/MOVE/实际利率分档统计
+  rationale: 终局主承重项目前是判断（A/B 各50%），缺分环境的历史分布支撑；有分布才能把概率锚在数据上
+  source: critic_weak_k
+  related:
+  - K6
+  priority: P0
+  status: open
+  suggested_at: '2026-11-25T01:47:43.810798+00:00'
+- question: 事件合约单位经济：每张收入、做市与交易所分账、Kalshi 份额、Gold 折扣影响，以及与加密的历史收入捕获率对比
+  rationale: 事件合约已是第二大交易腿且是平滑论的主力，但单位经济完全无数据；反方指出这是最优质的质疑点
+  source: critic_weak_k
+  related:
+  - K5
+  - K7
+  priority: P0
+  status: open
+  suggested_at: '2026-11-25T01:47:43.810798+00:00'
+- question: NII 拆分与订阅 ARPU/留存：现金池、融资、证券出借分项，以及 Gold 5.2M 的 ARPU 与净增留存
+  rationale: '正文"NII+订阅+11%"与"kill: NII Q3 -9%"口径冲突，订阅腿缺单位经济，平滑论缺一条腿的证据'
+  source: critic_weak_k
+  related:
+  - K3
+  - K5
+  priority: P1
+  status: open
+  suggested_at: '2026-11-25T01:47:43.810798+00:00'
 stage_history:
 - stage: 05-critic-review
   entered_at: '2026-08-05T21:27:30.644360+00:00'
@@ -360,9 +429,41 @@ stage_history:
     empty_pending_decision: 0
 - stage: 04-post-synthesis
   entered_at: '2026-08-06T02:58:59.848657+00:00'
-  exited_at: null
+  exited_at: '2026-10-31T17:04:31.757398+00:00'
   gap_snapshot:
     uncovered_ks: []
     uncovered_ring_inputs: []
     autofetch_debt: 6
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-10-31T17:04:31.757398+00:00'
+  exited_at: '2026-11-01T03:49:42.641064+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 6
+    empty_pending_decision: 0
+- stage: 04-post-synthesis
+  entered_at: '2026-11-01T03:49:42.641064+00:00'
+  exited_at: '2026-11-25T01:34:45.984559+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 6
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-11-25T01:34:45.984559+00:00'
+  exited_at: '2026-11-25T06:46:38.682631+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 5
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-11-25T06:46:38.682631+00:00'
+  exited_at: null
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 5
     empty_pending_decision: 0

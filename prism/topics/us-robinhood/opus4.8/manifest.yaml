@@ -1,6 +1,6 @@
 slug: us-robinhood
 variant: opus4.8
-updated: '2026-08-05T21:07:19.745665+00:00'
+updated: '2026-10-31T17:04:31.571467+00:00'
 materials:
 - id: mat-65dd76
   filename: 2025_COIN_10-K_2026-02-12.htm
@@ -1503,3 +1503,71 @@ materials:
   - ②
   - ④
   - ⑤
+- id: mat-889378
+  filename: 2026-10-31_robinhood-reports-third-quarter-2026-results.md
+  source_type: earnings-release
+  added: '2026-10-31T16:15:58.417171+00:00'
+  processed: true
+  notes: HOOD Q3 2026 财报(10/27,含 amended 99.1 修正说明)
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K3
+  - K4
+  - K5
+  - K7
+  rings:
+  - financial-arc
+  - mgmt-capital-alloc
+- id: mat-2cdee4
+  filename: 2026-10-31_hood-q3-2026-earnings-call-transcript.md
+  source_type: earnings-call
+  added: '2026-10-31T16:15:58.459526+00:00'
+  processed: true
+  notes: HOOD Q3 2026 电话会全文(10月ADV/take rate/25bp敏感度/Trump费用/非体育30%)
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K3
+  - K5
+  - K7
+  rings:
+  - biz-moat-unit-econ
+  - mgmt-capital-alloc
+- id: mat-ec8618
+  filename: 2026-10-31_hood-10-q-q3-2026-extract.md
+  source_type: quarterly-report
+  added: '2026-10-31T16:15:58.504085+00:00'
+  processed: true
+  notes: 10-Q 摘录:州诉讼 Note 16/收入与NII明细/利率敏感度/Citadel集中度/回购/4x日内杠杆
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K2
+  - K3
+  - K7
+  rings:
+  - bull-bear
+  - financial-arc
+- id: mat-915dce
+  filename: 2026-11-01_prediction-market-legal-street-macro-snapshot.md
+  source_type: web-search
+  added: '2026-10-31T16:15:58.547666+00:00'
+  processed: true
+  notes: 手工汇编:巡回法院判决/CFTC NPRM/街口Q3后目标价/10-30下跌/宏观读数
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K6
+  - K7
+  rings:
+  - bull-bear
+  - consensus
+  search_meta:
+    query: prediction market court rulings; HOOD price targets
+    url: multiple
+    searched_at: '2026-11-01T00:00:00+00:00'
+    stale_at: '2026-12-01T00:00:00+00:00'
+    expire_at: '2027-02-01T00:00:00+00:00'
+    domain: multiple
+    domain_tier: T2

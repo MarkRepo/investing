@@ -1,16 +1,15 @@
-as_of_regime_version: 3
-regime_composite: 中美背离·risk-on但脆弱/官方+市场双双转鹰(零降息计价)——对前盈利长久期主题股是估值逆风
+as_of_regime_version: 5
+regime_composite: 过热（向滞胀边缘倾斜·油价供给冲击）· 重启加息（联邦基金 4.0%）· 脆弱度高（五层缓冲破四层，仅股票 vol 未破）——对前盈利、长久期主题股是硬逆风
 depends_on_states:
 - conclusion: rates_us
-  state: 高位企稳·双双转鹰·长端牛平
+  state: 联邦基金 4.0%·重启加息·10Y 5.15%(11/13)·官方与市场双鹰
   role: load_bearing
 - conclusion: overall
-  state: risk-on但脆弱(极窄利差/低波动缓冲可能被刺破)
+  state: 脆弱度高·有序去杠杆·投机科技被系统性减配（量子板块 vs 52 周高点 −60~76%）
   role: load_bearing
 discount_rate: null
 slug: us-ionq
 variant: opus4.8
-stamped_at: '2026-07-27T13:32:07.829227+00:00'
-stale: true
-stale_reason: 依赖的『高位企稳·双双转鹰·长端牛平』已变『高位·官方/市场/长端同向再上·再通胀式熊陡(2s10s+34bp)·10Y实际利率2.43创周期新高』(regime
-  v3→v4)
+stamped_at: '2026-11-25T00:00:00+00:00'
+stale: false
+note: 与 v4 的宏观戳（regime v3「高位企稳·双双转鹰」）相比，已升级为「重启加息 + 脆弱度高」。本 case 的模型 F（主题溢价）与 bull 权重直接受此压制；A/B/G 基本面模型对利率不敏感（用倍数而非 DCF），故宏观变化主要体现为「不给主题溢价」，不改变 $23 附近的基本面中轴。

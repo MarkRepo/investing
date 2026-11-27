@@ -1,0 +1,2319 @@
+scan_date: '2026-11-01'
+industries:
+- slug: cn-semi-equipment
+  status: scored
+  archetype: policy_geo
+  items:
+    change_intensity:
+      score: 4
+      evidence: 中微 2026 年订单增速 50% 以上，明年有望翻倍；拓荆 H1 新签订单翻倍以上；华海清科 H1 新签订单已达 2025 全年；盛美 H1 新签订单 +105%；晋华重启 DRAM 扩产（https://view.inews.qq.com/a/20260917A047GA00）；长鑫、长存全年设备招标量同比 +35% 以上（https://finance.ifeng.com/c/8uOLEemgNkq）。订单在加速，收入确认滞后
+        9–12 个月
+      proxy: false
+    elasticity:
+      score: 3
+      evidence: 龙头大：北方华创 3485 亿、中微 2047 亿、拓荆 1191 亿；< 300 亿的纯半导体设备和零部件有京仪装备 143 亿、先锋精科 112 亿、珂玛科技 252 亿、华亚智能 63 亿、至纯科技 66 亿、耐科装备 39 亿（qt.gtimg.cn 10/30），零部件环节经营杠杆较高
+      proxy: false
+    unpriced:
+      score: 2
+      evidence: ETF sh560780 ret250 +18.9%、位置 14.2（分片数据）；10 月半导体设备 ETF 国泰净流出 30.1 亿（https://finance.sina.com.cn/money/fund/etf/2026-10-31/doc-inixavkz4007286.shtml）；但龙头 PE(动) 41–67 倍，卖方覆盖很密，订单上修已经公开
+      proxy: false
+    macro:
+      score: 2
+      evidence: 十五五自立加上海外设备交期拉长、国产化加速（P1；https://finance.eastmoney.com/a/202610103891884587.html），对冲 A 股 10 月极致防御和科技 ETF 被抛售
+      proxy: true
+    catalyst:
+      score: 3
+      evidence: 长鑫 26 年底产能 40 万片/月、2028 年 50 万片；长存三期 2027 年投产，国产化目标 50% 以上（ifeng 同上）；长存 IPO 已完成辅导验收（https://www.cls.cn/detail/2457962）
+      proxy: false
+    falsifiability:
+      score: 3
+      evidence: 海关 HS8486 月度进口额、中国国际招标网的月度招标可以观测（本次没取到读数）；合同负债只有季报，14 家合计 26H1 200.4 亿、+6.5%（腾讯新闻同上）
+      proxy: false
+  total: 17
+  counter_evidence: 14 家设备商合同负债 26H1 仅 +6.5%，订单高增和预收增长背离；龙头千亿到三千亿市值、40–60 倍 PE，1–2 年 5 倍几乎不可能，弹性只能来自小票零部件；扩产集中在长鑫、长存两家客户，一旦存储价格见顶、扩产放缓，订单会同步回落；北方华创 H1 净利只增 5%，毛利率 42.2% 降到 40.1%
+  pure_names:
+  - 688652 京仪装备 143亿
+  - 688605 先锋精科 112亿
+  - 301611 珂玛科技 252亿
+  - 003043 华亚智能 63亿
+  - 603690 至纯科技 66亿
+  - 688419 耐科装备 39亿
+  indicators:
+  - id: cn-semi-eq-import
+    name: 中国半导体设备进口额（HS 8486）YoY
+    source: 海关总署月度数据
+    cadence: monthly
+    heat_rule: 连续 2 个月 YoY ≥ +20%
+    drop_rule: 连续 3 个月 YoY 为负
+    latest: 未查到
+    latest_url: http://www.customs.gov.cn
+    as_of: '2026-11-01'
+  - id: cn-semi-eq-tender
+    name: 长鑫、长存、晋华设备招标数量
+    source: 中国国际招标网
+    cadence: monthly
+    heat_rule: 月度中标台数同比 ≥ +30%
+    drop_rule: 连续 2 个月同比为负
+    latest: 2026 全年招标量同比 +35% 以上（业内测算）
+    latest_url: https://finance.ifeng.com/c/8uOLEemgNkq
+    as_of: '2026-10-01'
+  - id: cn-semi-eq-etf-flow
+    name: 半导体设备 ETF 国泰（159516）月度净申赎
+    source: Wind 转述，每经 ETF 月报
+    cadence: monthly
+    heat_rule: 单月净流入 ≥ 20 亿
+    drop_rule: 连续 3 个月净流出
+    latest: 10 月净流出 30.1 亿
+    latest_url: https://finance.sina.com.cn/money/fund/etf/2026-10-31/doc-inixavkz4007286.shtml
+    as_of: '2026-10-31'
+- slug: cn-semi-materials
+  status: scored
+  archetype: policy_geo
+  items:
+    change_intensity:
+      score: 2
+      evidence: 霍尔木兹推升氦气价：国产管束氦气 2/28 的 64 元/m³ 涨到 3/12 的 79.5 元/m³（https://www.cls.cn/detail/2311894），6 月 6N 半导体级现货报 4300 元/m³（https://www.tmtpost.com/8045636.html，单一来源）；但华特 90% 长协锁价到 2027，氦气只占收入 12%（同上），价格传导很弱
+      proxy: false
+    elasticity:
+      score: 3
+      evidence: < 300 亿纯材料标的多：华特气体 121 亿、金宏气体 96 亿、南大光电 253 亿、晶瑞电材 107 亿、上海合晶 115 亿、神工股份 93 亿、天承科技 83 亿（qt.gtimg.cn 10/30）
+      proxy: false
+    unpriced:
+      score: 2
+      evidence: ETF sh588010 ret250 -10.5%、位置 0.0（分片数据）；但个股已炒过氦气，华特 2026 年内曾 +304%（tmtpost 同上），金宏 PE 305、中船特气 PE 89
+      proxy: false
+    macro:
+      score: 2
+      evidence: drivers G2 把 cn-semi-materials 列为霍尔木兹二阶受益方，DOE 已把氦列为关键材料；但 A 股科技极致防御，ETF 处在 250 日最低位
+      proxy: true
+    catalyst:
+      score: 2
+      evidence: 长鑫、长存扩产带动用量（https://finance.ifeng.com/c/8uOLEemgNkq）；霍尔木兹和谈（卡塔尔斡旋 10/30 重启，drivers G1）会是反向催化；没有找到明确日期的行业事件
+      proxy: true
+    falsifiability:
+      score: 3
+      evidence: 隆众资讯有周度氦气价，海关有月度进口（本次只取到 3 月和 6 月的旧读数）
+      proxy: false
+  total: 14
+  counter_evidence: 全球氦气利润 56% 归四大气体巨头，A 股合计只拿 1–2%（tmtpost）；国内标的长协锁价，现货涨价难进利润表；电子特气国产化率不足 15%，替代速度慢；霍尔木兹和谈一旦落地，地缘溢价会迅速回吐；材料环节规模小、品类碎，单一品类很难撑起 5 倍
+  pure_names:
+  - 688268 华特气体 121亿
+  - 688106 金宏气体 96亿
+  - 300346 南大光电 253亿
+  - 300655 晶瑞电材 107亿
+  - 688584 上海合晶 115亿
+  - 688233 神工股份 93亿
+  indicators:
+  - id: cn-semi-mat-helium
+    name: 国产管束氦气市场均价
+    source: 隆众资讯
+    cadence: weekly
+    heat_rule: 4 周均价环比上涨 ≥ 10%
+    drop_rule: 回落到 2/28 冲突前的 64 元/m³ 附近
+    latest: 79.5 元/m³（3/12，最新周度读数未查到）
+    latest_url: https://www.cls.cn/detail/2311894
+    as_of: '2026-03-12'
+  - id: cn-semi-mat-helium-import
+    name: 中国氦气进口量（HS 280429）
+    source: 海关总署
+    cadence: monthly
+    heat_rule: 进口量同比 ≤ -20%（供给缺口扩大）
+    drop_rule: 进口量恢复到同比 ≥ 0
+    latest: 未查到
+    latest_url: http://www.customs.gov.cn
+    as_of: '2026-11-01'
+- slug: cn-chip-design
+  status: scored
+  archetype: policy_geo
+  items:
+    change_intensity:
+      score: 3
+      evidence: 科创芯片设计指数 2026 中报归母净利同比 +281.88%，Wind 一致预期 2026 营收 +62.77%、2027 +36.48%（https://news.qq.com/rain/a/20261026A0AF5300）；龙头仍在放量但二阶导转弱：海光 Q3 单季营收 +45.46%，低于前三季度 +57.58%（https://pdf.dfcfw.com/pdf/H3_AP202610271831043142_1.pdf）
+      proxy: false
+    elasticity:
+      score: 3
+      evidence: Fabless 轻资产、经营杠杆高；100–300 亿元的纯设计公司多（聚辰 158 亿、安路 107 亿、中微半导 108 亿、富瀚微 159 亿、恒玄 240 亿、纳芯微 276 亿，yfinance 2026-10-30）；但指数权重集中在海光、寒武纪这类超大市值
+      proxy: false
+    unpriced:
+      score: 4
+      evidence: 科创芯片设计指数 PE-TTM 101.81x，上市以来分位 0.86%（10/27，https://www.nbd.com.cn/articles/2026-10-27/4621340.html）；近 5 年分位 0.36%，8 只芯片指数中最低（9/30，https://news.qq.com/rain/a/20261026A0AF5300）；ETF 588780
+        的 250 日位置 0.8%
+      proxy: false
+    macro:
+      score: 2
+      evidence: 政策顺风：十五五科技自立（P1）、中方技术出口管制（G4）；但 10 月 A 股科技资金极致防御，科创50 单月 -24%，10/27 科创芯片设计指数单日跌超 4%（https://www.nbd.com.cn/articles/2026-10-27/4621340.html）
+      proxy: false
+    catalyst:
+      score: 3
+      evidence: G4 出口管制征求意见 11/15 截止；DeepSeek 乌兰察布 16 万颗昇腾 950DT 部署（T3，https://chinamodelapi.com/news/deepseek-160k-ascend-950dt-ulanqab）；2027-04 年报和一季报窗口验证 62.77% 的营收预期
+      proxy: false
+    falsifiability:
+      score: 3
+      evidence: 指数 PE 分位可每周观测；国家统计局每月发布手机、微型计算机产量（消费类芯片下游）（https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html）；个股业绩只有季度频率
+      proxy: false
+  total: 18
+  counter_evidence: 高增长集中在海光、寒武纪等大市值（归 cn-domestic-ai-chip），小盘消费类设计的下游在萎缩：9 月手机产量同比 -26.9%、微型计算机 -17.0%（统计局 10/19），存储涨价正在挤压终端。PE 分位低主要是因为分母（盈利）暴涨，不代表绝对便宜：PE-TTM 仍有约 100x。5 倍需要估值和盈利同时大幅扩张，在 A 股风险偏好塌缩时很难。
+  pure_names:
+  - 688123 聚辰股份 158亿
+  - 688107 安路科技 107亿
+  - 688380 中微半导 108亿
+  - 300613 富瀚微 159亿
+  - 688608 恒玄科技 240亿
+  - 688052 纳芯微 276亿
+  indicators:
+  - id: cn-chip-design-phone-output
+    name: 全国移动通信手持机产量同比（消费类芯片设计下游）
+    source: 国家统计局 规模以上工业产品产量月报
+    cadence: monthly
+    heat_rule: 单月同比转正，或连续 2 月降幅收窄至 -10% 以内
+    drop_rule: 连续 3 个月同比 < -20%
+    latest: 2026-09 当月 10979 万台，同比 -26.9%；1–9 月 -8.6%
+    latest_url: https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html
+    as_of: '2026-10-19'
+  - id: cn-chip-design-2027-consensus
+    name: 科创芯片设计指数 2027 年营收一致预期增速
+    source: Wind 一致预期（卖方/ETF 推文转引）
+    cadence: monthly
+    heat_rule: 上修至 ≥ 40%
+    drop_rule: 下修至 < 25%
+    latest: 2027E 营收 +36.48%（2026E +62.77%）
+    latest_url: https://news.qq.com/rain/a/20261026A0AF5300
+    as_of: '2026-09-30'
+  - id: cn-chip-design-pe-pct
+    name: 科创芯片设计指数 PE-TTM 历史分位
+    source: Wind / ETF 管理人周报
+    cadence: weekly
+    heat_rule: 分位回升至 > 20% 且同期一致预期没有下修（说明资金回流而非盈利坍塌）
+    drop_rule: 分位维持 < 5% 且一致预期下修（价值陷阱）
+    latest: PE-TTM 101.81x，上市以来分位 0.86%
+    latest_url: https://www.nbd.com.cn/articles/2026-10-27/4621340.html
+    as_of: '2026-10-27'
+- slug: cn-domestic-ai-chip
+  status: vetoed
+  veto: no_pure_smallcap
+  reason: 纯 AI 加速芯片标的市值全部 > 300 亿：寒武纪 5534 亿、海光 3956 亿、沐曦 1800 亿、摩尔线程 1517 亿（qt.gtimg.cn 10/30）；< 300 亿的候选都不纯：云天励飞 155 亿（芯片+解决方案，芯片收入占比未查到）、景嘉微 235 亿（图形显控为主）、国芯科技 71 亿（MCU/信创为主）；龙芯 329 亿超线且以 CPU 为主；壁仞、天数智芯只在港股。另外摩尔线程前三季经营现金流
+    -33.09 亿、寒武纪存货 116.65 亿（https://k.sina.com.cn/article_1733360754_6750fc7202001kprc.html），融资依赖本身也偏重
+- slug: cn-advanced-packaging-hbm
+  status: scored
+  archetype: policy_geo
+  items:
+    change_intensity:
+      score: 3
+      evidence: 通富微电前三季归母净利 30.61 亿、同比 +255.68%（https://cn.investing.com/equities/nt-microelectron-a-news）；长鑫 HBM3 处于送样和小批量试产，预计 26 年底前后小批量（https://www.21jingji.com/article/20260528/herald/10ae41d070428b64d87a81074dfc2885.html）；深科技合肥沛顿
+        HBM 产线 2027-12 完工（https://caifuhao.eastmoney.com/news/20260802174610304647500）。方向向上，量产时点仍在 12 个月以后
+      proxy: false
+    elasticity:
+      score: 3
+      evidence: < 300 亿的纯封测和封装材料标的较多：甬矽电子 158 亿（PE 323，利润基数薄、杠杆高）、汇成股份 139 亿、晶方科技 132 亿、华海诚科 96 亿（GMC 已通过客户验证）、艾森股份 50 亿（qt.gtimg.cn 10/30）
+      proxy: false
+    unpriced:
+      score: 2
+      evidence: ETF sh512480 ret250 -0.8%、位置 8.2（分片数据）；但 HBM 概念早已被炒作，深科技通过英伟达验证的传闻被证伪（https://x.com/LMDFinance/status/2063460431583416520）；小票 PE 100–300 倍，估值不低
+      proxy: false
+    macro:
+      score: 2
+      evidence: 政策顺风（P1 十五五、T3 国产算力）对冲 A 股极致防御；10 月半导体相关 ETF 被净抛售（https://finance.sina.com.cn/money/fund/etf/2026-10-31/doc-inixavkz4007286.shtml）
+      proxy: true
+    catalyst:
+      score: 3
+      evidence: 长鑫 HBM3 预计 26 年底前后小批量、2027 年 HBM3E（21jingji 同上；https://www.mindcapitalai.com/us-stocks/hbm-03）；深科技 HBM 扩产 2027-06 和 2027-12 两个节点投产
+      proxy: false
+    falsifiability:
+      score: 2
+      evidence: HBM 量产进度只有公告和传闻，没有周度或月度序列；封测稼动率只能靠季报，或者用日月光、力成月营收做海外代理
+      proxy: true
+  total: 15
+  counter_evidence: 国产 HBM 良率传闻约 25%（来源可信度低），落后海外 3–4 年，长鑫分给 HBM 的产能约 3 万片/月，量级很小；封测环节议价权弱，大摩认为设备商优于封测厂；主题估值早已透支（小票 PE 100–300 倍），量产不及预期就会杀估值
+  pure_names:
+  - 688362 甬矽电子 158亿
+  - 688403 汇成股份 139亿
+  - 603005 晶方科技 132亿
+  - 688535 华海诚科 96亿
+  - 688720 艾森股份 50亿
+  indicators:
+  - id: cn-hbm-cxmt-progress
+    name: 长鑫 HBM3 量产、交付公告
+    source: 长鑫科技公告、TrendForce
+    cadence: monthly
+    heat_rule: 官方确认 HBM3 量产，或确认对昇腾、寒武纪批量交付
+    drop_rule: 2027-06 前仍没有量产公告
+    latest: 送样和小批量试产阶段，预计 26 年底前后小批量（媒体转述）
+    latest_url: https://www.21jingji.com/article/20260528/herald/10ae41d070428b64d87a81074dfc2885.html
+    as_of: '2026-05-28'
+  - id: cn-hbm-osat-monthly
+    name: 日月光投控月营收 YoY（全球先进封装景气代理）
+    source: 台湾证交所 MOPS
+    cadence: monthly
+    heat_rule: YoY ≥ +20% 且加速
+    drop_rule: YoY 转负
+    latest: 未查到
+    latest_url: https://mops.twse.com.tw
+    as_of: '2026-11-01'
+- slug: cn-memory-chain
+  status: scored
+  archetype: supply_demand
+  items:
+    change_intensity:
+      score: 2
+      evidence: 江波龙 Q3 净利环比 -44%，存储涨幅明显收窄（https://vip.stock.finance.sina.com.cn/corp/go.php/vCB_AllNewsStock/symbol/sz301308.phtml）；上游在扩：长鑫 Q3 营收 1187 亿、环比 +19%（https://xueqiu.com/S/SH688825），目标 26 年底 40
+        万片/月（https://finance.ifeng.com/c/8uOLEemgNkq）。模组端二阶导为负，原厂端仍为正
+      proxy: false
+    elasticity:
+      score: 2
+      evidence: 利润池在长鑫 2.84 万亿、兆易 1815 亿、江波龙 975 亿、德明利 666 亿、佰维 622 亿（均 > 300 亿）；< 300 亿的纯标的是利基品类：聚辰 158 亿（EEPROM/SPD）、恒烁 52 亿（NOR）、朗科 57 亿（闪存产品）（qt.gtimg.cn 10/30）
+      proxy: false
+    unpriced:
+      score: 2
+      evidence: 代表 ETF sh512760 ret250 -6.6%、位置 4.2（分片数据）；模组厂 PE(动) 6.5–7 倍（江波龙、佰维、德明利），市场按盈利见顶给价；长鑫 PE(TTM) 20、PB 11，并不便宜
+      proxy: false
+    macro:
+      score: 2
+      evidence: 政策顺风：十五五科技自立（drivers P1）、DeepSeek 用昇腾的需求（T3）；但 10 月 A 股极致防御，科技 ETF 被抛售（https://finance.sina.com.cn/money/fund/etf/2026-10-31/doc-inixavkz4007286.shtml）
+      proxy: true
+    catalyst:
+      score: 3
+      evidence: 长存控股 8 月已提交 IPO 辅导验收（https://www.cls.cn/detail/2457962），12–24 个月内有望申报和上市；长鑫 26 年底产能 40 万片/月目标（ifeng 同上）；长鑫 2027-07 起陆续有解禁（日期未逐条核实）
+      proxy: false
+    falsifiability:
+      score: 3
+      evidence: TrendForce 月度合约价可以观测；国内 CFM 闪存市场有周度价格指数，但本次没取到读数
+      proxy: false
+  total: 14
+  counter_evidence: 最大受益者长鑫已经是 2.84 万亿市值，A 股模组厂 Q3 净利环比转负，利润率见顶；能入选的 < 300 亿纯标的只有 NOR/EEPROM 这类利基品类，和 DRAM/NAND 主周期弱相关；长鑫和长存扩产本身会在 2027–28 年压低国产颗粒价格
+  pure_names:
+  - 688123 聚辰股份 158亿
+  - 688416 恒烁股份 52亿
+  - 300042 朗科科技 57亿
+  indicators:
+  - id: cn-memory-nand-contract
+    name: TrendForce NAND 季度合约价 QoQ 预测
+    source: TrendForce Press Center
+    cadence: monthly
+    heat_rule: 下一季度预测涨幅 ≥ 本季度
+    drop_rule: 1Q27 预测 ≤ +5% 或转负
+    latest: 4Q26 NAND +15–20%，企业级 SSD 是唯一加速的品类
+    latest_url: https://www.trendforce.com/presscenter/news/20260930-13258.html
+    as_of: '2026-09-30'
+  - id: cn-memory-cfm-index
+    name: CFM 闪存市场综合价格指数
+    source: 中国闪存市场 chinaflashmarket.com
+    cadence: weekly
+    heat_rule: 连续 4 周上涨
+    drop_rule: 4 周累计跌幅 > 8%
+    latest: 未查到
+    latest_url: https://www.chinaflashmarket.com
+    as_of: '2026-11-01'
+  - id: cn-memory-ymtc-ipo
+    name: 长存控股 IPO 进程（受理、过会、注册）
+    source: 证监会、上交所官网
+    cadence: monthly
+    heat_rule: 上交所受理或过会
+    drop_rule: 2027-06 前仍没有受理
+    latest: 8 月提交辅导验收
+    latest_url: https://www.cls.cn/detail/2457962
+    as_of: '2026-08-19'
+- slug: cn-sic-power-semi
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，无ETF
+- slug: cn-analog-chip
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，无ETF
+- slug: cn-eda-ip
+  status: vetoed
+  veto: no_pure_smallcap
+  reason: 满足 < 300 亿且 EDA/IP 收入占比 > 50% 的 A 股不足 3 只：华大九天 472 亿、芯原股份 516 亿，均超市值线；概伦电子 157 亿（纯 EDA）算 1 只；广立微 105 亿，但测试机及配件收入估计约占一半以上，纯度存疑；思尔芯、国微芯未查到 A 股上市（市值 yfinance 2026-10-30；板块名单 https://caifuhao.eastmoney.com/news/20261028123925514431520）
+- slug: cn-passive-components
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，无ETF
+- slug: cn-display-panel
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，无ETF
+- slug: cn-pcb-ccl
+  status: scored
+  archetype: supply_demand
+  items:
+    change_intensity:
+      score: 4
+      evidence: 生益科技前三季净利预增 164–181%，Q3 单季利润创新高，9 月再启动涨价；建滔自 2025-02 起连续 12 轮调价，累计约 +230%，FR4 约 400 元/张；松下 2027-01 起部分 CCL 涨价约 200%（https://www.eet-china.com/mp/a532409.html）。CCL 量价都在加速；PCB 端分化，胜宏 Q3 归母净利
+        -52%，但扣非 +16%（https://finance.eastmoney.com/a/202610303916027617.html）
+      proxy: false
+    elasticity:
+      score: 3
+      evidence: < 300 亿纯标的：华正新材 231 亿（CCL）、世运电路 230 亿、崇达技术 192 亿、奥士康 177 亿、威尔高 94 亿、四会富仕 84 亿、中京电子 77 亿（qt.gtimg.cn 10/30）；CCL 涨价对小厂毛利杠杆最大，但 AI 高端板份额集中在沪电、胜宏、生益
+      proxy: false
+    unpriced:
+      score: 2
+      evidence: ETF sh515260 ret250 -10.9%、位置 0.0（分片数据）；胜宏较高点回撤约 65%；但生益估值分位曾到 98.1%（8/18，https://zhuanlan.zhihu.com/p/2073526536964141354），龙头 PE 25–31，卖方覆盖密集
+      proxy: false
+    macro:
+      score: 1
+      evidence: 需求端是北美 AI capex，融资链脆弱（drivers M4），10/30 SOX -7.2%；A 股科技极致防御
+      proxy: false
+    catalyst:
+      score: 3
+      evidence: 松下 2027-01 起 CCL 涨价约 200%；M8 材料在 NVIDIA 新平台、谷歌 TPU V8、AWS Trainium 上放量（https://xueqiu.com/S/SH600183/hots）；胜宏称 2027 年北美和 ASIC 订单超过现有产能，26H1 和年中释放新产能（https://m.jiemian.com/article/15272660.html）
+      proxy: false
+    falsifiability:
+      score: 4
+      evidence: 建滔和生益的调价函按月可追踪；台湾台光电、金像电月营收可以做月度代理
+      proxy: false
+  total: 17
+  counter_evidence: 这轮 CCL 涨价有一部分是铜箔、玻纤布、树脂成本推动，不全是需求溢价；新增高端产能 2027 年后释放，涨幅会收敛（艾媒）；PCB 龙头胜宏 Q3 利润失速、借款大增（短借 +206%），扩产激进；行业整体依赖北美 AI capex，一旦 capex 下修，量价会同时回落；能受益于 M8/M9 高端材料的小票不多
+  pure_names:
+  - 603186 华正新材 231亿
+  - 603920 世运电路 230亿
+  - 002815 崇达技术 192亿
+  - 002913 奥士康 177亿
+  - 301251 威尔高 94亿
+  - 300852 四会富仕 84亿
+  indicators:
+  - id: cn-pcb-ccl-price-letter
+    name: 建滔积层板、生益 CCL 调价函
+    source: 公司调价函，财联社、PCBworld 报道
+    cadence: monthly
+    heat_rule: 每 1–2 个月仍有调价且单次 ≥ +5%
+    drop_rule: 连续 3 个月没有调价，或出现降价、让价
+    latest: 建滔 10 月再涨 15%（雪球转述）；FR4 约 400 元/张
+    latest_url: https://www.eet-china.com/mp/a532409.html
+    as_of: '2026-10-20'
+  - id: cn-pcb-ccl-tw-rev
+    name: 台光电（2383.TW）月营收 YoY
+    source: 台湾 MOPS
+    cadence: monthly
+    heat_rule: YoY ≥ +40% 且加速
+    drop_rule: YoY < +10%
+    latest: 未查到
+    latest_url: https://mops.twse.com.tw
+    as_of: '2026-11-01'
+  - id: cn-pcb-ccl-etf-flow
+    name: PCB/电子 ETF（515260）份额周变化
+    source: 交易所 ETF 份额公告
+    cadence: weekly
+    heat_rule: 连续 4 周份额增加
+    drop_rule: 连续 8 周份额减少
+    latest: 未查到
+    latest_url: http://www.sse.com.cn
+    as_of: '2026-11-01'
+- slug: cn-optical-module
+  status: scored
+  archetype: s_curve
+  items:
+    change_intensity:
+      score: 3
+      evidence: 新易盛 Q3 营收 109.4 亿、净利 +61%；天孚 Q3 营收环比 +28%；中际旭创净利翻倍；DSP 供给偏紧、价格坚挺（https://m.sohu.com/a/1094703001_639898；https://www.163.com/dy/article/KD7UG8UE05198R91.html）。但 Alphabet、微软没有上调 capex（https://news.qq.com/rain/a/20261031A06EGH00），需求端二阶导存疑
+      proxy: false
+    elasticity:
+      score: 2
+      evidence: 利润集中在中际旭创 6514 亿、新易盛 2734 亿、天孚 1614 亿；< 300 亿的纯标的有联特科技 205 亿（PE 495，利润基数很薄）、太辰光 268 亿、德科立 163 亿、优迅股份 150 亿、腾景科技 177 亿（qt.gtimg.cn 10/30），这些小票不是 1.6T 主供
+      proxy: false
+    unpriced:
+      score: 3
+      evidence: ETF sh515880 ret250 -2.7%、位置 6.6（分片数据）；Q3 以来板块指数跌近 45%（https://finance.eastmoney.com/a/202610303915373957.html）；中际旭创 PE(动) 25、新易盛 18.8。估值已经回到合理区间，但覆盖很密
+      proxy: false
+    macro:
+      score: 1
+      evidence: 10 月通信 ETF 国泰净流出 22.29 亿（https://finance.sina.com.cn/money/fund/etf/2026-10-31/doc-inixavkz4007286.shtml）；北美 AI capex 融资链脆弱（drivers M4）；A 股科技极致防御
+      proxy: false
+    catalyst:
+      score: 3
+      evidence: 中际旭创预计 NPO 在 2027 下半年开始上量、2028 年大规模；新易盛预计 2027 年批量出货（sohu 同上）；北美云厂 2027-01 下旬到 2 月发 Q4 财报和 2027 capex 指引（日期按惯例推断）
+      proxy: true
+    falsifiability:
+      score: 3
+      evidence: 海关有光模块月度出口数据（本次没取到读数）；ETF 份额可以按周观测；龙头只有季报
+      proxy: false
+  total: 15
+  counter_evidence: 利润高度集中在两个数千亿市值的龙头，< 300 亿小票不是 1.6T 主供，弹性弱；2028 年 NPO/CPO 规模部署会改写可插拔格局；新易盛存货激增、DSP 卡脖子，限制了出货；北美 capex 已出现不再上修的信号（GOOGL、MSFT），光模块是 capex 最敏感的环节
+  pure_names:
+  - 301205 联特科技 205亿
+  - 300570 太辰光 268亿
+  - 688205 德科立 163亿
+  - 688807 优迅股份 150亿
+  - 688195 腾景科技 177亿
+  indicators:
+  - id: cn-optical-export
+    name: 中国光模块出口金额（HS 85176）YoY
+    source: 海关总署
+    cadence: monthly
+    heat_rule: 连续 2 个月 YoY ≥ +40%
+    drop_rule: YoY < +10%
+    latest: 未查到
+    latest_url: http://www.customs.gov.cn
+    as_of: '2026-11-01'
+  - id: cn-optical-etf-flow
+    name: 通信 ETF 国泰（515880）月度净申赎
+    source: Wind 转述，每经 ETF 月报
+    cadence: monthly
+    heat_rule: 单月净流入 ≥ 15 亿
+    drop_rule: 连续 3 个月净流出
+    latest: 10 月净流出 22.29 亿
+    latest_url: https://finance.sina.com.cn/money/fund/etf/2026-10-31/doc-inixavkz4007286.shtml
+    as_of: '2026-10-31'
+  - id: cn-optical-capex-guide
+    name: 北美四大云厂次年 capex 指引合计
+    source: GOOGL/MSFT/AMZN/META 季报
+    cadence: monthly
+    heat_rule: 2027 指引合计 ≥ 1 万亿美元，且有上修
+    drop_rule: 任意两家下修 2027 capex
+    latest: 2026 年 8030–8280 亿；2027 预计超过 1 万亿；GOOGL、MSFT 10 月没有上调
+    latest_url: https://www.cnbc.com/2026/10/29/microsoft-google-ai-capex-estimates.html
+    as_of: '2026-10-29'
+- slug: cn-ai-server-cooling
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，ETF ret250=-12.1% pos=0.0
+- slug: cn-ai-application
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，ETF ret250=-34.9% pos=0.0
+- slug: cn-cloud-idc
+  status: scored
+  archetype: s_curve
+  items:
+    change_intensity:
+      score: 3
+      evidence: 阿里、腾讯、百度 2026Q2 资本开支合计 1318.5 亿元，同比 +114.1%（https://finance.eastmoney.com/a/202610253907165855.html）；润泽科技前三季度营收 +42.45%、扣非 +32.97%；但数据港前三季度营收 -2.31%，Q3 扣非 -17.49%，光环新网上架率约 60%（https://news.qq.com/rain/a/20261023A0DV6P00），分化严重
+      proxy: false
+    elasticity:
+      score: 2
+      evidence: 重资产，固定成本高，上架率提升有杠杆；但国泰海通认为客户集中、买方议价强，IDC 价格短期难以快速回升（https://stock.10jqka.com.cn/20261026/c681066862.shtml）；小市值纯标的：光环 164 亿、数据港 163 亿、奥飞 154 亿、优刻得 115 亿
+      proxy: false
+    unpriced:
+      score: 3
+      evidence: ETF 516510 的 ret250 -17.3%，250 日位置 0.0%（分片数据）；国泰海通称四季度估值切换窗口打开（https://stock.10jqka.com.cn/20261026/c681066862.shtml）
+      proxy: false
+    macro:
+      score: 2
+      evidence: 国内利率不收紧；但行业靠举债扩张：IDC 信用债 2026 年 1–8 月发行 82.54 亿元，持续扩张，现金流压力贯穿扩张周期（大公国际，https://pdf.dfcfw.com/pdf/H3_AP202610161830575010_1.pdf）；叠加 A 股风险偏好塌缩和 M4 的 AI 融资链脆弱性
+      proxy: false
+    catalyst:
+      score: 2
+      evidence: 11 月中旬阿里、腾讯三季报的 capex 指引；工信部《信息通信行业十五五规划》要求 2030 年智算规模较 2025 年增长 5 倍以上（大公国际报告转引）；DeepSeek 乌兰察布约 1GW（T3）
+      proxy: false
+    falsifiability:
+      score: 2
+      evidence: 官方没有常态化的月度上架率数据（大公国际报告明确指出）；互联网数据服务业用电量按月可得，前三季度 +41.6%（https://www.nea.gov.cn/20261030/dd2b15f04b92441aa59f839a1a3413ba/c.html）；CSP capex 只有季度频率
+      proxy: false
+  total: 14
+  counter_evidence: 通用算力过剩、智算紧缺的结构性错配，红利集中在润泽、万国（港美股）这类头部；CAICT 统计上架率超过 75% 的只有 7 个省（T3）。价格修复滞后，主要靠折旧摊薄，重资产公司 1–2 年 5 倍几乎没有先例。数据港前五大客户占 99%，单一客户依赖重。
+  pure_names:
+  - 300383 光环新网 164亿
+  - 603881 数据港 163亿
+  - 300738 奥飞数据 154亿
+  - 688158 优刻得 115亿
+  - 300846 首都在线 76亿
+  indicators:
+  - id: cn-cloud-idc-idc-power
+    name: 互联网数据服务业用电量累计同比
+    source: 国家能源局 / 中电联 月度用电数据
+    cadence: monthly
+    heat_rule: 累计同比 ≥ 45% 且单月同比继续抬升
+    drop_rule: 累计同比 < 25%
+    latest: 2026 年 1–9 月同比 +41.6%
+    latest_url: https://www.nea.gov.cn/20261030/dd2b15f04b92441aa59f839a1a3413ba/c.html
+    as_of: '2026-10-30'
+  - id: cn-cloud-idc-gpu-rent
+    name: 国内 GPU 算力租赁价格（B200 等）周环比
+    source: 中财网 / 卖方算力周报
+    cadence: weekly
+    heat_rule: 连续 4 周环比上涨
+    drop_rule: 连续 4 周环比下跌，或累计跌幅 > 15%
+    latest: B200 算力租赁价格周环比 +14.6%
+    latest_url: https://pdf.dfcfw.com/pdf/H3_AP202610271831043142_1.pdf
+    as_of: '2026-10-27'
+- slug: cn-data-elements
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，ETF ret250=-29.0% pos=0.0
+- slug: cn-xinchuang
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，ETF ret250=-11.0% pos=0.0
+- slug: cn-consumer-electronics-ai
+  status: not_evaluated
+  note: 本期驱动力列为受损方（M1/G1/M3/M4），ETF ret250=-10.7% pos=1.6
+- slug: cn-quantum
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，无ETF
+- slug: cn-brain-computer
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，无ETF
+- slug: cn-industrial-machine-tool
+  status: scored
+  archetype: policy_geo
+  items:
+    change_intensity:
+      score: 3
+      evidence: 金属切削机床 2026-09 当月 8 万台，同比 +12.5%；1–9 月 67 万台，同比 +10.1%，比 1–8 月的 +8.8% 加速（https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html）；海天精工 Q3 营收 +36.55%，高于前三季度 +26%，合同负债较年初 +16.64%（https://zc-baogao.com/report.html?id=46337）；但绝对增速只有
+        1 成左右
+      proxy: false
+    elasticity:
+      score: 2
+      evidence: 小市值纯标的充足（海天精工 112 亿、纽威 75 亿、科德 56 亿）；但经营杠杆在反向：海天 Q3 毛利率同比 -1.21pct，扣非 +17.89% 跑输营收（https://zc-baogao.com/report.html?id=46337）
+      proxy: false
+    unpriced:
+      score: 3
+      evidence: 中证机床指数 PE 43.19x，处近一年 0.81% 分位（iFind，截至 10/13，https://caifuhao.eastmoney.com/news/20261015140110253190780）；海天精工 2026E PE 22x；ETF 159663 的 250 日位置 8.3%
+      proxy: false
+    macro:
+      score: 3
+      evidence: 9 月制造业 PMI 50.1，回到扩张区间，装备制造业 PMI 51.0；日本 8/16 起收紧高端五轴机床出口审批，给国产替代打开窗口（https://caifuhao.eastmoney.com/news/20261028105106276294100）；设备更新政策持续；但 A 股风险偏好低
+      proxy: false
+    catalyst:
+      score: 2
+      evidence: 缺少日期明确的大事件；设备更新（淘汰 10 年以上老旧机床）属于持续性政策（https://caifuhao.eastmoney.com/news/20261015140110253190780）；AI 液冷件加工订单增长（创世纪 H1 AI 硬件新签 +352.8%），但只占约 20%
+      proxy: true
+    falsifiability:
+      score: 4
+      evidence: 统计局每月中旬发布金属切削机床产量，月度可证伪（https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html）
+      proxy: false
+  total: 17
+  counter_evidence: 低端普通机床产能过剩、价格战，量增价不增（海天毛利下滑、扣非跑输营收）；最大下游汽车 9 月产量同比 -5.7%、轿车 -23.4%（统计局）。行业是成熟周期品，1 成量增撑不起 5 倍，只有高端五轴替代这一小块有弹性，体量太小。
+  pure_names:
+  - 601882 海天精工 112亿
+  - 688697 纽威数控 75亿
+  - 688305 科德数控 56亿
+  - 300083 创世纪 178亿
+  indicators:
+  - id: cn-industrial-machine-tool-output
+    name: 金属切削机床产量当月同比
+    source: 国家统计局 规模以上工业产品产量月报
+    cadence: monthly
+    heat_rule: 连续 2 个月当月同比 ≥ 15%
+    drop_rule: 当月同比转负，或连续 2 个月 < 5%
+    latest: 2026-09 当月 8 万台，同比 +12.5%；1–9 月 +10.1%
+    latest_url: https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html
+    as_of: '2026-10-19'
+  - id: cn-industrial-machine-tool-pmi
+    name: 装备制造业 PMI
+    source: 国家统计局 / 中国物流与采购联合会 月度 PMI
+    cadence: monthly
+    heat_rule: ≥ 52 且连续 2 个月上行
+    drop_rule: < 49.5
+    latest: 2026-09 装备制造业 PMI 51.0，制造业 PMI 50.1
+    latest_url: https://caifuhao.eastmoney.com/news/20261015140110253190780
+    as_of: '2026-09-30'
+- slug: cn-humanoid-robot
+  status: vetoed
+  veto: no_pure_smallcap
+  reason: A 股唯一人形整机纯标的宇树科技(688836)上市首日市值 3418 亿元(https://finance.sina.com.cn/roll/2026-08-19/doc-ininvwqs2581794.shtml)，远超 300 亿；零部件链人形收入占比均远低于 50%——2026H1 全球人形市场收入仅 5.4 亿美元(弗若斯特沙利文，https://www.sina.cn/news/detail/5356056353179169.html)，不足以让任何上市零部件商人形占比过半。候选(市值
+    2026-10-30)：688836 宇树 ~3400亿(超限)、688017 绿的谐波 466亿(超限，工业谐波为主)、002896 中大力德 109亿、003021 兆威机电 242亿、603728 鸣志电器 242亿、603662 柯力传感 139亿、688165 埃夫特 73亿(工业机器人)、300024 机器人 201亿(工业/洁净)——后六家人形占比均为个位数(LLM 估计，依据上述市场规模推算)。
+- slug: cn-roller-screw
+  status: vetoed
+  veto: no_pure_smallcap
+  reason: 唯一现役 Tesla PRS Tier1 新剑传动尚在创业板问询、未上市(https://m.jrj.com.cn/madapter/stock/2026/10/19075958767137.shtml)；上市公司 PRS 业务占比极小且负毛利(五洲 -9.33%、恒而达 -11.16%、恒立 PRS 仅约 750 根/年，来源 prism/topics/global-roller-screw/opus4.8/outputs/a_arena_case.md
+    与 glm5.2/peer_matrix.yaml)。候选：300946 恒而达 50亿、603667 五洲新春 189亿、300100 双林股份 116亿、603009 北特科技 168亿、601100 恒立液压(主业液压，超限)——均无一家 PRS 收入 >50%。
+- slug: cn-robot-components
+  status: scored
+  archetype: s_curve
+  items:
+    change_intensity:
+      score: 3
+      evidence: 绿的谐波 Q3 营收 +56.1%，高于前三季度 +45.3%，具身智能业务大增（https://finance.eastmoney.com/a/202610303916877483.html）；双环 H1 RV 出货 +82%；但工业机器人产量二阶导转负：9 月当月 +18.9%，8 月是 +34.6%；服务机器人 9 月 -17.8%（https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html）
+      proxy: false
+    elasticity:
+      score: 4
+      evidence: 小市值纯零部件标的密集：中大力德 109 亿、步科 98 亿、雷赛 158 亿、五洲新春 189 亿；中大力德与宇树签 2025–2027 年 32 亿元供货协议，对它的收入体量弹性很大（https://finance.sina.com.cn/tech/roll/2026-10-23/doc-iniwffes2624208.shtml）
+      proxy: false
+    unpriced:
+      score: 1
+      evidence: 已高度定价：绿的谐波对应 2026E PE 179x（国金，http://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/lastest/rptid/846773586465/index.phtml）；人形机器人是全市场最拥挤的主题之一，卖方覆盖密集
+      proxy: false
+    macro:
+      score: 3
+      evidence: M3：1–9 月工业机器人产量 +29.1%；十五五把机器人列为重点（P1）；但 10 月 A 股成长风格大幅回撤
+      proxy: false
+    catalyst:
+      score: 3
+      evidence: 媒体报道 Optimus 9 月周产能指引 1000 台，年底目标周产 2000–2500 台，明年 4 月 AI5 集成（https://caifuhao.eastmoney.com/news/20261028105106276294100，媒体口径未经 Tesla 确认）；宇树上市后的首份年报（2027-04）
+      proxy: false
+    falsifiability:
+      score: 4
+      evidence: 统计局每月发布工业机器人和服务机器人产量（https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html）
+      proxy: false
+  total: 18
+  counter_evidence: 估值已提前反映人形放量（龙头 PE 100–180x）；宇树招股书称一季度净利同比 -47.7%，并写明行业热度逐步缓和、市场竞争日趋激烈（https://dataclouds.cninfo.com.cn/sjother2/documents/2026/2026-05-25/3d7fc0538abe281340a95c9c77a90525.pdf）。国产减速器靠以价换量（售价约为哈默纳科的
+    60–70%），对宇树依赖约 70%；绿的谐波前三季度经营现金流 -7132 万元。工业机器人增速 9 月明显放缓。
+  pure_names:
+  - 002896 中大力德 109亿
+  - 688160 步科股份 98亿
+  - 002979 雷赛智能 158亿
+  - 603667 五洲新春 189亿
+  - 603728 鸣志电器 242亿
+  - 003021 兆威机电 242亿
+  indicators:
+  - id: cn-robot-components-ir-output
+    name: 工业机器人产量当月同比
+    source: 国家统计局 规模以上工业产品产量月报
+    cadence: monthly
+    heat_rule: 连续 2 个月当月同比 ≥ 30%
+    drop_rule: 当月同比 < 10%
+    latest: 2026-09 当月 96752 套，同比 +18.9%（8 月 +34.6%）；1–9 月 +29.1%
+    latest_url: https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html
+    as_of: '2026-10-19'
+  - id: cn-robot-components-optimus-rate
+    name: Tesla Optimus 周产能
+    source: Tesla 官方表态 / 媒体报道
+    cadence: weekly
+    heat_rule: Tesla 官方确认周产 ≥ 2000 台
+    drop_rule: Tesla 下调年底目标，或推迟量产
+    latest: 媒体称 9 月周产能指引 1000 台，年底目标周产 2000–2500 台（未经官方确认）
+    latest_url: https://caifuhao.eastmoney.com/news/20261028105106276294100
+    as_of: '2026-10-28'
+  - id: cn-robot-components-service-output
+    name: 服务机器人产量当月同比
+    source: 国家统计局 规模以上工业产品产量月报
+    cadence: monthly
+    heat_rule: 当月同比转正且 ≥ 10%
+    drop_rule: 连续 3 个月同比 < -10%
+    latest: 2026-09 当月同比 -17.8%；1–9 月 +7.9%
+    latest_url: https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html
+    as_of: '2026-10-19'
+- slug: cn-autonomous-driving
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，无ETF
+- slug: cn-satellite-internet
+  status: scored
+  archetype: policy_geo
+  items:
+    change_intensity:
+      score: 3
+      evidence: 2026 年至 10/31，国内通信星座组网 29 次、260 颗，去年同期 21 次，已超过 2025 全年 226 颗；千帆在轨 257、国网 231，10/10 和 10/25 国网两连发(https://satnet.news/launches ；https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_b5402cdeee5446e4b3f10720c793164d.html)；民营火箭
+        9 月首次执行规模化组网(朱雀二号改 10 星、引力一号 8 星)。不过国网 2026 年仅约 86 颗，远低于 300–500 颗目标；千帆距 2026 年 324 颗目标也有差距。方向向上，但兑现落后于计划。
+      proxy: false
+    elasticity:
+      score: 3
+      evidence: 载荷/芯片小盘(2026-10-30)：001270 铖昌科技 165亿(收入几乎全部是相控阵 T/R，以星载为基础)、688270 臻镭科技 148亿(星载电源管理芯片约 51%)(https://www.cbinsights.com/company/feixun-technology)、300762 上海瀚讯 150亿(千帆核心载荷供应商)、688523 航天环宇
+        138亿。经营杠杆高(臻镭此前净利 +582%)，但收入跟随星座招标和交付节奏，起伏大(华泰 9/2：瀚讯「业绩修复仍待需求回暖和订单交付」，https://stock.finance.sina.com.cn/stock/go.php/vReport_List/kind/search/index.phtml?t1=2&symbol=sz300762)。纯度依据公司披露加 LLM 估计。
+      proxy: false
+    unpriced:
+      score: 3
+      evidence: 代表 ETF sh563230 ret250 -8.4%、位置分位 0(本期 shard)；个股已从 2025-11 至 2026-01 的主题高点(航天环宇 +109%、中国卫星 +136%，https://static.weeklyonstock.com/26/0108/qdy143522.html)大幅回落，例如上海瀚讯 48→23 元。但估值仍高：铖昌 PE 136、臻镭
+        100，瀚讯和星图亏损。一致预期修正未查到。
+      proxy: false
+    macro:
+      score: 2
+      evidence: 政策顺风：十五五把空间信息基础设施列为重点，需求方是国资星网和地方国资垣信，不依赖市场融资(drivers P1)。逆风：A 股 10 月成长股杀估值(封存后补记)，商业航天 IPO 三家同日中止(https://www.guancha.cn/CaiJing/2026_10_01_902925.shtml)，资本化节奏放缓。
+      proxy: true
+    catalyst:
+      score: 4
+      evidence: 日期可锚：朱雀三号复用飞行目标在 2026Q4 至 2027-02(https://www.21jingji.com/article/20260819/herald/5081db08c9eec3baff8d5cef84d9e813.html)；千帆一期区域覆盖目标 2026 年底、二期 2027 年(https://k.sina.cn/article_7879849057_1d5acf461068049c2s.html)；ITU
+        里程碑倒逼国网 2029-09 前部署约 1300 颗(http://www.china.com.cn/opinion/2026-07/14/content_118597704.html)；规划 2027 年发射量破 1000 颗(http://www.chinaaet.com/article/3000175390)；蓝箭补齐半年报后恢复审核。
+      proxy: false
+    falsifiability:
+      score: 4
+      evidence: 每次组网发射有工信部、国家航天局通稿，satnet.news 按 CelesTrak 每日更新在轨数，可按月统计颗数；供应商营收按季度可验证。
+      proxy: false
+  total: 19
+  counter_evidence: 1) 兑现落后于计划：国网 2026 年仅约 86 颗，对比 300–500 颗目标；运力是硬瓶颈，可复用火箭要到 2027 年后才能常态化(蓝箭自己预计 2029 年)，发射量的数量级跃升可能推迟。2) 价值量分布不利：全球价值链约 89% 在地面设备和服务(prism/topics/cn-commercial-aerospace)，载荷芯片单星价值量有限，国网又以五院等体制内配套为主，民企份额不确定。3)
+    估值没有出清：铖昌 PE 136、臻镭 PE 100，5 倍需要盈利 5 倍以上加上估值维持。4) 上海瀚讯等收入一半以上来自军工专网，卫星纯度存疑；军品审价和交付节奏会干扰业绩。5) 2025-11 至 2026-01 已有一轮主题炒作，筹码有记忆。
+  pure_names:
+  - 001270 铖昌科技 165亿
+  - 688270 臻镭科技 148亿
+  - 300762 上海瀚讯 150亿
+  - 688523 航天环宇 138亿
+  - 300045 华力创通 89亿
+  indicators:
+  - id: cn-satellite-internet-monthly-sats
+    name: 国网+千帆 月度组网入轨颗数
+    source: satnet.news(CelesTrak 编目) / 工信部、国家航天局通稿
+    cadence: monthly
+    heat_rule: 连续 3 个月月均 >= 40 颗(达到全年 500 颗所需节奏)
+    drop_rule: 连续 2 个月 < 10 颗，或 2027Q1 单季 < 60 颗
+    latest: 2026 年至今 29 次、260 颗；10 月国网 2 发共 18 颗；在轨千帆 257、国网 231
+    latest_url: https://satnet.news/launches
+    as_of: '2026-10-31'
+  - id: cn-satellite-internet-private-launch
+    name: 民营火箭执行星座组网发射次数
+    source: satnet.news / 国家航天局
+    cadence: monthly
+    heat_rule: 单月 >= 2 次，或朱雀三号复用飞行成功
+    drop_rule: 连续 3 个月 0 次，或朱雀三号复飞推迟到 2027-03 以后
+    latest: 9 月 2 次(朱雀二号改 10 星、引力一号 8 星)，10 月 0 次；朱雀三号复飞尚未进行
+    latest_url: https://satnet.news/launches
+    as_of: '2026-10-31'
+- slug: cn-commercial-rocket
+  status: vetoed
+  veto: no_pure_smallcap
+  reason: 纯火箭标的全部未上市：蓝箭航天、中科宇航 9/30 同日转「中止(财报更新)」，挂牌或跨入 2027(https://www.guancha.cn/CaiJing/2026_10_01_902925.shtml)；天兵/星河动力/星际荣耀仅在辅导。A 股供应商火箭收入占比均 <50%(LLM 估计)：688102 斯瑞新材 205亿(铜合金为主)、688539 高华科技 39亿(传感器，航天仅一部分)、301005
+    超捷股份 107亿(汽车紧固件为主)、688523 航天环宇 138亿(卫星/航空为主)。蓝箭挂牌后应重评。
+- slug: cn-low-altitude
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，ETF ret250=-26.9% pos=0.0
+- slug: cn-military
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，ETF ret250=-17.9% pos=0.0
+- slug: cn-gas-turbine-aeroengine
+  status: scored
+  archetype: supply_demand
+  items:
+    change_intensity:
+      score: 2
+      evidence: 价格强：GEV 称 2026 年燃机订单单价 /kW 比 2025 年高约 50%，已经在卖 2032 年的槽位。订单二阶导转负：GEV Q3 新签燃机 11GW，Q2 是 20GW；新槽位预留 8GW，Q2 是 18GW；巴克莱提示 2026 年可能是订单峰值。https://www.marketbeat.com/articles/ge-vernovas-reservations-are-turning-into-real-ordersbut-the-market-still-wants-more
+        ；https://247wallst.com/investing/2026/10/29/ai-data-centers-have-driven-gas-turbine-prices-up-50
+      proxy: false
+    elasticity:
+      score: 3
+      evidence: 两机纯标的市值 48–233 亿元：航宇科技 76 亿、航亚科技 48 亿、图南股份 113 亿、钢研高纳 105 亿、派克新材 87 亿、航发科技 122 亿；应流股份 233 亿，上半年两机收入占比 49.56%，处在边界。高温合金叶片毛利率约 38–46%。https://m.10jqka.com.cn/20260909/c679742777.shtml
+      proxy: false
+    unpriced:
+      score: 2
+      evidence: 没有代表 ETF；应流市值从 9/9 的 337 亿跌到 233 亿（-31%）。但应流 PE 55 倍、钢研高纳 131 倍，卖方覆盖密集（东吴、广发、国金、浙商都有深度报告），估值分位仍然偏高。本地 market_data；https://www.sgpjbg.com/labels/yingliugufenliangjiyepian/1/6879057.html
+      proxy: false
+    macro:
+      score: 2
+      evidence: A 股成长股极端去风险是逆风；海外数据中心融资收紧（47 个大项目延期，德州暂停）会传导到燃机需求；军工发动机受十五五自主可控支持。https://investinglive.com/news/only-a-third-of-the-us-data-centre-pipeline-looks-credible-as-ai-financing-strains-build/
+      proxy: true
+    catalyst:
+      score: 2
+      evidence: 西门子能源 FY26 年报（11 月）、GEV Q4 订单（2027 年 1 月）、国产重燃和长江发动机型号节点（日期未查到）；东方电气 G50 出口、加拿大 20 台订单约 40 亿元已经兑现。https://xuangutong.com.cn/article/1290567
+      proxy: false
+    falsifiability:
+      score: 3
+      evidence: 领先指标主要是主机厂季度订单，GEV、西门子能源、三菱重工按季公布，不能每月观测；海关 HS8411 燃机零件出口有月度数据，但本期最新读数未查到
+      proxy: false
+  total: 14
+  counter_evidence: 主机厂新签订单环比腰斩，巴克莱提示 2026 年可能是订单、自由现金流和供给紧张同时见顶；北美数据中心融资断裂会先砍自备电源。A 股两机标的估值 50–130 倍，已经提前反映了订单；军品部分受装备采购节奏影响，有扰动；应流的燃机纯度只有约 50%
+  pure_names:
+  - 688239 航宇科技 76亿
+  - 688510 航亚科技 48亿
+  - 300855 图南股份 113亿
+  - 300034 钢研高纳 105亿
+  - 605123 派克新材 87亿
+  - 600391 航发科技 122亿
+  - 603308 应流股份 233亿(两机占比49.6%,边界)
+  indicators:
+  - id: cn-gas-turbine-aeroengine-oem-orders
+    name: GEV 季度新签燃机订单 GW（季报，按月复核）
+    source: GE Vernova / Siemens Energy / MHI 季报
+    cadence: monthly
+    heat_rule: GEV 单季新签燃机 ≥ 20GW
+    drop_rule: GEV 单季新签 < 10GW 且连续 2 个季度
+    latest: Q3 11GW（Q2 20GW）；新槽位预留 8GW（Q2 18GW）
+    latest_url: https://www.marketbeat.com/articles/ge-vernovas-reservations-are-turning-into-real-ordersbut-the-market-still-wants-more
+    as_of: '2026-09-30'
+  - id: cn-gas-turbine-aeroengine-hs8411
+    name: 中国燃气轮机及零件出口额同比（HS8411）
+    source: 海关总署统计数据在线查询
+    cadence: monthly
+    heat_rule: 累计同比 > 40%
+    drop_rule: 累计同比转负
+    latest: 未查到
+    latest_url: http://stats.customs.gov.cn
+    as_of: '2026-11-01'
+- slug: cn-shipbuilding
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，ETF ret250=-12.5% pos=13.9
+- slug: cn-shipping
+  status: scored
+  archetype: supply_demand
+  items:
+    change_intensity:
+      score: 2
+      evidence: 运价处在历史极值（VLCC 综合 TCE 约 94 万美元/日，中东湾到中国 TD3C 约 136 万），但 10/16 出现首次普遍回调：TD34 周环比 -7.7%，TD3C -2.8%；Aframax 10 月下旬仍创纪录 38.5 万美元/日。VLCC 的二阶导转负。https://www.shipuniverse.com/news/tanker-market-suddenly-turns-lower-as-record-vlcc-rates-start-falling
+        ；https://www.rivieramm.com/news-content-hub/news-content-hub/aframaxlr2-tanker-rates-hit-record-highs-as-vlcc-cargo-cascade-boosts-demand-90399
+      proxy: false
+    elasticity:
+      score: 3
+      evidence: A 股小盘：招商南油 174 亿、兴通股份 47 亿、盛航股份 24 亿、宁波远洋 120 亿、海通发展 149 亿（内贸、化学品、干散占比高，对 VLCC 现货弹性一般）；美股 DHT 40 亿、TNK 35 亿、ASC 8.6 亿、NAT 16.7 亿美元，现货敞口高
+      proxy: false
+    unpriced:
+      score: 1
+      evidence: 一致预期已经大幅上修：招商轮船 2026 年一致预期 155 亿，申万 203 亿；10/8 油运股集体涨停；5 年船龄 VLCC 二手价比新造船高 45%，典型的周期顶部信号。https://caifuhao.eastmoney.com/news/20261014104056273053500 ；https://www.xindemarinenews.com/news/2108769858612408321
+      proxy: false
+    macro:
+      score: 2
+      evidence: 霍尔木兹受阻和暗航带来的效率损失（相当于少了约 100 艘 VLCC）是顺风；和谈（卡塔尔斡旋、Vance 致信）是最大反面；A 股防御风格对周期股是中性。https://www.163.com/dy/article/LAEABT8F0512B07B.html
+      proxy: true
+    catalyst:
+      score: 2
+      evidence: 招商轮船称 Q4 将是今年 VLCC 盈利最好的季度；2028 年新造船集中交付，招商南油 18 艘在建船也在 2028 年交付，是偏负面的催化。https://caifuhao.eastmoney.com/news/20261012211510074552860
+      proxy: false
+    falsifiability:
+      score: 5
+      evidence: Baltic Exchange 的 TD3C/TD34 TCE 每天公布；Signal Ocean 有周报
+      proxy: false
+  total: 15
+  counter_evidence: 这是超级周期的高潮期，不是起点：运价已经是历史峰值的数倍，盈利一致预期已经上修，二手船价高于新造船。和谈一旦签署，霍尔木兹恢复和暗航消失会让吨海里需求快速回落；2028 年新船集中交付。A 股纯标的多数是内贸或化学品运输，享受不到 VLCC 现货的弹性
+  pure_names:
+  - 601975 招商南油 174亿
+  - 603209 兴通股份 47亿
+  - 001205 盛航股份 24亿
+  - 601022 宁波远洋 120亿
+  - 603162 海通发展 149亿
+  - DHT DHT Holdings 40.3亿美元
+  - TNK Teekay Tankers 35.0亿美元
+  indicators:
+  - id: cn-shipping-td3c-tce
+    name: VLCC 中东湾–中国 TD3C TCE（美元/日）
+    source: Baltic Exchange，经 Signal Ocean 周报
+    cadence: weekly
+    heat_rule: '> 150 万美元/日并创新高'
+    drop_rule: 连续 4 周 < 30 万美元/日，或美伊签署停火/和平协议
+    latest: 1,356,523（周环比 -2.8%）
+    latest_url: https://www.thesignalgroup.com/weekly-market-monitor/weekly-tanker-market-monitor-week-41-2026
+    as_of: '2026-10-15'
+  - id: cn-shipping-gulf-exports
+    name: 海湾原油出口相对战前水平
+    source: IEA 月度油市报告
+    cadence: monthly
+    heat_rule: 回落到战前 60% 以下（受阻加剧）
+    drop_rule: 恢复到战前 95% 以上
+    latest: 9 月 13.9 mb/d，超过战前 75%；霍尔木兹总流量 10.9 mb/d
+    latest_url: https://www.iea.org/reports/oil-market-report-october-2026
+    as_of: '2026-09-30'
+- slug: cn-construction-machinery
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，ETF ret250=-29.7% pos=0.0
+- slug: cn-grid-equipment
+  status: scored
+  archetype: policy_geo
+  items:
+    change_intensity:
+      score: 3
+      evidence: 到 2026-09，国网特高压设备累计招标 4 批、329.13 亿元，远超 2025 年全年 220.62 亿元（https://www.9fzt.com/detail/sh_600312_10_846448497925.html）；10/15 一交两直核准，总投资约 591 亿元（https://www.china5e.com/periodical/show_9122.html）；但利润表滞后：平高
+        Q3 营收只 +1.39%，许继前三季度净利 -33.35%（低价订单确收）
+      proxy: false
+    elasticity:
+      score: 2
+      evidence: 以国企为主，招标价格有约束，毛利率弹性有限（许继 H1 毛利率同比 -3.85pct，http://basic.10jqka.com.cn/000400/event.html）；小市值纯标的：华明 165 亿、平高 279 亿、许继 224 亿、大连电瓷 50 亿
+      proxy: false
+    unpriced:
+      score: 3
+      evidence: ETF 561380 的 ret250 -7.2%，250 日位置 0.0%（分片数据）；招标金额已经大增，但营收和利润还没体现，一致预期上修滞后
+      proxy: false
+    macro:
+      score: 3
+      evidence: 电网投资由国网资本开支驱动，不依赖外部股权融资；到 9 月底电网企业固投超过 6000 亿元，完成全年预计的三分之二（https://www.nea.gov.cn/20261030/dd2b15f04b92441aa59f839a1a3413ba/c.html）；9 月电力设备出口 +30.61%；A 股风险偏好低扣分
+      proxy: false
+    catalyst:
+      score: 3
+      evidence: 阿坝北、甘孜中、甘孜南等 8 项特高压在做前期工作（https://news.qq.com/rain/a/20261025A08PTB00）；国网年度招标批次（2027 年第一批通常在一季度）；2027 年 1 月国网工作会议公布投资计划
+      proxy: false
+    falsifiability:
+      score: 4
+      evidence: 国网 ECP 按批次公布招标结果；海关每月公布电力设备出口（9 月 131.76 亿元，+30.61%，https://news.qq.com/rain/a/20261025A08PTB00）
+      proxy: false
+  total: 18
+  counter_evidence: 订单景气可以确认，但公司是受管制、低弹性的电网国企供应商：华明前三季度净利只 +6.45%（https://static.cninfo.com.cn/finalpage/2026-10-27/1225622378.PDF），许继利润同比 -33%，招标价格下行吞掉利润。这种增长 1–2 年给不出 5 倍，更像防御性 beta。出口有关税和地缘风险。
+  pure_names:
+  - 002270 华明装备 165亿
+  - 600312 平高电气 279亿
+  - 000400 许继电气 224亿
+  - 002606 大连电瓷 50亿
+  indicators:
+  - id: cn-grid-equipment-uhv-tender
+    name: 国网特高压设备年度累计招标金额
+    source: 国网电子商务平台（ECP）招标结果 / 卖方统计
+    cadence: monthly
+    heat_rule: 2026 全年 ≥ 400 亿元，或 2027 年首批同比 ≥ +20%
+    drop_rule: 2027 年前两批合计同比 ≤ -30%
+    latest: 截至 2026-09 累计 4 批 329.13 亿元（2025 全年 220.62 亿元）
+    latest_url: https://www.9fzt.com/detail/sh_600312_10_846448497925.html
+    as_of: '2026-10-22'
+  - id: cn-grid-equipment-export
+    name: 电力设备出口金额当月同比
+    source: 海关总署 / 广发电新周报统计
+    cadence: monthly
+    heat_rule: 连续 2 个月同比 ≥ 30%
+    drop_rule: 当月同比 < 10%
+    latest: 2026-09 出口 131.76 亿元，同比 +30.61%；1–9 月 942.46 亿元，+23.33%
+    latest_url: https://news.qq.com/rain/a/20261025A08PTB00
+    as_of: '2026-10-25'
+- slug: cn-power-equipment-export
+  status: scored
+  archetype: supply_demand
+  items:
+    change_intensity:
+      score: 2
+      evidence: 海关 1–9 月变压器出口 +22.5%、电线电缆 +28.1%，需求在。但 2026 上半年 HS85043190 小类出口只有 +8.6%，北美 -4.3%；8/27 美国行政令禁止采购部分外国大型电力设备；瑞银 9 月称全球变压器短缺缓解快于预期，二阶导偏负。https://www.chinaafricasps.org/zh/xxdt/xwdt/861142459793477.shtml
+        ；https://www.bigtradedata.com/contents/58/1050.html ；https://caifuhao.eastmoney.com/news/20261016104635906824500
+      proxy: false
+    elasticity:
+      score: 3
+      evidence: 纯标的多在 40–220 亿元：华明装备 165 亿、伊戈尔 79 亿、明阳电气 112 亿、神马电力 135 亿、望变电气 38 亿、金盘科技 213 亿（本地 market_data，10-30）；海外订单毛利率较高，但属于制造业，经营杠杆中等
+      proxy: false
+    unpriced:
+      score: 3
+      evidence: 560390 ret250 -32.2%、位置分位 0.0；四方、思源、金盘从高点回撤约 50%；瑞银下调评级。不过 PE 仍有 20–35 倍（华明 22、伊戈尔 35、明阳 36），并不是绝对便宜。https://news.qq.com/rain/a/20261016A056S100
+      proxy: false
+    macro:
+      score: 2
+      evidence: A 股 10 月极端防御，只有银行创新高，对成长制造是逆风；美国禁令属于贸易逆风。对冲项：国网十五五投资约 4 万亿（较十四五 +40%），新型电网纳入 PSL 支持。https://k.sina.com.cn/article_5953466437_162dab0450670bg6fy.html
+      proxy: true
+    catalyst:
+      score: 2
+      evidence: 美国禁令细则和豁免（SpaceX 已提交意见信）、思源 10 月美国订单、思源和伊戈尔港股 IPO（偏负面，摊薄股东）、十五五特高压核准。都没有能精确锚定的大事件。https://caifuhao.eastmoney.com/news/20261019210031276031040
+      proxy: false
+    falsifiability:
+      score: 4
+      evidence: 海关按月公布变压器/电线电缆出口额；国家能源局按月公布电网投资完成额
+      proxy: false
+  total: 16
+  counter_evidence: 这轮已经炒过一次，2025 年到 2026 年高点龙头涨了 1.6–4 倍，现在是回撤之后的第二波，不是从零开始。美国禁令封住了最大的增量市场；瑞银预计 2028–29 年起出口商份额和利润率承压；龙头赴港上市会摊薄股东；PE 回撤后仍有 20–35 倍，5 倍需要盈利再翻 3 倍左右，在需求二阶导转负的情况下很难做到
+  pure_names:
+  - 002270 华明装备 165亿
+  - 002922 伊戈尔 79亿
+  - 301291 明阳电气 112亿
+  - 603530 神马电力 135亿
+  - 603191 望变电气 38亿
+  - 688676 金盘科技 213亿
+  indicators:
+  - id: cn-power-equipment-export-xfmr-yoy
+    name: 中国变压器出口额累计同比
+    source: 海关总署月度数据 / 国新办发布会
+    cadence: monthly
+    heat_rule: 单月同比 > 30% 且连续 2 个月
+    drop_rule: 累计同比 < 10%
+    latest: 1–9 月 +22.5%
+    latest_url: https://www.chinaafricasps.org/zh/xxdt/xwdt/861142459793477.shtml
+    as_of: '2026-09-30'
+  - id: cn-power-equipment-export-grid-capex
+    name: 国内电网投资完成额累计同比
+    source: 国家能源局月度电力工业统计
+    cadence: monthly
+    heat_rule: 累计同比 > 15%
+    drop_rule: 累计同比 < 5%
+    latest: 2026 上半年 +13.5%
+    latest_url: https://k.sina.com.cn/article_5953466437_162dab0450670bg6fy.html
+    as_of: '2026-06-30'
+- slug: cn-energy-storage
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，ETF ret250=-32.3% pos=0.0
+- slug: cn-solid-state-battery
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，ETF ret250=-30.8% pos=0.0
+- slug: cn-lithium
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，ETF ret250=-30.3% pos=0.0
+- slug: cn-sodium-battery
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，无ETF
+- slug: cn-pv-anti-involution
+  status: scored
+  archetype: turnaround
+  items:
+    change_intensity:
+      score: 2
+      evidence: 政策在加速：8/6八家龙头签《反内卷倡议书》；10/11杭州会议定下硅料含税价不低于4.3万元/吨(https://caifuhao.eastmoney.com/news/20261015160021161687220)；10/16工信部《光伏制造行业规范条件》征求意见，组件改扩建效率门槛提到24%(https://timeline.sohu.com/news/vBXaAyKEp2)。价格没有跟上：n型复投料10/28成交4.30万元/吨，环比持平，成交只有2–3家；PS2611期货10/13跌到34,020元，4月以来新低(https://mp.ofweek.com/solar/a356714918607)；多晶硅库存超56万吨，还在累库(https://www.sohu.com/a/1091112869_115863)。
+      proxy: false
+    elasticity:
+      score: 4
+      evidence: 小市值、低PS、亏损中的高经营杠杆标的多：钧达124亿(PS 1.7)、聚和101亿(PS 0.54)、弘元88亿(PS 1.0)、双良74亿(PS 1.2)、京运通64亿、帝科63亿(PS 0.28)、中来54亿、亿晶15亿(本地market_data 2026-10-30)。卖方测算龙头2027年转正，按15–20倍估值有1–2年翻倍以上的弹性(https://finance.sina.com.cn/roll/2026-10-21/doc-inivysyi5462801.shtml)。
+      proxy: false
+    unpriced:
+      score: 4
+      evidence: 代表ETF 515790 ret250=-27.7%、pos=0.0，处在250日最低位；Q3光伏指数-14.87%，跑输沪深300(-12.49%)，99只成分股里77只下跌(https://finance.eastmoney.com/a/202610043888569083.html)。市场明显不相信反内卷能兑现。
+      proxy: false
+    macro:
+      score: 2
+      evidence: 10月A股极致防御，创业板-23%，对弹性品种不利。行业已经不再扩产融资，而是在收缩。48号公告把单线≥3万吨/年的多晶硅工程技术列为限制出口，等于给国内产能加了一道护城河(https://www.mofcom.gov.cn/syxwfb/art/2026/art_a4acff07e134447fbe7bbeb486df3ea6.html)。尾部企业偿债指标从2026年起快速恶化，项目贷集中到期(新浪纪要同上)。
+      proxy: false
+    catalyst:
+      score: 3
+      evidence: 卖方预期能耗、能效强制标准和制造规范在2027-01-01执行，尾部产能可能收缩30%以上(https://finance.sina.com.cn/roll/2026-10-21/doc-inivysyi5462801.shtml，这个日期是卖方口径，正式文本未查到)；技术出口目录征求意见11/15截止；Q4减产已经落地，大全Q4指引产量3.5–4.5万吨(https://mp.ofweek.com/solar/a356714918607)。
+      proxy: false
+    falsifiability:
+      score: 5
+      evidence: 硅业分会/安泰科每周公布多晶硅、硅片、电池、组件成交价，库存按周统计；广期所多晶硅期货有日度价格，可以按周甚至按日证伪。
+      proxy: false
+  total: 20
+  counter_evidence: ①产能没有真正出清：价格一回到现金成本以上，产能就会复产；56–57万吨库存约等于半年需求(https://caifuhao.eastmoney.com/news/20261015160021161687220)。②挺价靠企业自律，碰到反垄断红线；期货和现货价差约9000元/吨，说明实际成交可能低于公布价，大全Q3出货是Q1的10倍，抛货行为说明龙头自己不看涨(https://mp.ofweek.com/solar/a356714918607)。③需求端：2027年全球需求只有约10%增长，国内装机刚从深坑里爬出来，不是电价拐点。④A股纯多晶硅标的里，大全344亿、通威498亿都超过300亿，协鑫和新特在港股；小市值标的多是辅材和电池，受益要靠全产业链价格传导，传导链条长。⑤反内卷已经喊了15个月以上，ETF仍在250日最低位，政策落地的可信度本身就是风险。
+  pure_names:
+  - 002865 钧达股份 124亿
+  - 688503 聚和材料 101亿
+  - 603185 弘元绿能 88亿
+  - 600481 双良节能 74亿
+  - 601908 京运通 64亿
+  - 300842 帝科股份 63亿
+  - 300393 中来股份 54亿
+  - 600537 亿晶光电 15亿
+  - 600732 爱旭股份 250亿
+  indicators:
+  - id: cn-pv-polysilicon-price-weekly
+    name: n型复投料多晶硅周成交均价(含税)
+    source: 中国有色金属工业协会硅业分会/安泰科周报
+    cadence: weekly
+    heat_rule: ≥4.5万元/吨，且成交企业≥5家，连续2周站稳
+    drop_rule: 跌破3.8万元/吨，或连续3周成交企业≤2家
+    latest: 4.30万元/吨，环比持平，成交2–3家
+    latest_url: https://mp.ofweek.com/solar/a356714918607
+    as_of: '2026-10-28'
+  - id: cn-pv-polysilicon-inventory
+    name: 多晶硅行业库存
+    source: InfoLink/集邦光储周报，硅业分会
+    cadence: weekly
+    heat_rule: 连续4周去库，且库存回落到≤45万吨
+    drop_rule: 库存突破60万吨，或连续8周累库
+    latest: 56万吨以上，继续累库，10月环比减产约2万吨
+    latest_url: https://www.sohu.com/a/1091112869_115863
+    as_of: '2026-10-22'
+  - id: cn-pv-polysilicon-futures
+    name: 广期所多晶硅主力合约价格(相对现货的贴水)
+    source: 广州期货交易所行情
+    cadence: weekly
+    heat_rule: 主力合约≥4.2万元/吨(贴水收敛到5%以内)
+    drop_rule: 主力合约<3.2万元/吨
+    latest: PS2611 10/13盘中最低34,020元/吨，4月以来新低，较现货贴水约20%
+    latest_url: https://caifuhao.eastmoney.com/news/20261015160021161687220
+    as_of: '2026-10-13'
+- slug: cn-nuclear-power
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，无ETF
+- slug: cn-fusion
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，无ETF
+- slug: cn-green-power
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，ETF ret250=-0.2% pos=15.8
+- slug: cn-hydrogen
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，无ETF
+- slug: cn-nev
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，ETF ret250=-27.9% pos=1.3
+- slug: cn-auto-parts
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，无ETF
+- slug: cn-copper
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，ETF ret250=-16.7% pos=0.0
+- slug: cn-aluminum
+  status: not_evaluated
+  note: 与驱动力挂钩但结构性低弹性（大市值/防御/重资产），1–2 年 5x 基础概率极低，ETF ret250=-37.9% pos=0.0
+- slug: cn-rare-earth
+  status: scored
+  archetype: policy_geo
+  items:
+    change_intensity:
+      score: 1
+      evidence: 镨钕氧化物包头价 10/13 74.25万 → 10/30 71.0万，月内逐日走低，较 2 月高点约 89 万回落约 20%(https://www.100ppi.com/mprice/detail-22914606.html ；https://www.cnfin.com/gs-lb/detail/20261013/4479842_1.html)；Q4 精矿价环比只
+        +0.53%，此前已终结连续 7 个季度上涨。9 月磁材出口 +23% 环比，但 SMM 认为主要是 7–8 月积压订单集中放行，新增订单温和(https://news.metal.com/newscontent/104168834)。方向走平偏下，二阶导为负。
+      proxy: false
+    elasticity:
+      score: 3
+      evidence: 纯磁材小盘股多(2026-10-30)：688077 大地熊 25亿、301141 中科磁业 41亿、300127 银河磁体 69亿、603072 天和磁材 74亿、600366 宁波韵升 107亿、000970 中科三环 119亿、300224 正海磁材 118亿。但磁材是加工费模式，对稀土价格弹性有限；资源端弹性在北方稀土(1260亿，超限)：Q3 净利 +161%(https://feng.ifeng.com/c/8xSbmLdt7n9)。
+      proxy: false
+    unpriced:
+      score: 3
+      evidence: 代表 ETF sh516150 ret250 -23.5%、位置分位 0(本期 shard)，但盈利端走强：北方稀土 Q3 +161%、中国稀土 Q3 +462%(https://finance.sina.com.cn/jjxw/2026-10-27/doc-iniwruys2106070.shtml)，价格和盈利背离。磁材 PE 24–41 倍(宁波韵升 24、正海
+        31、银河 34、大地熊 41)，不算历史低位。一致预期修正方向未查到。
+      proxy: false
+    macro:
+      score: 2
+      evidence: A 股 10 月极致防御(封存后补记：创业板 -23%、科创 50 -24%)；美方称中美休战延到 2027-01-10，削弱地缘溢价(https://kechang.fm/news/2026/10/19/%E7%A8%80%E5%9C%9F-%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6-%E6%9A%82%E5%81%9C-11%E6%9C%8810%E6%97%A5-%E7%AC%AC70%E5%8F%B7%E5%85%AC%E5%91%8A)；东吴证券判断下游需求偏弱、镨钕成交清淡(同上
+        sina 链接)。行业不依赖外部融资，是唯一缓冲。
+      proxy: true
+    catalyst:
+      score: 3
+      evidence: 11/10 第 70 号公告暂停期到期，至 10/19 未见延期文本(kechang.fm 同上)；2027-01-10 吉隆坡安排延期节点；2027Q1 北方稀土精矿定价(1 月初公告)。日期明确，但方向不确定：恢复管制反而会给中国磁材出口增加许可摩擦。
+      proxy: false
+    falsifiability:
+      score: 4
+      evidence: 镨钕价格每日可查(100ppi/SMM)；包头稀土价格指数每周发布(https://indices.cnfin.com/jgzs/wenzixiangqingye/detail/20261012/4479596_1.html)；海关磁材出口每月 20 日左右发布(https://news.smm.cn/news/104167086)。
+      proxy: false
+  total: 16
+  counter_evidence: 1) 稀土价格 2 月见顶后 3 次冲高回落，10 月仍在下行。中国「控量控价」的政策目标是价格稳定，不是暴涨，资源端 5 倍需要镨钕翻倍以上，这个情景缺乏证据。2) 磁材厂赚加工费，原料涨价对它们是成本压力(「磁材企业对高价原料接受能力有限」)。3) 管制工具政治化：管制收紧伤磁材出口，管制放松又削弱地缘溢价，两种结果都不是单边利好。4) 海外产能(MP、Lynas
+    加美国价格底)持续建设，长期削弱中国份额溢价。5) 北方稀土市值 1260 亿，5 倍就是 6300 亿，空间不现实；小盘磁材的盈利弹性又不够。
+  pure_names:
+  - 688077 大地熊 25亿
+  - 301141 中科磁业 41亿
+  - 300127 银河磁体 69亿
+  - 603072 天和磁材 74亿
+  - 000795 英洛华 92亿
+  - 600366 宁波韵升 107亿
+  - 300224 正海磁材 118亿
+  - 000970 中科三环 119亿
+  indicators:
+  - id: cn-rare-earth-ndpr
+    name: 镨钕氧化物 包头市场价
+    source: 生意社 100ppi 包头稀土市场报价 / SMM
+    cadence: weekly
+    heat_rule: 周均价 >= 78 万元/吨，且连续 4 周环比为正
+    drop_rule: 周均价 < 65 万元/吨，且连续 2 周(跌破 2026 年 3 月低点约 68 万)
+    latest: 71.0 万元/吨(10/30，月初为 74 万)
+    latest_url: https://www.100ppi.com/mprice/detail-22914606.html
+    as_of: '2026-10-30'
+  - id: cn-rare-earth-magnet-export
+    name: 中国稀土永磁月度出口量
+    source: 海关总署(SMM 转引)
+    cadence: monthly
+    heat_rule: 连续 2 个月 >= 6000 吨，且同比 > +10%
+    drop_rule: 单月 < 4500 吨，或同比 < -15%(管制收紧或需求塌陷)
+    latest: 9 月 6165 吨，环比 +23%、同比 +6.7%；1–9 月 48055 吨，同比 +20%
+    latest_url: https://news.smm.cn/news/104167086
+    as_of: '2026-10-20'
+  - id: cn-rare-earth-price-index
+    name: 包头稀土产品交易所 稀土综合价格指数
+    source: 新华指数 / 包头稀土产品交易所
+    cadence: weekly
+    heat_rule: 连续 4 期环比上涨，且 >= 1250 点
+    drop_rule: < 1080 点
+    latest: 1164 点(9/28–10/11 期，环比 +0.43%)；轻稀土 1854 点、中重稀土 987 点
+    latest_url: https://indices.cnfin.com/jgzs/wenzixiangqingye/detail/20261012/4479596_1.html
+    as_of: '2026-10-12'
+- slug: cn-minor-metals
+  status: scored
+  archetype: supply_demand
+  items:
+    change_intensity:
+      score: 0
+      evidence: 三条腿同时下跌且在加速：65% 黑钨精矿 31.5 万元/标吨，较 3/12 峰值约 105 万回落 70%，10 月上半月单月 -7.5 万(https://finance.eastmoney.com/a/202610143895243057.html ；https://news.metal.com/newscontent/104161993)；电解钴 10/29 21.43
+        万，10 月 -18.8%，为年内最大单月跌幅(https://www.100ppi.com/dzh/10012/detail-20261029-209495.html)；锑锭 10 月 -13%(https://ti.100ppi.com)。二阶导为负。
+      proxy: false
+    elasticity:
+      score: 3
+      evidence: 纯小盘多(2026-10-30)：002842 翔鹭钨业 76亿、300618 寒锐钴业 69亿、601020 华钰矿业(锑) 111亿、301219 腾远钴业 114亿、002378 章源钨业 195亿、600301 华锡有色 263亿。经营杠杆极高，两个方向都放大：翔鹭 Q3 净利环比 -95%(https://www.caiwennews.com/article/1650285.shtml)。
+      proxy: false
+    unpriced:
+      score: 1
+      evidence: 代表 ETF sh561330 ret250 -9.7%、位置分位 0；但价格仍高于历史中枢：钨精矿 31.5 万对比 2025 年初 14.3 万，欧洲 APT 年内仍 +193%(eastmoney 同上)。盈利与一致预期大概率还要下修，属于「价格已跌、盈利未跌」。一致预期数据未查到。
+      proxy: true
+    macro:
+      score: 1
+      evidence: 中国 10 月制造业 PMI 49.3，环比 -0.8(https://www.caiwennews.com/article/1650285.shtml 页内快讯)；硬质合金需求疲弱、按需采购；磷酸铁锂继续挤压三元，9 月三元装车占比 14.1%(100ppi 钴价文)。冶炼厂 APT 仓单质押触及平仓线，资金链紧张(SMM 10/15)。
+      proxy: false
+    catalyst:
+      score: 2
+      evidence: Benchmark 渠道传 DRC 2027 钴出口配额可能削减约 25%，宣布时间说法不一，10 月底到 2027 年 1–2 月(https://source.benchmarkminerals.com/article/weak-cobalt-pricing-sentiment-across-antaike-cobalt-forum-and-lme-week-driven-by-low-lco-demand-and-large-inventories)；中国
+        2027 钨开采指标通常在上半年下发。均为传闻，或没有确切日期。
+      proxy: false
+    falsifiability:
+      score: 4
+      evidence: 钨、钴、锑现货价每日可查(SMM、中钨在线、生意社)；钨精矿进口每月 20 日发布(https://hq.smm.cn/h5/tungsten-concentrate-price)。
+      proxy: false
+  total: 11
+  counter_evidence: 这一轮是泡沫破裂叠加库存周期：钨 3 月见顶后跌了 70%，进口矿 +118% 打破了「配额偏紧」叙事；钴的 DRC 配额压不住印尼 MHP 和再生钴(替代率 34%)，华友、腾远等已停产金属钴；锑的光伏需求也在退潮。见底信号(冶炼减产扩大、硬质合金订单回暖、进口回落)目前一个都没出现。即使见底，回到 3 月高位也只是修复，不是新一轮 5 倍；小盘股的盈利在 2026Q1
+    已经处在峰值。
+  pure_names:
+  - 002842 翔鹭钨业 76亿
+  - 300618 寒锐钴业 69亿
+  - 601020 华钰矿业 111亿
+  - 301219 腾远钴业 114亿
+  - 002378 章源钨业 195亿
+  - 600301 华锡有色 263亿
+  indicators:
+  - id: cn-minor-metals-tungsten
+    name: 65% 黑钨精矿价格
+    source: 中钨在线 / SMM
+    cadence: weekly
+    heat_rule: 连续 4 周止跌，且回到 >= 40 万元/标吨
+    drop_rule: < 25 万元/标吨
+    latest: 31.5 万元/标吨(较峰值 -70%)
+    latest_url: https://finance.eastmoney.com/a/202610143895243057.html
+    as_of: '2026-10-14'
+  - id: cn-minor-metals-cobalt
+    name: 国内电解钴现货价 + DRC 2027 配额
+    source: 生意社 / SMM / ARECOMS 公告
+    cadence: weekly
+    heat_rule: 电解钴 >= 26 万元/吨，且 DRC 正式宣布 2027 配额削减 >= 20%
+    drop_rule: 电解钴 < 18 万元/吨，或 DRC 维持 96600 吨不变
+    latest: 21.43 万元/吨(10/29，10 月 -18.8%)；2026 配额 96600 吨未变
+    latest_url: https://www.100ppi.com/dzh/10012/detail-20261029-209495.html
+    as_of: '2026-10-29'
+  - id: cn-minor-metals-antimony
+    name: 1# 锑锭 上海市场价
+    source: 生意社锑频道
+    cadence: weekly
+    heat_rule: '>= 10.5 万元/吨，且连续 3 周上涨'
+    drop_rule: < 7.5 万元/吨
+    latest: 8.85 万元/吨(10/1 为 10.38 万)
+    latest_url: https://ti.100ppi.com
+    as_of: '2026-10-30'
+- slug: cn-gold
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，无ETF
+- slug: cn-silver
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，无ETF
+- slug: cn-coal
+  status: not_evaluated
+  note: 与驱动力挂钩但结构性低弹性（大市值/防御/重资产），1–2 年 5x 基础概率极低，ETF ret250=2.9% pos=52.2
+- slug: cn-oil-petrochem
+  status: not_evaluated
+  note: 与驱动力挂钩但结构性低弹性（大市值/防御/重资产），1–2 年 5x 基础概率极低，ETF ret250=12.8% pos=28.1
+- slug: cn-chemicals
+  status: scored
+  archetype: supply_demand
+  items:
+    change_intensity:
+      score: 1
+      evidence: 涨价品种在降温：三代制冷剂R134a/R125/R32/R410a 10/24季度涨幅分别为0/0/+0.78%/0，Q4长协只加500元/吨(https://zx.uptougu.com/report/details/7001323829)；尿素10/30出厂价1660–1700元/吨，弱势(https://www.enongzi.com/news)；硫磺价格指数几天内从5698跌到5295，-7%(同源)；化肥Q3价格下行、利润走弱(https://www.163.com/dy/article/L9S657800550WHYR.html)。二阶导为负。
+      proxy: false
+    elasticity:
+      score: 2
+      evidence: 配额品种的小市值标的：永和139亿(PE约13.6x)、三美281亿、金石资源97亿(萤石)、永安药业36亿(牛磺酸)(本地market_data 2026-10-30；永和PE见 http://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/lastest/rptid/845867532714/index.phtml)。制冷剂价格已经在高位横盘，盈利再提升的空间有限。“涨价化工”这个篮子很杂，没有单一主线。
+      proxy: true
+    unpriced:
+      score: 3
+      evidence: 代表ETF 516020 ret250=-2.5%、pos=0.0，处在250日最低；永和2026E PE 13.6x，处于低位。不过制冷剂景气是券商共识，东方/华安都在持续覆盖。
+      proxy: false
+    macro:
+      score: 2
+      evidence: 霍尔木兹二阶效应对海湾尿素和硫磺供给构成冲击(drivers G2)，但国内尿素受出口配额限制，传导不到出厂价；Brent 117美元抬高下游原料成本，高油价不等于高利润(https://hk.investing.com/news/stock-market-news/article-1694082)。方向混杂。
+      proxy: false
+    catalyst:
+      score: 1
+      evidence: 2027年HFC配额总量与2026年相同，已公布、市场已知(东方证券同上)；12–24个月内没有日期可锚的新增供给侧事件，霍尔木兹升级或和谈本身无法预判日期。
+      proxy: false
+    falsifiability:
+      score: 4
+      evidence: 百川盈孚、卓创、金联创按周或按日公布制冷剂、尿素、硫磺价格；空调厂季度长协价有明确的公布节点。
+      proxy: false
+  total: 13
+  counter_evidence: ①“涨价”叙事已经过了顶：制冷剂季度涨幅接近0，化肥和硫磺在跌，Q2由战争驱动的饲料添加剂出口在Q3回落了37.5%(https://www.163.com/dy/article/L9S657800550WHYR.html)。②高油价压缩下游化工的价差，不是全行业受益。③配额品种的利润已经体现在报表里(永和前三季度净利+74%)，是低PE的价值股，不是5倍的结构。④篮子太杂，找不到单一领先指标。
+  pure_names:
+  - 605020 永和股份 139亿
+  - 603379 三美股份 281亿
+  - 603505 金石资源 97亿
+  - 002365 永安药业 36亿
+  indicators:
+  - id: cn-chemicals-r32-price
+    name: R32制冷剂现货价与季度长协价
+    source: 百川盈孚，空调厂季度长协
+    cadence: weekly
+    heat_rule: 现货≥7万元/吨，或2027Q1长协环比加价≥2000元/吨
+    drop_rule: 现货<6万元/吨，或长协环比下调
+    latest: 现货64,500元/吨(季度+0.78%)，Q4长协65,000元/吨(+500)
+    latest_url: https://zx.uptougu.com/report/details/7001323829
+    as_of: '2026-10-24'
+  - id: cn-chemicals-urea-price
+    name: 国内小颗粒尿素出厂价(山东/河南/河北)
+    source: 安云思/金联创化肥日报
+    cadence: weekly
+    heat_rule: ≥2000元/吨，且尿素出口配额扩大
+    drop_rule: <1600元/吨
+    latest: 1660–1700元/吨，弱势僵持
+    latest_url: https://www.enongzi.com/news
+    as_of: '2026-10-30'
+- slug: cn-potash-phosphate
+  status: scored
+  archetype: supply_demand
+  items:
+    change_intensity:
+      score: 1
+      evidence: 国内价格偏弱：氯化钾港口库存约 370–374 万吨（8 月底同比 +131%），8 月底氯化钾均价 3148 元/吨，同比 -3.9%；一铵、磷矿松动，硫磺从年内高点回落三成以上；复合肥开工约三成。全球化肥价格暴涨（中东尿素约 850 美元），但出口管制把国内外隔离开了。https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/search/rptid/842495457743/index.phtml
+        ；https://www.enongzi.com/news/details/28499a58-15f9-4b04-bc0c-cf2b43d5959b
+      proxy: false
+    elasticity:
+      score: 2
+      evidence: 川恒股份 169 亿、云图控股 130 亿、新洋丰 178 亿、芭田股份 92 亿、东方铁塔 141 亿、六国化工 24 亿；亚钾国际 315 亿（略超线），藏格、盐湖超过千亿。属于资源和化工，经营杠杆中等
+      proxy: false
+    unpriced:
+      score: 2
+      evidence: PE 9–15 倍（新洋丰 11、云图 12.6、芭田 10.9、川恒 13.8，本地 market_data），估值不高；但中信建投、华创等覆盖密集，没有明显的预期差
+      proxy: false
+    macro:
+      score: 2
+      evidence: 超强厄尔尼诺（9 月形成，持续到 2027 年 2 月）加上霍尔木兹断供是全球顺风；国内保供稳价政策（发改经贸〔2026〕149 号）和出口配额封住了价格上限。https://finance.sina.com.cn/wm/2026-10-23/doc-iniweiyw4779322.shtml
+      proxy: true
+    catalyst:
+      score: 2
+      evidence: 9/1 起磷肥恢复出口申报，实行许可证加年度配额，额度向头部倾斜；尿素第三批出口配额尚未获官方确认；2027 年钾肥大合同谈判（日期未查到）。https://www.enongzi.com/news/details?id=32fb5a03-0918-4e4a-83dc-6591e62dcd2e
+      proxy: false
+    falsifiability:
+      score: 4
+      evidence: 百川、隆众、卓创每周报价，港口库存每周公布；海关按月公布出口量
+      proxy: false
+  total: 13
+  counter_evidence: 全球化肥危机的超额利润被中国出口管制拦在国门外，国内钾肥港口库存在历史高位，下游需求清淡，价格反而同比下跌。出口是牌照生意，额度给头部企业，小盘拿不到。钾肥是寡头定价，大合同托底，波动有限，结构上不具备 5 倍弹性
+  pure_names:
+  - 002895 川恒股份 169亿
+  - 002539 云图控股 130亿
+  - 000902 新洋丰 178亿
+  - 002170 芭田股份 92亿
+  - 002545 东方铁塔 141亿
+  - 600470 六国化工 24亿
+  - 000893 亚钾国际 315亿(略超线)
+  indicators:
+  - id: cn-potash-phosphate-kcl-port-stock
+    name: 氯化钾港口库存（万吨）
+    source: 隆众资讯 / 农资与市场周报
+    cadence: weekly
+    heat_rule: < 250 万吨
+    drop_rule: '> 400 万吨'
+    latest: 约 370–374
+    latest_url: https://www.enongzi.com/news/details/28499a58-15f9-4b04-bc0c-cf2b43d5959b
+    as_of: '2026-10-27'
+  - id: cn-potash-phosphate-map-export
+    name: 农用磷酸一铵/二铵月度出口量
+    source: 海关总署，经隆众资讯整理
+    cadence: monthly
+    heat_rule: MAP+DAP 单月出口 > 50 万吨
+    drop_rule: 到 12 月仍维持近零出口
+    latest: 9 月农用一铵零出口
+    latest_url: https://www.enongzi.com/news/details/28499a58-15f9-4b04-bc0c-cf2b43d5959b
+    as_of: '2026-09-30'
+- slug: cn-steel
+  status: not_evaluated
+  note: 本期驱动力列为受损方（M1/G1/M3/M4），ETF ret250=-29.0% pos=0.0
+- slug: cn-building-materials
+  status: not_evaluated
+  note: 本期驱动力列为受损方（M1/G1/M3/M4），ETF ret250=-25.3% pos=0.0
+- slug: cn-real-estate
+  status: not_evaluated
+  note: 本期驱动力列为受损方（M1/G1/M3/M4），ETF ret250=-32.3% pos=0.0
+- slug: cn-hog-cycle
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，ETF ret250=-21.3% pos=16.9
+- slug: cn-seed-gmo
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，ETF ret250=-13.2% pos=15.6
+- slug: cn-innovative-drug
+  status: scored
+  archetype: catalyst
+  items:
+    change_intensity:
+      score: 2
+      evidence: BD总额仍在创新高，但二阶导已经转负。2025全年license-out 1357亿美元/157笔；2026Q1 614亿(同比+73%)，H1 997亿，推算Q2约383亿，比Q1少；截至10月累计超1400亿(https://zhuanlan.zhihu.com/p/2060317461401097213 ；https://www.sohu.com/a/1088894993_714642)。7–10月月均约100亿，Q1月均约205亿。首付款占比仍只有约6%(https://www.163.com/dy/article/LAEEP1FB05199NPP.html)。
+      proxy: false
+    elasticity:
+      score: 4
+      evidence: A股纯创新药小市值标的很多，单个资产的BD或读出就能重估：泽璟216亿、迪哲259亿、微芯88亿、益方72亿(PS 101x)、首药48亿(PS 48x)、前沿48亿、迈威89亿、智翔金泰85亿(本地market_data 2026-10-30)。前沿生物曾凭一笔GSK授权(总额超10亿美元)在2026H1扭亏(https://caifuhao.eastmoney.com/news/20261018082440953027800)。
+      proxy: false
+    unpriced:
+      score: 2
+      evidence: 2025年已经整体重估过一轮，BD叙事是共识，卖方覆盖密集。纯标的PS普遍在13–100x(本地market_data)。代表ETF 512010(医药宽基，不是纯创新药)ret250=-10.0%、pos=55.3，处于中位。10/30创新药板块是作为防御资金的去处被拉起，主力净流入超15亿(https://k.sina.com.cn/article_7857201856_1d45362c001908t11c.html?from=finance)，不算未被认知。
+      proxy: false
+    macro:
+      score: 2
+      evidence: 有利的一面：10月A股极致防御，医药/CRO是资金逆势流入的少数方向(https://wap.eastmoney.com/a/202610303916421913.html)。不利的一面：商务部第48号公告要求即日起出口前登记，覆盖“境内技术授权境外使用”，拟列管范围仅CGT/siRNA，单资产out-license基本不受影响(https://www.mofcom.gov.cn/syxwfb/art/2026/art_a4acff07e134447fbe7bbeb486df3ea6.html)；美财政部10/22发布NPRM，把生物技术纳入对外投资审查，NewCo/Co-Co模式进入风险区(https://www.163.com/dy/article/LAC1EUC40534V0M1.html)。两边方向相反，相互抵消。
+      proxy: false
+    catalyst:
+      score: 4
+      evidence: 有日期可锚的事件：2026版国家医保目录和商保创新药目录预计11月发布，2027-01-01执行，124个目录外药品进了谈判(https://cn.chinadaily.com.cn/a/202609/09/WS6aa10831e4b09a165c788ea7.html)；出口目录征求意见11/15截止；迪哲DZD6008多个队列2026Q4/2027Q1主要数据读出(港交所文件
+        https://www1.hkexnews.hk/app/sehk/2026/108823/documents/sehk26082702221_c.pdf)；12月ASH年会。
+      proxy: false
+    falsifiability:
+      score: 4
+      evidence: 医药魔方NextPharma按月统计BD笔数、总额和首付款，季度有汇总，月度可以观测；医保目录结果是一次性公布的硬数据。
+      proxy: false
+  total: 18
+  counter_evidence: ①BD的二阶导已经转负：Q2比Q1少，7–10月月均只有Q1的一半左右；首付款占比约6%，历史上约40%的授权项目最终没能拿全里程碑(https://zhuanlan.zhihu.com/p/2058188247910586221)，总额大不等于现金多。②中美两边都在加监管：48号公告的登记已经生效、正式目录还没定稿，美方BINSA/NPRM直接针对NewCo，最热的交易结构有被卡住的风险。③A股纯标的PS已经13–100x，行业整体再涨5倍，需要多个资产全球三期成功并实现商业化，1–2年内的概率很低。④医保统筹基金支出5/6月同比-4.7%/-13.3%，国内支付端在收紧(https://www.sohu.com/a/1092858613_223785)。⑤A股之外的龙头(恒瑞3216亿、百济3844亿)市值太大，没有5倍弹性；有弹性的小票是单资产二元押注。
+  pure_names:
+  - 688266 泽璟制药 216亿
+  - 688192 迪哲医药 259亿
+  - 688321 微芯生物 88亿
+  - 688382 益方生物 72亿
+  - 688197 首药控股 48亿
+  - 688221 前沿生物 48亿
+  - 688062 迈威生物 89亿
+  - 688443 智翔金泰 85亿
+  - 688278 特宝生物 179亿
+  - 688336 三生国健 282亿
+  indicators:
+  - id: cn-innovative-drug-bd-monthly
+    name: 中国创新药license-out月度交易总额与首付款
+    source: 医药魔方NextPharma月报 / 21世纪经济报道转引
+    cadence: monthly
+    heat_rule: 单月披露首付款≥10亿美元，且连续2个月总额同比转正(二阶导回正)
+    drop_rule: 连续2个月总额同比≤-30%，或连续2个月单月首付款<3亿美元
+    latest: 2026H1总额997亿美元、首付款约50–64.5亿美元；截至10月累计超1400亿美元(7–10月月均约100亿，Q1月均约205亿)
+    latest_url: https://www.sohu.com/a/1088894993_714642
+    as_of: '2026-10-17'
+  - id: cn-innovative-drug-export-catalog
+    name: 《禁止出口限制出口技术目录》生物医药条目正式文本
+    source: 商务部/科技部公告(48号公告后续正式版)
+    cadence: monthly
+    heat_rule: 正式文本保持单资产out-license、CDMO、靶点授权走自动许可，且列管范围仍限于CGT/siRNA/病原微生物
+    drop_rule: 正式文本把ADC/双抗/小分子等常规管线授权纳入许可审批，或公布后出现≥2笔已签BD因登记/许可延期或终止
+    latest: 征求意见中(截止11/15)；临时登记10/16起生效；官方答问称单资产授权可正常开展
+    latest_url: https://www.lexology.com/library/detail.aspx?g=833ee2f0-66c6-4a7f-85cc-5f36879c84f3
+    as_of: '2026-10-19'
+  - id: cn-innovative-drug-nrdl
+    name: 2026版医保目录和商保创新药目录新增数量与降价幅度
+    source: 国家医保局公告
+    cadence: monthly
+    heat_rule: 商保创新药目录纳入≥10个，且基本医保新增谈判成功率≥75%
+    drop_rule: 商保目录纳入≤5个，或平均降价幅度>65%
+    latest: 124个目录外药品入围谈判、12个进入商保价格协商；10/20起签约，11月公布
+    latest_url: https://www.163.com/dy/article/L9OUDSFI0512D3VJ.html
+    as_of: '2026-10-20'
+- slug: cn-adc
+  status: vetoed
+  veto: hk_only
+  reason: A股里ADC纯标的只有迈威生物(688062，89亿，核心管线是Nectin-4 ADC 9MW2821)这一只。百利天恒(688506)市值1008亿、荣昌生物(688331)520亿，都超过300亿阈值，而且荣昌收入以泰它西普为主。ADC平台型纯标的科伦博泰(6990.HK)、映恩生物(9606.HK)、药明合联(2268.HK)、东曜药业(1875.HK)、乐普生物(2157.HK)都只在港股上市，宜联、多禧还没上市。科伦博泰2026H1首次盈利(收入9.78亿)，佐证龙头在港股：http://www.bppa.org.cn/xhdt/613.html
+    。另外，商务部第48号公告拟列管的生物医药技术只有CGT、siRNA、病原微生物三类，不含ADC：https://www.lexology.com/library/detail.aspx?g=833ee2f0-66c6-4a7f-85cc-5f36879c84f3 。所以否决的原因是港股限制，不是政策。
+- slug: cn-bispecific
+  status: vetoed
+  veto: hk_only
+  reason: PD-1/VEGF双抗的纯标的康方生物(9926.HK，依沃西)、三生制药(1530.HK，SSGJ-707的70%权益方)、宜明昂科(1541.HK)、康宁杰瑞(9966.HK)、信达生物(1801.HK)都只在港股。A股只有两只沾边。三生国健(688336，282亿)享有SSGJ-707辉瑞交易30%的收益，但这是一次性BD款：2025年收入41.99亿中28.90亿是授权首付款，扣除后主业约10亿/年，以自免为主(https://caifuhao.eastmoney.com/news/20261007192123398364730
+    ；https://www.3s-guojian.com/news/details/230.html)。君实生物(688180，297亿)的双抗JS207还在研发管线里，收入主体是PD-1单抗。满足条件的A股/美股纯标的不到3只。
+- slug: cn-glp1-supply-chain
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，无ETF
+- slug: cn-cxo
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，无ETF
+- slug: cn-medical-devices
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，ETF ret250=-18.9% pos=21.1
+- slug: cn-tcm
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，ETF ret250=-13.1% pos=31.0
+- slug: cn-synthetic-bio
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，无ETF
+- slug: cn-baijiu
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，ETF ret250=-27.0% pos=21.9
+- slug: cn-food-bev
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，ETF ret250=-18.9% pos=26.5
+- slug: cn-home-appliance
+  status: not_evaluated
+  note: 与驱动力挂钩但结构性低弹性（大市值/防御/重资产），1–2 年 5x 基础概率极低，ETF ret250=-11.9% pos=1.9
+- slug: cn-ip-toys
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，无ETF
+- slug: cn-pet-economy
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，无ETF
+- slug: cn-medical-aesthetics
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，无ETF
+- slug: cn-gaming
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，ETF ret250=-34.3% pos=0.0
+- slug: cn-media-ai-content
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，ETF ret250=-23.6% pos=0.0
+- slug: cn-tourism
+  status: not_evaluated
+  note: 本期驱动力列为受损方（M1/G1/M3/M4），ETF ret250=-28.2% pos=2.8
+- slug: cn-education
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，ETF ret250=-28.1% pos=0.0
+- slug: cn-brokers
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，ETF ret250=-22.7% pos=0.0
+- slug: cn-banks
+  status: not_evaluated
+  note: 与驱动力挂钩但结构性低弹性（大市值/防御/重资产），1–2 年 5x 基础概率极低，ETF ret250=8.6% pos=100.0
+- slug: cn-fintech-stablecoin
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，ETF ret250=-39.9% pos=0.0
+- slug: us-memory
+  status: scored
+  archetype: supply_demand
+  items:
+    change_intensity:
+      score: 2
+      evidence: TrendForce 4Q26 常规 DRAM 合约价 +10–15%、NAND +15–20%，涨幅较 Q2 约 +80%、Q3 约 +40% 逐季收窄，二阶导为负（https://www.trendforce.com/presscenter/news/20260930-13258.html）；但 2027 年 HBM 混合 ASP 被上调到 +121% YoY（https://www.trendforce.com/news/2026/10/20/news-dram-prices-seen-rising-20-qoq-in-4q26-despite-slower-gains-ai-demand-tight-supply-support-outlook）。常规
+        DRAM 见顶、HBM 仍在升，方向分化
+      proxy: false
+    elasticity:
+      score: 2
+      evidence: 利润池集中在 MU 1.00 万亿美元、SNDK 1638 亿、STX 1480 亿、WDC 1370 亿；< 50 亿美元的纯标的只有边缘玩家：PENG 26.6 亿（Integrated Memory 2.75 亿/总营收 4.79 亿 ≈ 57%，https://ir.penguinsolutions.com/news/news-details/2026/Penguin-Solutions-Reports-Q3-Fiscal-2026-Financial-Results/default.aspx）、NLST
+        22.7 亿、MRAM 3.3 亿（yfinance 10/30）
+      proxy: false
+    unpriced:
+      score: 1
+      evidence: MU ret250 +277%、SNDK +456%、NLST +888%（位置分位 90）；DRAM ETF ret250 +73%、位置 38（yfinance 10/30）。龙头覆盖已经饱和，用 useluminix 汇总的峰值时点预估是 Q2'27（https://www.useluminix.com/reports/industry-analysis/dram-cycle-position-analysis-peak-timing-indicators）
+      proxy: false
+    macro:
+      score: 1
+      evidence: 10/30 SOX -7.2%，SNDK -13%、STX/WDC -7%；英特尔称存储涨价压制 PC 需求，放缓至少延续到 2027 上半年（https://news.qq.com/rain/a/20261031A06EGH00）；美联储 9 月加息、10 月按兵不动且有委员主张再加（drivers M1）
+      proxy: false
+    catalyst:
+      score: 3
+      evidence: 2027 年 HBM4 合约谈判在 26H2 定价，是后 sold-out 时代第一次价格发现（useluminix 同上）；TrendForce 每月发布合约价；MU 财季日程（12 月中下旬）未逐条核实
+      proxy: false
+    falsifiability:
+      score: 5
+      evidence: TrendForce 月度合约价、每日 DDR4/DDR5 现货价（https://www.trendforce.com/presscenter），可以按周观测
+      proxy: false
+  total: 14
+  counter_evidence: 常规 DRAM 涨幅已从 +80% 降到 +10–15%，二阶导转负，江波龙 Q3 净利环比 -44% 印证了这一点；龙头 ret250 +277%～+456%，周期龙头在涨幅收窄阶段很少再涨 5 倍；能满足 < 50 亿美元的纯标的只有 PENG、NLST（诉讼驱动）、MRAM（利基 MRAM）这类边缘票，吃不到主周期；终端需求开始被高价反噬（PC/手机出货下滑）
+  pure_names:
+  - PENG Penguin Solutions 26.6亿美元
+  - NLST Netlist 22.7亿美元
+  - MRAM Everspin 3.3亿美元
+  indicators:
+  - id: us-memory-dram-contract
+    name: TrendForce 常规 DRAM 季度合约价 QoQ 预测
+    source: TrendForce Press Center
+    cadence: monthly
+    heat_rule: 下一季度预测 QoQ 涨幅 ≥ 本季度（重新加速）
+    drop_rule: 1Q27 预测 QoQ ≤ +5% 或转负
+    latest: 4Q26 常规 DRAM +10–15%，NAND +15–20%
+    latest_url: https://www.trendforce.com/presscenter/news/20260930-13258.html
+    as_of: '2026-09-30'
+  - id: us-memory-hbm-asp
+    name: TrendForce 2027 HBM 混合 ASP YoY 预测
+    source: TrendForce
+    cadence: monthly
+    heat_rule: 维持 ≥ +100% 并且没有 HBM4 让价报道
+    drop_rule: 下修到 < +50%，或者出现 HBM4 合约让价、8-Hi 降规格的报道
+    latest: +121% YoY（9/29 上调）
+    latest_url: https://www.trendforce.com/news/2026/10/20/news-dram-prices-seen-rising-20-qoq-in-4q26-despite-slower-gains-ai-demand-tight-supply-support-outlook
+    as_of: '2026-10-20'
+  - id: us-memory-ddr4-spot
+    name: DDR4 8Gb 3200 现货均价
+    source: TrendForce Daily Spot
+    cadence: weekly
+    heat_rule: 4 周均价环比上涨 ≥ 5%
+    drop_rule: 4 周累计跌幅 > 10%
+    latest: 约 47.04 美元（10/27）
+    latest_url: https://www.trendforce.com/presscenter
+    as_of: '2026-10-27'
+- slug: us-ai-semis
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，ETF ret250=50.7% pos=41.9
+- slug: us-semi-equipment
+  status: scored
+  archetype: supply_demand
+  items:
+    change_intensity:
+      score: 3
+      evidence: SEMI 把 2028 WFE 上调到 2200 亿美元（https://www.digitimes.com/news/a20260901VL214/semicon-taiwan-wafer-fab-equipment-forecast-semi.html），并预计 2027 年 300mm 设备支出首次超过 1500 亿美元（https://www.automation.com/article/semi-projects-double-digit-growth-in-global-300mm-fab-equipment-spending-for-2026-and-2027）；ACMR
+        Q3 初步营收 3.60–3.65 亿美元，+34–36%（https://ir.acmr.com/news-releases/news-release-details/acm-research-announces-preliminary-unaudited-revenue-and-4）。但英特尔指引暴雷、10/30 跌 28%，这是逻辑侧 capex 的下行风险
+      proxy: false
+    elasticity:
+      score: 4
+      evidence: < 50 亿美元的纯设备和零部件标的很多：ACMR 31.7 亿、ACLS 30.9 亿、KLIC 38.8 亿、COHU 24.0 亿、UCTT 23.8 亿、VECO 23.8 亿、AEHR 17.9 亿、PLAB 16.3 亿、ICHR 14.6 亿（yfinance 10/30）；零部件厂（ICHR、UCTT）经营杠杆高
+      proxy: false
+    unpriced:
+      score: 2
+      evidence: 小票 ret250 在 +10%～+111% 之间，近 20 日 -12%～-49%，位置分位 16–56；分片里的 EUV ETF ret250 -23%、位置 2.6。一致预期修正方向未查到，按低分处理
+      proxy: false
+    macro:
+      score: 1
+      evidence: 10/30 AMAT -7%、LRCX -6.5%、ASML -5.7%（https://finance.sina.com.cn/roll/2026-10-30/doc-iniwzprp8086297.shtml）；美联储鹰派；ACMR 收入主要来自 ACM Shanghai（持股 73.2%），有中美管制风险
+      proxy: false
+    catalyst:
+      score: 3
+      evidence: ACMR 11/5 发 Q3 财报（https://www.stocktitan.net/news/ACMR/acm-research-to-release-third-quarter-2026-financial-results-on-r0nkatetc6dd.html）；SEMI 年末发布 WFE 预测（12 月 SEMICON Japan，按惯例推断）；2027
+        年 HBM4、2nm 扩产
+      proxy: false
+    falsifiability:
+      score: 3
+      evidence: SEAJ 日本半导体设备月度销售额可以做月度代理（本次没取到读数）；公司季报的订单和出货可得
+      proxy: true
+  total: 16
+  counter_evidence: WFE 年增速只有 10% 左右（SEMI 预计 2026–27 年 +9%/+7%），属于温和增长，不是 5 倍级别的供需断层；英特尔下修会压逻辑侧 capex；存储 capex 跟随价格，常规 DRAM 涨幅收窄后，2027 年扩产可能低于预期；ACMR 实质是中国业务，KLIC、COHU 偏封测和消费周期，纯度虽高，AI 暴露参差不齐
+  pure_names:
+  - ACMR ACM Research 31.7亿美元
+  - ACLS Axcelis 30.9亿美元
+  - KLIC Kulicke&Soffa 38.8亿美元
+  - UCTT Ultra Clean 23.8亿美元
+  - ICHR Ichor 14.6亿美元
+  - AEHR Aehr Test 17.9亿美元
+  indicators:
+  - id: us-semi-eq-seaj
+    name: SEAJ 日本制半导体设备月度销售额 YoY
+    source: SEAJ 日本半导体制造装置协会
+    cadence: monthly
+    heat_rule: 连续 2 个月 YoY ≥ +20%
+    drop_rule: 连续 2 个月 YoY 为负
+    latest: 未查到
+    latest_url: https://www.seaj.or.jp
+    as_of: '2026-11-01'
+  - id: us-semi-eq-semi-wfe
+    name: SEMI 全球 WFE 年度预测（2027E）
+    source: SEMI 新闻稿
+    cadence: monthly
+    heat_rule: 2027E 上修 ≥ 5%
+    drop_rule: 2027E 下修
+    latest: 2027 年 300mm 设备支出 > 1500 亿美元；2028 WFE 2200 亿美元
+    latest_url: https://www.digitimes.com/news/a20260901VL214/semicon-taiwan-wafer-fab-equipment-forecast-semi.html
+    as_of: '2026-09-01'
+  - id: us-semi-eq-acmr-ship
+    name: ACMR 季度出货 YoY
+    source: ACMR IR
+    cadence: monthly
+    heat_rule: 出货 YoY ≥ +30% 且全年指引上调
+    drop_rule: 出货 YoY < +10% 或全年指引下调
+    latest: Q3 初步出货 3.35–3.40 亿美元，+27–29%
+    latest_url: https://ir.acmr.com/news-releases/news-release-details/acm-research-announces-preliminary-unaudited-revenue-and-4
+    as_of: '2026-10-15'
+- slug: us-optical-interconnect
+  status: scored
+  archetype: s_curve
+  items:
+    change_intensity:
+      score: 3
+      evidence: Lumentum FQ4'26 营收 10.06 亿美元、+109% YoY，下季指引 12.5 亿；AAOI Q2 营收 1.919 亿、+86%；AXT Q2 营收 4760 万、环比 +77%，backlog 超过 1 亿美元，需求持续超过供给（https://404kresearch.substack.com/p/applied-optoelectronics-lumentum；https://stockanalysis.com/stocks/axti/transcripts/658566-q2-2026）。这些都是
+        8 月数据，10 月新一季财报还没取到，二阶导未知
+      proxy: false
+    elasticity:
+      score: 2
+      evidence: < 50 亿美元的纯标的：AXTI 36.1 亿（InP 衬底）、POET 9.0 亿（光学中介层，营收极小）、LWLG 7.3 亿（电光聚合物，基本没有营收）；AAOI 58.6 亿已超线；LPTH 主业是红外和国防，不算纯（yfinance 10/30）。有弹性的只有 AXTI
+      proxy: false
+    unpriced:
+      score: 1
+      evidence: LITE ret250 +321%、AXTI +551%、AAOI +109%（yfinance 10/30），覆盖已经饱和；不过近 20 日回撤 23–40%，位置分位 24–69，没有触发 priced_in
+      proxy: false
+    macro:
+      score: 1
+      evidence: AI capex 融资链脆弱：Meta 自由现金流转负并做股权融资（drivers M4）；10/30 SOX -7.2%（https://news.qq.com/rain/a/20261031A06EGH00）；AAOI 26H1 经营现金流 -7380 万美元、capex 3.35 亿（404kresearch 同上），靠外部融资扩产
+      proxy: false
+    catalyst:
+      score: 3
+      evidence: 1.6T 放量：LightCounting 预计 2026 年 1.6T 出货达数千万端口（https://www.lightcounting.com/newsletter/en/february-2026-pam4-and-coherent-dsps-updated-april-2026-381）；LITE 和 AAOI 11 月发季报（具体日期未核实）；OFC 2027
+        每年 3 月
+      proxy: true
+    falsifiability:
+      score: 3
+      evidence: 季报和指引按季可得；台湾 InP 外延厂（如联亚光电）月营收可以做月度代理（本次没取到读数）
+      proxy: true
+  total: 13
+  counter_evidence: 龙头一年已涨 3–5 倍，再涨 5 倍需要 2027 年盈利再翻好几倍；纯小票里只有 AXTI 有真实营收，而它的主要生产在中国，历史上受过中方出口许可影响；CPO/NPO 2027–28 年规模化后，可插拔模块和部分 DSP 价值量会被侵蚀（LightCounting）；AI capex 一旦因为融资收缩，光模块是最先砍单的环节，LightCounting 也提示过硬着陆的可能
+  pure_names:
+  - AXTI AXT Inc 36.1亿美元
+  - POET POET Technologies 9.0亿美元
+  - LWLG Lightwave Logic 7.3亿美元
+  indicators:
+  - id: us-optical-lite-guide
+    name: Lumentum 下季营收指引中值
+    source: LITE 季报和电话会
+    cadence: monthly
+    heat_rule: 指引中值环比 ≥ +15%
+    drop_rule: 指引环比持平或下调
+    latest: 12.5 亿美元（FQ1'27 指引）
+    latest_url: https://www.gate.com/blog/1-6t-optical-module-demand-lumentum-aaoi-coherent-growth-potential-comparison
+    as_of: '2026-08-25'
+  - id: us-optical-axt-backlog
+    name: AXT InP backlog
+    source: AXTI 季报
+    cadence: monthly
+    heat_rule: backlog 环比增长且 > 1.5 亿美元
+    drop_rule: backlog 环比下降
+    latest: 超过 1 亿美元（Q2'26）
+    latest_url: https://stockanalysis.com/stocks/axti/transcripts/658566-q2-2026
+    as_of: '2026-08-06'
+  - id: us-optical-tw-inp-rev
+    name: 联亚光电（3081.TW）月营收 YoY
+    source: 台湾 MOPS
+    cadence: monthly
+    heat_rule: YoY ≥ +50% 且加速
+    drop_rule: YoY < +10%
+    latest: 未查到
+    latest_url: https://mops.twse.com.tw
+    as_of: '2026-11-01'
+- slug: us-ai-power
+  status: vetoed
+  veto: no_pure_smallcap
+  reason: 找不到 3 只市值 < 50 亿美元且数据中心供电业务收入占比 > 50% 的标的。候选：POWL 56.9 亿美元（超线，传统油气/石化配电为主）、SEI 71.1 亿美元（超线）、BE 600 亿美元、VRT 895 亿、GEV 2271 亿（都是大盘）；FRMI 16.7 亿美元（尚无收入，纯度无法定义）；BW 6.4 亿美元、PUMP 9.5 亿美元（数据中心收入非主业）。另附背景：10/6
+    以来数据中心建设链中位数 -23%，CoreWeave 债券跌入困境区间（https://finance.yahoo.com/markets/article/the-ai-sell-off-is-crushing-stocks-of-companies-leading-the-data-center-build-out-175206076.html ；https://dealroom.co/news/other-1ni755j-investors-dump-data-centre-bonds-as-ai-borrowers-face-darwin-moment/），融资逆风同样成立
+- slug: us-smart-grid
+  status: scored
+  archetype: supply_demand
+  items:
+    change_intensity:
+      score: 4
+      evidence: Q3 财报季公用事业集体上调 capex：AEP 五年计划从 780 亿提到 1000 亿（+30%，输电 370 亿），FirstEnergy 输电计划至少 +25%，CenterPoint +40 亿；Hubbell 今年新增积压订单超 5 亿美元，供给紧张是最近两个季度才出现的（4 月时还说没有明显约束），二阶导为正；GEV 电气化积压 461 亿美元，同比 +55%。https://www.utilitydive.com/news/aep-transmission-data-center-earnings/873189/
+        ；https://drillr.ai/article/cnp-aep-transmission-headroom-grid-spending-2026 ；https://www.enr.com/articles/64094-ge-vernovas-9b-planned-buy-of-trench-group-targets-grid-equipment-crunch
+      proxy: false
+    elasticity:
+      score: 2
+      evidence: 纯小盘：PLPC 14.2 亿、AMSC 13.1 亿、ITRI 42.0 亿、MYRG 44.0 亿美元（POWL 56.9 亿，超线）。多为施工承包和电表，经营杠杆有限
+      proxy: false
+    unpriced:
+      score: 2
+      evidence: GRID ret250 +4.4%、位置分位 33.8，没有被炒高；但个股估值不低（MYRG PE 23、PLPC 24），公用事业 capex 是卖方共识主线，预期差不大
+      proxy: false
+    macro:
+      score: 2
+      evidence: 受监管资产可以把成本传导给用户，再加上 BAAJA 输电法案是顺风；但加息抬高公用事业融资成本（Exelon 到 2029 年要做 34 亿美元股权融资），电价的可负担性正在成为政治议题
+      proxy: true
+    catalyst:
+      score: 3
+      evidence: FirstEnergy 新五年计划（预计 2027 年初发布）、CenterPoint 输电研究更新（2027 上半年）、PJM 可靠性兜底拍卖、11/3 中期选举后 BAAJA 的立法进程。https://drillr.ai/article/cnp-aep-transmission-headroom-grid-spending-2026
+      proxy: false
+    falsifiability:
+      score: 3
+      evidence: capex 计划和设备积压订单是季度数据；大型电力变压器交期有 DOE/ENR 引用的调研，不能每周观测
+      proxy: false
+  total: 16
+  counter_evidence: 这是一个慢变量：公用事业 capex 有监管节奏，大多数小盘是施工承包或电表公司，利润率和经营杠杆都不足以支撑 5 倍。Wood Mackenzie 估计只有 23% 的数据中心电力申请属于高确定性，如果出现取消潮，公用事业会推迟输电项目；溢价主要被 GEV、Hubbell 这类大盘拿走
+  pure_names:
+  - PLPC Preformed Line Products 14.2亿美元
+  - AMSC American Superconductor 13.1亿美元
+  - ITRI Itron 42.0亿美元
+  - MYRG MYR Group 44.0亿美元
+  indicators:
+  - id: us-smart-grid-iou-capex
+    name: 大型 IOU 五年 capex/输电计划修订（季报，按月复核）
+    source: 各 IOU 财报电话会，经 Utility Dive 汇总
+    cadence: monthly
+    heat_rule: 单季 ≥ 3 家 IOU 上调 ≥ 10%
+    drop_rule: 单季 ≥ 2 家 IOU 下调或推迟输电项目
+    latest: AEP +30% 到 1000 亿；FE 输电 +25%；CNP +40 亿
+    latest_url: https://www.utilitydive.com/news/aep-transmission-data-center-earnings/873189/
+    as_of: '2026-10-29'
+  - id: us-smart-grid-lpt-leadtime
+    name: 大型电力变压器（100MVA）交期
+    source: DOE 资助调研，经 ENR 引用；Wood Mackenzie 供应链报告
+    cadence: monthly
+    heat_rule: 交期继续拉长到 3 年以上
+    drop_rule: 交期缩到 18 个月以内
+    latest: 2.5–3 年（特高压最长 5 年）
+    latest_url: https://www.enr.com/articles/64094-ge-vernovas-9b-planned-buy-of-trench-group-targets-grid-equipment-crunch
+    as_of: '2026-10-28'
+- slug: us-nuclear-uranium
+  status: scored
+  archetype: supply_demand
+  items:
+    change_intensity:
+      score: 2
+      evidence: 长协价处在历史高位，但 6–9 月持平在 96.5–97 美元/磅（TradeTech 6–9 月 97，Cameco 10/15 为 96.50），二阶导约等于 0；现货约 90 美元，同比 +16%；2026 年长协签约量截至 8/31 约 3800 万磅，同比 -15%，连续第 14 年低于替代水平。https://www.northernminer.com/news/uranium-shares-slide-even-as-analysts-see-tighter-supply/1003896397/
+        ；https://247wallst.com/investing/2026/10/03/uranium-prices-just-broke-a-19-year-record-but-nuclear-stocks-are-collapsing-anyway/
+      proxy: false
+    elasticity:
+      score: 4
+      evidence: 纯标的很多且市值小：URG 3.4 亿、EU 1.4 亿、DNN 20.0 亿、UUUU 20.4 亿、NNE 6.3 亿、SMR 23.1 亿、LTBR 1.8 亿、UEC 38.2 亿美元（本地 market_data，2026-10-30）。开发商对铀价的杠杆很高，没有对冲的产量直接吃价格
+      proxy: false
+    unpriced:
+      score: 4
+      evidence: NLR ret250 -38.4%、位置分位 1.9；URA 从 1 月高点到 10/21 跌 42.5%，同期长协价从 89 涨到 96.5，股价和商品价格背离。Sprott 认为下跌由流动性和去杠杆驱动；ASX 铀股空头仓位都在两位数。https://www.cruxinvestor.com/posts/uranium-selloff-overlooks-producers-despite-record-contract-prices
+        ；https://www.miningweekly.com/article/liquidity-shocks-risk-off-sentiment-heavily-impacting-uranium-equities-sprott-reports-2026-10-30
+      proxy: false
+    macro:
+      score: 2
+      evidence: 顺逆风混合。顺风：油气冲击强化能源安全叙事，CEG 拿到 DOE 50 亿美元贷款要约。逆风：美联储加息加上风险偏好收缩，小盘高 beta 被抛售；Deep Yellow 10/15 以股权市场条件不支持为由推迟 Tumas 项目 FID，说明开发商融资受阻。https://investingnews.com/uranium-price-chart ；http://www.miningaustralia.com.au/uranium-stocks-52-week-lows-term-price-us97-paladin-deep-yellow/
+      proxy: true
+    catalyst:
+      score: 3
+      evidence: 秋季签约季，WNS 之后预计有 3–4 个重要 RFP；NNSA 就每年约 400 万磅 U3O8 发了 RFI；BMI 预计天然铀采购在 2027–28 年上量；Paladin 下半财年品位修复有日期可查；美国禁止进口俄铀法案的豁免在 2027 年底到期。https://fnarena.com/2026/10/06/uranium-week-u308-price-bucks-rising-yields/
+        ；https://www.congress.gov/bill/118th-congress/house-bill/1042
+      proxy: false
+    falsifiability:
+      score: 4
+      evidence: 现货有每周读数（TradeTech/UxC），长协价按月公布（Cameco 引用的月末价），签约量按月汇总（UxC/Sprott）
+      proxy: false
+  total: 19
+  counter_evidence: 长协价已经横盘 4 个月，签约量同比 -15%，公用事业面对报价犹豫不签，签约连续 14 年低于替代水平，说明价格是在很小的成交量上形成的。股价跟着流动性和风险偏好走，不跟铀价走；加息体制不变的话，开发商只能靠低价增发融资（Deep Yellow 已推迟 FID）。纯 SMR 标的没有收入，5 倍需要现货重回 130 美元以上，同时风险偏好全面回暖，两件事都不在眼前
+  pure_names:
+  - UEC Uranium Energy 38.2亿美元
+  - UUUU Energy Fuels 20.4亿美元
+  - DNN Denison 20.0亿美元
+  - URG Ur-Energy 3.4亿美元
+  - EU enCore 1.4亿美元
+  - NNE Nano Nuclear 6.3亿美元
+  - SMR NuScale 23.1亿美元
+  - LTBR Lightbridge 1.8亿美元
+  indicators:
+  - id: us-nuclear-uranium-lt-price
+    name: 铀长协价（月末，美元/磅）
+    source: Cameco uranium price page（UxC/TradeTech 月末均值）；TradeTech 月度指标
+    cadence: monthly
+    heat_rule: 长协价 ≥ 100 美元且连续 2 个月上升
+    drop_rule: 长协价 < 90 美元
+    latest: 96.50（Cameco 10/15）；TradeTech 6–9 月持平 97
+    latest_url: http://www.miningaustralia.com.au/uranium-stocks-52-week-lows-term-price-us97-paladin-deep-yellow/
+    as_of: '2026-10-15'
+  - id: us-nuclear-uranium-spot
+    name: U3O8 现货价（周）
+    source: TradeTech/UxC 周度现货指标
+    cadence: weekly
+    heat_rule: 现货 > 100 美元，且与长协价的差收窄到 0
+    drop_rule: 现货 < 80 美元
+    latest: 约 90.0（截至 10/16 当周）
+    latest_url: http://www.miningaustralia.com.au/uranium-stocks-52-week-lows-term-price-us97-paladin-deep-yellow/
+    as_of: '2026-10-16'
+  - id: us-nuclear-uranium-term-volume
+    name: 全球长协签约量（年初至今，百万磅）
+    source: UxC，经 Sprott/TD Cowen 转引
+    cadence: monthly
+    heat_rule: 年化速度 > 1 亿磅（达到替代水平），或单月 > 1500 万磅
+    drop_rule: 全年 < 5000 万磅
+    latest: 约 38（截至 8/31，同比 -15%）
+    latest_url: https://247wallst.com/investing/2026/10/03/uranium-prices-just-broke-a-19-year-record-but-nuclear-stocks-are-collapsing-anyway/
+    as_of: '2026-08-31'
+- slug: us-datacenter-reit
+  status: not_evaluated
+  note: 与驱动力挂钩但结构性低弹性（大市值/防御/重资产），1–2 年 5x 基础概率极低，ETF ret250=14.6% pos=45.9
+- slug: us-software-ai-agent
+  status: not_evaluated
+  note: 本期驱动力列为受损方（M1/G1/M3/M4），ETF ret250=-9.9% pos=72.2
+- slug: us-cybersecurity
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，ETF ret250=30.7% pos=81.8
+- slug: us-quantum
+  status: vetoed
+  veto: macro_headwind_financing
+  reason: 加息体制下行业靠股权融资扩张：美联储 9 月加息，维持 3.75–4.00%（M1 点名 us-quantum 受损）；IonQ 10 月中旬 3 天内发行至多 33 亿美元股票，可能让 3.97 亿股的总股本扩大近一半，2027 年预计烧钱 7.4 亿美元（https://www.foreignpolicyjournal.com/2026/10/27/ionq-nyse-ionq-raised-2-billion-in-days-heres-what-that-capital-buys-and-whether-the-selloff-is-a-buying-signal）；Rigetti、D-Wave
+    依赖 ATM 增发（https://247wallst.com/investing/2026/10/15/quantum-computing-stocks-rebound-after-dilution-scare-ionq-and-rigetti-climb-3-d-wave-advances-2）；纯标的 1 年跌幅：RGTI -74.6%、QBTS -71.3%。priced_in 不成立（QTUM
+    ret250 +17.5%，位置 48.9%），也有 ≥ 3 只小盘（RGTI 37 亿、QBTS 40 亿、QUBT 15 亿美元）
+- slug: us-data-infra
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，ETF ret250=16.1% pos=49.0
+- slug: us-internet-adtech
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，ETF ret250=-6.3% pos=53.4
+- slug: us-telecom
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，ETF ret250=17.8% pos=49.0
+- slug: us-space
+  status: scored
+  archetype: s_curve
+  items:
+    change_intensity:
+      score: 2
+      evidence: 产业端偏正：Starship 9/28 首次入轨并部署 26 颗 Starlink V3，SpaceX Q3 营收和利润超预期(https://www.orbitalpha.cloud/newsletter/issue-25 ；https://247wallst.com/investing/2026/10/21/space-stocks-rally-as-spacex-results-lift-sector-intuitive-machines-advances-5-redwire-and-planet-labs-climb-4/)；RKLB
+        拿到 3.97 亿美元跟踪卫星合同。但没有一个可连续观测的小盘层领先指标(订单和积压只按季度披露)，新太空股 10 月平均约 -26%(https://finance.yahoo.com/markets/article/spacex-stock-soars-to-its-best-day-in-2-months-while-space-peers-climb-out-of-a-26-hole-142710403.html)。
+      proxy: true
+    elasticity:
+      score: 3
+      evidence: 纯小盘多(2026-10-30，美元)：BKSY 7.3亿、SPIR 3.5亿、SATL 5.1亿、RDW 21亿、LUNR 17亿、VOYG 16亿、FLY 30亿、PL 49亿。高 beta，经营杠杆大；但普遍还在烧钱，弹性依赖持续融资。
+      proxy: false
+    unpriced:
+      score: 2
+      evidence: 代表 ETF UFO ret250 +9.3%、位置分位 24.2(本期 shard)；覆盖并不少，卖方目标价已普遍是现价 2 倍以上(LUNR 29.25 对比 10.67、BKSY 38.42 对比 17.87、FLY 38.6 对比 17.9，https://www.orbitalpha.cloud/newsletter/issue-25)，不存在「上修滞后」的错配。P/S
+        也不便宜：PL 13 倍、FLY 10 倍、VOYG 9 倍。
+      proxy: false
+    macro:
+      score: 1
+      evidence: 10Y 美债 >5%、9 月加息、10/28 有两票主张再加(drivers M1)；「在利率重置之前，新太空股会继续作为市场上最高 beta 的宏观表达」(https://www.spacebottlenecks.com/brief/2026-10-15)；SpaceX 上市后虹吸了主题资金。接近 macro_headwind_financing，但多数标的已有收入和积压，所以没有否决。
+      proxy: false
+    catalyst:
+      score: 3
+      evidence: Neutron 首飞窗口 2026Q4；NRO 商业增强合同 2026 年底授予；SpaceX 锁定期 12/9 全部到期(供给压力，属负面催化)(https://www.spacebottlenecks.com/brief/2026-10-15)；11/3 中期选举决定国防和 Golden Dome 预算走向(drivers M2)。
+      proxy: false
+    falsifiability:
+      score: 3
+      evidence: 发射次数和合同授予可按月跟踪(Space-Track、SAM.gov、公司公告)，积压和收入按季度；没有现成的周频行业指标。
+      proxy: true
+  total: 14
+  counter_evidence: 1) 资金结构：SpaceX(市值超过 2 万亿美元)上市后吸走了主题资金，小盘股 10 月 -26% 而 SPCX 只 -2%，小盘「替代 SpaceX」的逻辑被削弱；12/9 锁定期全部到期是新的供给。2) 利率不降，长久期、烧钱的标的很难重估，增发和可转债会持续摊薄(LUNR、ASTS 等都有先例)。3) 卖方目标价已经透支乐观，5 倍需要市值从 10–50
+    亿美元涨到 50–250 亿美元，同时 Starship 降本会压缩发射和卫星制造的单价。4) 政府预算(NASA 削减、国防预算)受中期选举影响，存在不确定性。
+  pure_names:
+  - BKSY BlackSky 7.3亿美元
+  - SPIR Spire 3.5亿美元
+  - SATL Satellogic 5.1亿美元
+  - RDW Redwire 21亿美元
+  - LUNR Intuitive Machines 17亿美元
+  - VOYG Voyager 16亿美元
+  - FLY Firefly 30亿美元
+  - PL Planet Labs 49亿美元
+  indicators:
+  - id: us-space-10y-yield
+    name: 美国 10 年期国债收益率(体制闸门)
+    source: FRED DGS10 / Treasury
+    cadence: weekly
+    heat_rule: 周均 < 4.5%，且 FOMC 点阵转向降息
+    drop_rule: 周均 > 5.25%，或 12 月 FOMC 再次加息
+    latest: '> 5%(10 月下旬)'
+    latest_url: https://tickeron.com/blogs/vaneck-rare-earth-and-strategic-metals-etf-remx-slides-27-as-lithium-exposure-weighs-20900/
+    as_of: '2026-10-23'
+  - id: us-space-neutron
+    name: Rocket Lab Neutron 首飞及非 SpaceX 商业发射月度次数
+    source: Rocket Lab / Firefly 公告，Space-Track
+    cadence: monthly
+    heat_rule: Neutron 2026Q4 首飞成功，且 2027Q1 完成第二飞
+    drop_rule: 首飞推迟到 2027Q2 以后，或首飞失败
+    latest: Q4 首飞窗口内，尚未发射；非 SpaceX 月度发射次数未查到
+    latest_url: https://www.spacebottlenecks.com/brief/2026-10-15
+    as_of: '2026-10-15'
+- slug: us-defense
+  status: scored
+  archetype: policy_geo
+  items:
+    change_intensity:
+      score: 3
+      evidence: FY27 国防预算请求 1.5 万亿美元（+42%），其中 3500 亿走 reconciliation（https://www.ig.com/en/trading-strategies/trump-s-us-1-5-trillion-defence-budget--dream-or-nightmare-for-t-261022）；拟投 740 亿美元于自主和反无人机（https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-adds-kratos-defense-aero-vironment-stocks-as-pentagon-bets-on-drones-to-drive-future-warfare/cZDUJ2aRBZw）；AVAV
+        已获资金积压 15 亿美元，同比 +37%，book-to-bill 1.4（https://thesischeck.io/teardown/avav-bluehalo-backlog-cash-return-conversion-2026-10）；但现在靠 CR 维持 8385 亿美元的上年水平
+      proxy: false
+    elasticity:
+      score: 2
+      evidence: 增量大头流向主承包商；< 50 亿美元的纯标的有限：MRCY 47 亿、DCO 24 亿、RCAT 7 亿、ONDS 37 亿（防务纯度存疑）；KTOS 77 亿、AVAV 64 亿、KRMN 53 亿都超线（yfinance 2026-10-30）
+      proxy: false
+    unpriced:
+      score: 2
+      evidence: ITA 的 ret250 -2.4%，250 日位置 20.9%；无人机小盘深度回撤（RCAT 1y -58.8%、KRMN -52.6%），但 DCO +74.7%；Macquarie、ARK 已公开看多 AVAV、KTOS，覆盖充分（https://entarabi.com/en/2026/10/defense-stocks-2026-macquarie-sees-over-70-upside-for-aerovironment-and-kratos）
+      proxy: false
+    macro:
+      score: 3
+      evidence: G1 美伊战争、霍尔木兹持续，美媒称中期选举后可能升级打击；行业由政府预算驱动，不依赖外部融资，加息影响有限；中期选举是二元风险（M2）
+      proxy: false
+    catalyst:
+      score: 4
+      evidence: 11/3 中期选举；CR 12/11 到期；NDAA 目标感恩节前完成（https://www.yahoo.com/news/politics/articles/defense-bill-fight-threatens-end-171846993.html）；国防 reconciliation 预计跛脚鸭期推进（https://www.riotimesonline.com/us-pentagon-1-5-trillion-budget-reconciliation-explained-2026）；Golden
+        Dome FY27 请求 175 亿美元，其中约 171 亿依赖新的 reconciliation（https://defensebriefing.co/transmissions/golden-dome-continuing-resolution-deadline-what-happened）
+      proxy: false
+    falsifiability:
+      score: 3
+      evidence: 国会表决节点可按周跟踪；DoD 每个工作日公布合同授予（defense.gov/News/Contracts）；但预算落地到公司收入要滞后 2–4 个季度
+      proxy: false
+  total: 17
+  counter_evidence: 民主党只要拿下任一院，reconciliation 就走不了，3500 亿增量和 Golden Dome 的 95% 资金都会落空（https://pitchbook.com/news/reports/q4-2026-midterm-election-impact-on-vc-and-tech-potential-boon-for-defense-light-touch-on-ai）。卡塔尔
+    10/30 重启斡旋，和谈会打掉地缘溢价。预算增量主要进主承包商，20–50 亿美元的小盘要拿下大项目才可能 5 倍，概率低。
+  pure_names:
+  - MRCY Mercury Systems $4.7B
+  - DCO Ducommun $2.4B
+  - RCAT Red Cat $0.7B
+  - ONDS Ondas $3.7B（纯度存疑）
+  indicators:
+  - id: us-defense-reconciliation
+    name: FY27 国防 reconciliation 法案进度
+    source: Congress.gov / Punchbowl / Politico
+    cadence: weekly
+    heat_rule: 两院通过含 ≥ 1500 亿美元国防增量的 reconciliation
+    drop_rule: 民主党拿下众院或参院（11/3 结果），或 reconciliation 移除国防条款
+    latest: 众院只通过 600 亿美元框架；截至 10/28 未见最终通过；CR 维持到 12/11
+    latest_url: https://www.riotimesonline.com/us-pentagon-1-5-trillion-budget-reconciliation-explained-2026
+    as_of: '2026-10-28'
+  - id: us-defense-uas-awards
+    name: DoD 无人机/反无人机合同授予周度合计
+    source: defense.gov/News/Contracts 日度公告
+    cadence: weekly
+    heat_rule: 连续 4 周单周授予 ≥ 5 亿美元
+    drop_rule: CR 延长到 2027 年中，且连续 8 周没有新的大额（≥ 1 亿美元）UAS 授予
+    latest: 未查到周度汇总；最近单笔：AVAV LOCUST 激光反无人机约 4.65 亿美元（IDIQ 上限口径待核）
+    latest_url: https://www.droneanddefense.com/unmanned-systems/drones/aerovironment-vs-kratos
+    as_of: '2026-09-30'
+- slug: us-defense-europe
+  status: vetoed
+  veto: no_pure_smallcap
+  reason: 欧洲重整军备纯标的(Rheinmetall、Hensoldt、Renk、Saab、Leonardo、Kongsberg)只在欧洲交易所挂牌，用户不能交易；EUAD 持仓即为欧洲本地股。美股可交易的近似标的市值都超过 50 亿美元，且以美国政府订单为主：KTOS 77亿美元、AVAV 64亿美元、KRMN 53亿美元(market_data 2026-10-30)。找不到 3 只合格标的。
+- slug: us-drones
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，无ETF
+- slug: us-robotics
+  status: scored
+  archetype: s_curve
+  items:
+    change_intensity:
+      score: 2
+      evidence: SYM FQ3 营收 7.21 亿美元，同比 +22%；OUST Q2 营收 +56%（https://www.fool.com/investing/stock-market/market-sectors/information-technology/robotics-stocks）；没有行业级的月度领先指标，按个股营收推断
+      proxy: true
+    elasticity:
+      score: 3
+      evidence: 微盘纯标的弹性极大：SERV 2.3 亿、RR 2.1 亿美元；SYM 49 亿、OUST 21 亿美元（yfinance 2026-10-30）；纯度见 https://supercyclehq.com/ai-exposure-leaderboard
+      proxy: false
+    unpriced:
+      score: 3
+      evidence: BOTZ 的 ret250 -15.8%，250 日位置 2.4%；纯标的深跌：SERV 1y -80.3%、RR -80.4%、SYM -53.1%（yfinance 2026-10-30）
+      proxy: false
+    macro:
+      score: 1
+      evidence: M1：美联储 9 月加息，维持 3.75–4.00%，还有委员主张再加；SERV、RR 等微盘持续烧钱，靠股权融资；人形全球前 5 收入全是中国企业（https://xuzhaomeng.ai/columns/hotspot/2026-10-20）
+      proxy: false
+    catalyst:
+      score: 2
+      evidence: SERV 11/5 财报（https://finance.yahoo.com/quote/SERV）；Tesla Optimus 量产节奏（大市值，不在纯标的内）；其余没有日期可锚的行业事件
+      proxy: false
+    falsifiability:
+      score: 2
+      evidence: 美股机器人没有月度官方数据，只能看季度财报和 SEC 增发文件
+      proxy: true
+  total: 13
+  counter_evidence: 人形和零部件供应链的主导权在中国，美股纯标的不是烧钱微盘（SERV、RR）就是单一客户依赖（SYM 绑定 Walmart）。在加息体制下，微盘反弹往往伴随 ATM 增发稀释，股价涨了股本也在涨。BOTZ 权重在 NVDA、ISRG 等大盘，和 5 倍无关。
+  pure_names:
+  - SYM Symbotic $4.9B
+  - OUST Ouster $2.1B
+  - SERV Serve Robotics $0.23B
+  - RR Richtech Robotics $0.21B
+  indicators:
+  - id: us-robotics-dilution
+    name: SERV、RR、OUST 新增 ATM/增发（SEC 424B5/S-3 文件）
+    source: SEC EDGAR
+    cadence: monthly
+    heat_rule: 连续 2 个季度没有新增 ATM，且季度营收环比 ≥ +30%
+    drop_rule: 任一标的单季新增股本 > 10%
+    latest: 未查到本月新增文件
+    latest_url: https://www.sec.gov/edgar/search/
+    as_of: '2026-11-01'
+  - id: us-robotics-optimus-rate
+    name: Tesla Optimus 周产能（美国人形的需求代理）
+    source: Tesla 官方表态 / 媒体报道
+    cadence: weekly
+    heat_rule: Tesla 官方确认周产 ≥ 2000 台，且美股供应商拿到订单
+    drop_rule: Tesla 推迟量产或下调目标
+    latest: 媒体称 9 月周产能指引 1000 台（未经官方确认）
+    latest_url: https://caifuhao.eastmoney.com/news/20261028105106276294100
+    as_of: '2026-10-28'
+- slug: us-robotaxi
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，无ETF
+- slug: us-evtol
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，无ETF
+- slug: us-reindustrialization
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，ETF ret250=-1.2% pos=17.8
+- slug: us-infrastructure
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，ETF ret250=11.2% pos=55.3
+- slug: us-homebuilders
+  status: not_evaluated
+  note: 本期驱动力列为受损方（M1/G1/M3/M4），ETF ret250=-6.0% pos=31.0
+- slug: us-transport
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，ETF ret250=12.6% pos=61.6
+- slug: us-airlines
+  status: not_evaluated
+  note: 本期驱动力列为受损方（M1/G1/M3/M4），ETF ret250=8.5% pos=33.3
+- slug: us-biotech-smallcap
+  status: vetoed
+  veto: macro_headwind_financing
+  reason: 体制逆风加上普遍依赖融资，两个条件同时命中。逆风：美联储9/16加息至3.75–4.00%，FOMC 18人中16人预计年内至少再加一次；XBI Q3持平，但临床阶段公司Q3下跌11%，小中盘跑输；Q3 follow-on只有26笔、合计59亿美元，是近5个季度最低(William Blair Q3 2026：https://www.williamblair.com/~/media/Downloads/IB/2026/WilliamBlair_Biopharma-Quarterly-Review-Q3-2026.pdf)。10Y美债9月底5.29%，市场对12月加息的定价约71%(https://www.theclosingprint.net/2026/10/biotech-sector-outlook/)。依赖融资：XBI成分股大多没有利润，靠卖股续命；IIR
+    10月称融资窗口“只对有证据的公司开放”，cash-box群体在扩大，过去一个月样本中位数-15.1%，XBI同期-3.5%(https://iirequity.com/newsletters/biotechnology-october-2026.pdf ；https://www.biostockinfo.com/biotech-catalyst-ai-scanner-october-wk-5/)。注：XBI
+    ret250=+42.0%、pos=77.9，没有触发priced_in；有融资覆盖到读出的个股(如mRNA方向)留给公司层面去评。
+- slug: us-glp1
+  status: scored
+  archetype: s_curve
+  items:
+    change_intensity:
+      score: 3
+      evidence: 减重用GLP-1周处方135万张(week ending 10/9)，13周同比+84.2%，4周环比+4.6%(Guggenheim/IQVIA：https://www.fxbaogao.com/detail/5803561)。但总GLP-1的4周滚动环比从1.8%放缓到1.5%(Bernstein：https://www.xxquant.com/en/institution/institutional-research/da1972fa47f9a9c72ec2111285338455)。口服药放量也在放缓：Foundayo第29周63,110张，没超过第25周64,268张的峰值(https://www.fiercepharma.com/pharma/oral-glp-1-tracker-launch-trajectories-lilly-foundayo-novo-wegovy-pill)。量在高增，加速度在减弱。
+      proxy: false
+    elasticity:
+      score: 3
+      evidence: 小于50亿美元的纯标的：VKTX 34.8亿、MBX 26.9亿、KLRA 16.7亿、GPCR 15.6亿、ALT 4.0亿(本地market_data 2026-10-30)。都是临床阶段、单资产、没有收入，弹性来自二元读出或被收购，不是经营杠杆。产业利润主要落在LLY(上调全年指引到910–920亿美元)和NVO。
+      proxy: false
+    unpriced:
+      score: 3
+      evidence: 小盘一年回撤：VKTX -33%、GPCR -26%、KLRA -51%、ALT -50%(https://fullstockdata.com/stocks/theme/glp-1-and-obesity，取数日期未标)；VKTX在10月完成5.75亿美元股票加可转债融资后跌到52周低点$24(https://www.theclosingprint.net/2026/10/biotech-sector-outlook/)，现在$27.28。不过卖方覆盖很密集，算不上无人问津。
+      proxy: false
+    macro:
+      score: 1
+      evidence: 利率体制逆风：临床阶段biotech Q3下跌11%，美联储加息(William Blair Q3)。部分对冲：Medicare GLP-1 Bridge 7/1起覆盖减重药，龙头VKTX/GPCR有现金撑到2027–2028读出，不用在逆风里被迫融资(VKTX 10/28 Q3新闻稿：https://www.prnewswire.com/news-releases/viking-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update-302922632.html)。
+      proxy: false
+    catalyst:
+      score: 3
+      evidence: VKTX的VANQUISH-1/2(78周，共约5500人)公司指引2027年完成，大概率落在24个月窗口内，但没有精确日期；GPCR的ACCOMPLISH顶线在2H2028，KLRA的三期在mid-2028，都在窗口外(https://www.onedayadvisor.com/2026/10/merger-acquisition-biotech-obesity.html)。并购有先例：Pfizer收Metsera约70亿美元EV，Roche/Zealand合作53亿美元，但没有日期。
+      proxy: false
+    falsifiability:
+      score: 4
+      evidence: IQVIA每周TRx/NBRx经Citi、Jefferies、Guggenheim周报公开转引，可以按周观测市场端。小盘个股本身的成败靠临床读出，不能按周观测。
+      proxy: false
+  total: 17
+  counter_evidence: ①价值落在LLY/NVO：两款口服药(Foundayo、Wegovy片)已经上市，小盘的口服或注射资产是第3–5个进场者，Structure的case已经承认疗效不领先。②净价塌缩：自费价降到$149–299/月(https://semaglutides.org/pipeline/lilly-vs-novo-the-obesity-drug-war-explained/)，压低了后来者的峰值销售。③多数小盘的关键三期在2028年，在1–2年窗口外，窗口内只有VKTX一个大读出，而且它刚稀释过。④美股小盘融资环境逆风，现金撑不到读出的名字会被迫折价融资。要做到5倍，需要收购溢价或读出大幅超预期，基础概率低。
+  pure_names:
+  - VKTX Viking Therapeutics $3.48B
+  - MBX MBX Biosciences $2.69B
+  - KLRA Kailera Therapeutics $1.67B
+  - GPCR Structure Therapeutics $1.56B
+  - ALT Altimmune $0.40B
+  indicators:
+  - id: us-glp1-obesity-trx-weekly
+    name: 美国减重用GLP-1周处方TRx(13周同比与4周环比)
+    source: IQVIA，经Guggenheim/Citi/Jefferies周报转引
+    cadence: weekly
+    heat_rule: 13周同比≥+80%，且4周环比连续2期回升到≥+5%
+    drop_rule: 13周同比跌破+40%，或4周环比连续4周≤0
+    latest: 减重GLP-1 135万张/周，13周同比+84.2%，4周环比+4.6%(WE 10/9)
+    latest_url: https://www.fxbaogao.com/detail/5803561
+    as_of: '2026-10-09'
+  - id: us-glp1-oral-trx-weekly
+    name: 口服GLP-1(Foundayo + Wegovy片)周TRx合计
+    source: IQVIA via Citi，FiercePharma Oral GLP-1 Tracker
+    cadence: weekly
+    heat_rule: 合计≥30万张/周，且Foundayo创新高(>64,268)
+    drop_rule: 合计连续4周环比下降，或跌破20万张/周
+    latest: Foundayo 63,110 + Wegovy片约183K，合计约24.6万张/周(第29周)
+    latest_url: https://www.fiercepharma.com/pharma/oral-glp-1-tracker-launch-trajectories-lilly-foundayo-novo-wegovy-pill
+    as_of: '2026-10-23'
+  - id: us-glp1-smallcap-mna
+    name: 肥胖小盘并购/大额授权(EV或首付≥10亿美元)
+    source: 公司8-K/新闻稿，BioSpace/Fierce交易追踪
+    cadence: monthly
+    heat_rule: 滚动6个月内≥1笔EV≥30亿美元的肥胖小盘收购
+    drop_rule: 滚动12个月没有肥胖资产≥10亿美元的交易，且VKTX/GPCR再次折价融资
+    latest: 最近一笔大额是Pfizer/Metsera(2025-11收购完成，约70亿美元EV)；Roche/Zealand合作53亿美元；2026年内未见新的肥胖小盘收购
+    latest_url: https://www.onedayadvisor.com/2026/10/merger-acquisition-biotech-obesity.html
+    as_of: '2026-10-24'
+- slug: us-gene-editing
+  status: scored
+  archetype: catalyst
+  items:
+    change_intensity:
+      score: 3
+      evidence: 监管在加速。NTLA的lonvo-z(HAE)BLA获优先审评，PDUFA 2027-03-10，不开顾问委员会(https://www.biopharmawatch.com/news/NTLA/intellia-fda-acceptance-lonvo-z-hae)；FDA 10/28发布个体化基因编辑的平台化申报指南草案，PRME当日+20%、BEAM +14%(https://stocktwits.com/news-articles/markets/equity/prme-beam-edit-ntla-crsp-stocks-gain-as-fda-signals-faster-route-for-patient-specific-gene-edits)。没有连续的领先指标，方向靠离散事件判断。
+      proxy: true
+    elasticity:
+      score: 3
+      evidence: 小于50亿美元的纯标的：NTLA 17.5亿、BEAM 28.1亿、PRME 8.6亿、EDIT 4.1亿，CRSP 49.7亿刚好在阈值边上(本地market_data 2026-10-30)。都没有产品收入或收入很少，弹性来自审批和商业化的二元结果。
+      proxy: false
+    unpriced:
+      score: 2
+      evidence: ARKG ret250=+67.6%、pos=83.2，接近priced_in阈值(85)；NTLA一致评级是“持有”，23家机构，均价目标$20.72(https://h5.ainvest.com/frontPage/regular/news-page/index.html?id=intellia-crispr-launch-close-paying-11-2610)。复苏已经有一部分进了价格。
+      proxy: false
+    macro:
+      score: 1
+      evidence: 利率逆风，每季度烧钱约1亿美元：NTLA 2026-04股权融资后6个月股本+20.4%，又借了OrbiMed 4亿美元担保贷款，最低利率9.15%(https://pxsresearch.com/companies/intellia-therapeutics/)；BEAM借Sixth Street 5亿美元，利率约10%，全资产抵押(https://aibio.space/companies/beam-therapeutics/desk-view/)。龙头靠债务把现金撑到2028–2029，所以没有触发融资否决，但资金成本高。
+      proxy: false
+    catalyst:
+      score: 4
+      evidence: NTLA lonvo-z PDUFA 2027-03-10；BEAM risto-cel BLA最早2026年底递交；CRSP 11/8 ACR、11/9 AHA(CTX310)读数；NTLA计划1H2027在美国上市(https://longbridge.com/en/news/303368891)。
+      proxy: false
+    falsifiability:
+      score: 2
+      evidence: 批准前没有周度或月度的连续指标，只能按日期跟踪离散事件；上市后的放量要看季度财报，CRSP的Casgevy终端销售计在Vertex报表里。
+      proxy: true
+  total: 15
+  counter_evidence: ①一次性疗法商业化慢有先例：Casgevy获批两年，FY2025销售只有1.16亿美元，CRSP自己确认的收入每季度约1000万美元(https://longbridge.com/en/news/303368891)。②lonvo-z进入的是已有多款长效预防药的HAE市场，峰值有限；nex-z因肝酶问题重新入组，平台安全性仍有疑问。③ARKG pos=83.2，反弹已经过半；高息担保债锁住了资产，股东排在债权人之后。④1–2年内要5倍，需要审批、放量、第二管线三件事同时兑现。
+  pure_names:
+  - NTLA Intellia $1.75B
+  - BEAM Beam Therapeutics $2.81B
+  - PRME Prime Medicine $0.86B
+  - EDIT Editas $0.41B
+  - CRSP CRISPR Therapeutics $4.97B(阈值边上)
+  indicators:
+  - id: us-gene-editing-lonvoz-pdufa
+    name: Intellia lonvo-z(HAE)FDA审批结果
+    source: FDA/公司8-K
+    cadence: monthly
+    heat_rule: 2027-03-10前后按期获批，且没有黑框/REMS限制
+    drop_rule: 收到CRL，或PDUFA延期≥3个月
+    latest: BLA已受理、优先审评，PDUFA 2027-03-10，不开顾问委员会
+    latest_url: https://www.biopharmawatch.com/news/NTLA/intellia-fda-acceptance-lonvo-z-hae
+    as_of: '2026-09-08'
+  - id: us-gene-editing-beam-bla
+    name: BEAM risto-cel BLA递交与受理
+    source: 公司新闻稿/8-K
+    cadence: monthly
+    heat_rule: 2026-12-31前递交，60天内获受理(优先审评加分)
+    drop_rule: 递交推迟到2027-06之后，或FDA拒绝受理(RTF)
+    latest: 计划最早2026年底递交BLA；现金加Sixth Street额度可支撑到mid-2029
+    latest_url: https://aibio.space/companies/beam-therapeutics/desk-view/
+    as_of: '2026-10-22'
+  - id: us-gene-editing-casgevy-sales
+    name: Casgevy季度销售(一次性基因编辑疗法商业化的代理)
+    source: Vertex季报
+    cadence: monthly
+    heat_rule: 单季销售≥1亿美元，且环比连续2季增长≥25%
+    drop_rule: 单季环比下降，或连续2季增长<10%
+    latest: 2025Q4 5400万美元，FY2025 1.16亿美元，全年147名患者启动治疗
+    latest_url: https://longbridge.com/en/news/303368891
+    as_of: '2025-12-31'
+- slug: us-ai-healthcare
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，无ETF
+- slug: us-medtech
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，ETF ret250=-10.1% pos=41.6
+- slug: us-healthcare-services
+  status: not_evaluated
+  note: 本期驱动力列为受损方（M1/G1/M3/M4），ETF ret250=23.2% pos=95.2
+- slug: us-copper-miners
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，ETF ret250=19.5% pos=37.2
+- slug: us-gold-miners
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，ETF ret250=8.1% pos=18.5
+- slug: us-silver-miners
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，ETF ret250=9.3% pos=16.2
+- slug: us-rare-earth
+  status: vetoed
+  veto: macro_headwind_financing
+  reason: 体制逆风：10Y 美债 >5%、9 月已加息，资本密集的稀土项目被当作风险资产抛售，REMX 30 日 -27%(https://tickeron.com/blogs/vaneck-rare-earth-and-strategic-metals-etf-remx-slides-27-as-lithium-exposure-weighs-20900/)。行业普遍依赖外部融资：在建者「支出超过收入、对融资条件高度敏感」(https://www.gate.com/blog/rare-earth-stocks-fall-29-percent-ford-jpmorgan-lift-initiative)；CRML
+    有持续经营疑虑且换股收购将摊薄(https://247wallst.com/investing/2026/10/22/critical-metals-sinks-7-despite-shareholder-approval-of-european-lithium-deal-usa-rare-earth-drops-5-united-states-antimony-falls-3/)；USAR
+    靠里程碑式政府拨款(https://247wallst.com/investing/2026/10/15/usa-rare-earth-climbs-4-as-month-long-selloff-pauses-mp-materials-ticks-up-united-states-antimony-dips/)。候选：MP 70亿美元(超限)、USAR 36亿、UUUU 20亿、CRML 10.6亿、NB
+    4.9亿、UAMY 4.5亿。DoD 价格底与持股只部分对冲了融资风险。
+- slug: us-lithium
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，ETF ret250=-2.7% pos=1.7
+- slug: us-metals-mining
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，ETF ret250=3.3% pos=22.9
+- slug: us-oil-gas-ep
+  status: vetoed
+  veto: priced_in
+  reason: XOP 位置分位 98.6（ret250 +59.6%），油价二阶导转负。实物 Dated Brent 9 月中旬见顶约 130 美元，即期对 12 月期货的升水在 10/2–10/20 间从 33.26 美元塌到 6.43 美元；海湾原油出口已恢复到战前 75–81% 以上；EIA 预测 2027 年油价从 1 月 97 美元一路降到 12 月 72 美元；2027 年 WTI
+    曲线贴水约 77 美元；Vance 致信伊朗、卡塔尔 10/30 重返德黑兰斡旋，和谈的回落风险是主要反面（https://shanakaanslemperera.substack.com/p/shanakas-oil-and-gas-letter-issue ；https://www.iea.org/reports/oil-market-report-october-2026 ；https://www.fitchratings.com/research/corporate-finance/north-american-oil-hedges-underwater-gas-producers-to-lock-favorable-2028-05-10-2026
+    ；https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Fall-as-Vance-Moves-to-Restart-Iran-Peace-Talks.html）
+- slug: us-oilfield-services
+  status: not_evaluated
+  note: 与驱动力挂钩但结构性低弹性（大市值/防御/重资产），1–2 年 5x 基础概率极低，ETF ret250=41.9% pos=76.4
+- slug: us-refining
+  status: scored
+  archetype: supply_demand
+  items:
+    change_intensity:
+      score: 2
+      evidence: NYH 柴油裂解价差 10 月创纪录 124.55 美元，10/20 回到 113.24 美元；欧洲柴油裂解价差从 100 美元回落到约 60 美元；IEA 预计 2027 年全球开工 +2.8 mb/d。价差在高位，二阶导转负。https://thevaultreport.com/oil/refining-margins ；https://www.iea.org/reports/oil-market-report-october-2026
+      proxy: false
+    elasticity:
+      score: 3
+      evidence: 小盘纯炼厂：PARR 38.2 亿、DK 45.0 亿、CLMT 43.6 亿美元；CVI 58.7 亿、PBF 92.5 亿美元（超线）；PBF Q3 EPS 12.78 美元，超预期 15%。经营杠杆高。https://www.marketbeat.com/earnings/reports/2026-10-29-pbf-energy-inc-stock
+      proxy: false
+    unpriced:
+      score: 1
+      evidence: Mizuho 10/8 下调 DK、PARR 评级，理由是涨幅已经计价；炼油股 2026 年 +152%；两年远期 EV/EBITDA 8.5 倍，比历史均值 6.7 倍高约 2 个标准差；目标价平均只剩 4% 空间。https://www.streetinsider.com/General+News/Mizuho+cuts+Phillips+66%2C+Delek%2C+Par+Pacific+as+refiner+rally+prices+in+gains/27163805.html
+      proxy: false
+    macro:
+      score: 2
+      evidence: 地缘造成的成品油紧缺是顺风；但 Brent 117 美元引发需求破坏，美国中期选举把取暖油价格政治化，和谈会同时压低油价和价差。https://www.reuters.com/business/energy/oil-prices-down-almost-1-early-trading-2026-10-25
+      proxy: true
+    catalyst:
+      score: 2
+      evidence: Mizuho 估计 2027 年检修损失产能从 5% 升到约 7%，价差可能维持高位；Q4 财报在 2027 年 1–2 月。没有向上重估的单一事件，和谈是向下的催化。https://finance.yahoo.com/markets/stocks/articles/mizuho-cuts-phillips-66-delek-121610065.html
+      proxy: false
+    falsifiability:
+      score: 5
+      evidence: EIA 每周公布现货价差、炼厂开工率和馏分油库存
+      proxy: false
+  total: 15
+  counter_evidence: 现在的盈利是峰值盈利：股价年内 +152%，估值高出历史 2 个标准差，Mizuho 模型里价差从 2026 年 42 美元降到 2027 年 34 美元、2028 年 28 美元。PE 只有 3–5 倍，本身就是市场按周期顶部定价的信号。要 5 倍得价差再翻倍并且长期维持，历史上从没发生过
+  pure_names:
+  - PARR Par Pacific 38.2亿美元
+  - DK Delek US 45.0亿美元
+  - CLMT Calumet 43.6亿美元
+  - CVI CVR Energy 58.7亿美元(超线)
+  - PBF PBF Energy 92.5亿美元(超线)
+  indicators:
+  - id: us-refining-nyh-ulsd-crack
+    name: NYH ULSD-WTI 裂解价差（美元/桶）
+    source: EIA 现货价格（每周三）
+    cadence: weekly
+    heat_rule: '> 125 美元，创新高'
+    drop_rule: 连续 4 周 < 60 美元
+    latest: 113.24（10 月创纪录 124.55）
+    latest_url: https://thevaultreport.com/oil/refining-margins
+    as_of: '2026-10-20'
+  - id: us-refining-distillate-stocks
+    name: 美国馏分油商业库存（百万桶）
+    source: EIA Weekly Petroleum Status Report
+    cadence: weekly
+    heat_rule: < 100
+    drop_rule: 回到五年均值以上
+    latest: 104.3（偏紧）
+    latest_url: https://thevaultreport.com/oil/refining-margins
+    as_of: '2026-10-16'
+- slug: us-natgas-lng
+  status: vetoed
+  veto: priced_in
+  reason: FCG 位置分位 99.4（ret250 +44.4%），领先指标 Henry Hub 二阶导已转负：11 月合约 10/26 跌到 2.60 美元，为 6 个月低点，10/28 以 2.82 交割；库存 3644 Bcf，高于五年均值；EIA 10 月 STEO 预测 2027 年均价 3.16，较 2026 年降 9%（https://www.aga.org/research-policy/resource-library/natural-gas-market-indicators-october-29-2026
+    ；https://www.rigzone.com/news/what_direction_will_the_henry_hub_gas_price_take_in_2026_2027-21-oct-2026-184900-article）。LNG 出口创纪录（19.9 Bcf/d）、JKM/TTF 走强，但美股天然气标的主要跟 Henry Hub 走
+- slug: us-solar
+  status: not_evaluated
+  note: 本期驱动力列为受损方（M1/G1/M3/M4），ETF ret250=-18.2% pos=0.0
+- slug: us-clean-energy
+  status: not_evaluated
+  note: 本期驱动力列为受损方（M1/G1/M3/M4），ETF ret250=-13.0% pos=0.0
+- slug: us-utilities
+  status: not_evaluated
+  note: 与驱动力挂钩但结构性低弹性（大市值/防御/重资产），1–2 年 5x 基础概率极低，ETF ret250=-2.8% pos=48.5
+- slug: us-agriculture
+  status: not_evaluated
+  note: 与驱动力挂钩但结构性低弹性（大市值/防御/重资产），1–2 年 5x 基础概率极低，ETF ret250=14.8% pos=64.8
+- slug: us-crypto-fintech
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，ETF ret250=-24.4% pos=30.9
+- slug: us-regional-banks
+  status: not_evaluated
+  note: 与驱动力挂钩但结构性低弹性（大市值/防御/重资产），1–2 年 5x 基础概率极低，ETF ret250=19.7% pos=69.3
+- slug: us-alt-asset-mgr
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，ETF ret250=-12.8% pos=27.1
+- slug: us-insurance
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，ETF ret250=13.7% pos=78.7
+- slug: us-mortgage-reit
+  status: not_evaluated
+  note: 本期驱动力列为受损方（M1/G1/M3/M4），ETF ret250=-21.5% pos=6.2
+- slug: us-cannabis
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，ETF ret250=-9.0% pos=25.7
+- slug: us-retail
+  status: not_evaluated
+  note: 未与本期任何驱动力挂钩，ETF ret250=9.4% pos=75.9
+top5:
+- cn-pv-anti-involution
+- cn-satellite-internet
+- us-nuclear-uranium
+- cn-chip-design
+- cn-innovative-drug
+dropped: []
+dropped_none_reason: 首期：状态机无在册候选，无可淘汰对象
+top5_note: top_n 草稿为 pv/satellite/uranium/chip-design/robot-components；人工复核把 cn-robot-components（unpriced=1，龙头 PE≈179x，与 5x 前提冲突）换成同分 18 的 cn-innovative-drug，原型从 3 类增至 4 类

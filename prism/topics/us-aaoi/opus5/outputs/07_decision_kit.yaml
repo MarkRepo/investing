@@ -3,219 +3,351 @@ variant: opus5
 topic_type: company
 display_name: 应用光电 (Applied Optoelectronics)
 ticker: NASDAQ_AAOI
-generated: 2026-09-02T00:00:00+08:00
-version: 2
-supersedes_version: 1
+generated: 2026-11-20T12:00:00+08:00
+version: 4
+supersedes_version: 3
 revised_after_critic: true
-critic_verdict_addressed: request-more
-data_freshness: 2026-Q2
+critic_verdict_addressed: 05-critic v2（口径混用 / opex 比率外推 / 锚价过期三项）
+data_freshness: 2026-Q3
 
 buy_box:
-  strong_buy_max: 68
-  accumulate_min: 68
-  accumulate_max: 86
-  hold_min: 86
-  hold_max: 106
-  current_price: 103.39
-  price_as_of: 2026-09-01
-  current_zone: hold
+  strong_buy_max: 36.7
+  accumulate_min: 36.7
+  accumulate_max: 45.9
+  hold_min: 45.9
+  hold_max: 52.8
+  current_price: 39.46
+  price_as_of: 2026-11-19
+  current_zone: accumulate
   anchor_note: >-
-    各档由「在该价位买入相对加权 EV $106.17 的期望回报」定义：≤$68 期望 ≥+56%；$68-86 为 +23% 到 +56%
-    （上沿 $86 = EV 打 19% 安全边际）；$86-106 为 0 到 +23%（无足够安全边际）；>$106 期望 ≤0。
-    v1 的锚是 EV $96、买入框 62/78/96；v2 上移到 68/86/106，原因是定价锚由单源改为 5 源交叉后
-    FY2027 EPS 从 $4.18 修正为 $4.75。**买入框不因股价下跌而上移。**
+    各档全部由「在该价位买入相对加权 EV $55.04 的期望回报」按规则推出，规则=年化≥4%（联邦基金 3.88%，
+    2026-11-16 FRED DFF），13.4 个月窗口需 ≥4.33%：≤$36.7 期望 ≥+50%（=EV/1.50）；$36.7-45.9 为 +20% 到 +50%
+    （=EV/1.20）；$45.9-52.8 为 +4.33% 到 +20%（仅满足现金门槛）；>$52.8 期望 <+4.33%。
+    **现价 $39.46 落在「标准买入」区，期望 +39.5%。**
+    EV≥0 口径备查：观望上沿 $55.0。
+    **框线锚在模型 EV，不锚股价、不锚 52 周低点 $18.50。**
+    锚价取 2026-11-19 收盘（11-18 收盘 $40.79 亦已核实，两者差异不改变分区）。
+    v3 的框是 28.6/35.8/41.2（锚价 $45.22、EV $42.96）。v4 上移的唯一原因是 EV 升到 $55.04：
+    其中 opex 口径修正贡献 +，毛利率主动下调（31.5%→30.5%）贡献 −。倍数 16x、六档概率、收入、股数**均未改动**。
 
 position_framework:
-  position_tier: 试探
+  position_tier: 标准买入（分批建仓）
   sizing_rationale: >-
-    期望收益 +2.7%（加权 EV $106.17 vs 现价 $103.39，均为 FY2027 年底未折现目标价），且敏感带跨零
-    （Bull 终值倍数 26x 时 EV $99.19 = −4.1%；30x 中枢 $106.17 = +2.7%；33x 时 $111.41 = +7.8%）。
-    一个期望值贴着零的下注不配更高档位。另有三个决定性变量至今黑箱（分段毛利率——它使命门 M1 的定量核心
-    失效、已认证产能、分速率出货只数与 ASP），且 Q4'26 是 5 个月内揭晓的高杠杆二元事件、信心度仅中、
-    强度评分 4.2/10。full_max_pct 由 v1 的 3% 上调到 4%，理由是净利率 delta 从 −3.5pp 收窄到 −1.8pp
-    且「终值倍数」这条 v1 的看空 delta 被证明不存在（现价只隐含 21.8x，低于我 Base 用的 23x）。
-  initial_max_pct: null
-  full_max_pct: 4
-  add_ladder_prices: [66, 76, 86]
-  max_cluster_pct: 8
+    期望回报 **+39.5%**（年化 +34.7%），高于现金门槛（EV $55.04 vs 门槛 $41.17）。
+    **但这 +39.5% 有三层条件，必须一起读**：
+    ① **若市场始终不接受我的 FY2027 盈利预测**（价格维持当前水平）→ 期望仅 **+5.9%**，勉强过门槛；
+    ② **若四档收入同降 11%**（不是只改 Base 一档）→ EV $42.77（+8.4%）；
+    ③ **双重打击（不认 EPS + 收入 miss）→ EV $32.55（−17.5%），这是真实失败形态而非尾部**。
+    结构上：**盈利分歧提供"对不对"（有证据：Q4 指引隐含净利率 11.4-15.0%），倍数提供"赚多少"（16x 是判断值）。**
+    下行：38% 概率落在现价之下，其中弱空+强空合计 18% 会亏 46-71%。
+    **建仓逻辑**：Q4'26 财报（2027-02）是唯一能把 ①②③ 分开检验的事件，故财报前只建 1.5%。
+  initial_max_pct: 1.5
+  full_max_pct: 3
+  add_ladder_prices: [36, 33, 30]
+  add_ladder_condition: >-
+    **⚠️ 加仓阶梯带前提条件（修掉一处自相矛盾）**：阶梯只在「价格下跌但 kill 未触发」时有效——
+    即尚未出现任一季非 GAAP 营业利润率 <7%、未出现第五轮 ATM 公告、且 Q4 收入 ≥$385M。
+    **一旦 opm_below_7 或 q4_2026_revenue_miss 触发，阶梯自动作废，按止损处理，不再下跌加仓。**
+    简单记法：跌了先查 kill，查完再加；kill 亮灯，一律不加。
+  max_cluster_pct: 7
 
 valuation_models:
   - name: reverse_pe_dcf
-    label: 逆向 PE-DCF（FY2027 净利率 × 终值倍数 × 完全稀释股数；均为 FY2027 年底未折现目标价）
-    bull_fair_value: [198, 221]
-    base_fair_value: [81, 92]
-    bear_fair_value: [30, 42.5]
+    label: 逆向 PE-DCF 主锚（FY2027 收入 × 营业利润率 × 税率 + 利息 → 净利 ÷ 完全稀释股数 → EPS × 倍数；FY2027 年底未折现）
+    bull_fair_value: [76.1, 111.4]
+    base_fair_value: [53.0, 53.0]
+    bear_fair_value: [11.5, 38.9]
     key_assumption: >-
-      FY2027 非 GAAP 净利率：Bull 18%（收入 $3.80B、98M 股、30x 中枢）/ Base 13.0%（我的判断）
-      到 14.8%（市场干净口径 $381M÷$2,574M）、23x、96M 股 / Bear 收入 $1.50-1.70B × P/S 2.0-2.5x、100M 股。
-      Bull 倍数由 v1 的 26x 提到 30x：v1 一端向下给到低于纯代工 Fabrinet 的 3.10x、另一端向上却压在
-      同业带（旭创 49.53x / 新易盛 43.48x / Coherent 66.19x）下限之下，属自我设限。不取 40x（峰值倍数叠加峰值盈利）。
-  - name: peer_cross_section
-    label: 同业横截面（P/S 折溢价，实时倍数 as-of 2026-09-01；每股值除以当前流通股 84.386M）
-    bull_fair_value: [113, 127]
-    base_fair_value: [88, 99]
-    bear_fair_value: [53, 66]
+      **v4 唯一实质改动：opex 从「比率外推」改为「美元路径 + 比率内生」。** 会计上费用是美元、比率是除法的残数；
+      收入从 $270M/季 涨到 $675M/季时，opex 不跟涨同样倍数，比率就自动下降。
+      六档，每档对应一个互斥的 kill 状态：
+      强多 12% $3.60B/GM36%/opex $140M季(15.6%)/营业利润率20.4% → $111.4；
+      弱多 18% $3.05B/GM33%/opex $128M季(16.8%)/16.2% → $76.1；
+      Base 32% $2.70B/GM30.5%/opex $120M季(17.8%)/12.7%（净利 $357M/108M 股/EPS $3.31）→ $53.0；
+      风险1落地 20% $2.45B/GM29%/opex $115M季(18.8%)/10.2% → $38.9；
+      弱空 12% $2.00B×P/S1.20x÷112M → $21.4；强空 6% $1.55B×P/S0.85x÷115M → $11.5。
+      净利 = (收入×营业利润率 + 利息收入$25M) × 0.97。所有 EPS 档统一 **16x**。
+      **opex 美元路径的一手依据**：Q1'26 $56.8M → Q2'26 $77.0M → Q3'26 非 GAAP $70.3M，同期收入 +40.7%（美元基本不动）；
+      FY2026 全年非 GAAP opex 约 $289M。Base 的 $120M/季 = 相对 FY2026 **+67%**，收入则 +170%。
+  - name: peer_ps_cross_section
+    label: 同业 P/S 横截面（TTM 收入 $747.2M × 同业 P/S ÷ 110M 股）
+    bull_fair_value: [40.8, 54.3]
+    base_fair_value: [23.8, 32.6]
+    bear_fair_value: [10.2, 17.0]
     key_assumption: >-
-      TTM 收入 $596M × 同业 P/S。中位 13.26x（剔除 AAOI：FN 3.10 / COHR 7.48 / 光迅 10.98 /
-      旭创 15.53 / 新易盛 16.15 / LITE 25.86）。Base 不折不溢（12.5-14.0x），把折溢价分歧留给两端表达。
+      现采 P/S：FN 2.14 / COHR 5.14 / CIEN 6.14 / LITE 13.25。**AAOI 自身按锚价口径 P/S = 4.79x**
+      （$3,582M ÷ $747.2M；$39.46 × 90.77M）。Base 取 3.5-4.8x，股数统一 110M 与模型 A 对齐。
+      **该模型的 Base（$23.8-32.6）仍显著低于现价 $39.46**——按当期收入口径现价仍偏贵，与模型 A 方向相反。
+  - name: peer_forward_pe
+    label: 同业前瞻 PE 横截面（v4 新增·补 K12）
+    bull_fair_value: null
+    base_fair_value: null
+    bear_fair_value: null
+    key_assumption: >-
+      仅作倍数校准，不产出每股值。LITE ~44x（另一口径 50-60x）/ COHR 21x（2026-11-02，五年均值 24x）/
+      FN ~27x（FY2027E）/ 电子硬件行业中位 ~21x / EMS（CLS/JBL/FLEX）13-22x。
+      AAOI 用 **16x** 落在同业带下半部、高于纯 EMS。对毛利率 30%、客户集中 92%、需持续股权融资的公司，
+      给 21x 中位不合适；但 16x 也确实低于 COHR。**位置是防御性的，不是荒谬的。**
 
 base_convergence:
-  models_included: [reverse_pe_dcf, peer_cross_section]
-  range: [81, 99]
-  overlap_range: [88, 92]
+  models_included: [reverse_pe_dcf, peer_ps_cross_section]
+  range: [23.8, 53.0]
+  overlap_range: null
   note: >-
-    v1 曾宣称「三模型 Base 收敛 $75-94」，但 base_plus_option 已在 v2 退出收敛（见 option_pricing_check）。
-    现价 $103.39 高于两模型的 Base 重叠区 $88-92。
+    **两个模型的 Base 仍不收敛，且缺口比 v3 更大**（v3 是 $23.8-40.5，v4 是 $23.8-53.0）。
+    A 问「2027 年它值多少」（含转型成功），B 问「按今天的收入同业愿付多少」（不含转型）。
+    处理：A 作主锚（本案有明确终局），B 作下行锚（转型被证伪时的合理位置 $23.8-32.6）。
+    **现价 $39.46 落在两者之间、更靠近 B 的上沿**——这正是"转型兑现概率"被市场打折的位置。
 
 option_pricing_check:
   role: sanity check only — 不产出每股公允值、不参与 Base 收敛
-  base_business_revenue_musd: 639
-  base_business_detail: CATV 约 $260M + 老世代数据中心约 $379M（Q2'26 数据中心 $107.6M/季 − 800G $12.8M → $94.8M/季 年化）
-  base_business_value_busd: [0.96, 1.92]
-  market_implied_option_value_busd: [6.86, 7.82]
-  market_implied_option_pct_of_cap: [78, 89]
-  my_option_expected_npv_busd: 3.75
-  market_over_mine_x: [1.83, 2.09]
+  base_business_revenue_musd: 948
+  base_business_detail: >-
+    年化口径：CATV Q3 $110.9M×4 = $443.5M；老世代数据中心 $155.6M×4 − 800G $47.5M − 1.6T $70M ≈ $504.9M；合计约 $948M
+  base_business_value_busd: [1.42, 2.85]
+  market_implied_option_value_busd: [0.39, 1.82]
+  market_implied_option_pct_of_cap: [11, 51]
+  my_option_expected_npv_busd: 1.9
+  market_over_mine_x: [0.21, 0.96]
   demotion_reason: >-
-    三条结构性缺陷：① 重复计价——模型 A 的 Base（23x × 一致预期 EPS）里已含市场对同一份期权的定价，
-    模型 B 再单独加一遍；② 二次贴现——B 把期权 NPV 折现 3 年到今天，而 A/F 是 FY2027 年底未折现目标价，
-    时点不可并列；③ 概率被乘两遍——B 的每档已乘成功概率，进情景光谱又乘一次档位概率。
-    另 v1 的模型 B 每股表算术上高估约 60%。
+    仍不参与 Base 收敛（三条结构性缺陷不变：重复计价 / 二次贴现 / 概率乘两遍）。
+    **读数本身是重要结论**：市场隐含期权溢价 v2 $6.86-7.82B（市值 78-89%）→ v3 $1.60-3.03B（36-68%）
+    → **v4 $0.39-1.82B（11-51%）**。**我估的 $1.9B 已高于市场隐含区间上沿——期权现在不被定价，甚至负溢价。**
+    这是股价从 $45.22 跌到 $39.46 买到的第二层东西（第一层是 v3 记录的"不再超额定价"）。
 
 expected_value:
   distribution:
-    - {label: 强多, prob: 0.25, fair_value: 209, basis: "收入 $3.80B / 净利率 18% / 98M 股 / 30x"}
-    - {label: 弱多, prob: 0.15, fair_value: 92, basis: "一致预期兑现：$2.60B / 14.8% / 96M / 23x（市场口径 Base）"}
-    - {label: Base（我的判断）, prob: 0.40, fair_value: 81, basis: "$2.60B / 13.0% / 96M / 23x"}
-    - {label: 弱空, prob: 0.13, fair_value: 42.5, basis: "$1.70B × P/S 2.5x ÷ 100M（v1 表内误写为 $62）"}
-    - {label: 强空, prob: 0.07, fair_value: 30, basis: "$1.50B × P/S 2.0x ÷ 100M"}
-  ev_fair_value: 106.17
-  ev_vs_price_pct: 2.7
-  sensitivity_bull_multiple:
-    - {bull_multiple: 26, bull_fair_value: 181, ev: 99.19, ev_vs_price_pct: -4.1}
-    - {bull_multiple: 30, bull_fair_value: 209, ev: 106.17, ev_vs_price_pct: 2.7}
-    - {bull_multiple: 33, bull_fair_value: 230, ev: 111.41, ev_vs_price_pct: 7.8}
-  v1_comparison_note: >-
-    v1 的 EV 是 $93.45 / $99.9（两口径并列且未说明取哪个），期望收益 −15%。v2 为单一口径 $106.17、+2.7%。
-    约 11pp 的改善来自我的修正（定价锚 5 源交叉、弱空档算术改正、Bull 倍数校准、弱多档补概率），
-    约 9pp 来自股价自身从 $113.76 跌到 $103.39。**基本面判断方向未变，只是幅度小了很多。**
+    - {label: 强多, prob: 0.12, fair_value: 111.4, basis: "$3.60B / GM 36% / opex $140M季(15.6%) / 营业利润率 20.4% / 106M 股 / 16x"}
+    - {label: 弱多, prob: 0.18, fair_value: 76.1, basis: "$3.05B / GM 33% / opex $128M季(16.8%) / 16.2% / 106M / 16x"}
+    - {label: Base（我的判断）, prob: 0.32, fair_value: 53.0, basis: "$2.70B / GM 30.5% / opex $120M季(17.8%) / 12.7% / 108M / 16x；EPS $3.31"}
+    - {label: 风险1落地（opex 不去杠杆）, prob: 0.20, fair_value: 38.9, basis: "$2.45B / GM 29% / opex $115M季(18.8%) / 10.2% / 110M / 16x"}
+    - {label: 弱空, prob: 0.12, fair_value: 21.4, basis: "$2.00B × P/S 1.20x ÷ 112M"}
+    - {label: 强空, prob: 0.06, fair_value: 11.5, basis: "$1.55B × P/S 0.85x ÷ 115M"}
+  ev_fair_value: 55.04
+  ev_vs_price_pct: 39.5
+  price_used: 39.46
+  price_as_of: 2026-11-19
+  required_return_pct: 4.33
+  threshold_fair_value: 41.17
+  passes_threshold: true
+  downside_probability_pct: 38
+  sensitivity:
+    - {case: "主方案 16x", ev: 55.04, ev_vs_price_pct: 39.5, passes: true}
+    - {case: "倍数 12x", ev: 42.09, ev_vs_price_pct: 6.7, passes: true}
+    - {case: "倍数 14x", ev: 48.57, ev_vs_price_pct: 23.1, passes: true}
+    - {case: "倍数 18x", ev: 61.51, ev_vs_price_pct: 55.9, passes: true}
+    - {case: "opex 全线 ×1.25（≈还原 v3 的 22% 比率假设）", ev: 40.44, ev_vs_price_pct: 2.5, passes: false}
+    - {case: "opex 全线 ×1.10", ev: 49.20, ev_vs_price_pct: 24.7, passes: true}
+    - {case: "Base 收入 $2.40B（仅改 Base 一档·单轴）", ev: 50.83, ev_vs_price_pct: 28.8, passes: true}
+    - {case: "第五轮 ATM（+18M 股）", ev: 47.60, ev_vs_price_pct: 20.6, passes: true}
+  sensitivity_caveat: >-
+    **⚠️ 上表为单轴检验，会系统性偏乐观（05-critic 第 2 轮指出，成立）。**
+    「Base 收入 $2.40B」只改了 Base 一档，另三档 EPS 假设原封不动；若 FY2027 收入只有 $2.40B，
+    那是爬坡不及预期，四档都该同比例下修。**四档收入同降 11% → EV $42.77（+8.4%），不是 +28.8%。**
+  joint_stress:
+    - {case: "我的 EPS + 我的倍数 16x（主方案）", ev: 55.04, ev_vs_price_pct: 39.5, passes: true}
+    - {case: "我的 EPS + 市场当前价隐含（≈12x）", ev: 41.77, ev_vs_price_pct: 5.9, passes: true, note: "只勉强过 4.33% 门槛"}
+    - {case: "我的 EPS + 四档收入同降 11%", ev: 42.77, ev_vs_price_pct: 8.4, passes: true}
+    - {case: "市场价隐含倍数 + 四档收入同降 11%", ev: 32.55, ev_vs_price_pct: -17.5, passes: false, note: "真实失败形态，非尾部"}
+    - {case: "倍数当随机变量 12x50%/16x30%/20x20%", ev: 51.16, ev_vs_price_pct: 29.6, passes: true}
+    - {case: "倍数当随机变量 12x35%/16x40%/20x25%", ev: 53.75, ev_vs_price_pct: 36.2, passes: true}
+  joint_stress_note: >-
+    **正确的说法不是"八项里七项更好"，而是：单变量都不致命，但两个同时不利就翻负。**
+    若市场始终不接受我的 FY2027 盈利预测（即价格维持在当前隐含水平），期望回报只有 +5.9%——
+    **+39.5% 里约 2/3 来自"市场会认我的 EPS"这个信念，不是来自倍数安全垫。**
+  decision_boundary:
+    multiplier_to_pass_threshold: 11.71
+    multiplier_for_accumulate: 13.62
+    multiplier_for_strong_buy: 17.28
+    note: >-
+      EV(m) = 3.2363m + 3.259，为 m 的线性函数。要过现金门槛需 m ≥ 11.71x；要「标准买入」（期望≥+20%）需
+      m ≥ 13.62x；要「强力买入」（≥+50%）需 m ≥ 17.28x。
+      **⚠️ 「现价隐含 11.9x」= $39.46 ÷ 我的 Base EPS $3.31——这是我自己算的，不是市场公布的。**
+      因此「市场只给 11.9x、我判 16x」不能当"市场比我悲观"的证据，它只是把"市场不认我的盈利预测"重述一遍
+      （05-critic 第 2 轮指出，与 v3 的 28.7%=28.7% 属同类循环论证，成立，已改口径）。
+    edge_decomposition: >-
+      **能站住的说法只有一个：我的 Base $53.0 vs 现价 $39.46 = +34%，整体上是一个盈利预测分歧
+      （我判 FY2027 净利率 13.2% vs 市场隐含 8-11%），不是倍数分歧。**
+      倍数只是把这个分歧换算成价格的工具。
+      - 市场接受我的 EPS + 16x → $53（+34%）
+      - 市场接受我的 EPS + 仍 12x → $39.7（约 0%）——"盈利对了但不赚钱"
+      - 市场接受我的 EPS + 20x → $66.2（+68%）
+      **盈利分歧提供"对不对"，倍数提供"赚多少"。前者有证据，后者是猜的。**
+    self_audit: >-
+      v2 用 23x、v3 用 16x、v4 仍 16x。v4 没有再跟随价格下调倍数——现价隐含 11.9x，我仍用 16x。
+      同业前瞻 PE：COHR 21x / FN 27x / LITE 44x / 电子硬件中位 21x / EMS 13-22x。16x 落在下半部但高于纯 EMS。
+    opex_single_point_risk: >-
+      除倍数外，全案第二个否决项是 opex 美元路径。opex 率 17.8%（Base）→ 20%（$135M/季）→ EPS $2.75 → $44.0；
+      → 22%（$148.5M/季，即 v3 的假设）→ EPS $2.19 → $35.0。**±$14/股。**
+    opex_assumption_stress_test: >-
+      **v4 的 $120M/季 已找到一手锚，不再是外推**：Q3 电话会原文（mat-3b6c32）管理层给出
+      **Q4 非 GAAP opex 指引 $68-75M**（中值 $71.5M）。对照：
+      Q4'26 指引中值 收入 $402.5M / opex $71.5M → opex 率 **17.8%** / 营业利润率 **12.5%**；
+      v4 Base FY2027 收入 $675M/季 / opex $120M/季 → opex 率 **17.8%** / 营业利润率 **12.7%**。
+      **收入放大 1.677x，opex 放大 1.678x——两者恒等。**
+      即 **v4 没有假设任何额外经营杠杆，只假设「Q4'26 指引的利润率结构维持一年」。**
+      真正的去杠杆已发生在 Q3→Q4（opex 率 26.0%→17.8%），v4 只是不假设它继续。
+      交叉验证：一手 10-Q MD&A 显示 Q3 opex 同比 +50.8%、9M +53.9%，与上述结构一致。
+    opex_falsifier: >-
+      **真正的否决项是「opex 放大倍数超过收入放大倍数」**。分水岭：
+      opex $143M/季（= 收入的 2.00x 基数差，即涨得比收入快 19%）→ opex 率 21.2% → 营业利润率 9.3% → 16x 仅 $39.7（+0.7%）；
+      $157M/季 → 营业利润率 7.2% → $31.7（−19.7%）。
+      反方主张（德州新厂+台湾扩产+1.6T NPI 同时推进）正对应这一带。**2027-02 的 Q4 财报给第一个读数。**
+    core_anchor: >-
+      **全案唯一的一手承重点**：Q4'26 管理层指引（收入 $385-420M、非 GAAP GM 29.5-31%、
+      非 GAAP opex $68-75M、非 GAAP EPS $0.48-0.63、~96M 股）
+      → 隐含**营业利润率 11.8-13.1%**（中值 12.5%）、**净利率 11.4-15.0%**。
+      我的 FY2027 Base **营业利润率 12.7% / 净利率 13.2%** 落在此区间内。
+      即我要的是「Q4 指引打平并维持」，不是「再上一个台阶」。
+      **弱点**：完全依赖该指引兑现，而同一管理层刚 miss Q3 毛利率下限、并已三次同向退坡。
+    lta_pricing_finding: >-
+      mat-3cc7f2（Q3 电话会）：LTA 定价为 agreed prices，**含 term 内若干次降价**，客户无资本投入；
+      管理层明言 locked-in pricing 会在市价大涨时限制上行。
+      另：向客户发行的认股权证产生**约 2.5% 收入的 contra revenue**（Q3 为 $1.93M）——
+      这部分直接冲减收入，是毛利率之外的一条隐性漏损，此前各版未提。
+  v3_comparison_note: >-
+    v3 的 EV 是 $42.96、期望 −5.0%（锚价 $45.22、16x、营业利润率 9.5%、108M 股）。
+    v4 是 $55.04、期望 **+39.5%**（锚价 $39.46、16x、营业利润率 12.7%、108M 股）。
+    **拆解**：opex 口径修正贡献约 +$10/股；锚价从 $45.22 降到 $39.46 贡献约 +$5.7/股（同样 EV 下回报更高）。
+    毛利率主动下调（31.5%→30.5%）抵掉约 −$4/股。**这是一次口径修正，不是判断转向。**
 
 kill_criteria:
+  - id: opm_below_7
+    description: Q4'26 或之后任一季非 GAAP 营业利润率低于 7%（v4 新增·核心判据）
+    status: pending
+    note: v3 的 margin_opex_crossover 已撤销——该判据随收入放大机械自动解除，不是证据
+    check_at: 2027-02
+  - id: opex_ratio_stuck_20
+    description: FY2027 任一季非 GAAP opex 率 ≥20%（即 opex 美元 >$135M/季 @收入 $675M）
+    status: pending
+    check_at: 2027-08
+  - id: gm_guidance_missed
+    description: 任一季度非 GAAP 毛利率低于自家指引下限
+    status: TRIGGERED
+    triggered_at: 2026-11-05
+    note: Q3'26 非 GAAP GM 28.7% vs 指引 29.0-30.5%
+    check_at: 2027-02
   - id: q4_2026_revenue_miss
-    description: 2026Q4 GAAP 收入低于 330M 美元（管理层三口径中最低者的下限），曲棍球棒证伪
+    description: 2026Q4 GAAP 收入低于 385M 美元（管理层新指引下限）
     status: pending
     check_at: 2027-02
-  - id: q4_2026_partial_370_450
-    description: 2026Q4 收入落在 370-450M 美元的打折兑现档（卖方共识 442.87M 恰在此区间）
+  - id: capacity_target_cut_again
+    description: 年末产能目标再次下调（已从 650k 降至 500k 只/月，run-rate 从 mid-2027 推至 end-2027）
     status: pending
     check_at: 2027-02
+  - id: financing_gap_fifth_atm
+    description: >-
+      12 个月内启动第五轮 ≥300M 美元 ATM；或 2027-01-15 转债（本金 $124.9M、转换价 $43.31）未转股且需现金偿还，
+      同时现金低于 400M 美元
+    status: pending
+    note: >-
+      9M capex 实际 $702.1M（年化约 $936M）；Q3 常规 run-rate 年化约 $1.43B。可用资金 $621.5M+$550M=$1.17B。
+      **现价 $39.46 已低于转债转换价 $43.31 约 8.9%，转股权正在归零。**
+    check_at: 2027-01
   - id: gm_stuck_below_31
-    description: 2027H1 连续两季非 GAAP 毛利率均不高于 31%，代工位判断成立
+    description: 2027H1 连续两季非 GAAP 毛利率均不高于 31%
     status: pending
     check_at: 2027-08
   - id: gm_stuck_32_34_op_below_8
-    description: >-
-      2027H1 两季非 GAAP 毛利率落在 32-34% 区间且营业利润率仍低于 8%，证实「卖得出货但变不成每股利润」
-      （v2 改写：v1 用营业利润率 <5%，按 FY2019 一手教训放宽到 <8%——那年毛利率还有 24.2% 时营业利润已深亏）
+    description: 2027H1 两季非 GAAP 毛利率落在 32-34% 且营业利润率低于 8%
     status: pending
     check_at: 2027-08
   - id: third_customer_concentration_break
-    description: >-
-      未披露身份的第三大客户占收入比在任一季度回落 5pp 以上（如 24% → 19% 以下），且公司收入同比增速同步降档
-      → 单一大客户抽单机制重演。**这是唯一一条有本案自身一手历史先例的 kill**（FY2018 剧本，mat-41683c）
+    description: 任一占比 >10% 的客户回落 5pp 以上且收入同比增速同步降档（FY2018 剧本）
     status: pending
-    check_at: 2026-11
-  - id: dilution_breach_105m
-    description: 加权平均或完全稀释股数超过 105M 股，每股价值漏损假设成立（每季观测，首个正式判定点 2027-02）
+    note: Q3'26 三客户 41%/28%/23%，合计 92%；前十大 99%
+    check_at: 2027-02
+  - id: dilution_breach_110m
+    description: 完全稀释股数超过 110M
     status: pending
+    note: 9/30 流通股 89.885M；$550M 若在 $39.46 全额发行 = +13.9M（+15.5%）
     check_at: 2027-02
   - id: digicomm_credit_event
-    description: Digicomm 应收出现超过 20M 美元减值或计提；或收入下滑同时其占应收比例不降
+    description: Digicomm 应收出现超过 20M 美元减值；或收入下滑同时其占应收比例不降
     status: pending
-    check_at: 2026-11
+    note: 9/30 占应收 56.7%，占 9M 收入 41.9%
+    check_at: 2027-02
   - id: catv_rollover
-    description: CATV 分部收入连续两季同比负增长，第一大业务见顶且数据中心未接棒
+    description: CATV 分部收入连续两季同比负增长
     status: pending
     check_at: 2027-02
-  - id: gm_above_35_op_above_10
-    description: >-
-      反向证伪——非 GAAP 毛利率连续两季不低于 35% 且营业利润率不低于 10%，直接推翻净利率 13.0% 的判断基础
-      （v2 改写：v1 只要求 GM ≥34%，但按修正后门槛 34% 已落在我承认可能达到的区间内，会误触发）
+  - id: second_lta_signed
+    description: 反向证伪——第二个超大规模长约正式签署（CEO 称数周内、或大 5 倍、含 800G 与激光器）
+    status: pending
+    check_at: 2027-01
+  - id: opm_above_12_two_q
+    description: 反向证伪——连续两季非 GAAP 营业利润率 ≥12%（v4 新增·核心）
     status: pending
     check_at: 2027-08
-  - id: segment_gm_disclosed
-    description: >-
-      反向证伪（v2 新增）——公司首次披露分部（CATV vs 数据中心）毛利率。不改变数字，但把本案最要紧的黑箱
-      变成可验证变量；若 datacom 分部毛利率显著高于合并的 27.72%，M1「代工位」定性需重写、置信度应由中降到低
+  - id: gm_above_35_op_above_8
+    description: 反向证伪——非 GAAP 毛利率连续两季不低于 35% 且营业利润率不低于 8%
+    status: pending
+    check_at: 2027-08
+  - id: gross_margin_inflection
+    description: 反向证伪——单季非 GAAP 毛利率环比提升 1.5pp 以上且超过指引上限
     status: pending
     check_at: 2027-02
-  - id: second_hyperscaler_lockin
-    description: 反向证伪——出现第二个类 Amazon 的锁量或权证或多年协议结构，紧缺配额升级为多年设计中标
-    status: pending
-    check_at: 2027-06
-  - id: q4_2026_beat_480m
-    description: 反向证伪——2026Q4 收入不低于 480M 美元，假设 1 完全兑现，Base 应上移
+  - id: q4_2026_beat_460m
+    description: 反向证伪——2026Q4 收入不低于 460M 美元
     status: pending
     check_at: 2027-02
-  - id: share_count_held_below_95m
-    description: >-
-      反向证伪——到 2027Q4 加权平均股数不超过 95M 且当年 ATM 净发行低于 150M 美元，推翻股数 96-100M 的判断，
-      并意味着经营现金流已能覆盖大部分 capex
+  - id: share_count_held_below_105m
+    description: 反向证伪——到 2027Q4 加权平均股数不超过 105M 且当年 ATM 净发行低于 200M 美元
     status: pending
     check_at: 2028-02
+  - id: segment_gm_disclosed
+    description: 反向证伪——公司首次披露分部（CATV vs 数据中心）毛利率
+    status: pending
+    check_at: 2027-02
+
+retired_kill_criteria:
+  - id: margin_opex_crossover
+    description: 非 GAAP 毛利率与 opex 率之差连续两季低于 3pp（v3 的 M5 主判据）
+    retired_at: 2026-11-20
+    reason: >-
+      ① 该判据在计算时就混了口径（非 GAAP 毛利率 vs GAAP opex 率）；② 即使口径正确，它也会随收入放大机械自动解除
+      ——分母变大、费用按美元增长，差值必然张开。**一个会自动愈合的 kill 不是证据，是设计缺陷。**
 
 signposts:
-  - date: 2026-11-04
-    event: >-
-      Q3'26 财报与 Q4 指引（第一个决策点）。v2 追加要求：须把 FY2026 年底出口毛利率（CEO 已给 32-33%）
-      与 FY2027 稳态毛利率分开听——v1 把这两个数混用过
-    bull_signal: 收入达指引上限 290M + 800G 环比接近 5 倍兑现 + Q4 指引不低于 450M
-    bear_signal: 收入落指引下半 + Q4 指引低于 400M 或拒绝给指引 + 营业利润指引仍缺席
-    triggered: null
-  - date: 2026-11-04
-    event: 第三大客户集中度首查（K9 · 2026Q2 为 24%，一年前仅 6%）
-    bull_signal: 占比稳定，或出现第二家分散集中度
-    bear_signal: 占比回落 5pp 以上且收入同比增速同步降档 → FY2018 剧本重演
-    triggered: null
-  - date: 2026-11-10
-    event: USTR 301 排除清单到期
-    bull_signal: 排除延续或扩大且覆盖光模块
-    bear_signal: 到期不续，对中国制造占 42.8% 的成本结构形成压力
+  - date: 2027-01
+    event: 第二个超大规模长约是否签署（CEO 称窗口数周内、可能大 5 倍）
+    bull_signal: 签署且规模不低于第一份的 3 倍
+    bear_signal: 久拖不签，或条款含更大价格让步
     triggered: null
   - date: 2026-12
-    event: FCC 拟禁进口新型号中国光模块的规则是否正式发布
-    bull_signal: 发布且覆盖面广，非中国产能溢价扩大
-    bear_signal: 搁置或仅限新型号；且本案自身 42.8% 收入为中国制造，未必净受益
+    event: $550M ATM 的发行节奏与均价（公司是持续边际卖方）
+    bull_signal: 极少动用，或动用后股价企稳
+    bear_signal: 快速动用 → 供给压制延续，价格越低同样金额发越多股
     triggered: null
   - date: 2027-01
-    event: 1.6T 第二家超大厂认证与月出货口径
-    bull_signal: 认证不少于 2 家且月出货不低于 3 万只
-    bear_signal: 仍只 1 家且 Q4 只做到 70-80M
+    event: 1.6T 月出货口径 + DSP 供给改善确认（CFO 称 2027Q1 显著改善）
+    bull_signal: 月出货不低于 3 万只
+    bear_signal: 仍在 $50-70M/季 水平
     triggered: null
   - date: 2027-01-15
-    event: 2030 转债赎回权可行使日（触发价 56.30 已被突破）
-    bull_signal: 公司逼转，2.886M 股稀释一次性确定化且债务从表内消除
-    bear_signal: 未行使，转股权（公允价与账面价差约 316M 美元）继续留在债主手上；股价若跌回 56.30 以下则该窗口关闭
-    triggered: null
-  - date: 2026-11
-    event: 同业估值倍数带季度监测（假设 4 唯一的可观测代理）
-    bull_signal: 倍数带维持或扩张（当前旭创 PE 49.53、新易盛 43.48、Coherent 66.19，而现价只要求 21.8x）
-    bear_signal: 同业 PE 中位数跌破 30 倍，或旭创毛利率见顶回落，整个板块估值降档
+    event: 2030 转债赎回权可行使日（转换价 $43.31、赎回触发价 $56.30）
+    bull_signal: 股价站上 $56.30，逼转，$124.9M 债务从表内消除
+    bear_signal: 股价在 $43.31 之下 → 转股权归零，须现金偿还（**现价 $39.46 已低 8.9%**）
     triggered: null
   - date: 2027-02
-    event: Q4'26 财报（假设 1 主判决，最关键决策点）
-    bull_signal: Q4 不低于 480M + 非 GAAP 毛利率不低于 31% + 股数不超过 100M
-    bear_signal: Q4 低于 400M 或非 GAAP 毛利率低于 29%
+    event: Q4'26 财报（**全部判据的第一现场**：opm_below_7 / q4_2026_revenue_miss / opm_above_12 起点）
+    bull_signal: Q4 ≥$420M + 非 GAAP 营业利润率 ≥10% + 股数 ≤105M
+    bear_signal: Q4 <$385M 或 非 GAAP 营业利润率 <7%
     triggered: null
   - date: 2027-08
-    event: 2027H1 非 GAAP 毛利率 × 营业利润率轨迹（分歧 1 与命门 M5 的裁决 · v2 加装营业利润率）
-    bull_signal: 连续两季毛利率不低于 35% 且营业利润率不低于 10%
-    bear_signal: 连续两季毛利率不高于 31%；或毛利率 32-34% 而营业利润率低于 8%
+    event: 2027H1 非 GAAP 营业利润率轨迹（M7 最终裁决）
+    bull_signal: 连续两季 ≥12%
+    bear_signal: 任一季 <7%，或 opex 率 ≥20%
+    triggered: null
+  - date: 2026-12
+    event: （噪音澄清）AAOX / AAOG 杠杆 ETF 反向拆股 —— 与 AAOI 本身无关
+    bull_signal: null
+    bear_signal: null
     triggered: null
   - date: 2027-12
-    event: 行业供需缺口是否如 LightCounting 预期消除
-    bull_signal: 缺口延续，或卡口迁移到 AAOI 有优势的环节（组装/认证/封装）
-    bear_signal: 缺口消除 + 价格加速下跌（2019/2022 的历史机制，约每三年一轮）
+    event: 行业供需缺口是否如 LightCounting 预期在 2026 年底消除
+    bull_signal: 缺口延续，或卡口迁移到 AAOI 有优势的环节
+    bear_signal: 缺口消除 + 价格加速下跌（约每三年一轮）
     triggered: null
 
 cluster_tags: [ai-compute, optical-networking, us-hardware]
@@ -225,93 +357,119 @@ chain_links:
   r4_anchors_r2: true
   r6_takes_r4_ev: true
   r5_has_kill_signpost: true
+  r4_r5_consistency: >-
+    四档 EPS 情景的营业利润率全部由「毛利率 − opex率（美元$/收入）」算出，与环⑤ 的 kill 判据 opm_below_7 /
+    opex_ratio_stuck_20 完全同口径。v3 的 margin_opex_crossover 已撤销（会机械自动解除）。
 
 honest_gaps:
+  - ring: 4
+    kind: methodology
+    priority: P0
+    note: >-
+      **⚠️ v4 的两处自身缺陷（05-critic 第 2 轮查出，已修但须读者知情）**：
+      ① 「市场只给 11.9x」是**循环论证**——11.9x = $39.46 ÷ 我的 EPS $3.31，是我算的，不是市场公布的。
+      不能据此说"市场比我悲观"。已改为「盈利预测分歧（13.2% vs 8-11%），不是倍数分歧」。
+      ② **单轴敏感性表系统性偏乐观**——「Base 收入 $2.40B」只改一档，四档同降 11% 时 EV 是 $42.77（+8.4%）而非 $50.83（+28.8%）。
+      已补 joint_stress 多轴表。
   - ring: 1
     kind: data-missing
     priority: P0
     note: >-
-      分段毛利率（CATV 硬件 vs datacom 模块）从未披露——**v2 新增且为全案最要紧的缺口**。命门 M1「代工位」
-      的唯一定量核心是「AAOI 27.72% vs 旭创 46.59%」，但 AAOI 含 53.8% CATV 硬件而旭创是纯 datacom，
-      苹果比橘子；18.9pp 差额里有多少来自代工位、多少来自业务混合无法拆开。已攻两轮（04 收料 + 05 critic 补料）
-      仍不存在，非收料覆盖度问题。**M1 置信度已因此从中高下调到中，且在此数拿到前不得回升。** 替代承重路径
-      已建立（同一家公司九年纵向分部序列），并踢 07-drilldown（P0）
-  - ring: 2
+      **K10**：Q3'26 毛利率 miss 的官方归因与另一事实方向不兼容——800G 从 $12.8M 冲到 $47.5M（近 4 倍），
+      若 800G 真如 CEO 所称"毛利率远高于其他产品"，本应拉动毛利率上行。**当前 0 条已登记证据。**
+      另注：v3 曾把 Q2'25 的 30.4% 当作 Q3'25 的同比基数（应为 31.0%），已修，实际同比降幅是 2.3pp 不是 1.7pp。
+  - ring: 1
     kind: data-missing
     priority: P0
-    note: 已认证产能（qualified capacity）从未披露，导致利用率只能用名义产能倒推，且分子依赖 ASP 假设
-  - ring: 2
+    note: >-
+      分段毛利率从未披露，已攻三轮，判定公开永久不可得。M1「代工位」的定量核心仍是混品对比。
+  - ring: 3
+    kind: data-missing
+    priority: P0
+    note: >-
+      **K11**：长约的价格上限与递减幅度未量化。该让价幅度直接决定"强多"档 20.4% 营业利润率的可达性。
+      **当前 0 条已登记证据。**
+  - ring: 3
+    kind: data-missing
+    priority: P0
+    note: >-
+      融资缺口的真实规模未解：9M capex $702.1M（年化约 $936M），Q3 常规 run-rate 年化约 $1.43B，
+      可用资金 $1.17B。**反方观点（未证伪）**：稀释可能是结构性的而非一次性的——若 2027 年内两轮 ATM，
+      年末股数 135M+，Base EPS 降到约 $2.6 → 16x 下 $42、12x 下 $32。
+  - ring: 4
     kind: training-estimate
     priority: P0
-    note: 分速率出货只数与 ASP 从未披露，ASP 取 300-604 美元区间（同业口径与管理层长期目标隐含），误差可达一倍
-  - ring: 1
+    note: >-
+      **v4 最大的单一风险：opex 美元路径。** Base 假设 FY2027 平均 $120M/季。
+      经一手数验证：该值 = FY2026 退出速率 $80M/季 × 观测同比增速 1.50，**未假设去杠杆加速**；
+      相对收入 +165%，opex 增速/收入增速 0.30，低于观测 Q3 YoY 比值 0.40。
+      但反方指出：德州新厂 + 台湾扩产 + 1.6T NPI 同时推进，R&D/G&A 可能涨更快。**已用 ×1.10 / ×1.25 压力档对冲。**
+  - ring: 2
     kind: data-missing
+    priority: P0
+    note: >-
+      已认证产能（qualified capacity）从未披露；分速率出货只数与 ASP 亦未披露。
+  - ring: 2
+    kind: training-estimate
     priority: P1
     note: >-
-      2026Q2 第三大客户（占收入 24%，一年前仅 6%）身份未披露，模型对该结构变化无解释力。
-      **v2 已从「盲点」升格为风险 K9 并配 kill `third_customer_concentration_break`**，因为
-      FY2017-2019 崩塌的两个死因之一正是单一大客户抽单（mat-41683c）
+      终值倍数 16x 为判断值。同业前瞻 PE：COHR 21x / FN 27x / LITE 44x / 硬件中位 21x / EMS 13-22x。
+      **16x 是 v4 期望回报的约 1/3 来源，且是唯一没有一手证据支撑的输入。**
   - ring: 1
     kind: data-missing
     priority: P1
-    note: >-
-      FY2020 / FY2021 数据中心分部收入与毛利率未取，九年弧线中间有两年空档。
-      **这是所有缺口里唯一确定可解且成本极低的一条**——拉 FY2021 10-K 一份文件即可补齐两年。已踢 07-drilldown（P1）
+    note: 自有激光 fab 自供率未量化，管理层被直问后回避。
   - ring: 1
     kind: data-missing
     priority: P1
-    note: 自有激光 fab 的自供率具体数字从未量化，管理层被直问后回避；激光业务 55-65% 毛利率对合并毛利率的贡献无法计算
+    note: FY2020 / FY2021 数据中心分部数据未取（一份 FY2021 10-K 可补齐）。
   - ring: 3
     kind: data-missing
     priority: P1
-    note: 无 backlog 与剩余履约义务披露（所有合同期限不超过一年），管理层口述的 200M+ 在手订单无法从财报核对
+    note: 无 backlog 与剩余履约义务披露；管理层口述的 $400-450M 1.6T 在手订单无法从财报核对。
   - ring: 5
     kind: training-estimate
     priority: P2
-    note: >-
-      镜鉴 1（FY2017-2019）的经营侧已在 v2 全部一手化（mat-41683c：收入与分部毛利率序列），
-      但**股价峰谷幅度约 −90% 仍为训练知识级回忆**（10-K 不含股价序列）。**不作为任何情景的定价输入**
-      （Bear 用 30-42.5 美元，远高于按该幅度机械外推的结果）
-  - ring: 4
-    kind: method-risk
-    priority: P1
-    note: >-
-      **v2 新增（方法论）**：critic 在 v1 查出四处表内算术与自身参数不符（弱空档 62 应为 42.5、模型 B 每股表
-      高估约 60%、Q2 数据中心 82M 应为 107.6M、EV 两口径并列未说明取哪个），**且四处方向一致地压低公允值**。
-      这不是随机错误的分布形状，没有理由认为未被查到的地方没有同向偏差。v2 的每个公允值已用脚本重算并保留可复现输出
+    note: 镜鉴 1/2 的股价峰谷幅度（约 −90% / −70%）仍为训练知识级回忆，**不作任何定价输入**。
 
 market_implied:
   metric: implied_fy2027_net_margin
-  value: 14.80
+  value: 8.20
   basis: >-
-    干净口径 $381M ÷ $2,574M（Simply Wall St 自洽口径，5 源交叉之一）。v1 的 15.52% 是拿街上 EPS ×
-    公司自己的 92.8M 股本指引倒推的，把股数分歧折叠进了毛利率分歧。反推街上自己的股本假设是 78.2-82.8M，
-    **低于公司 Q3 指引的 92.8M，甚至低于 2026-06-30 期末流通股 84.386M**
-  consensus_fy2027_eps: 4.75
-  consensus_fy2027_eps_detail: 中位 4.735 / 均值 4.800 / 区间 4.18-5.55（5 源：Chartmill、Yahoo、WSJ、Simply Wall St、Barchart）
-  consensus_fy2027_revenue_busd: 2.60
-  current_forward_pe: 21.8
+    $39.46 锚价 → 市值 $3.582B（90.77M 股）。按 16x 前瞻 PE 反推需净利 $223.9M；在 FY2027 收入 $2.70B 下
+    隐含净利率 **8.2%**（14x 口径 9.4%；20x 口径 6.6%）。
+    **v2 时市场在 $103.39 要求 14.80%，v3 在 $45.22 要求 9.50%，v4 在 $39.46 只要求 8.20%——门槛降了 6.6pp。**
+  implied_fy2027_revenue_busd: 2.70
+  current_forward_pe: 11.90
+  current_forward_pe_basis: >-
+    $39.46 ÷ 我的 Base EPS $3.31 = 11.9x。**关键：市场现价隐含的倍数（11.9x）低于我用的 16x**——
+    与 v2/v3 的方向相反。(若用街上 96-100M 股口径，隐含倍数约 10.6-11.1x，更低。)
+  current_ps: 4.79
+  current_ps_basis: $39.46 × 90.77M ÷ 747.2M
 
 my_vs_market_delta:
   metric: implied_fy2027_net_margin
-  my_value: 13.0
-  delta: "-1.8pp"
-  direction: short
+  my_value: 13.2
+  delta: "+5.0pp"
+  direction: long
   basis: >-
-    v1 记的是 12.0% / −3.5pp。v2 两处修正：① 我的净利率从 12.0% 上修到 13.0%，因为 FY2019 10-K 证明
-    这家公司在上一个世代的高点做到过 43.50% 分部毛利率，v1 隐含的「结构性天花板 32%」缺一手依据；
-    ② 市场口径改用干净的 14.80%。**「终值倍数」这条 v1 的第三条 delta 已被判定不成立且方向相反**——
-    现价只隐含 21.8x，低于我 Base 用的 23x，倍数因此是看多来源而非看空来源。
-    **股数 delta（我 96-100M vs 街上 78-83M）不再单独乘一遍**，因为它与净利率 delta 在 v1 的算法里
-    存在重复计价；v2 只把它作为定性风险提示与 Bear/Base 的股数输入
+    v2 是我判 13.0% vs 市场 14.80%，delta −1.8pp（看空）；v3 是市场 9.5% vs 我 10.1%，delta +0.6pp（接近零）；
+    **v4 是市场 8.2% vs 我 13.2%，delta +5.0pp。**
+    这 +5.0pp 几乎全部来自 opex 口径修正。**我同时更保守地给了股数（108M vs 街上 96-100M），
+    该保守项抵掉约 1.5pp——净 edge 约 +3.5pp。**
+    见 expected_value.decision_boundary：过门槛只需 m ≥ 11.71x，现价隐含 11.9x 已略高于此。
 
 thesis_link:
-  strength_score: 4.2
-  strength_score_v1: 3.0
-  stance: 观望（现价落在观望区上沿，不建仓；已持有者可持不加）；不做空
+  strength_score: 6.5
+  strength_score_v3: 5.4
+  strength_score_v2: 4.2
+  stance: 标准买入（分批建仓，上限 3%）；Q4 财报前最多 1.5%
   confidence: 中
   core_question: >-
-    命门已从「32-40% 毛利率做不到」改为「做到了守不住」：FY2017 数据中心分部毛利率 43.50%，三年掉到
-    24.20%，八年后（FY2025）收入只多 19.2%（CAGR 2.2%）而高点毛利率低 13.5pp。观测量必须是
-    毛利率 × 营业利润率（FY2019 教训：GM 还有 24.2% 时营业利润已深亏）
-  see_also: [thesis_v2.md, decomposition_v2.md, "outputs/05-critic-review.md"]
+    **营业利润率 = 毛利率 − (opex 美元 ÷ 收入)。** v3 把 opex 当比率外推（22%）得到 9.5% 营业利润率，
+    并据此论证"卖得越多亏得越多"。回 10-Q 核实：v3 那句"毛利率 28.7% ≈ opex 率 28.7% = 0pp"是拿
+    **非 GAAP 毛利率**去比 **GAAP opex 率**；同口径下 Q3'26 非 GAAP 营业利润率是 **+2.67%（+$719.7 万）**。
+    **Q4 指引反推的隐含营业利润率是 10-12%，已经高于 v3 给 FY2027 的 9.5%。**
+    所以真正的问题不是"毛利率守不守得住"，而是**"opex 美元会不会比收入长得慢"**——这在 2027-02 的
+    Q4 财报里就能回答（≥10% 确认 / <7% 证伪）。
+  see_also: [thesis_v4.md, decomposition_v4.md, "outputs/05-critic-review.md"]

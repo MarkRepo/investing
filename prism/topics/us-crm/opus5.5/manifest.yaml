@@ -1,0 +1,2226 @@
+slug: us-crm
+variant: opus5.5
+updated: '2026-11-24T14:44:55.818549+00:00'
+materials:
+- id: mat-1344ea
+  filename: 2026-09-23_salesforce-delivers-record-second-quarter-fiscal-2.md
+  source_type: web-search
+  added: '2026-09-23T13:34:10.710192+00:00'
+  processed: true
+  notes: query='Salesforce Q2 fiscal 2027 results revenue cRPO guidance September
+    2026' | query='Salesforce Q2 fiscal 2027 results revenue cRPO guidance September
+    2026' | 待用户确认 | query='Salesforce Informatica acquisition revenue contribution
+    organic growth 2026'
+  mineru_state: not_needed
+  addresses:
+  - K3
+  - K4
+  - K5
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: Salesforce subscription gross margin decline generative AI hosting costs
+      Agentforce inference fiscal 2027
+    url: https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Second-Quarter-Fiscal-2027-Results/default.aspx
+    domain: investor.salesforce.com
+    domain_tier: whitelist
+    searched_at: '2026-09-24T13:31:28.324459+00:00'
+    stale_at: '2026-10-24T13:31:28.324459+00:00'
+    expire_at: '2026-12-23T13:31:28.324459+00:00'
+    triggered_by: 04-synth
+    prev_queries:
+    - Salesforce Informatica acquisition revenue contribution organic growth 2026
+- id: mat-22bafa
+  filename: 2026-09-23_salesforce-s-q2-earnings-beat-by-a-mile-the-guidan.md
+  source_type: web-search
+  added: '2026-09-23T13:34:10.719022+00:00'
+  processed: false
+  notes: query='Salesforce Q2 fiscal 2027 results revenue cRPO guidance September
+    2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Salesforce Q2 fiscal 2027 results revenue cRPO guidance September 2026
+    url: https://www.tikr.com/blog/salesforces-q2-earnings-beat-by-a-mile-the-guidance-raise-might-matter-more
+    domain: tikr.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:34:10.717834+00:00'
+    stale_at: '2026-10-23T13:34:10.717834+00:00'
+    expire_at: '2026-12-22T13:34:10.717834+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-beb137
+  filename: 2026-09-23_salesforce-delivers-record-fourth-quarter-fiscal-2.md
+  source_type: web-search
+  added: '2026-09-23T13:34:10.725781+00:00'
+  processed: false
+  notes: query='Salesforce fiscal 2026 fourth quarter results full year revenue free
+    cash flow fiscal 2027 guidance' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Salesforce fiscal 2026 fourth quarter results full year revenue free cash
+      flow fiscal 2027 guidance
+    url: https://www.salesforce.com/news/press-releases/2026/02/25/fy26-q4-earnings
+    domain: salesforce.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:34:10.724329+00:00'
+    stale_at: '2026-10-23T13:34:10.724329+00:00'
+    expire_at: '2026-12-22T13:34:10.724329+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-445c57
+  filename: 2026-09-23_salesforce-delivers-record-third-quarter-fiscal-20.md
+  source_type: web-search
+  added: '2026-09-23T13:34:10.731232+00:00'
+  processed: false
+  notes: query='Salesforce Agentforce ARR paid deals Data Cloud 2026 quarter'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: Salesforce Agentforce ARR paid deals Data Cloud 2026 quarter
+    url: https://investor.salesforce.com/news/news-details/2025/Salesforce-Delivers-Record-Third-Quarter-Fiscal-2026-Results-Driven-by-Agentforce--Data-360/default.aspx
+    domain: investor.salesforce.com
+    domain_tier: whitelist
+    searched_at: '2026-09-23T13:34:10.729378+00:00'
+    stale_at: '2026-10-23T13:34:10.729378+00:00'
+    expire_at: '2026-12-22T13:34:10.729378+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-2ccf72
+  filename: 2026-09-23_salesforce-q3-fy-2026-ai-agents-data-360-lift-book.md
+  source_type: web-search
+  added: '2026-09-23T13:34:10.738276+00:00'
+  processed: false
+  notes: query='Salesforce Agentforce ARR paid deals Data Cloud 2026 quarter' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Salesforce Agentforce ARR paid deals Data Cloud 2026 quarter
+    url: https://futurumgroup.com/insights/salesforce-q3-fy-2026-ai-agents-data-360-lift-bookings-and-fy26-outlook
+    domain: futurumgroup.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:34:10.736050+00:00'
+    stale_at: '2026-10-23T13:34:10.736050+00:00'
+    expire_at: '2026-12-22T13:34:10.736050+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-c38e76
+  filename: 2026-09-23_salesforce-avoids-q3-danger-zone-with-explosive.md
+  source_type: web-search
+  added: '2026-09-23T13:34:10.746459+00:00'
+  processed: false
+  notes: query='Salesforce Agentforce ARR paid deals Data Cloud 2026 quarter' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Salesforce Agentforce ARR paid deals Data Cloud 2026 quarter
+    url: https://www.salesforceben.com/salesforce-avoids-q3-danger-zone-with-explosive-agentforce-momentum
+    domain: salesforceben.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:34:10.743608+00:00'
+    stale_at: '2026-10-23T13:34:10.743608+00:00'
+    expire_at: '2026-12-22T13:34:10.743608+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-bd5ee6
+  filename: 2026-09-23_us-software-stocks-slammed-on-mounting-fears-over-.md
+  source_type: web-search
+  added: '2026-09-23T13:34:10.754912+00:00'
+  processed: false
+  notes: query='Salesforce stock 2026 decline AI disruption software selloff valuation'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: Salesforce stock 2026 decline AI disruption software selloff valuation
+    url: https://www.reuters.com/business/us-software-stocks-stabilize-after-bruising-selloff-ai-disruption-fears-2026-02-05
+    domain: reuters.com
+    domain_tier: whitelist
+    searched_at: '2026-09-23T13:34:10.751926+00:00'
+    stale_at: '2026-10-23T13:34:10.751926+00:00'
+    expire_at: '2026-12-22T13:34:10.751926+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-849ebc
+  filename: 2026-09-23_marc-benioff-says-wall-street-s-fears-that-ai-will.md
+  source_type: web-search
+  added: '2026-09-23T13:34:10.765615+00:00'
+  processed: false
+  notes: query='Salesforce stock 2026 decline AI disruption software selloff valuation'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Salesforce stock 2026 decline AI disruption software selloff valuation
+    url: https://finance.yahoo.com/markets/stocks/articles/marc-benioff-says-wall-streets-062000502.html
+    domain: finance.yahoo.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:34:10.761893+00:00'
+    stale_at: '2026-10-23T13:34:10.761893+00:00'
+    expire_at: '2026-12-22T13:34:10.761893+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-a45161
+  filename: 2026-09-23_salesforce-sell-off-leaves-valuation-near-historic.md
+  source_type: web-search
+  added: '2026-09-23T13:34:10.776976+00:00'
+  processed: false
+  notes: query='Salesforce stock 2026 decline AI disruption software selloff valuation'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Salesforce stock 2026 decline AI disruption software selloff valuation
+    url: https://www.investing.com/analysis/salesforce-selloff-leaves-valuation-near-historic-lows-despite-growth-200679067
+    domain: investing.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:34:10.772997+00:00'
+    stale_at: '2026-10-23T13:34:10.772997+00:00'
+    expire_at: '2026-12-22T13:34:10.772997+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-1d13b8
+  filename: 2026-09-23_the-2026-software-stock-sell-off-ai-disruption-fea.md
+  source_type: web-search
+  added: '2026-09-23T13:34:10.789780+00:00'
+  processed: false
+  notes: query='Salesforce stock 2026 decline AI disruption software selloff valuation'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Salesforce stock 2026 decline AI disruption software selloff valuation
+    url: https://www.fool.com/investing/2026/02/18/the-2026-software-stock-sell-off-ai-disruption-fea
+    domain: fool.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:34:10.785150+00:00'
+    stale_at: '2026-10-23T13:34:10.785150+00:00'
+    expire_at: '2026-12-22T13:34:10.785150+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-e57230
+  filename: 2026-09-23_salesforce-com-inc---salesforce-announces-new-fy30.md
+  source_type: web-search
+  added: '2026-09-23T13:34:10.804014+00:00'
+  processed: false
+  notes: query='Salesforce FY30 60 billion revenue target reaffirm 2026'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: Salesforce FY30 60 billion revenue target reaffirm 2026
+    url: https://investor.salesforce.com/news/news-details/2025/Salesforce-Announces-New-FY30-Revenue-Target-of-60B-10-Organic-FY26-FY30-CAGR/default.aspx
+    domain: investor.salesforce.com
+    domain_tier: whitelist
+    searched_at: '2026-09-23T13:34:10.798811+00:00'
+    stale_at: '2026-10-23T13:34:10.798811+00:00'
+    expire_at: '2026-12-22T13:34:10.798811+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-b002c4
+  filename: 2026-09-23_salesforce-issues-revenue-target-of-over-63-billio.md
+  source_type: web-search
+  added: '2026-09-23T13:34:10.818389+00:00'
+  processed: false
+  notes: query='Salesforce FY30 60 billion revenue target reaffirm 2026'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: Salesforce Dreamforce 2026 investor day FY30 63 billion organic growth
+      margin targets
+    url: https://www.cnbc.com/2026/09/16/salesforce-issues-revenue-target-of-63-billion-for-fiscal-2030.html
+    domain: cnbc.com
+    domain_tier: whitelist
+    searched_at: '2026-09-23T13:35:49.054623+00:00'
+    stale_at: '2026-10-23T13:35:49.054623+00:00'
+    expire_at: '2026-12-22T13:35:49.054623+00:00'
+    triggered_by: 00-prescan
+    prev_queries:
+    - Salesforce FY30 60 billion revenue target reaffirm 2026
+- id: mat-ce2536
+  filename: 2026-09-23_salesforce-targets-63b-revenue-by-fy30-while-expan.md
+  source_type: web-search
+  added: '2026-09-23T13:34:10.833413+00:00'
+  processed: false
+  notes: query='Salesforce FY30 60 billion revenue target reaffirm 2026'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: Salesforce FY30 60 billion revenue target reaffirm 2026
+    url: https://seekingalpha.com/news/4557433-salesforce-targets-63b-revenue-by-fy30-while-expanding-agentforce-and-50b-buyback
+    domain: seekingalpha.com
+    domain_tier: whitelist
+    searched_at: '2026-09-23T13:34:10.827313+00:00'
+    stale_at: '2026-10-23T13:34:10.827313+00:00'
+    expire_at: '2026-12-22T13:34:10.827313+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-e78e20
+  filename: 2026-09-23_pdf-salesforce-delivers-record-fourth-quarter-fisc.md
+  source_type: web-search
+  added: '2026-09-23T13:34:10.853120+00:00'
+  processed: false
+  notes: query='Salesforce FY30 60 billion revenue target reaffirm 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Salesforce FY30 60 billion revenue target reaffirm 2026
+    url: https://s205.q4cdn.com/626266368/files/doc_financials/2026/q4/CRM-Q4-FY26-Earnings-Press-Release.pdf
+    domain: s205.q4cdn.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:34:10.847060+00:00'
+    stale_at: '2026-10-23T13:34:10.847060+00:00'
+    expire_at: '2026-12-22T13:34:10.847060+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-bb34f1
+  filename: 2026-09-23_salesforce-com-inc---salesforce-commences-largest-.md
+  source_type: web-search
+  added: '2026-09-23T13:34:10.873986+00:00'
+  processed: false
+  notes: query='Salesforce share buyback 2026 accelerated share repurchase dividend
+    increase'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: Salesforce share buyback 2026 accelerated share repurchase dividend increase
+    url: https://investor.salesforce.com/news/news-details/2026/Salesforce-Commences-Largest-Ever-25-Billion-Accelerated-Share-Repurchase/default.aspx
+    domain: investor.salesforce.com
+    domain_tier: whitelist
+    searched_at: '2026-09-23T13:34:10.866676+00:00'
+    stale_at: '2026-10-23T13:34:10.866676+00:00'
+    expire_at: '2026-12-22T13:34:10.866676+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-d139f8
+  filename: 2026-09-23_salesforce-turbocharges-25-billion-stock-buying-sp.md
+  source_type: web-search
+  added: '2026-09-23T13:34:10.894739+00:00'
+  processed: false
+  notes: query='Salesforce share buyback 2026 accelerated share repurchase dividend
+    increase' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Salesforce share buyback 2026 accelerated share repurchase dividend increase
+    url: https://fortune.com/2026/05/27/salesforce-turbocharges-25-billion-stock-buying-spree-with-debt-cuts-cash-flow-guidance-in-half
+    domain: fortune.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:34:10.886316+00:00'
+    stale_at: '2026-10-23T13:34:10.886316+00:00'
+    expire_at: '2026-12-22T13:34:10.886316+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-7f62a5
+  filename: 2026-09-23_salesforce-completes-acquisition-of-informatica.md
+  source_type: web-search
+  added: '2026-09-23T13:34:10.918476+00:00'
+  processed: false
+  notes: query='Salesforce Informatica acquisition revenue contribution organic growth
+    2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Salesforce Informatica acquisition revenue contribution organic growth
+      2026
+    url: https://www.informatica.com/about-us/news/news-releases/2025/11/20251118-salesforce-completes-acquisition-of-informatica.html
+    domain: informatica.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:34:10.910790+00:00'
+    stale_at: '2026-10-23T13:34:10.910790+00:00'
+    expire_at: '2026-12-22T13:34:10.910790+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-8dc946
+  filename: 2026-09-23_salesforce-now-has-3-pricing-models-for-agentforce.md
+  source_type: web-search
+  added: '2026-09-23T13:34:10.968176+00:00'
+  processed: false
+  notes: query='Salesforce seat compression AI agents per-user pricing change 2026'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Salesforce seat compression AI agents per-user pricing change 2026
+    url: https://www.saastr.com/salesforce-now-has-3-pricing-models-for-agentforce-and-maybe-right-now-thats-the-way-to-do-it
+    domain: saastr.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:34:10.958796+00:00'
+    stale_at: '2026-10-23T13:34:10.958796+00:00'
+    expire_at: '2026-12-22T13:34:10.958796+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-0930de
+  filename: 2026-09-23_marc-benioff-gets-a-new-operating-chief-as-salesfo.md
+  source_type: web-search
+  added: '2026-09-23T13:34:10.994422+00:00'
+  processed: false
+  notes: query='Salesforce executive changes 2026 CFO Benioff succession'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: Salesforce executive changes 2026 CFO Benioff succession
+    url: https://www.cnbc.com/2026/08/05/marc-benioff-gets-a-new-coo-as-salesforce-promotes-miguel-milano-.html
+    domain: cnbc.com
+    domain_tier: whitelist
+    searched_at: '2026-09-23T13:34:10.986452+00:00'
+    stale_at: '2026-10-23T13:34:10.986452+00:00'
+    expire_at: '2026-12-22T13:34:10.986452+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-ac0cb0
+  filename: 2026-09-23_marc-benioff-shakes-up-salesforce-s-top-ranks-read.md
+  source_type: web-search
+  added: '2026-09-23T13:34:11.018145+00:00'
+  processed: false
+  notes: query='Salesforce executive changes 2026 CFO Benioff succession' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Salesforce executive changes 2026 CFO Benioff succession
+    url: https://www.businessinsider.com/marc-benioff-shakes-up-salesforce-top-ranks-2023-6
+    domain: businessinsider.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:34:11.009980+00:00'
+    stale_at: '2026-10-23T13:34:11.009980+00:00'
+    expire_at: '2026-12-22T13:34:11.009980+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-ab096a
+  filename: 2026-09-23_agents-of-change---salesforce-s-new-top-team-for-t.md
+  source_type: web-search
+  added: '2026-09-23T13:34:11.045515+00:00'
+  processed: false
+  notes: query='Salesforce executive changes 2026 CFO Benioff succession' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Salesforce executive changes 2026 CFO Benioff succession
+    url: https://diginomica.com/agents-change-salesforces-new-top-team-agentforce-era
+    domain: diginomica.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:34:11.036144+00:00'
+    stale_at: '2026-10-23T13:34:11.036144+00:00'
+    expire_at: '2026-12-22T13:34:11.036144+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-362c65
+  filename: 2026-09-23_salesforce-crm-stock-forecast-analyst-price-target.md
+  source_type: web-search
+  added: '2026-09-23T13:34:11.074298+00:00'
+  processed: true
+  notes: query='Salesforce analyst price target consensus EPS fiscal 2027 fiscal 2028'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.7
+  search_meta:
+    query: Salesforce analyst estimates fiscal 2028 EPS revenue free cash flow consensus
+      price target
+    url: https://stockanalysis.com/stocks/crm/forecast
+    domain: stockanalysis.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:43:43.529658+00:00'
+    stale_at: '2026-10-23T13:43:43.529658+00:00'
+    expire_at: '2026-12-22T13:43:43.529658+00:00'
+    triggered_by: 00-deep-fetch
+    prev_queries:
+    - Salesforce analyst price target consensus EPS fiscal 2027 fiscal 2028
+  rings:
+  - consensus
+- id: mat-f9544e
+  filename: 2026-09-23_salesforce-inc-target-price-consensus-and-analysts.md
+  source_type: web-search
+  added: '2026-09-23T13:34:11.100857+00:00'
+  processed: false
+  notes: query='Salesforce analyst price target consensus EPS fiscal 2027 fiscal 2028'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.7
+  search_meta:
+    query: Salesforce analyst price target consensus EPS fiscal 2027 fiscal 2028
+    url: https://www.marketscreener.com/quote/stock/SALESFORCE-INC-12180/consensus
+    domain: marketscreener.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:34:11.091624+00:00'
+    stale_at: '2026-10-23T13:34:11.091624+00:00'
+    expire_at: '2026-12-22T13:34:11.091624+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - consensus
+- id: mat-a4f6aa
+  filename: 2026-09-23_salesforce-ceo-marc-benioff-says-ai-cut-4-000-cust.md
+  source_type: web-search
+  added: '2026-09-23T13:34:11.132749+00:00'
+  processed: false
+  notes: query='Salesforce layoffs headcount 2026 AI customer support agents' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Salesforce layoffs headcount 2026 AI customer support agents
+    url: https://fortune.com/2025/09/02/salesforce-ceo-billionaire-marc-benioff-ai-agents-jobs-layoffs-customer-service-sales
+    domain: fortune.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:34:11.120096+00:00'
+    stale_at: '2026-10-23T13:34:11.120096+00:00'
+    expire_at: '2026-12-22T13:34:11.120096+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-5709d1
+  filename: 2026-09-23_salesforce-layoffs-hit-agentforce-mulesoft-marketi.md
+  source_type: web-search
+  added: '2026-09-23T13:34:11.159901+00:00'
+  processed: false
+  notes: query='Salesforce layoffs headcount 2026 AI customer support agents' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Salesforce layoffs headcount 2026 AI customer support agents
+    url: https://qz.com/salesforce-layoffs-agentforce-mulesoft-marketing-cloud-061026
+    domain: qz.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:34:11.150107+00:00'
+    stale_at: '2026-10-23T13:34:11.150107+00:00'
+    expire_at: '2026-12-22T13:34:11.150107+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-a878cf
+  filename: 2026-09-23_15-8b-valuation-how-does-sierra-ai-make-money-in-2.md
+  source_type: web-search
+  added: '2026-09-23T13:34:11.192903+00:00'
+  processed: false
+  notes: query='Sierra AI Decagon customer service agents ARR valuation 2026 Salesforce
+    competition' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Sierra AI Decagon customer service agents ARR valuation 2026 Salesforce
+      competition
+    url: https://valueaddvc.com/blog/how-does-sierra-ai-make-money-outcome-based-pricing-enterprise-agents-and-the-business-model-breakdown
+    domain: valueaddvc.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:34:11.181980+00:00'
+    stale_at: '2026-10-23T13:34:11.181980+00:00'
+    expire_at: '2026-12-22T13:34:11.181980+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-aa0477
+  filename: 2026-09-23_what-the-saas-sell-off-got-wrong-about-salesforce-.md
+  source_type: web-search
+  added: '2026-09-23T13:35:48.643149+00:00'
+  processed: false
+  notes: query='Salesforce Agentforce seat-based SaaS AI disruption customers renewals
+    2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Salesforce Agentforce seat-based SaaS AI disruption customers renewals
+      2026
+    url: https://www.salesforceben.com/what-the-saas-sell-off-got-wrong-about-salesforce-ai-and-agentforce
+    domain: salesforceben.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:35:48.631104+00:00'
+    stale_at: '2026-10-23T13:35:48.631104+00:00'
+    expire_at: '2026-12-22T13:35:48.631104+00:00'
+    triggered_by: 00-prescan
+- id: mat-0b9350
+  filename: 2026-09-23_agentforce-bespoke-pricing-and-the-death-of-pay-pe.md
+  source_type: web-search
+  added: '2026-09-23T13:35:48.673518+00:00'
+  processed: false
+  notes: query='Salesforce Agentforce seat-based SaaS AI disruption customers renewals
+    2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Salesforce Agentforce seat-based SaaS AI disruption customers renewals
+      2026
+    url: https://www.salesforceben.com/agentforce-bespoke-pricing-and-the-death-of-pay-per-seat-our-talk-with-manny-medina
+    domain: salesforceben.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:35:48.662463+00:00'
+    stale_at: '2026-10-23T13:35:48.662463+00:00'
+    expire_at: '2026-12-22T13:35:48.662463+00:00'
+    triggered_by: 00-prescan
+- id: mat-846f38
+  filename: 2026-09-23_the-agentforce-illusion-salesforce-margin-compress.md
+  source_type: web-search
+  added: '2026-09-23T13:35:48.706685+00:00'
+  processed: false
+  notes: query='Salesforce Agentforce seat-based SaaS AI disruption customers renewals
+    2026'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: Salesforce Agentforce seat-based SaaS AI disruption customers renewals
+      2026
+    url: https://developmentcorporate.com/corporate-development/the-agentforce-illusion-salesforce-margin-compression-and-the-ma-death-of-seat-based-saas
+    domain: developmentcorporate.com
+    domain_tier: whitelist
+    searched_at: '2026-09-23T13:35:48.693010+00:00'
+    stale_at: '2026-10-23T13:35:48.693010+00:00'
+    expire_at: '2026-12-22T13:35:48.693010+00:00'
+    triggered_by: 00-prescan
+- id: mat-645576
+  filename: 2026-09-23_ai-saas-renewals-with-salesforce-agentforce-10k.md
+  source_type: web-search
+  added: '2026-09-23T13:35:48.741054+00:00'
+  processed: false
+  notes: query='Salesforce Agentforce seat-based SaaS AI disruption customers renewals
+    2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Salesforce Agentforce seat-based SaaS AI disruption customers renewals
+      2026
+    url: https://10kview.com/the-ai-era-is-reshaping-saas-renewals-is-your-business-ready
+    domain: 10kview.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:35:48.729052+00:00'
+    stale_at: '2026-10-23T13:35:48.729052+00:00'
+    expire_at: '2026-12-22T13:35:48.729052+00:00'
+    triggered_by: 00-prescan
+- id: mat-e9da5f
+  filename: 2026-09-23_salesforce-signs-definitive-agreement-to-acquire-f.md
+  source_type: web-search
+  added: '2026-09-23T13:35:48.777673+00:00'
+  processed: false
+  notes: query='Salesforce acquires Contentful Fin Intercom acquisition June 2026'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Salesforce acquires Contentful Fin Intercom acquisition June 2026
+    url: https://www.salesforce.com/news/press-releases/2026/06/15/salesforce-signs-definitive-agreement-to-acquire-fin
+    domain: salesforce.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:35:48.765907+00:00'
+    stale_at: '2026-10-23T13:35:48.765907+00:00'
+    expire_at: '2026-12-22T13:35:48.765907+00:00'
+    triggered_by: 00-prescan
+- id: mat-17daef
+  filename: 2026-09-23_salesforce-signs-definitive-agreement-to-acquire-c.md
+  source_type: web-search
+  added: '2026-09-23T13:35:48.812367+00:00'
+  processed: false
+  notes: query='Salesforce acquires Contentful Fin Intercom acquisition June 2026'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Salesforce acquires Contentful Fin Intercom acquisition June 2026
+    url: https://www.salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquire-contentful
+    domain: salesforce.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:35:48.800274+00:00'
+    stale_at: '2026-10-23T13:35:48.800274+00:00'
+    expire_at: '2026-12-22T13:35:48.800274+00:00'
+    triggered_by: 00-prescan
+- id: mat-74dbfc
+  filename: 2026-09-23_salesforce-acquires-fin-for-3-6-billion-constellat.md
+  source_type: web-search
+  added: '2026-09-23T13:35:48.847635+00:00'
+  processed: false
+  notes: query='Salesforce acquires Contentful Fin Intercom acquisition June 2026'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Salesforce acquires Contentful Fin Intercom acquisition June 2026
+    url: https://www.constellationr.com/insights/news/salesforce-acquires-fin-36-billion
+    domain: constellationr.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:35:48.834277+00:00'
+    stale_at: '2026-10-23T13:35:48.834277+00:00'
+    expire_at: '2026-12-22T13:35:48.834277+00:00'
+    triggered_by: 00-prescan
+- id: mat-d6324f
+  filename: 2026-09-23_salesforce-and-anthropic-announce-claudeforce.md
+  source_type: web-search
+  added: '2026-09-23T13:35:48.888302+00:00'
+  processed: false
+  notes: query='Salesforce Anthropic Claudeforce investment gain partnership' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Salesforce Anthropic Claudeforce investment gain partnership
+    url: https://www.salesforce.com/news/press-releases/2026/08/26/salesforce-and-anthropic-announce-claudeforce
+    domain: salesforce.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:35:48.874220+00:00'
+    stale_at: '2026-10-23T13:35:48.874220+00:00'
+    expire_at: '2026-12-22T13:35:48.874220+00:00'
+    triggered_by: 00-prescan
+- id: mat-4edd56
+  filename: 2026-09-23_behind-the-investment-anthropic-salesforce-venture.md
+  source_type: web-search
+  added: '2026-09-23T13:35:48.928810+00:00'
+  processed: false
+  notes: query='Salesforce Anthropic Claudeforce investment gain partnership' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Salesforce Anthropic Claudeforce investment gain partnership
+    url: https://salesforceventures.com/perspectives/behind-the-investment-anthropic
+    domain: salesforceventures.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:35:48.915365+00:00'
+    stale_at: '2026-10-23T13:35:48.915365+00:00'
+    expire_at: '2026-12-22T13:35:48.915365+00:00'
+    triggered_by: 00-prescan
+- id: mat-ff0afb
+  filename: 2026-09-23_claudeforce-explained-what-salesforce-anthropic-ac.md
+  source_type: web-search
+  added: '2026-09-23T13:35:48.966338+00:00'
+  processed: false
+  notes: query='Salesforce Anthropic Claudeforce investment gain partnership' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Salesforce Anthropic Claudeforce investment gain partnership
+    url: https://www.apexhours.com/claudeforce-explained-what-salesforce-anthropic-actually-ship
+    domain: apexhours.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:35:48.952729+00:00'
+    stale_at: '2026-10-23T13:35:48.952729+00:00'
+    expire_at: '2026-12-22T13:35:48.952729+00:00'
+    triggered_by: 00-prescan
+- id: mat-0983f9
+  filename: 2026-09-23_pdf-dreamforce-investor-day-2026-presentation.md
+  source_type: web-search
+  added: '2026-09-23T13:35:49.016319+00:00'
+  processed: true
+  notes: query='Salesforce Dreamforce 2026 investor day FY30 63 billion organic growth
+    margin targets' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  - K5
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Salesforce Dreamforce Investor Day 2026 presentation financial framework
+    url: https://s205.q4cdn.com/626266368/files/content_files/Dreamforce-Investor-Day-2026-Presentation_Final.pdf
+    domain: s205.q4cdn.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:43:43.416845+00:00'
+    stale_at: '2026-10-23T13:43:43.416845+00:00'
+    expire_at: '2026-12-22T13:43:43.416845+00:00'
+    triggered_by: 00-deep-fetch
+    prev_queries:
+    - Salesforce Dreamforce 2026 investor day FY30 63 billion organic growth margin
+      targets
+- id: mat-a64949
+  filename: 2026-09-23_salesforce-targets-fiscal-2030-revenue-at-over-63-.md
+  source_type: web-search
+  added: '2026-09-23T13:35:49.091993+00:00'
+  processed: false
+  notes: query='Salesforce Dreamforce 2026 investor day FY30 63 billion organic growth
+    margin targets'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: Salesforce Dreamforce 2026 investor day FY30 63 billion organic growth
+      margin targets
+    url: https://www.wsj.com/business/media/salesforce-targets-fiscal-2030-revenue-at-over-63-billion-ae02f8fb
+    domain: wsj.com
+    domain_tier: whitelist
+    searched_at: '2026-09-23T13:35:49.077746+00:00'
+    stale_at: '2026-10-23T13:35:49.077746+00:00'
+    expire_at: '2026-12-22T13:35:49.077746+00:00'
+    triggered_by: 00-prescan
+- id: mat-035a80
+  filename: 2026-09-23_salesforce-sets-63-billion-fiscal-2030-revenue-tar.md
+  source_type: web-search
+  added: '2026-09-23T13:35:49.131545+00:00'
+  processed: false
+  notes: query='Salesforce Dreamforce 2026 investor day FY30 63 billion organic growth
+    margin targets' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Salesforce Dreamforce 2026 investor day FY30 63 billion organic growth
+      margin targets
+    url: https://finance.yahoo.com/markets/stocks/articles/salesforce-sets-63-billion-fiscal-111846987.html
+    domain: finance.yahoo.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:35:49.116947+00:00'
+    stale_at: '2026-10-23T13:35:49.116947+00:00'
+    expire_at: '2026-12-22T13:35:49.116947+00:00'
+    triggered_by: 00-prescan
+- id: mat-3ab709
+  filename: 2026-09-23_salesforce-delivers-record-first-quarter-fiscal-20.md
+  source_type: web-search
+  added: '2026-09-23T13:35:49.176470+00:00'
+  processed: false
+  notes: query='Salesforce first quarter fiscal 2027 results Agentforce ARR May 2026'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: Salesforce first quarter fiscal 2027 results Agentforce ARR May 2026
+    url: https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-First-Quarter-Fiscal-2027-Results/default.aspx
+    domain: investor.salesforce.com
+    domain_tier: whitelist
+    searched_at: '2026-09-23T13:35:49.161286+00:00'
+    stale_at: '2026-10-23T13:35:49.161286+00:00'
+    expire_at: '2026-12-22T13:35:49.161286+00:00'
+    triggered_by: 00-prescan
+- id: mat-02d0f2
+  filename: 2026-09-23_salesforce-crm-q1-earnings-report-2027---cnbc.md
+  source_type: web-search
+  added: '2026-09-23T13:35:49.219317+00:00'
+  processed: false
+  notes: query='Salesforce first quarter fiscal 2027 results Agentforce ARR May 2026'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: Salesforce first quarter fiscal 2027 results Agentforce ARR May 2026
+    url: https://www.cnbc.com/2026/05/27/salesforce-crm-q1-earnings-report-2027.html
+    domain: cnbc.com
+    domain_tier: whitelist
+    searched_at: '2026-09-23T13:35:49.203632+00:00'
+    stale_at: '2026-10-23T13:35:49.203632+00:00'
+    expire_at: '2026-12-22T13:35:49.203632+00:00'
+    triggered_by: 00-prescan
+- id: mat-d4d38a
+  filename: 2026-09-23_pdf-salesforce-inc-q1-fy27-earnings-conference-cal.md
+  source_type: web-search
+  added: '2026-09-23T13:35:49.267282+00:00'
+  processed: true
+  notes: query='Salesforce first quarter fiscal 2027 results Agentforce ARR May 2026'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K3
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Salesforce Q1 fiscal 2027 earnings conference call transcript
+    url: https://s205.q4cdn.com/626266368/files/doc_financials/2027/q1/Salesforce-Q1-FY27-Earnings-Transcript.pdf
+    domain: s205.q4cdn.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:43:43.359408+00:00'
+    stale_at: '2026-10-23T13:43:43.359408+00:00'
+    expire_at: '2026-12-22T13:43:43.359408+00:00'
+    triggered_by: 00-deep-fetch
+    prev_queries:
+    - Salesforce first quarter fiscal 2027 results Agentforce ARR May 2026
+- id: mat-4a7487
+  filename: 2026_CRM_10-Q_2026-08-27.htm
+  source_type: quarterly-report
+  added: '2026-09-23T13:41:13.980532+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — Salesforce, Inc.
+  mineru_state: not_needed
+  rings:
+  - financial-arc
+- id: mat-8934df
+  filename: sec/2026_CRM_10-Q_2026-08-27/item_1_financial.md
+  source_type: sec-section
+  added: '2026-09-23T13:41:14.182526+00:00'
+  processed: true
+  notes: split from 2026_CRM_10-Q_2026-08-27.htm (PartI_1)
+  mineru_state: not_needed
+  addresses:
+  - Q1
+  - valuation
+  parent_mat: mat-4a7487
+  sec_section: item_1_financial
+- id: mat-be8deb
+  filename: sec/2026_CRM_10-Q_2026-08-27/item_2_mda.md
+  source_type: sec-section
+  added: '2026-09-23T13:41:14.229190+00:00'
+  processed: true
+  notes: split from 2026_CRM_10-Q_2026-08-27.htm (PartI_2)
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K5
+  - Q1
+  parent_mat: mat-4a7487
+  sec_section: item_2_mda
+- id: mat-c858db
+  filename: sec/2026_CRM_10-Q_2026-08-27/item_3_quant_risk.md
+  source_type: sec-section
+  added: '2026-09-23T13:41:14.257497+00:00'
+  processed: true
+  notes: split from 2026_CRM_10-Q_2026-08-27.htm (PartI_3)
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - risk
+  parent_mat: mat-4a7487
+  sec_section: item_3_quant_risk
+- id: mat-15d371
+  filename: sec/2026_CRM_10-Q_2026-08-27/item_1a_risk.md
+  source_type: sec-section
+  added: '2026-09-23T13:41:14.285547+00:00'
+  processed: true
+  notes: split from 2026_CRM_10-Q_2026-08-27.htm (PartII_1A)
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K6
+  - risk
+  parent_mat: mat-4a7487
+  sec_section: item_1a_risk
+- id: mat-a12354
+  filename: 2026_CRM_10-K_2026-03-02.htm
+  source_type: annual-report
+  added: '2026-09-23T13:41:22.407478+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — Salesforce, Inc.
+  mineru_state: not_needed
+  rings:
+  - biz-moat-unit-econ
+  - financial-arc
+  - mgmt-capital-alloc
+- id: mat-b143a3
+  filename: sec/2026_CRM_10-K_2026-03-02/item_1_business.md
+  source_type: sec-section
+  added: '2026-09-23T13:41:22.623657+00:00'
+  processed: true
+  notes: split from 2026_CRM_10-K_2026-03-02.htm (1)
+  mineru_state: not_needed
+  addresses:
+  - K3
+  - K5
+  - Q1
+  - scope
+  parent_mat: mat-a12354
+  sec_section: item_1_business
+- id: mat-8ea0bf
+  filename: sec/2026_CRM_10-K_2026-03-02/item_1a_risk.md
+  source_type: sec-section
+  added: '2026-09-23T13:41:22.656085+00:00'
+  processed: true
+  notes: split from 2026_CRM_10-K_2026-03-02.htm (1A)
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K6
+  - risk
+  parent_mat: mat-a12354
+  sec_section: item_1a_risk
+- id: mat-31afc1
+  filename: sec/2026_CRM_10-K_2026-03-02/item_7_mda.md
+  source_type: sec-section
+  added: '2026-09-23T13:41:22.701020+00:00'
+  processed: true
+  notes: split from 2026_CRM_10-K_2026-03-02.htm (7)
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K4
+  - K5
+  - Q1
+  parent_mat: mat-a12354
+  sec_section: item_7_mda
+- id: mat-022e92
+  filename: sec/2026_CRM_10-K_2026-03-02/item_7a_quant_risk.md
+  source_type: sec-section
+  added: '2026-09-23T13:41:22.730765+00:00'
+  processed: true
+  notes: split from 2026_CRM_10-K_2026-03-02.htm (7A)
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - risk
+  parent_mat: mat-a12354
+  sec_section: item_7a_quant_risk
+- id: mat-980240
+  filename: sec/2026_CRM_10-K_2026-03-02/item_8_financial.md
+  source_type: sec-section
+  added: '2026-09-23T13:41:22.761252+00:00'
+  processed: true
+  notes: split from 2026_CRM_10-K_2026-03-02.htm (8)
+  mineru_state: not_needed
+  addresses:
+  - Q1
+  - valuation
+  parent_mat: mat-a12354
+  sec_section: item_8_financial
+- id: mat-978d39
+  filename: 2026-09-23_salesforce-crm-q2-2027-earnings-call-transcript-th.md
+  source_type: web-search
+  added: '2026-09-23T13:43:43.296326+00:00'
+  processed: true
+  notes: query='Salesforce Q2 fiscal 2027 earnings call transcript Benioff Washington'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K3
+  confidence: 0.7
+  search_meta:
+    query: Salesforce Q2 fiscal 2027 earnings call transcript Benioff Washington
+    url: https://www.fool.com/earnings/call-transcripts/2026/08/31/salesforce-crm-q2-2027-earnings-call-transcript
+    domain: fool.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:43:43.277713+00:00'
+    stale_at: '2026-10-23T13:43:43.277713+00:00'
+    expire_at: '2026-12-22T13:43:43.277713+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-eed673
+  filename: 2026-09-23_investorday2026.md
+  source_type: web-search
+  added: '2026-09-23T13:43:43.469375+00:00'
+  processed: true
+  notes: query='Salesforce Dreamforce Investor Day 2026 presentation financial framework'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: Salesforce Dreamforce Investor Day 2026 presentation financial framework
+    url: https://www.sec.gov/Archives/edgar/data/1108524/000110852426000210/investorday2026.htm
+    domain: sec.gov
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:43:43.451081+00:00'
+    stale_at: '2026-10-23T13:43:43.451081+00:00'
+    expire_at: '2026-12-22T13:43:43.451081+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-a91774
+  filename: 2026-09-23_salesforce-stock-prediction-where-analysts-see-the.md
+  source_type: web-search
+  added: '2026-09-23T13:43:43.584157+00:00'
+  processed: true
+  notes: query='Salesforce analyst estimates fiscal 2028 EPS revenue free cash flow
+    consensus price target' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  rings:
+  - consensus
+  confidence: 0.7
+  search_meta:
+    query: Salesforce analyst estimates fiscal 2028 EPS revenue free cash flow consensus
+      price target
+    url: https://www.tikr.com/blog/salesforce-stock-prediction-where-analysts-see-the-stock-going-by-2028
+    domain: tikr.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:43:43.564896+00:00'
+    stale_at: '2026-10-23T13:43:43.564896+00:00'
+    expire_at: '2026-12-22T13:43:43.564896+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-a8f9ef
+  filename: 2026-09-23_the-bear-case-on-hubspot-when-ai-agents-kill-the-s.md
+  source_type: web-search
+  added: '2026-09-23T13:43:43.649230+00:00'
+  processed: true
+  notes: query='Salesforce bear case AI agents seat-based SaaS disruption short thesis
+    2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K4
+  rings:
+  - bull-bear
+  confidence: 0.7
+  search_meta:
+    query: Salesforce bear case AI agents seat-based SaaS disruption short thesis
+      2026
+    url: https://www.bargo.ai/research/hubspot-bear-case-ai-agents
+    domain: bargo.ai
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:43:43.627949+00:00'
+    stale_at: '2026-10-23T13:43:43.627949+00:00'
+    expire_at: '2026-12-22T13:43:43.627949+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-86fe55
+  filename: 2026-09-23_the-future-of-saas-how-ai-agents-are-killing-the-p.md
+  source_type: web-search
+  added: '2026-09-23T13:43:43.709333+00:00'
+  processed: true
+  notes: query='Salesforce bear case AI agents seat-based SaaS disruption short thesis
+    2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K4
+  rings:
+  - bull-bear
+  confidence: 0.7
+  search_meta:
+    query: Salesforce bear case AI agents seat-based SaaS disruption short thesis
+      2026
+    url: https://thebriefscript.com/future-of-saas-ai-agents-per-seat-pricing-2026
+    domain: thebriefscript.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:43:43.688588+00:00'
+    stale_at: '2026-10-23T13:43:43.688588+00:00'
+    expire_at: '2026-12-22T13:43:43.688588+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-a975fe
+  filename: 2026-09-23_salesforce-its-q2-results-just-killed-the-saaspoca.md
+  source_type: web-search
+  added: '2026-09-23T13:43:43.773796+00:00'
+  processed: true
+  notes: query='Salesforce bear case AI agents seat-based SaaS disruption short thesis
+    2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K4
+  rings:
+  - bull-bear
+  confidence: 0.7
+  search_meta:
+    query: Salesforce bear case AI agents seat-based SaaS disruption short thesis
+      2026
+    url: https://seekingalpha.com/article/4940800-salesforce-its-q2-results-just-killed-the-saaspocalypse-bear-case
+    domain: seekingalpha.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:43:43.747707+00:00'
+    stale_at: '2026-10-23T13:43:43.747707+00:00'
+    expire_at: '2026-12-22T13:43:43.747707+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-670220
+  filename: 2026-09-23_salesforce-catch-up-rally-will-continue-bookings-r.md
+  source_type: web-search
+  added: '2026-09-23T13:43:43.840971+00:00'
+  processed: true
+  notes: query='Salesforce bull case undervalued Agentforce Data 360 reacceleration
+    analysis 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K4
+  rings:
+  - bull-bear
+  confidence: 0.7
+  search_meta:
+    query: Salesforce bull case undervalued Agentforce Data 360 reacceleration analysis
+      2026
+    url: https://seekingalpha.com/article/4911279-salesforce-catch-up-rally-will-continue-bookings-rebound-expected-in-2h
+    domain: seekingalpha.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:43:43.819980+00:00'
+    stale_at: '2026-10-23T13:43:43.819980+00:00'
+    expire_at: '2026-12-22T13:43:43.819980+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-0c702d
+  filename: 2026-09-23_down-31-in-the-last-year-is-salesforce-stock-under.md
+  source_type: web-search
+  added: '2026-09-23T13:43:43.903536+00:00'
+  processed: true
+  notes: query='Salesforce bull case undervalued Agentforce Data 360 reacceleration
+    analysis 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K4
+  rings:
+  - bull-bear
+  confidence: 0.7
+  search_meta:
+    query: Salesforce bull case undervalued Agentforce Data 360 reacceleration analysis
+      2026
+    url: https://www.tikr.com/blog/down-31-over-1-year-is-salesforce-nasdaq-crm-stock-undervalued-after-its-agentforce-breakthrough
+    domain: tikr.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:43:43.881702+00:00'
+    stale_at: '2026-10-23T13:43:43.881702+00:00'
+    expire_at: '2026-12-22T13:43:43.881702+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-540f1c
+  filename: 2026-09-23_what-cios-are-most-looking-to-replace-with-ai-toda.md
+  source_type: web-search
+  added: '2026-09-23T13:46:24.058609+00:00'
+  processed: true
+  notes: query='CIO survey 2026 software spending seat reductions AI agents CRM customer
+    service headcount' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  rings:
+  - bull-bear
+  confidence: 0.7
+  search_meta:
+    query: CIO survey 2026 software spending seat reductions AI agents CRM customer
+      service headcount
+    url: https://www.saastr.com/cioreplaceai
+    domain: saastr.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:46:24.035300+00:00'
+    stale_at: '2026-10-23T13:46:24.035300+00:00'
+    expire_at: '2026-12-22T13:46:24.035300+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-bf7804
+  filename: 2026-09-23_2026-customer-success-cuts-what-s-actually-happeni.md
+  source_type: web-search
+  added: '2026-09-23T13:46:24.125528+00:00'
+  processed: true
+  notes: query='CIO survey 2026 software spending seat reductions AI agents CRM customer
+    service headcount' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  rings:
+  - bull-bear
+  confidence: 0.7
+  search_meta:
+    query: CIO survey 2026 software spending seat reductions AI agents CRM customer
+      service headcount
+    url: https://advocacymaven.com/2026-customer-success-cuts-redesign
+    domain: advocacymaven.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:46:24.102194+00:00'
+    stale_at: '2026-10-23T13:46:24.102194+00:00'
+    expire_at: '2026-12-22T13:46:24.102194+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-6e2fb7
+  filename: 2026-09-23_gartner-s-2026-cio-survey-reveals-near-unanimous-a.md
+  source_type: web-search
+  added: '2026-09-23T13:46:24.189339+00:00'
+  processed: true
+  notes: query='CIO survey 2026 software spending seat reductions AI agents CRM customer
+    service headcount' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  rings:
+  - bull-bear
+  confidence: 0.7
+  search_meta:
+    query: CIO survey 2026 software spending seat reductions AI agents CRM customer
+      service headcount
+    url: https://www.linkedin.com/posts/gennarocuofano_gartners-2026-cio-survey-reveals-near-unanimous-activity-7410404701202006017-2y_B
+    domain: linkedin.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:46:24.166699+00:00'
+    stale_at: '2026-10-23T13:46:24.166699+00:00'
+    expire_at: '2026-12-22T13:46:24.166699+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-f9f92e
+  filename: 2026-09-23_salesforce-agentforce-pricing-2026-costs-flex-cred.md
+  source_type: web-search
+  added: '2026-09-23T13:46:24.260684+00:00'
+  processed: true
+  notes: query='Salesforce Agentforce pricing Flex Credits Agentforce One edition
+    per user price 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K3
+  rings:
+  - biz-moat-unit-econ
+  confidence: 0.7
+  search_meta:
+    query: Salesforce Agentforce pricing Flex Credits Agentforce One edition per user
+      price 2026
+    url: https://mirketa.com/blogs/salesforce-agentforce-pricing
+    domain: mirketa.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:46:24.238072+00:00'
+    stale_at: '2026-10-23T13:46:24.238072+00:00'
+    expire_at: '2026-12-22T13:46:24.238072+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-3af1ec
+  filename: 2026-09-23_salesforce-agentforce-pricing-2026-tiers-flex-cred.md
+  source_type: web-search
+  added: '2026-09-23T13:46:24.330123+00:00'
+  processed: true
+  notes: query='Salesforce Agentforce pricing Flex Credits Agentforce One edition
+    per user price 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K3
+  rings:
+  - biz-moat-unit-econ
+  confidence: 0.7
+  search_meta:
+    query: Salesforce Agentforce pricing Flex Credits Agentforce One edition per user
+      price 2026
+    url: https://ekfrazo.com/resources/blogs/salesforce-agentforce-pricing-2026
+    domain: ekfrazo.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:46:24.305534+00:00'
+    stale_at: '2026-10-23T13:46:24.305534+00:00'
+    expire_at: '2026-12-22T13:46:24.305534+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-c7fbd8
+  filename: 2026-09-23_how-salesforce-turned-activist-pressure-into-12-6b.md
+  source_type: web-search
+  added: '2026-09-23T13:46:24.406276+00:00'
+  processed: true
+  notes: query='Salesforce acquisition track record Slack Tableau MuleSoft returns
+    activist investors capital allocation' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K5
+  rings:
+  - mgmt-capital-alloc
+  confidence: 0.7
+  search_meta:
+    query: Salesforce acquisition track record Slack Tableau MuleSoft returns activist
+      investors capital allocation
+    url: https://the-cfo.io/2026/07/22/how-salesforce-turned-activist-pressure-into-12-6b-free-cash-flow
+    domain: the-cfo.io
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:46:24.380945+00:00'
+    stale_at: '2026-10-23T13:46:24.380945+00:00'
+    expire_at: '2026-12-22T13:46:24.380945+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-0f264a
+  filename: 2026-09-23_salesforce-could-see-big-changes-at-the-hands-of-a.md
+  source_type: web-search
+  added: '2026-09-23T13:46:24.474836+00:00'
+  processed: true
+  notes: query='Salesforce acquisition track record Slack Tableau MuleSoft returns
+    activist investors capital allocation' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K5
+  rings:
+  - mgmt-capital-alloc
+  confidence: 0.7
+  search_meta:
+    query: Salesforce acquisition track record Slack Tableau MuleSoft returns activist
+      investors capital allocation
+    url: https://www.businessinsider.com/salesforce-activist-shareholders-elliott-changes-board-seats-slack-2023-1
+    domain: businessinsider.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:46:24.451064+00:00'
+    stale_at: '2026-10-23T13:46:24.451064+00:00'
+    expire_at: '2026-12-22T13:46:24.451064+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-129398
+  filename: 2026-09-23_salesforce-stops-reporting-individual-revenue-figu.md
+  source_type: web-search
+  added: '2026-09-23T13:46:24.544270+00:00'
+  processed: true
+  notes: query='Salesforce acquisition track record Slack Tableau MuleSoft returns
+    activist investors capital allocation' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K5
+  rings:
+  - mgmt-capital-alloc
+  confidence: 0.7
+  search_meta:
+    query: Salesforce acquisition track record Slack Tableau MuleSoft returns activist
+      investors capital allocation
+    url: https://www.geekwire.com/2023/salesforce-stops-reporting-individual-revenue-figures-for-slack-and-tableau
+    domain: geekwire.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:46:24.518974+00:00'
+    stale_at: '2026-10-23T13:46:24.518974+00:00'
+    expire_at: '2026-12-22T13:46:24.518974+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-e7b3a0
+  filename: 2026-09-23_salesforce-prices-public-offering-of-senior-notes.md
+  source_type: web-search
+  added: '2026-09-23T13:46:24.623271+00:00'
+  processed: true
+  notes: query='Salesforce senior notes offering 2026 debt fund accelerated share
+    repurchase' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K5
+  rings:
+  - mgmt-capital-alloc
+  confidence: 0.7
+  search_meta:
+    query: Salesforce senior notes offering 2026 debt fund accelerated share repurchase
+    url: https://investor.salesforce.com/news/news-details/2026/Salesforce-Prices-Public-Offering-of-Senior-Notes/default.aspx
+    domain: investor.salesforce.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:46:24.598420+00:00'
+    stale_at: '2026-10-23T13:46:24.598420+00:00'
+    expire_at: '2026-12-22T13:46:24.598420+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-06ab32
+  filename: 2026-09-23_salesforce-25-billion-senior-notes-offering-to-fun.md
+  source_type: web-search
+  added: '2026-09-23T13:46:24.694479+00:00'
+  processed: true
+  notes: query='Salesforce senior notes offering 2026 debt fund accelerated share
+    repurchase' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K5
+  rings:
+  - mgmt-capital-alloc
+  confidence: 0.7
+  search_meta:
+    query: Salesforce senior notes offering 2026 debt fund accelerated share repurchase
+    url: https://pulse2.com/salesforce-25-billion-senior-notes-offering-to-fund-accelerated-share-repurchase
+    domain: pulse2.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:46:24.668807+00:00'
+    stale_at: '2026-10-23T13:46:24.668807+00:00'
+    expire_at: '2026-12-22T13:46:24.668807+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-d50570
+  filename: 2026-09-23_can-dynamics-365-growth-unlock-further-upside-for-.md
+  source_type: web-search
+  added: '2026-09-23T13:46:24.774493+00:00'
+  processed: true
+  notes: query='Microsoft Dynamics 365 revenue growth 2026 ServiceNow CRM customer
+    service Sierra Decagon competition Salesforce' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  rings:
+  - bull-bear
+  confidence: 0.7
+  search_meta:
+    query: Microsoft Dynamics 365 revenue growth 2026 ServiceNow CRM customer service
+      Sierra Decagon competition Salesforce
+    url: https://finance.yahoo.com/markets/stocks/articles/dynamics-365-growth-unlock-further-144000060.html
+    domain: finance.yahoo.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:46:24.748950+00:00'
+    stale_at: '2026-10-23T13:46:24.748950+00:00'
+    expire_at: '2026-12-22T13:46:24.748950+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-4a24bf
+  filename: 2026-09-23_siebel-v-salesforce-lessons-from-the-death-of-a-te.md
+  source_type: web-search
+  added: '2026-09-23T13:46:24.860440+00:00'
+  processed: true
+  notes: query='Siebel Systems decline Salesforce cloud disruption history lessons'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  rings:
+  - historical-mirror
+  confidence: 0.7
+  search_meta:
+    query: Siebel Systems decline Salesforce cloud disruption history lessons
+    url: https://www.cxotalk.com/article/siebel-v-salesforce-lessons-death-tech-goliath
+    domain: cxotalk.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:46:24.834042+00:00'
+    stale_at: '2026-10-23T13:46:24.834042+00:00'
+    expire_at: '2026-12-22T13:46:24.834042+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-ca2be7
+  filename: 2026-09-23_how-salesforce-took-down-siebel-and-could-face-the.md
+  source_type: web-search
+  added: '2026-09-23T13:46:24.934054+00:00'
+  processed: true
+  notes: query='Siebel Systems decline Salesforce cloud disruption history lessons'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  rings:
+  - historical-mirror
+  confidence: 0.7
+  search_meta:
+    query: Siebel Systems decline Salesforce cloud disruption history lessons
+    url: https://medium.com/@ianhayes2121/how-salesforce-took-down-siebel-and-could-face-the-same-fate-aef7d2d4ed3e
+    domain: medium.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:46:24.908056+00:00'
+    stale_at: '2026-10-23T13:46:24.908056+00:00'
+    expire_at: '2026-12-22T13:46:24.908056+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-57d7f3
+  filename: 2026-09-23_salesforce-crm-pe-ratio---current-historical-data-.md
+  source_type: web-search
+  added: '2026-09-23T13:46:40.626844+00:00'
+  processed: true
+  notes: query='Salesforce CRM price to earnings ratio history 2016-2026 price to
+    free cash flow' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  rings:
+  - valuation-percentile
+  confidence: 0.7
+  search_meta:
+    query: Salesforce CRM price to earnings ratio history 2016-2026 price to free
+      cash flow
+    url: https://www.financecharts.com/stocks/CRM/value/pe-ratio
+    domain: financecharts.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:46:40.600137+00:00'
+    stale_at: '2026-10-23T13:46:40.600137+00:00'
+    expire_at: '2026-12-22T13:46:40.600137+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-df0f34
+  filename: 2026-09-23_salesforce-crm-p-e-ratio-current-historical-analys.md
+  source_type: web-search
+  added: '2026-09-23T13:46:40.709194+00:00'
+  processed: true
+  notes: query='Salesforce CRM price to earnings ratio history 2016-2026 price to
+    free cash flow' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  rings:
+  - valuation-percentile
+  confidence: 0.7
+  search_meta:
+    query: Salesforce CRM price to earnings ratio history 2016-2026 price to free
+      cash flow
+    url: https://public.com/stocks/crm/pe-ratio
+    domain: public.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:46:40.681342+00:00'
+    stale_at: '2026-10-23T13:46:40.681342+00:00'
+    expire_at: '2026-12-22T13:46:40.681342+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-f23d58
+  filename: 2026-09-23_salesforce-price-to-free-cash-flow-13-87.md
+  source_type: web-search
+  added: '2026-09-23T13:46:40.787261+00:00'
+  processed: true
+  notes: query='Salesforce CRM price to earnings ratio history 2016-2026 price to
+    free cash flow' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  rings:
+  - valuation-percentile
+  confidence: 0.7
+  search_meta:
+    query: Salesforce CRM price to earnings ratio history 2016-2026 price to free
+      cash flow
+    url: https://www.gurufocus.com/term/price-to-free-cash-flow/CRM
+    domain: gurufocus.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:46:40.759127+00:00'
+    stale_at: '2026-10-23T13:46:40.759127+00:00'
+    expire_at: '2026-12-22T13:46:40.759127+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-bed04c
+  filename: 2026-09-23_servicenow-inc-now-fair-value-analysis-2026.md
+  source_type: web-search
+  added: '2026-09-23T13:46:40.879430+00:00'
+  processed: true
+  notes: query='Salesforce historical valuation forward PE EV free cash flow versus
+    ServiceNow Workday Adobe peers 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  rings:
+  - valuation-percentile
+  confidence: 0.7
+  search_meta:
+    query: Salesforce historical valuation forward PE EV free cash flow versus ServiceNow
+      Workday Adobe peers 2026
+    url: https://koalagains.com/stocks/NYSE/NOW/fair-value
+    domain: koalagains.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-23T13:46:40.849810+00:00'
+    stale_at: '2026-10-23T13:46:40.849810+00:00'
+    expire_at: '2026-12-22T13:46:40.849810+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-5ac6f1
+  filename: 2026_CRM_DEF 14A_2026-04-16.htm
+  source_type: annual-report
+  added: '2026-09-24T02:22:26.472658+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — Salesforce, Inc. | DEF 14A 委托书（薪酬/治理），fetch_sec
+    误判为 quarterly-report 已改
+  mineru_state: not_needed
+  rings:
+  - mgmt-capital-alloc
+  addresses:
+  - K5
+- id: mat-fbd264
+  filename: 2026-09-24_salesforce-inc-crm-february-25-2026-earnings-call-.md
+  source_type: web-search
+  added: '2026-09-24T02:23:57.265069+00:00'
+  processed: true
+  notes: query='Salesforce Q4 fiscal 2026 earnings call transcript February 2026'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K3
+  rings:
+  - biz-moat-unit-econ
+  confidence: 0.7
+  search_meta:
+    query: Salesforce Q4 fiscal 2026 earnings call transcript February 2026
+    url: https://earningscalls.dev/transcripts/salesforce-inc_crm_earnings_call_transcript_2026-02-25
+    domain: earningscalls.dev
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-24T02:23:57.236528+00:00'
+    stale_at: '2026-10-24T02:23:57.236528+00:00'
+    expire_at: '2026-12-23T02:23:57.236528+00:00'
+    triggered_by: 01-deep-fetch
+- id: mat-53c8bb
+  filename: 2026-09-24_salesforce-inc-crm-q4-fy2026-earnings-call-transcr.md
+  source_type: web-search
+  added: '2026-09-24T02:23:57.344890+00:00'
+  processed: true
+  notes: query='Salesforce Q4 fiscal 2026 earnings call transcript February 2026'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K3
+  rings:
+  - biz-moat-unit-econ
+  confidence: 0.7
+  search_meta:
+    query: Salesforce Q4 fiscal 2026 earnings call transcript February 2026
+    url: https://finance.yahoo.com/quote/CRM/earnings/CRM-Q4-2026-earnings_call-412606.html
+    domain: finance.yahoo.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-24T02:23:57.316794+00:00'
+    stale_at: '2026-10-24T02:23:57.316794+00:00'
+    expire_at: '2026-12-23T02:23:57.316794+00:00'
+    triggered_by: 01-deep-fetch
+- id: mat-391f50
+  filename: 2026-09-24_salesforce-inc-crm-q3-fy2026-earnings-call-transcr.md
+  source_type: web-search
+  added: '2026-09-24T02:23:57.434264+00:00'
+  processed: true
+  notes: query='Salesforce Q3 fiscal 2026 earnings call transcript December 2025'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K3
+  rings:
+  - biz-moat-unit-econ
+  confidence: 0.7
+  search_meta:
+    query: Salesforce Q3 fiscal 2026 earnings call transcript December 2025
+    url: https://finance.yahoo.com/quote/CRM/earnings/CRM-Q3-2026-earnings_call-382228.html
+    domain: finance.yahoo.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-24T02:23:57.405790+00:00'
+    stale_at: '2026-10-24T02:23:57.405790+00:00'
+    expire_at: '2026-12-23T02:23:57.405790+00:00'
+    triggered_by: 01-deep-fetch
+- id: mat-e9ee10
+  filename: 2026-09-24_salesforce-inc-crm-q3-2026-earnings-call-transcrip.md
+  source_type: web-search
+  added: '2026-09-24T02:23:57.517675+00:00'
+  processed: true
+  notes: query='Salesforce Q3 fiscal 2026 earnings call transcript December 2025'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K3
+  rings:
+  - biz-moat-unit-econ
+  confidence: 0.7
+  search_meta:
+    query: Salesforce Q3 fiscal 2026 earnings call transcript December 2025
+    url: https://seekingalpha.com/article/4850066-salesforce-inc-crm-q3-2026-earnings-call-transcript
+    domain: seekingalpha.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-24T02:23:57.488718+00:00'
+    stale_at: '2026-10-24T02:23:57.488718+00:00'
+    expire_at: '2026-12-23T02:23:57.488718+00:00'
+    triggered_by: 01-deep-fetch
+- id: mat-b94cf6
+  filename: 2026-09-24_salesforce-crpo-could-decide-whether-revenue-growt.md
+  source_type: web-search
+  added: '2026-09-24T02:23:57.608967+00:00'
+  processed: true
+  notes: query='Salesforce organic growth excluding Informatica cRPO analysis quarter'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K3
+  rings:
+  - bull-bear
+  confidence: 0.7
+  search_meta:
+    query: Salesforce organic growth excluding Informatica cRPO analysis quarter
+    url: https://www.investing.com/analysis/salesforce-crpo-could-decide-whether-revenue-growth-reaccelerates-200686619
+    domain: investing.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-24T02:23:57.579397+00:00'
+    stale_at: '2026-10-24T02:23:57.579397+00:00'
+    expire_at: '2026-12-23T02:23:57.579397+00:00'
+    triggered_by: 01-deep-fetch
+- id: mat-a0f06a
+  filename: 2026-09-24_salesforce-earnings-strong-margins-share-buybacks-.md
+  source_type: web-search
+  added: '2026-09-24T02:23:57.693309+00:00'
+  processed: true
+  notes: query='Salesforce organic growth excluding Informatica cRPO analysis quarter'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K3
+  rings:
+  - bull-bear
+  confidence: 0.7
+  search_meta:
+    query: Salesforce organic growth excluding Informatica cRPO analysis quarter
+    url: https://www.morningstar.com/stocks/salesforce-earnings-strong-margins-share-buybacks-crpo-growth-drive-good-quarter-2
+    domain: morningstar.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-24T02:23:57.663093+00:00'
+    stale_at: '2026-10-24T02:23:57.663093+00:00'
+    expire_at: '2026-12-23T02:23:57.663093+00:00'
+    triggered_by: 01-deep-fetch
+- id: mat-85fd91
+  filename: 2026-09-24_oracle-transition-to-cloud-could-take-three-years.md
+  source_type: web-search
+  added: '2026-09-24T02:23:57.788162+00:00'
+  processed: true
+  notes: query='Oracle SAP cloud transition revenue decline valuation compression
+    lessons on-premise to cloud' | 待用户确认 | snippet-only, full text not fetched (IBD
+    paywall)
+  mineru_state: not_needed
+  addresses:
+  - K2
+  rings:
+  - historical-mirror
+  confidence: 0.7
+  search_meta:
+    query: Oracle SAP cloud transition revenue decline valuation compression lessons
+      on-premise to cloud
+    url: https://www.investors.com/news/technology/oracle-cloud-move-will-not-be-quick
+    domain: investors.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-24T02:23:57.756933+00:00'
+    stale_at: '2026-10-24T02:23:57.756933+00:00'
+    expire_at: '2026-12-23T02:23:57.756933+00:00'
+    triggered_by: 01-deep-fetch
+  quality: snippet-only
+- id: mat-3bde1c
+  filename: 2026-09-24_oracle-results-revenue-flat-cloud-progress-claimed.md
+  source_type: web-search
+  added: '2026-09-24T02:23:57.875140+00:00'
+  processed: true
+  notes: query='Oracle SAP cloud transition revenue decline valuation compression
+    lessons on-premise to cloud' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  rings:
+  - historical-mirror
+  confidence: 0.7
+  search_meta:
+    query: Oracle SAP cloud transition revenue decline valuation compression lessons
+      on-premise to cloud
+    url: https://www.computerweekly.com/news/252465426/Oracle-results-Revenue-flat-cloud-progress-claimed
+    domain: computerweekly.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-24T02:23:57.844334+00:00'
+    stale_at: '2026-10-24T02:23:57.844334+00:00'
+    expire_at: '2026-12-23T02:23:57.844334+00:00'
+    triggered_by: 01-deep-fetch
+- id: mat-3da764
+  filename: 2026-09-24_intercom-s-3-6b-acquisition-from-zombiecorn-to-exi.md
+  source_type: web-search
+  added: '2026-09-24T02:23:57.971886+00:00'
+  processed: true
+  notes: query='Fin Intercom acquisition Salesforce ARR growth multiple Contentful
+    price revenue' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K5
+  rings:
+  - mgmt-capital-alloc
+  confidence: 0.7
+  search_meta:
+    query: Fin Intercom acquisition Salesforce ARR growth multiple Contentful price
+      revenue
+    url: https://www.onlycfo.io/p/intercom-gets-acquired-by-salesforce
+    domain: onlycfo.io
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-24T02:23:57.940565+00:00'
+    stale_at: '2026-10-24T02:23:57.940565+00:00'
+    expire_at: '2026-12-23T02:23:57.940565+00:00'
+    triggered_by: 01-deep-fetch
+- id: mat-57c6d1
+  filename: 2026-09-24_salesforce-buys-fin-for-3-6b-the-agentic-cx-land-g.md
+  source_type: web-search
+  added: '2026-09-24T02:23:58.060073+00:00'
+  processed: true
+  notes: query='Fin Intercom acquisition Salesforce ARR growth multiple Contentful
+    price revenue' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K5
+  rings:
+  - mgmt-capital-alloc
+  confidence: 0.7
+  search_meta:
+    query: Fin Intercom acquisition Salesforce ARR growth multiple Contentful price
+      revenue
+    url: https://www.digitalapplied.com/blog/salesforce-acquires-fin-intercom-3-6b-ai-customer-service-analysis
+    domain: digitalapplied.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-24T02:23:58.028508+00:00'
+    stale_at: '2026-10-24T02:23:58.028508+00:00'
+    expire_at: '2026-12-23T02:23:58.028508+00:00'
+    triggered_by: 01-deep-fetch
+- id: mat-2053d8
+  filename: 2026-09-24_salesforce-buys-fin-formerly-intercom-for-3-6b-dea.md
+  source_type: web-search
+  added: '2026-09-24T02:23:58.149081+00:00'
+  processed: true
+  notes: query='Fin Intercom acquisition Salesforce ARR growth multiple Contentful
+    price revenue' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K5
+  rings:
+  - mgmt-capital-alloc
+  confidence: 0.7
+  search_meta:
+    query: Fin Intercom acquisition Salesforce ARR growth multiple Contentful price
+      revenue
+    url: https://dealroom.co/charts/fin-intercom.html?theme=light
+    domain: dealroom.co
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-24T02:23:58.117153+00:00'
+    stale_at: '2026-10-24T02:23:58.117153+00:00'
+    expire_at: '2026-12-23T02:23:58.117153+00:00'
+    triggered_by: 01-deep-fetch
+- id: mat-ebd6b4
+  filename: 2026-09-24_forgotten-and-hated-is-ibm-stock-a-buy-now-after-1.md
+  source_type: web-search
+  added: '2026-09-24T02:23:58.250537+00:00'
+  processed: true
+  notes: query='IBM share buybacks debt EPS growth decade underperformance lessons'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K5
+  rings:
+  - historical-mirror
+  confidence: 0.7
+  search_meta:
+    query: IBM share buybacks debt EPS growth decade underperformance lessons
+    url: https://svencarlin.com/is-ibm-stock-a-buy
+    domain: svencarlin.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-24T02:23:58.217882+00:00'
+    stale_at: '2026-10-24T02:23:58.217882+00:00'
+    expire_at: '2026-12-23T02:23:58.217882+00:00'
+    triggered_by: 01-deep-fetch
+- id: mat-b209aa
+  filename: 2026-09-24_investors-should-be-furious-3-stock-buybacks-that-.md
+  source_type: web-search
+  added: '2026-09-24T02:23:58.343274+00:00'
+  processed: true
+  notes: query='IBM share buybacks debt EPS growth decade underperformance lessons'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K5
+  rings:
+  - historical-mirror
+  confidence: 0.7
+  search_meta:
+    query: IBM share buybacks debt EPS growth decade underperformance lessons
+    url: https://www.cnbc.com/2018/12/11/investors-should-be-furious-3-stock-buybacks-that-went-horribly-wrong.html
+    domain: cnbc.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-24T02:23:58.310338+00:00'
+    stale_at: '2026-10-24T02:23:58.310338+00:00'
+    expire_at: '2026-12-23T02:23:58.310338+00:00'
+    triggered_by: 01-deep-fetch
+- id: mat-e3f591
+  filename: 2026-09-24_corporate-america-s-buyback-binge-feeds-investors-.md
+  source_type: web-search
+  added: '2026-09-24T02:23:58.435709+00:00'
+  processed: true
+  notes: query='IBM share buybacks debt EPS growth decade underperformance lessons'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K5
+  rings:
+  - historical-mirror
+  confidence: 0.7
+  search_meta:
+    query: IBM share buybacks debt EPS growth decade underperformance lessons
+    url: http://www.reuters.com/investigates/special-report/usa-buybacks-cannibalized
+    domain: reuters.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-24T02:23:58.402492+00:00'
+    stale_at: '2026-10-24T02:23:58.402492+00:00'
+    expire_at: '2026-12-23T02:23:58.402492+00:00'
+    triggered_by: 01-deep-fetch
+- id: mat-625bae
+  filename: 2026-09-24_salesforce-hit-by-global-service-disruption-during.md
+  source_type: web-search
+  added: '2026-09-24T02:26:32.950171+00:00'
+  processed: true
+  notes: query='Salesforce news this week September 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Salesforce news this week September 2026
+    url: https://www.salesforceben.com/salesforce-hit-by-global-service-disruption-during-dreamforce-2026
+    domain: salesforceben.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-24T02:26:32.916045+00:00'
+    stale_at: '2026-10-24T02:26:32.916045+00:00'
+    expire_at: '2026-12-23T02:26:32.916045+00:00'
+    triggered_by: 01-prescan
+- id: mat-702719
+  filename: 2026-09-24_dreamforce-2026-salesforce-takes-crm-out-of-salesf.md
+  source_type: web-search
+  added: '2026-09-24T02:26:33.047340+00:00'
+  processed: false
+  notes: query='Salesforce news this week September 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Salesforce news this week September 2026
+    url: https://www.cxtoday.com/ai-automation-in-cx/dreamforce-2026-salesforce-takes-crm-out-of-salesforce
+    domain: cxtoday.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-24T02:26:33.013090+00:00'
+    stale_at: '2026-10-24T02:26:33.013090+00:00'
+    expire_at: '2026-12-23T02:26:33.013090+00:00'
+    triggered_by: 01-prescan
+- id: mat-869783
+  filename: 2026-09-24_salesforce-just-reaccelerated-growth-at-45b-arr-it.md
+  source_type: web-search
+  added: '2026-09-24T02:26:33.155123+00:00'
+  processed: false
+  notes: query='Salesforce organic revenue growth ex-Informatica second half reacceleration'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  rings:
+  - bull-bear
+  confidence: 0.7
+  search_meta:
+    query: Salesforce organic revenue growth ex-Informatica second half reacceleration
+    url: https://www.saastr.com/salesforce-just-reaccelerated-growth-at-45b-scale-it-took-the-entire-kitchen-sink-5-learnings
+    domain: saastr.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-24T02:26:33.119205+00:00'
+    stale_at: '2026-10-24T02:26:33.119205+00:00'
+    expire_at: '2026-12-23T02:26:33.119205+00:00'
+    triggered_by: 01-prescan
+- id: mat-b4efee
+  filename: 2026-09-24_salesforce-earnings-strong-bookings-second-half-re.md
+  source_type: web-search
+  added: '2026-09-24T02:26:33.258377+00:00'
+  processed: false
+  notes: query='Salesforce organic revenue growth ex-Informatica second half reacceleration'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  rings:
+  - bull-bear
+  confidence: 0.7
+  search_meta:
+    query: Salesforce organic revenue growth ex-Informatica second half reacceleration
+    url: https://www.morningstar.com/stocks/salesforce-earnings-strong-bookings-second-half-reacceleration-positive-anthropic-announcement
+    domain: morningstar.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-24T02:26:33.221340+00:00'
+    stale_at: '2026-10-24T02:26:33.221340+00:00'
+    expire_at: '2026-12-23T02:26:33.221340+00:00'
+    triggered_by: 01-prescan
+- id: mat-7febff
+  filename: 2026-09-24_salesforce-q2-2027-earnings-review---finsee.md
+  source_type: web-search
+  added: '2026-09-24T02:26:33.377471+00:00'
+  processed: false
+  notes: query='Salesforce Agentforce Apps core clouds Service Cloud growth Q2 fiscal
+    2027' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  rings:
+  - bull-bear
+  confidence: 0.7
+  search_meta:
+    query: Salesforce Agentforce Apps core clouds Service Cloud growth Q2 fiscal 2027
+    url: https://finsee.ai/earnings/crm/2027/q2/en
+    domain: finsee.ai
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-24T02:26:33.340891+00:00'
+    stale_at: '2026-10-24T02:26:33.340891+00:00'
+    expire_at: '2026-12-23T02:26:33.340891+00:00'
+    triggered_by: 01-prescan
+- id: mat-e9e29d
+  filename: 2026-09-24_salesforce-q2-fy-2027-can-agentforce-drive-revenue.md
+  source_type: web-search
+  added: '2026-09-24T02:26:33.487931+00:00'
+  processed: false
+  notes: query='Salesforce Agentforce Apps core clouds Service Cloud growth Q2 fiscal
+    2027' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  rings:
+  - bull-bear
+  confidence: 0.7
+  search_meta:
+    query: Salesforce Agentforce Apps core clouds Service Cloud growth Q2 fiscal 2027
+    url: https://futurumgroup.com/insights/salesforce-q2-fy-2027-can-agentforce-drive-revenue-reacceleration
+    domain: futurumgroup.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-24T02:26:33.449268+00:00'
+    stale_at: '2026-10-24T02:26:33.449268+00:00'
+    expire_at: '2026-12-23T02:26:33.449268+00:00'
+    triggered_by: 01-prescan
+- id: mat-c1034e
+  filename: 2026-09-24_expanding-headless-360-enterprise-capabilities---s.md
+  source_type: web-search
+  added: '2026-09-24T02:26:33.606457+00:00'
+  processed: false
+  notes: query='Agentforce ARR definition change Slackbot Headless 360 analyst' |
+    待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K3
+  rings:
+  - biz-moat-unit-econ
+  confidence: 0.7
+  search_meta:
+    query: Agentforce ARR definition change Slackbot Headless 360 analyst
+    url: https://www.salesforce.com/news/stories/expanding-headless-360-enterprise-capabilities
+    domain: salesforce.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-24T02:26:33.570060+00:00'
+    stale_at: '2026-10-24T02:26:33.570060+00:00'
+    expire_at: '2026-12-23T02:26:33.570060+00:00'
+    triggered_by: 01-prescan
+- id: mat-e404ed
+  filename: 2026-09-24_salesforce-inc-financial-data-forecasts-estimates-.md
+  source_type: web-search
+  added: '2026-09-24T02:26:33.729113+00:00'
+  processed: true
+  notes: query='Salesforce fiscal 2028 EPS consensus FCF forecast analysts after Investor
+    Day' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  rings:
+  - consensus
+  confidence: 0.7
+  search_meta:
+    query: Salesforce fiscal 2028 EPS consensus FCF forecast analysts after Investor
+      Day
+    url: https://www.marketscreener.com/quote/stock/SALESFORCE-INC-102194590/finances
+    domain: marketscreener.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-24T02:26:33.688092+00:00'
+    stale_at: '2026-10-24T02:26:33.688092+00:00'
+    expire_at: '2026-12-23T02:26:33.688092+00:00'
+    triggered_by: 01-prescan
+- id: mat-7e8adf
+  filename: 2026-09-24_analysts-revamp-salesforce-stock-forecast-after-ke.md
+  source_type: web-search
+  added: '2026-09-24T02:26:33.841177+00:00'
+  processed: false
+  notes: query='Salesforce fiscal 2028 EPS consensus FCF forecast analysts after Investor
+    Day' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  rings:
+  - consensus
+  confidence: 0.7
+  search_meta:
+    query: Salesforce fiscal 2028 EPS consensus FCF forecast analysts after Investor
+      Day
+    url: https://finance.yahoo.com/news/analysts-revamp-salesforce-stock-forecast-031523302.html
+    domain: finance.yahoo.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-24T02:26:33.802803+00:00'
+    stale_at: '2026-10-24T02:26:33.802803+00:00'
+    expire_at: '2026-12-23T02:26:33.802803+00:00'
+    triggered_by: 01-prescan
+- id: mat-d3907e
+  filename: 2026-09-24_salesforce-earnings-analysis-questions-answered-an.md
+  source_type: web-search
+  added: '2026-09-24T02:26:33.951115+00:00'
+  processed: false
+  notes: query='Salesforce fiscal 2028 EPS consensus FCF forecast analysts after Investor
+    Day' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  rings:
+  - consensus
+  confidence: 0.7
+  search_meta:
+    query: Salesforce fiscal 2028 EPS consensus FCF forecast analysts after Investor
+      Day
+    url: https://www.investing.com/news/stock-market-news/salesforce-earnings-analysis-questions-answered-and-next-catalysts-93CH-4879984
+    domain: investing.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-24T02:26:33.912533+00:00'
+    stale_at: '2026-10-24T02:26:33.912533+00:00'
+    expire_at: '2026-12-23T02:26:33.912533+00:00'
+    triggered_by: 01-prescan
+- id: mat-0b18ea
+  filename: 2026-09-24_salesforce-launches-25b-asr-prices-25b-notes-secur.md
+  source_type: web-search
+  added: '2026-09-24T02:26:34.071125+00:00'
+  processed: false
+  notes: query='Salesforce ASR final settlement senior notes interest expense proxy
+    compensation metrics' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K5
+  rings:
+  - mgmt-capital-alloc
+  confidence: 0.7
+  search_meta:
+    query: Salesforce ASR final settlement senior notes interest expense proxy compensation
+      metrics
+    url: https://www.tradingview.com/news/tradingview:26606c9b74e13:0-salesforce-launches-25b-asr-prices-25b-notes-secures-6b-five-year-loans
+    domain: tradingview.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-24T02:26:34.033957+00:00'
+    stale_at: '2026-10-24T02:26:34.033957+00:00'
+    expire_at: '2026-12-23T02:26:34.033957+00:00'
+    triggered_by: 01-prescan
+- id: mat-4b0e81
+  filename: 2026-09-24_8-k.md
+  source_type: web-search
+  added: '2026-09-24T02:26:34.176137+00:00'
+  processed: false
+  notes: query='Salesforce ASR final settlement senior notes interest expense proxy
+    compensation metrics'
+  mineru_state: not_needed
+  addresses:
+  - K5
+  rings:
+  - mgmt-capital-alloc
+  confidence: 0.9
+  search_meta:
+    query: Salesforce ASR final settlement senior notes interest expense proxy compensation
+      metrics
+    url: https://www.sec.gov/Archives/edgar/data/1108524/000119312526104282/d887348d8k.htm
+    domain: sec.gov
+    domain_tier: whitelist
+    searched_at: '2026-09-24T02:26:34.138279+00:00'
+    stale_at: '2026-10-24T02:26:34.138279+00:00'
+    expire_at: '2026-12-23T02:26:34.138279+00:00'
+    triggered_by: 01-prescan
+- id: mat-e839b3
+  filename: 2026-09-24_salesforce-completes-acquisition-of-fin.md
+  source_type: web-search
+  added: '2026-09-24T13:31:06.080256+00:00'
+  processed: true
+  notes: query='Salesforce completes acquisition of Fin Intercom closing September
+    2026'
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K5
+  confidence: 0.95
+  search_meta:
+    query: Salesforce completes acquisition of Fin Intercom closing September 2026
+    url: https://www.salesforce.com/news/press-releases/2026/09/10/salesforce-completes-acquisition-of-fin
+    domain: salesforce.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-09-24T13:31:06.037950+00:00'
+    stale_at: '2026-10-24T13:31:06.037950+00:00'
+    expire_at: '2026-12-23T13:31:06.037950+00:00'
+    triggered_by: 04-synth
+- id: mat-3863d1
+  filename: 2026-09-24_salesforce-cost-cuts-boost-margins-will-expansion-.md
+  source_type: web-search
+  added: '2026-09-24T13:31:28.435881+00:00'
+  processed: true
+  notes: query='Salesforce subscription gross margin decline generative AI hosting
+    costs Agentforce inference fiscal 2027' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K3
+  - K4
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: Salesforce subscription gross margin decline generative AI hosting costs
+      Agentforce inference fiscal 2027
+    url: https://www.theglobeandmail.com/investing/markets/stocks/CRM/pressreleases/985327/salesforces-cost-cuts-boost-margins-will-expansion-continue-further
+    domain: theglobeandmail.com
+    domain_tier: other
+    searched_at: '2026-09-24T13:31:28.394682+00:00'
+    stale_at: '2026-10-24T13:31:28.394682+00:00'
+    expire_at: '2026-12-23T13:31:28.394682+00:00'
+    triggered_by: 04-synth
+- id: mat-f2042d
+  filename: 2026-11-24_post-v1-events-market-snapshot.md
+  source_type: web-search
+  added: '2026-11-24T14:44:55.755805+00:00'
+  processed: true
+  notes: v2 更新快照：行情/一致预期/Braze+Cresta/S&P降级/Copilotforce/Anthropic IPO/NOW Q3/宏观，逐条附源
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K2
+  - K3
+  - K4
+  - K5
+  confidence: 0.8

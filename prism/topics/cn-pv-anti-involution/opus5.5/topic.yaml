@@ -1,0 +1,508 @@
+slug: cn-pv-anti-involution
+display_name: 光伏反内卷（产业链出清与利润池迁移）
+type: industry
+created: '2026-11-01T12:11:07.814287+00:00'
+status: active
+stage: 05-critic-review
+canonical: true
+parent_topic: null
+monitoring_tier: dormant
+concepts: []
+scope:
+  geo: CN
+  question: 中国光伏产业链（多晶硅—硅片—电池—组件—辅材/设备），deep，不含海外产能本地化与薄膜/钙钛矿路线。押注：反内卷若由『能耗+制造规范条件强制标准』落地而非企业自律兑现，利润池先修复的是硅料/硅片（集中度高、能效门槛可一刀切），辅材（浆料/胶膜/热场）顺价能力被低估；电池/组件仍红海。路径=尾部产能被动退出→开工率与价格弹性兑现→上游利润占比回升。共识是『反内卷喊了15个月未兑现、ETF处250日低位』；我与共识的分歧在强制标准+48号公告出口管制的硬约束力。并回答雷达抛出的『1–2年5倍（困境反转原型）是否成立』。
+  depth: deep
+  terminal: 把资本/注意力分配给哪几个细分 arena（深挖/观察/淘汰三档分流）
+  short_name: 光伏反内卷
+  search_terms:
+  - 多晶硅价格
+  - 光伏反内卷
+  - 硅料库存
+  - 光伏产能出清
+outputs_state:
+  00_primer:
+    version: 1
+    last_updated: '2026-11-20T01:12:14.041813+00:00'
+    status: draft
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-0f6b94
+    - mat-140144
+    - mat-195809
+    - mat-1eb7d7
+    - mat-28b2c0
+    - mat-29b172
+    - mat-2b9157
+    - mat-2e2920
+    - mat-303693
+    - mat-371010
+    - mat-38292e
+    - mat-4081a4
+    - mat-4256c3
+    - mat-46320e
+    - mat-4b0b91
+    - mat-4d6957
+    - mat-50a86c
+    - mat-51c761
+    - mat-57b6f4
+    - mat-613922
+    - mat-621e2e
+    - mat-622f1c
+    - mat-653a6d
+    - mat-71cb48
+    - mat-74f171
+    - mat-752554
+    - mat-7756b2
+    - mat-77a731
+    - mat-7b6f7b
+    - mat-7d6079
+    - mat-82766f
+    - mat-96604d
+    - mat-96a9b4
+    - mat-96d35d
+    - mat-9d8e9e
+    - mat-afff9e
+    - mat-b1e09e
+    - mat-b65add
+    - mat-b7f467
+    - mat-b9bf15
+    - mat-e23f8e
+    - mat-ea70dc
+    - mat-fe0f15
+    - mat-ff4159
+    last_error: null
+    primer_gate:
+      downgraded_from: fresh
+      checked_at: '2026-11-20T01:12:14.031554+00:00'
+      warnings:
+      - 缺自检清单节
+      - 未过 critic（set_output_critic_passed 未置位）
+  i_industry_case:
+    version: 1
+    last_updated: '2026-11-20T01:12:14.072096+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-0f6b94
+    - mat-140144
+    - mat-195809
+    - mat-1eb7d7
+    - mat-28b2c0
+    - mat-29b172
+    - mat-2b9157
+    - mat-2e2920
+    - mat-303693
+    - mat-371010
+    - mat-38292e
+    - mat-4081a4
+    - mat-4256c3
+    - mat-46320e
+    - mat-4b0b91
+    - mat-4d6957
+    - mat-50a86c
+    - mat-51c761
+    - mat-57b6f4
+    - mat-613922
+    - mat-621e2e
+    - mat-622f1c
+    - mat-653a6d
+    - mat-71cb48
+    - mat-74f171
+    - mat-752554
+    - mat-7756b2
+    - mat-77a731
+    - mat-7b6f7b
+    - mat-7d6079
+    - mat-82766f
+    - mat-96604d
+    - mat-96a9b4
+    - mat-96d35d
+    - mat-9d8e9e
+    - mat-afff9e
+    - mat-b1e09e
+    - mat-b65add
+    - mat-b7f467
+    - mat-b9bf15
+    - mat-e23f8e
+    - mat-ea70dc
+    - mat-fe0f15
+    - mat-ff4159
+    last_error: null
+parent_materials: []
+next_actions:
+- 04 已完成：00_primer + i_industry_case(6环) + industry_to_arenas.yaml(8 arena) + thesis_v1
+  + decomposition_v1 + arena stub cn-polysilicon-cycle
+- 可选：说「评审 cn-pv-anti-involution」跑 05 对抗式 steelman，或 web 点「✓ 标记完成」直接 done
+- P0 建议深挖：港股硅料现金流压力测试、辅材顺价实证（见 topic 页「🔍 建议深挖」）
+user_todos:
+- task: 能耗强制国标执法观察：各省对不达标多晶硅产能的停限产/整改通知（2026-11起持续跟踪）
+  priority: P0
+  info_tier: half_public
+  addresses:
+  - K1
+  source_hint: 各省工信厅/发改委官网、硅业分会、中国有色金属报
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-146545
+  - mat-4b0b91
+  coverage_note: InfoLink 2026-07-28逐厂测算(60%达标/40%边缘/整改半年)+财联社强标倒计时+Mysteel 15%口径；K1已改写为"堵复产"
+  last_fetch_note: InfoLink 2026-07-28逐厂测算(60%达标/40%边缘/整改半年)+财联社强标倒计时+Mysteel 15%口径；K1已改写为"堵复产"
+- task: 多晶硅行业周度库存与开工率序列（截至2026-10，57.2万吨/开工35%口径核实）
+  priority: P0
+  info_tier: public
+  addresses:
+  - K2
+  source_hint: 硅业分会/安泰科周报、InfoLink、SMM
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  coverage_note: 57.2万吨(2026-09底)、56.6万吨(2026-01底)；10月产量10.5万 vs 需求8.8万；开工35%
+  last_fetch_note: 57.2万吨(2026-09底)、56.6万吨(2026-01底)；10月产量10.5万 vs 需求8.8万；开工35%
+- task: 2026-01 市场监管总局对光伏协会及七大巨头的约谈整改要求原文/后续表态
+  priority: P0
+  info_tier: hard
+  addresses:
+  - K3
+  source_hint: 市场监管总局官网、财新/界面深度报道
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  coverage_note: 约谈要点(不得约定产能/价格/产销量;1/20提交整改)+2026-07-31盐城价格合规指导(成本核算模型通则)
+  last_fetch_note: 约谈要点(不得约定产能/价格/产销量;1/20提交整改)+2026-07-31盐城价格合规指导(成本核算模型通则)
+- task: 硅料→硅片→电池→组件的价格传导链数据（2026-07至2026-10涨幅对比）
+  priority: P0
+  info_tier: public
+  addresses:
+  - K4
+  source_hint: 硅业分会、InfoLink现货价、安泰科
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-146545
+  coverage_note: 4.30万/4.03万、期货34285(贴水20%)、硅片182mm 2.5->2.7元/片、组件指数仅+1%
+  last_fetch_note: 4.30万/4.03万、期货34285(贴水20%)、硅片182mm 2.5->2.7元/片、组件指数仅+1%
+- task: 光伏板块代表标的估值与一致预期（硅料四强+电池/组件龙头 2027E EPS、PB、吨产能市值）
+  priority: P0
+  info_tier: hard
+  addresses:
+  - K5
+  source_hint: Wind/同花顺F10、卖方深度（通威/大全/协鑫）
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  coverage_note: 11家实时估值(2026-10-30)+通威/大全2027E一致预期；PB 0.93-5.53、PE全为负、新特PB 0.13
+  last_fetch_note: 11家实时估值(2026-10-30)+通威/大全2027E一致预期；PB 0.93-5.53、PE全为负、新特PB 0.13
+- task: 价值链利润池拆解：2021-22 vs 2023-24 vs 2026 各环节毛利占比变化
+  priority: P0
+  info_tier: half_public
+  addresses:
+  - K4
+  source_hint: 卖方行业深度、CPIA年度报告
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  coverage_note: InfoLink：2021硅料毛利45->75-80% vs 电池组件1-20%；硅料占组件成本10%(2020)->42%(2022)
+  last_fetch_note: InfoLink：2021硅料毛利45->75-80% vs 电池组件1-20%；硅料占组件成本10%(2020)->42%(2022)
+- task: 行业代表主体多年财务弧线（通威/大全/协鑫/新特/隆基/TCL中环/晶科 2019-2026 营收·毛利·ROIC·FCF）
+  priority: P1
+  info_tier: public
+  addresses: []
+  source_hint: 年报/财报、financial_data
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  coverage_note: 6家2025年报+2026三季报PDF已入库(通威/大全/隆基/TCL中环/晶科/钧达)
+  last_fetch_note: 6家2025年报+2026三季报PDF已入库(通威/大全/隆基/TCL中环/晶科/钧达)
+- task: 龙头估值锚与历史分位（硅料权重股 PB/PE 十年分位、全球 peer First Solar/OCI 对比）
+  priority: P1
+  info_tier: public
+  addresses:
+  - K5
+  source_hint: market_data、Wind
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  coverage_note: PB:新特0.13/协鑫0.44/弘元0.80/大全0.93 vs 爱旭5.53/钧达3.38；界面口径隆基PB2.41低于十年80%时刻、通威2.24低于75%时刻
+  last_fetch_note: PB:新特0.13/协鑫0.44/弘元0.80/大全0.93 vs 爱旭5.53/钧达3.38；界面口径隆基PB2.41低于十年80%时刻、通威2.24低于75%时刻
+- task: 利润池迁移路径证据：反内卷工具箱强度阶梯 + 钢煤供给侧改革可迁移性研究
+  priority: P0
+  info_tier: half_public
+  addresses:
+  - K1
+  source_hint: 券商策略、发改委/工信部文件汇编
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  coverage_note: 工具箱阶梯+钢煤供给侧改革差异(国企vs民企/旧产能vs新产能/需求端)
+  last_fetch_note: 工具箱阶梯+钢煤供给侧改革差异(国企vs民企/旧产能vs新产能/需求端)
+- task: 各 arena 6 维评分料（利润池规模/增速/竞争格局/估值/周期位置）：硅料/硅片/电池/组件/辅材
+  priority: P0
+  info_tier: half_public
+  addresses: []
+  source_hint: 卖方行业深度、CPIA
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  coverage_note: Q3环节毛利分化(爱旭单季扭亏BC)、114家光伏企业盈利盘点、大公光伏材料信用前瞻、Xinhua效率竞争转折
+  last_fetch_note: Q3环节毛利分化(爱旭单季扭亏BC)、114家光伏企业盈利盘点、大公光伏材料信用前瞻、Xinhua效率竞争转折
+- task: 历史行业镜鉴：光伏2012双反出清、2016钢煤供给侧改革、2025-07反内卷失败复盘
+  priority: P0
+  info_tier: half_public
+  addresses:
+  - K3
+  source_hint: 券商复盘、财新/界面深度
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  coverage_note: 尚德/赛维破产重整+2025-07反内卷失败复盘(3.47->5.2->3.2万)
+  last_fetch_note: 尚德/赛维破产重整+2025-07反内卷失败复盘(3.47->5.2->3.2万)
+- task: 管理层与资本配置史：通威/大全/协鑫 逆周期扩产·回购·分红·并购（含通威收润阳失败、收丽豪进行中）
+  priority: P1
+  info_tier: half_public
+  addresses:
+  - K5
+  source_hint: 公告、年报、股东会材料
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  coverage_note: 通威收润阳2025-02终止、收青海丽豪2026-02停牌进行中、2026Q1回购、存续债176亿
+  last_fetch_note: 通威收润阳2025-02终止、收青海丽豪2026-02停牌进行中、2026Q1回购、存续债176亿
+- task: 需求侧：2026-2027 国内装机与136号文机制电价竞价结果、出口退税取消后的外需降幅
+  priority: P1
+  info_tier: half_public
+  addresses:
+  - K2
+  source_hint: 国家能源局、InfoLink出口月报
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  coverage_note: 湖南2026机制电价竞价公告(2天前)、浙江存量0.4153元/kWh机制90%、河南0.3779元/kWh、出口退税2026-04取消
+  last_fetch_note: 湖南2026机制电价竞价公告(2天前)、浙江存量0.4153元/kWh机制90%、河南0.3779元/kWh、出口退税2026-04取消
+- task: 技术路线与产能结构：TOPCon/BC/HJT 产能占比、颗粒硅渗透率、单线规模分布
+  priority: P1
+  info_tier: half_public
+  addresses: []
+  source_hint: CPIA、InfoLink、公司年报
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  coverage_note: 新湖能源BC对硅料需求专题、人民日报技术路线分化、颗粒硅市占3%→30%目标
+  last_fetch_note: 新湖能源BC对硅料需求专题、人民日报技术路线分化、颗粒硅市占3%→30%目标
+- task: 01新增：2027E 分环节盈利敏感性——硅料价格4/5/6/7万元/吨对应硅料龙头EPS（卖方模型/深度）
+  priority: P1
+  info_tier: half_public
+  addresses:
+  - K4
+  - K5
+  source_hint: ''
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  last_fetch_note: sidecar+exa→国联民生EPS/21经济网大全单位成本
+- task: 01新增：通威收购青海丽豪重组进展（预案/草案/估值/审核状态）
+  priority: P1
+  info_tier: public
+  addresses:
+  - K1
+  - K5
+  source_hint: ''
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  last_fetch_note: sidecar→凤凰网10/10进展公告+经济参考报
+- task: 01新增：多晶硅期货期现基差与持仓结构（广期所主力 2026-07至11月）
+  priority: P1
+  info_tier: public
+  addresses:
+  - K2
+  - K3
+  source_hint: ''
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  last_fetch_note: exa→华泰/南华期货11月日报月报
+- task: 资料提取完成：78 份 findings（75 份本轮 + 3 份即兴快讯）
+  priority: P1
+  info_tier: public
+  addresses: []
+  source_hint: ''
+  status: done
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+- task: roadmap 需补 K6：thesis v1 升版后 K6 在 L4-hunting + tier-material 中未闭环
+  priority: P1
+  info_tier: public
+  addresses:
+  - K6
+  source_hint: auto-generated by set_thesis reverse-check (v1)
+  status: pending
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+- task: 04 合成完成：primer + 8-arena 决策链 case + thesis_v1（强度 3.5/10 谨慎）
+  priority: P1
+  info_tier: public
+  addresses: []
+  source_hint: ''
+  status: done
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+suggested_drilldowns:
+- question: 辅材顺价能力实证：福斯特/聚和材料/金博股份 2021-2026 加工费、单瓦价值量、毛利率与硅料价的相关系数——检验"顺价能力被低估"这个原始假设
+  rationale: case §6.3 只有逻辑推演，零证据支撑辅材顺价；scope 原文点名该假设
+  source: critic_weak_k
+  related:
+  - K4
+  priority: P0
+  status: open
+  suggested_at: '2026-11-20T01:19:33.099613+00:00'
+- question: 港股硅料（新特能源/协鑫科技）现金流压力测试：债务到期表、现金余额、大股东支持记录、A/H 折价成因——PB 0.14-0.42 是价值还是陷阱
+  rationale: 深挖档的弹性焦点在港股，但未做现金流测算；thesis §7 已列为 P0 缺口
+  source: critic_weak_k
+  related:
+  - K5
+  - K6
+  priority: P0
+  status: open
+  suggested_at: '2026-11-20T01:19:33.099613+00:00'
+- question: 把"1-2 年 5 倍"拆成硅料价格×单吨净利×估值倍数三档门槛，四家龙头逐一给缺口，并把 A/H 折价收敛路径并表
+  rationale: case §6.2 给了门槛表但精度不足以做买入框
+  source: critic_weak_k
+  related:
+  - K5
+  priority: P1
+  status: open
+  suggested_at: '2026-11-20T01:19:33.099613+00:00'
+- question: 48 号公告正式稿状态与影响：管什么、何时生效、对硅片/电池/设备出口量与海外价的量化影响，与国内挺价是联动还是互斥
+  rationale: 征求意见期 2026-11-15 已过、正式稿未出，当前只能按征求意见稿判断
+  source: critic_weak_k
+  related:
+  - K1
+  priority: P1
+  status: open
+  suggested_at: '2026-11-20T01:19:33.099613+00:00'
+monitoring:
+  enabled: false
+  cadence: daily
+critic: null
+decomposition:
+  current_version: 1
+  last_updated: '2026-11-20T01:27:27.446548+00:00'
+  history:
+  - version: 0
+    stage_set_at: 00-research-pending
+    set_at: '2026-11-01T12:24:37.676264+00:00'
+    summary: 命门1=能耗国标执法边界(中); 命门2=不低于成本价销售的反垄断合法性(低); 命门3=硅料涨价能否留在上游(中)
+    convergence_status: open
+  - version: 1
+    stage_set_at: 04-synthesizing
+    set_at: '2026-11-20T01:12:14.007080+00:00'
+    summary: 命门重排：①4.3万底价已事实性证伪(升第一) ②龙头偿债(新增,通威289亿短债>262.6亿流动性) ③能耗国标降权(锁复产但不改过剩)
+      ④需求(136号文+退税滞后) ⑤辅材内部分化(逆变器赚/玻璃亏)
+    convergence_status: open
+    changelog: 降权命门①(量级不足,mat-ea70dc/mat-1eb7d7)；升级命门②为第一(mat-ea70dc/mat-621e2e/mat-622f1c)；命门③反转为已解(mat-96604d/mat-82766f)；新增命门④偿债(mat-b65add/mat-b1e09e)与⑤辅材分化(mat-29b172/mat-96a9b4)；primer新增成本三口径目标。无震荡
+  - version: 1
+    stage_set_at: 04-synthesizing
+    set_at: '2026-11-20T01:27:27.446721+00:00'
+    summary: 命门重排：①4.3万底价已事实性证伪(第一) ②龙头偿债(新增,通威289亿短债>262.6亿流动性) ③能耗国标降权(锁复产但不改过剩1.85倍)
+      ④需求(136号文+退税滞后) ⑤辅材内部分化(胶膜毛利10.96%/银浆净利率-1.12%/玻璃龙头仍盈利)
+    convergence_status: capped
+    changelog: 两轮critic后收敛为capped：残余4条缺口(辅材热场实证/港股现金流压力测试/5倍门槛精算/48号公告正式稿)已转suggested_drilldowns。命门②③结论稳定，未震荡
+thesis:
+  current_version: 1
+  last_updated: '2026-11-20T01:12:13.707909+00:00'
+  history:
+  - version: 0
+    stage_set_at: 01-roadmap-pending
+    set_at: '2026-11-01T12:24:17.686962+00:00'
+    summary: 分化看多(6/10)：深挖硅料(能耗强制国标2027-01-01落地+并购已发生)，观察硅片/电池，淘汰组件与辅材(减产砍量+出口退税取消)
+    prescan_status: partial
+    prescan_failure_reason: prescan 校准率 95%（19/20，含 0 条已覆盖跳过），低于满分但高于失败阈值 50%
+  - version: 1
+    stage_set_at: 04-synthesizing
+    set_at: '2026-11-20T01:12:13.708094+00:00'
+    summary: 谨慎3.5/10：反内卷机制真、量级假（有效产能240万吨vs产量130万吨）；利润池留在上游(S4已证实)但上游仍亏(S3证伪，大全Q3售价约3.14万含税<4.3万底线)；深挖硅料(便宜期权)/观察逆变器储能·硅片·玻璃/淘汰电池·组件·胶膜银浆
+    prescan_status: full
+stage_history:
+- stage: 01-roadmap-pending
+  entered_at: '2026-11-01T12:25:12.000531+00:00'
+  exited_at: '2026-11-05T23:32:43.306056+00:00'
+  gap_snapshot:
+    uncovered_ks:
+    - K1
+    - K2
+    - K3
+    - K4
+    - K5
+    uncovered_ring_inputs:
+    - value-chain-profit-pool
+    - industry-financial-arc
+    - leader-valuation-anchor
+    - migration-path-evidence
+    - arena-scoring-inputs
+    - industry-mirror
+    autofetch_debt: 14
+    empty_pending_decision: 0
+- stage: 03-extracting
+  entered_at: '2026-11-05T23:32:43.306056+00:00'
+  exited_at: '2026-11-17T03:12:07.349079+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 04-synthesizing
+  entered_at: '2026-11-17T03:12:07.349079+00:00'
+  exited_at: '2026-11-20T01:12:13.749898+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 01-roadmap-reopen
+  entered_at: '2026-11-20T01:12:13.749898+00:00'
+  exited_at: '2026-11-20T01:19:33.131863+00:00'
+  gap_snapshot:
+    uncovered_ks:
+    - K6
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 04-synthesizing
+  entered_at: '2026-11-20T01:19:33.131863+00:00'
+  exited_at: '2026-11-20T01:27:27.464639+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-11-20T01:27:27.464639+00:00'
+  exited_at: null
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0

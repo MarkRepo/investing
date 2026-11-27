@@ -1,0 +1,196 @@
+slug: cn-pv-anti-involution
+variant: opus5.5
+topic_type: industry
+display_name: 光伏反内卷（产业链出清与利润池迁移）
+generated: 2026-11-20T11:20:00+08:00
+data_freshness: 2026-11-17
+
+arenas:
+  - name: 多晶硅（硅料）
+    suggested_slug: cn-polysilicon-cycle
+    topic_created: true
+    topic_slug: cn-polysilicon-cycle
+    scores:
+      profit_pool: 4
+      growth: 2
+      competition: 4
+      valuation: 5
+      cycle: 4
+      composite: 3.9
+    tier: deep
+    tier_reason: 估值最低（港股PB 0.14-0.42）+ 唯一行政抓手（2027强制能耗国标）+ 上游议价力已恢复（S4唯一强假设）
+    upgrade_triggers:
+      - 现货成交价站上4.3万元/吨且连续3周成交企业家数≥10
+      - 期货贴水收敛至10%以内
+      - 全链路库存连续4周下降
+    monitor_metrics:
+      - 硅业分会周度成交价与实际成交企业家数
+      - 多晶硅期货PS2612基差
+      - 月度全链路库存（万吨）
+      - 各省工信厅国标整改进度
+    revive_condition: null
+
+  - name: 逆变器与储能
+    suggested_slug: cn-inverter-storage
+    topic_created: false
+    topic_slug: null
+    scores:
+      profit_pool: 5
+      growth: 4
+      competition: 4
+      valuation: 3
+      cycle: 4
+      composite: 4.05
+    tier: watch
+    tier_reason: 全行业唯一真盈利环节（毛利约34%），但已按盈利定价（PE18.1/PB3.0），且与反内卷主题关联弱
+    upgrade_triggers:
+      - 阳光电源PE回落至12倍以下
+      - 储能订单增速超预期30%以上
+    monitor_metrics:
+      - 阳光电源季度毛利率与储能出货GWh
+      - 海外收入占比与关税政策
+    revive_condition: null
+
+  - name: 设备（串焊/镀膜/热场/金刚线）
+    suggested_slug: cn-pv-equipment
+    topic_created: false
+    topic_slug: null
+    scores:
+      profit_pool: 3
+      growth: 2
+      competition: 3
+      valuation: 3
+      cycle: 2
+      composite: 2.65
+    tier: eliminated
+    tier_reason: 订单是客户资本开支的函数，龙头capex已腰斩（通威-40%/隆基-53%），热场随硅料减产直接砍量
+    upgrade_triggers: []
+    monitor_metrics: []
+    revive_condition: 主链资本开支重新扩张（需先见硅料价格站稳+龙头转正）
+
+  - name: 硅片
+    suggested_slug: cn-wafer-duopoly
+    topic_created: false
+    topic_slug: null
+    scores:
+      profit_pool: 2
+      growth: 2
+      competition: 3
+      valuation: 3
+      cycle: 3
+      composite: 2.6
+    tier: watch
+    tier_reason: 双寡头但无定价权（2026Q3单季扣非仍亏12.5亿），PB1.93不便宜，且无政策抓手
+    upgrade_triggers:
+      - 硅片环节毛利率连续两季转正
+      - TCL中环PB回落至1.2以下
+    monitor_metrics:
+      - 硅片加工费（硅片价-硅料价）
+      - 分产品毛利率
+    revive_condition: null
+
+  - name: 光伏玻璃
+    suggested_slug: cn-pv-glass
+    topic_created: false
+    topic_slug: null
+    scores:
+      profit_pool: 2
+      growth: 2
+      competition: 3
+      valuation: 4
+      cycle: 3
+      composite: 2.8
+    tier: watch
+    tier_reason: 信义光能PB0.48极低，但纯产能周期、亏损最深（同比-497%）、冷修退出慢
+    upgrade_triggers:
+      - 冷修产能达总产能20%以上
+      - 玻璃价格连续两月上涨
+    monitor_metrics:
+      - 在产日熔量与库存天数
+      - 信义/福莱特毛利率
+    revive_condition: null
+
+  - name: 胶膜与银浆
+    suggested_slug: cn-pv-encapsulant-paste
+    topic_created: false
+    topic_slug: null
+    scores:
+      profit_pool: 2
+      growth: 2
+      competition: 4
+      valuation: 3
+      cycle: 3
+      composite: 2.8
+    tier: eliminated
+    tier_reason: 生意不差但弹性极小、不随硅料价格波动、估值已合理（福斯特PE25.4），对本主题无超额收益
+    upgrade_triggers: []
+    monitor_metrics: []
+    revive_condition: 出现无银化等新技术替代导致份额重构
+
+  - name: 电池
+    suggested_slug: cn-pv-cell
+    topic_created: false
+    topic_slug: null
+    scores:
+      profit_pool: 2
+      growth: 3
+      competition: 2
+      valuation: 1
+      cycle: 3
+      composite: 2.15
+    tier: eliminated
+    tier_reason: 技术切换期但估值最贵（钧达PB2.52/爱旭PB5.17）而盈利最差，风险收益比最差
+    upgrade_triggers: []
+    monitor_metrics: []
+    revive_condition: BC渗透率超预期且某家专业化电池厂连续两季正毛利
+
+  - name: 组件
+    suggested_slug: cn-pv-module
+    topic_created: false
+    topic_slug: null
+    scores:
+      profit_pool: 3
+      growth: 2
+      competition: 2
+      valuation: 3
+      cycle: 2
+      composite: 2.45
+    tier: eliminated
+    tier_reason: 利润池近乎为零，且被资产负债表（负债率76%、财务费用翻倍）而非毛利杀死，反内卷解决不了
+    upgrade_triggers: []
+    monitor_metrics: []
+    revive_condition: 出口退税冲击消化完毕且龙头负债率降至65%以下
+
+cluster_tags: [china-solar, anti-involution, supply-side-reform, polysilicon, profit-pool-migration]
+
+chain_links:
+  rings_present: [1, 2, 3, 4, 5, 6]
+  r4_anchors_r2: true
+  r6_takes_r4_ev: true
+  r5_has_kill_signpost: true
+
+honest_gaps:
+  - ring: 1
+    kind: data-missing
+    note: 各环节分产品毛利率无法从季报拆出（仅通威年报分环节），硅片/电池/组件的单环节 Q3 毛利为推算
+  - ring: 2
+    kind: training-estimate
+    note: 历史 PB 分位区间为训练知识估算，未拉取十年时序数据；港股折价成因（流动性/退市/治理）未拆解
+  - ring: 3
+    kind: data-missing
+    note: 各省国标整改/停限产清单在 2027-01 前不存在，S1 只能靠制度文本推断，无执行端证据
+  - ring: 4
+    kind: training-estimate
+    note: 硅料 5 年期利润池规模（100-180 亿）为训练知识假设，非卖方模型或历史实证
+  - ring: 6
+    kind: data-missing
+    note: 深挖档仅 1 个 arena，未对港股硅料逐个做现金流压力测试（建议 drilldown 补）
+  - ring: 2
+    kind: data-missing
+    note: 2026 全年装机增速无单一权威读数，growth 维用多条间接证据（板块营收-10%、组件龙头营收-20.1%）推断
+  - ring: 4
+    kind: training-estimate
+    note: 硅料 CR5 份额（约85%）为训练知识，findings 中无逐家份额数据；硅料无护城河（同质化+技术公开）本身即为结论，非数据缺口
+  - ring: 1
+    kind: training-estimate
+    note: 开工率→价格弹性系数由单一样本粗估（产量-12.5%对应价格+34%），无法分离政策预期，只能支撑时点判断

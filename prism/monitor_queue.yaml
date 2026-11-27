@@ -1119,19 +1119,402 @@ pending:
   expected_current: null
   evidence: []
   evidence_urls: []
-  living_feed_entry: '## 2026-08-25 价格破位:跌入买入框
+  living_feed_entry: '## 2026-11-27 价格破位:跌入买入框
 
     **来源**:market_data 自动行情
 
-    **关键信息**:现价 149.0（2026-08-21）落入 **accumulate** 区间（强买≤135 / 可建仓 135-150）
+    **关键信息**:现价 138.10000610351562（2026-11-26）落入 **accumulate** 区间（强买≤135 / 可建仓 135-150）
 
     **对已有判断的影响**:触及预设买入区,需按 position_framework 复核建仓
 
     **当前判断更新**:维持原判断,价格信号待人工确认'
-  rationale: 现价 149.0 落入 accumulate（零 LLM 价格判定）
+  rationale: 现价 138.10000610351562 落入 accumulate（零 LLM 价格判定）
   requires_thesis_review: false
   status: awaiting_confirm
-  created_at: '2026-08-24T22:14:08.750195+00:00'
+  created_at: '2026-11-26T22:10:28.383781+00:00'
+  confirmed_at: null
+  writeback_done: false
+  living_feed_appended: false
+- proposal_id: 15b9581c0cb3
+  slug: us-robinhood
+  variant: opus4.8
+  kind: price
+  locator: buy_box
+  proposed_value: accumulate
+  expected_current: null
+  evidence: []
+  evidence_urls: []
+  living_feed_entry: '## 2026-11-26 价格破位:跌入买入框
+
+    **来源**:market_data 自动行情
+
+    **关键信息**:现价 62.564998626708984（2026-11-25）落入 **accumulate** 区间（强买≤60.6 / 可建仓 60.6-65.3）
+
+    **对已有判断的影响**:触及预设买入区,需按 position_framework 复核建仓
+
+    **当前判断更新**:维持原判断,价格信号待人工确认'
+  rationale: 现价 62.564998626708984 落入 accumulate（零 LLM 价格判定）
+  requires_thesis_review: false
+  status: awaiting_confirm
+  created_at: '2026-11-25T22:08:34.961315+00:00'
+  confirmed_at: null
+  writeback_done: false
+  living_feed_appended: false
+- proposal_id: bd72ffc2cbaa
+  slug: us-moderna-mrna
+  variant: opus4.8
+  kind: macro_regime
+  locator: rates_us
+  proposed_value: regime_shift
+  expected_current: null
+  evidence: []
+  evidence_urls: []
+  living_feed_entry: '## 2026-11-01 宏观体制变化：美国利率体制
+
+    **来源**：宏观层 regime 重合成（v4→v5）
+
+    **关键信息**：你依赖的『10Y实际利率2.43%创周期新高·再通胀式熊陡』已变『重启加息(3.75-4.00%)·官方市场双鹰加码·长端10月尖峰(5.31)后高位震荡·5y5y锚定=Fed信誉完好』
+
+    **对已有判断的影响**：该 case 的宏观背景已过期，建议重判
+
+    **当前判断更新**：维持，等用户在 web 端决定是否重跑合成'
+  rationale: 依赖的『10Y实际利率2.43%创周期新高·再通胀式熊陡』已变『重启加息(3.75-4.00%)·官方市场双鹰加码·长端10月尖峰(5.31)后高位震荡·5y5y锚定=Fed信誉完好』(regime
+    v4→v5)
+  requires_thesis_review: true
+  status: awaiting_confirm
+  created_at: '2026-11-01T06:46:55.125464+00:00'
+  confirmed_at: null
+  writeback_done: false
+  living_feed_appended: false
+- proposal_id: f8109fbeaa41
+  slug: us-sandisk
+  variant: opus4.8
+  kind: macro_regime
+  locator: rates_us
+  proposed_value: regime_shift
+  expected_current: null
+  evidence: []
+  evidence_urls: []
+  living_feed_entry: '## 2026-11-01 宏观体制变化：美国利率体制
+
+    **来源**：宏观层 regime 重合成（v4→v5）
+
+    **关键信息**：你依赖的『高位再通胀式熊陡·10Y实际利率2.43创周期新高』已变『重启加息(3.75-4.00%)·官方市场双鹰加码·长端10月尖峰(5.31)后高位震荡·5y5y锚定=Fed信誉完好』
+
+    **对已有判断的影响**：该 case 的宏观背景已过期，建议重判
+
+    **当前判断更新**：维持，等用户在 web 端决定是否重跑合成'
+  rationale: 依赖的『高位再通胀式熊陡·10Y实际利率2.43创周期新高』已变『重启加息(3.75-4.00%)·官方市场双鹰加码·长端10月尖峰(5.31)后高位震荡·5y5y锚定=Fed信誉完好』(regime
+    v4→v5)
+  requires_thesis_review: true
+  status: awaiting_confirm
+  created_at: '2026-11-01T06:46:55.125471+00:00'
+  confirmed_at: null
+  writeback_done: false
+  living_feed_appended: false
+- proposal_id: 0f9cdd8fa468
+  slug: us-tempus
+  variant: opus4.8
+  kind: macro_regime
+  locator: rates_us
+  proposed_value: regime_shift
+  expected_current: null
+  evidence: []
+  evidence_urls: []
+  living_feed_entry: '## 2026-11-01 宏观体制变化：美国利率体制
+
+    **来源**：宏观层 regime 重合成（v4→v5）
+
+    **关键信息**：你依赖的『高位·再通胀式熊陡·10Y实际利率2.43%创新高』已变『重启加息(3.75-4.00%)·官方市场双鹰加码·长端10月尖峰(5.31)后高位震荡·5y5y锚定=Fed信誉完好』
+
+    **对已有判断的影响**：该 case 的宏观背景已过期，建议重判
+
+    **当前判断更新**：维持，等用户在 web 端决定是否重跑合成'
+  rationale: 依赖的『高位·再通胀式熊陡·10Y实际利率2.43%创新高』已变『重启加息(3.75-4.00%)·官方市场双鹰加码·长端10月尖峰(5.31)后高位震荡·5y5y锚定=Fed信誉完好』(regime
+    v4→v5)
+  requires_thesis_review: true
+  status: awaiting_confirm
+  created_at: '2026-11-01T06:46:55.125478+00:00'
+  confirmed_at: null
+  writeback_done: false
+  living_feed_appended: false
+- proposal_id: 4372408595e9
+  slug: cn-hymson-688559
+  variant: opus4.8
+  kind: macro_regime
+  locator: liquidity_cn
+  proposed_value: regime_shift
+  expected_current: null
+  evidence: []
+  evidence_urls: []
+  living_feed_entry: '## 2026-11-01 宏观体制变化：中国流动性体制
+
+    **来源**：宏观层 regime 重合成（v4→v5）
+
+    **关键信息**：你依赖的『宽货币×紧信用·社融/M1续降·信贷脉冲仍负-1.85·社零环比转正边际暖』已变『宽货币×紧信用×制造业转收缩(PMI49.3破线)』
+
+    **对已有判断的影响**：该 case 的宏观背景已过期，建议重判
+
+    **当前判断更新**：维持，等用户在 web 端决定是否重跑合成'
+  rationale: 依赖的『宽货币×紧信用·社融/M1续降·信贷脉冲仍负-1.85·社零环比转正边际暖』已变『宽货币×紧信用×制造业转收缩(PMI49.3破线)』(regime
+    v4→v5)
+  requires_thesis_review: true
+  status: awaiting_confirm
+  created_at: '2026-11-01T06:46:55.125488+00:00'
+  confirmed_at: null
+  writeback_done: false
+  living_feed_appended: false
+- proposal_id: 6dbea9b5e53e
+  slug: cn-xingye-silver-tin
+  variant: opus4.8
+  kind: macro_regime
+  locator: rates_us
+  proposed_value: regime_shift
+  expected_current: null
+  evidence: []
+  evidence_urls: []
+  living_feed_entry: '## 2026-11-01 宏观体制变化：美国利率体制
+
+    **来源**：宏观层 regime 重合成（v4→v5）
+
+    **关键信息**：你依赖的『高位·官方/市场/长端同向再上·再通胀式熊陡(2s10s+34bp)·10Y实际利率2.43创周期新高』已变『重启加息(3.75-4.00%)·官方市场双鹰加码·长端10月尖峰(5.31)后高位震荡·5y5y锚定=Fed信誉完好』
+
+    **对已有判断的影响**：该 case 的宏观背景已过期，建议重判
+
+    **当前判断更新**：维持，等用户在 web 端决定是否重跑合成'
+  rationale: 依赖的『高位·官方/市场/长端同向再上·再通胀式熊陡(2s10s+34bp)·10Y实际利率2.43创周期新高』已变『重启加息(3.75-4.00%)·官方市场双鹰加码·长端10月尖峰(5.31)后高位震荡·5y5y锚定=Fed信誉完好』(regime
+    v4→v5)
+  requires_thesis_review: true
+  status: awaiting_confirm
+  created_at: '2026-11-01T06:46:55.125490+00:00'
+  confirmed_at: null
+  writeback_done: false
+  living_feed_appended: false
+- proposal_id: dcb7b66b40fb
+  slug: us-spacex-spcx
+  variant: opus4.8
+  kind: macro_regime
+  locator: rates_us
+  proposed_value: regime_shift
+  expected_current: null
+  evidence: []
+  evidence_urls: []
+  living_feed_entry: '## 2026-11-01 宏观体制变化：美国利率体制
+
+    **来源**：宏观层 regime 重合成（v4→v5）
+
+    **关键信息**：你依赖的『高位·官方/市场/长端同向再上·再通胀式熊陡(2s10s+34bp)·10Y实际利率2.43创周期新高』已变『重启加息(3.75-4.00%)·官方市场双鹰加码·长端10月尖峰(5.31)后高位震荡·5y5y锚定=Fed信誉完好』
+
+    **对已有判断的影响**：该 case 的宏观背景已过期，建议重判
+
+    **当前判断更新**：维持，等用户在 web 端决定是否重跑合成'
+  rationale: 依赖的『高位·官方/市场/长端同向再上·再通胀式熊陡(2s10s+34bp)·10Y实际利率2.43创周期新高』已变『重启加息(3.75-4.00%)·官方市场双鹰加码·长端10月尖峰(5.31)后高位震荡·5y5y锚定=Fed信誉完好』(regime
+    v4→v5)
+  requires_thesis_review: true
+  status: awaiting_confirm
+  created_at: '2026-11-01T06:46:55.125493+00:00'
+  confirmed_at: null
+  writeback_done: false
+  living_feed_appended: false
+- proposal_id: 7e3e6ea0cc46
+  slug: us-coinbase
+  variant: opus4.8
+  kind: macro_regime
+  locator: rates_us
+  proposed_value: regime_shift
+  expected_current: null
+  evidence: []
+  evidence_urls: []
+  living_feed_entry: '## 2026-11-01 宏观体制变化：美国利率体制
+
+    **来源**：宏观层 regime 重合成（v4→v5）
+
+    **关键信息**：你依赖的『加息周期(3.75-4.00%):USDC储备收益回升→S&S利率腿顺风』已变『重启加息(3.75-4.00%)·官方市场双鹰加码·长端10月尖峰(5.31)后高位震荡·5y5y锚定=Fed信誉完好』
+
+    **对已有判断的影响**：该 case 的宏观背景已过期，建议重判
+
+    **当前判断更新**：维持，等用户在 web 端决定是否重跑合成'
+  rationale: 依赖的『加息周期(3.75-4.00%):USDC储备收益回升→S&S利率腿顺风』已变『重启加息(3.75-4.00%)·官方市场双鹰加码·长端10月尖峰(5.31)后高位震荡·5y5y锚定=Fed信誉完好』(regime
+    v4→v5)
+  requires_thesis_review: true
+  status: awaiting_confirm
+  created_at: '2026-11-01T06:46:55.125494+00:00'
+  confirmed_at: null
+  writeback_done: false
+  living_feed_appended: false
+- proposal_id: 4c0fb2e2bf62
+  slug: us-robinhood
+  variant: opus4.8
+  kind: macro_regime
+  locator: rates_us
+  proposed_value: regime_shift
+  expected_current: null
+  evidence: []
+  evidence_urls: []
+  living_feed_entry: '## 2026-11-01 宏观体制变化：美国利率体制
+
+    **来源**：宏观层 regime 重合成（v4→v5）
+
+    **关键信息**：你依赖的『联邦基金3.75-4.00,12月或再加息;25bp≈±$92M』已变『重启加息(3.75-4.00%)·官方市场双鹰加码·长端10月尖峰(5.31)后高位震荡·5y5y锚定=Fed信誉完好』
+
+    **对已有判断的影响**：该 case 的宏观背景已过期，建议重判
+
+    **当前判断更新**：维持，等用户在 web 端决定是否重跑合成'
+  rationale: 依赖的『联邦基金3.75-4.00,12月或再加息;25bp≈±$92M』已变『重启加息(3.75-4.00%)·官方市场双鹰加码·长端10月尖峰(5.31)后高位震荡·5y5y锚定=Fed信誉完好』(regime
+    v4→v5)
+  requires_thesis_review: true
+  status: awaiting_confirm
+  created_at: '2026-11-01T06:46:55.125499+00:00'
+  confirmed_at: null
+  writeback_done: false
+  living_feed_appended: false
+- proposal_id: 66de88cf1149
+  slug: cn-leadex-300450
+  variant: opus4.8
+  kind: macro_regime
+  locator: fx_cny
+  proposed_value: regime_shift
+  expected_current: null
+  evidence: []
+  evidence_urls: []
+  living_feed_entry: '## 2026-11-01 宏观体制变化：人民币汇率体制
+
+    **来源**：宏观层 regime 重合成（v4→v5）
+
+    **关键信息**：你依赖的『人民币企稳偏强』已变『人民币真强(资金流驱动)·PBoC逆向压升值·利差链彻底失效』
+
+    **对已有判断的影响**：该 case 的宏观背景已过期，建议重判
+
+    **当前判断更新**：维持，等用户在 web 端决定是否重跑合成'
+  rationale: 依赖的『人民币企稳偏强』已变『人民币真强(资金流驱动)·PBoC逆向压升值·利差链彻底失效』(regime v4→v5)
+  requires_thesis_review: true
+  status: awaiting_confirm
+  created_at: '2026-11-01T06:46:55.125500+00:00'
+  confirmed_at: null
+  writeback_done: false
+  living_feed_appended: false
+- proposal_id: dfefe70fb0c3
+  slug: cn-montage-688008
+  variant: opus4.8
+  kind: price
+  locator: buy_box
+  proposed_value: accumulate
+  expected_current: null
+  evidence: []
+  evidence_urls: []
+  living_feed_entry: '## 2026-11-26 价格破位:跌入买入框
+
+    **来源**:market_data 自动行情
+
+    **关键信息**:现价 126.4（2026-11-25）落入 **accumulate** 区间（强买≤110 / 可建仓 110-155）
+
+    **对已有判断的影响**:触及预设买入区,需按 position_framework 复核建仓
+
+    **当前判断更新**:维持原判断,价格信号待人工确认'
+  rationale: 现价 126.4 落入 accumulate（零 LLM 价格判定）
+  requires_thesis_review: false
+  status: awaiting_confirm
+  created_at: '2026-11-25T22:08:34.961345+00:00'
+  confirmed_at: null
+  writeback_done: false
+  living_feed_appended: false
+- proposal_id: ea2a865facf8
+  slug: us-micron-mu
+  variant: opus4.8
+  kind: price
+  locator: buy_box
+  proposed_value: accumulate
+  expected_current: null
+  evidence: []
+  evidence_urls: []
+  living_feed_entry: '## 2026-11-25 价格破位:跌入买入框
+
+    **来源**:market_data 自动行情
+
+    **关键信息**:现价 650.3400268554688（2026-11-24）落入 **accumulate** 区间（强买≤560 / 可建仓 560-720）
+
+    **对已有判断的影响**:触及预设买入区,需按 position_framework 复核建仓
+
+    **当前判断更新**:维持原判断,价格信号待人工确认'
+  rationale: 现价 650.3400268554688 落入 accumulate（零 LLM 价格判定）
+  requires_thesis_review: false
+  status: awaiting_confirm
+  created_at: '2026-11-24T22:00:14.507894+00:00'
+  confirmed_at: null
+  writeback_done: false
+  living_feed_appended: false
+- proposal_id: 1e779ed39f40
+  slug: us-nvidia
+  variant: opus4.8
+  kind: price
+  locator: buy_box
+  proposed_value: accumulate
+  expected_current: null
+  evidence: []
+  evidence_urls: []
+  living_feed_entry: '## 2026-11-27 价格破位:跌入买入框
+
+    **来源**:market_data 自动行情
+
+    **关键信息**:现价 149.3000030517578（2026-11-25）落入 **accumulate** 区间（强买≤143 / 可建仓 143-209）
+
+    **对已有判断的影响**:触及预设买入区,需按 position_framework 复核建仓
+
+    **当前判断更新**:维持原判断,价格信号待人工确认'
+  rationale: 现价 149.3000030517578 落入 accumulate（零 LLM 价格判定）
+  requires_thesis_review: false
+  status: awaiting_confirm
+  created_at: '2026-11-26T22:10:28.383797+00:00'
+  confirmed_at: null
+  writeback_done: false
+  living_feed_appended: false
+- proposal_id: 2cf272d05434
+  slug: us-coinbase
+  variant: opus4.8
+  kind: price
+  locator: buy_box
+  proposed_value: accumulate
+  expected_current: null
+  evidence: []
+  evidence_urls: []
+  living_feed_entry: '## 2026-11-25 价格破位:跌入买入框
+
+    **来源**:market_data 自动行情
+
+    **关键信息**:现价 105.83499908447266（2026-11-24）落入 **accumulate** 区间（强买≤105 / 可建仓 105-125）
+
+    **对已有判断的影响**:触及预设买入区,需按 position_framework 复核建仓
+
+    **当前判断更新**:维持原判断,价格信号待人工确认'
+  rationale: 现价 105.83499908447266 落入 accumulate（零 LLM 价格判定）
+  requires_thesis_review: false
+  status: awaiting_confirm
+  created_at: '2026-11-24T22:00:14.507900+00:00'
+  confirmed_at: null
+  writeback_done: false
+  living_feed_appended: false
+- proposal_id: 8df0c4404221
+  slug: us-aaoi
+  variant: opus5
+  kind: price
+  locator: buy_box
+  proposed_value: accumulate
+  expected_current: null
+  evidence: []
+  evidence_urls: []
+  living_feed_entry: '## 2026-11-27 价格破位:跌入买入框
+
+    **来源**:market_data 自动行情
+
+    **关键信息**:现价 37.02000045776367（2026-11-25）落入 **accumulate** 区间（强买≤36.7 / 可建仓 36.7-45.9）
+
+    **对已有判断的影响**:触及预设买入区,需按 position_framework 复核建仓
+
+    **当前判断更新**:维持原判断,价格信号待人工确认'
+  rationale: 现价 37.02000045776367 落入 accumulate（零 LLM 价格判定）
+  requires_thesis_review: false
+  status: awaiting_confirm
+  created_at: '2026-11-26T22:10:28.383802+00:00'
   confirmed_at: null
   writeback_done: false
   living_feed_appended: false

@@ -1,20 +1,22 @@
-as_of_regime_version: 3
-regime_composite: 中美背离·美higher-for-longer但长端牛平(分母边际松·实际利率2.16%)×risk-on但脆弱度加剧(信用利差历史地板·资金面临界RRP回补)——高β
-  AI内存股顺风仍在但缓冲更薄
+as_of_regime_version: 5
+regime_composite: 美再紧缩(Fed 9月重启加息3.75-4.00%·实际利率2.63%)×流动性由松转紧第一阶段×脆弱度high且股票vol是最后未破缓冲——高利率β/高流动性β的AI内存股处逆风,11月AI板块回撤正在测试最后一道缓冲;模型A用11%折现已含此逆风
 depends_on_states:
 - conclusion: liquidity_us
-  state: 条件偏松·信用利差历史地板·资金面无压但临界(RRP小幅回补)·风险偏好亢奋但脆弱
+  state: 由松转紧第一阶段·SOFR-IORB转正已咬合·净流动性首降·HY离开地板·NFCI收紧中(仍宽松区)
   role: load_bearing
 - conclusion: rates_us
-  state: 高位企稳·长端牛平(分母边际松·10Y实际利率2.16%)·双向风险
+  state: 重启加息(3.75-4.00%)·官方市场双鹰加码·长端10月尖峰(5.31)后高位震荡·5y5y锚定=Fed信誉完好
   role: load_bearing
 - conclusion: fragility
-  state: high(加剧·carry越带)
+  state: high（兑现已蔓延到信用+资金面·股票vol是最后一道未破缓冲）
   role: confirming
-discount_rate: null
+discount_rate:
+  risk_free: 10Y名义约5%(实际2.63%)
+  applied_wacc: 0.11
+  rate_sensitivity: 模型A折现8%/11%/14%:基准情景每股现值//;加权年化以IRR表达,不依赖单一折现率
+  source_input: m_regime_read v5
 slug: us-micron-mu
 variant: opus4.8
-stamped_at: '2026-07-15T13:53:21.562856+00:00'
-stale: true
-stale_reason: 依赖的『条件偏松·信用利差历史地板·资金面无压但临界(RRP小幅回补)·风险偏好亢奋但脆弱』已变『偏松但缓冲抽干·RRP近零·SOFR-IORB向0咬合·IG起步走阔·MOVE解压=没有减震器的宽松』(regime
-  v3→v4)
+stamped_at: '2026-11-25T07:19:22.464044+00:00'
+stale: false
+stale_reason: null

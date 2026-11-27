@@ -1,0 +1,175 @@
+# roadmap.yaml — 研究路线图 (由 workflow 01 生成)
+slug: us-cbrs
+created: 2026-11-13
+primer_scope: >
+  Cerebras 是什么（晶圆级引擎 WSE 的物理构造 / 片上 SRAM 与权重流式加载 / 缺陷容错良率机制）、
+  AI 推理的产业结构（训练 vs 推理、延迟 vs 吞吐 vs 能效的帕累托前沿、token 计价与价格通缩）、
+  快速推理赛道玩家与技术路线（Groq LPU / SambaNova RDU / Etched ASIC / GPU+投机解码 / TPU 外供）、
+  这门生意的三种商业模式（卖整机 / 卖云 token / 卖主权 AI 项目）及各自毛利结构、
+  半导体与 neocloud 两套估值语言（P/S、EV/S、EV/EBITDA、GAAP vs 非 GAAP 的读法）、
+  RPO/backlog 的会计含义与可取消性、锁定期与股权稀释机制。
+
+learning_track:
+  l1_orientation: []   # 坍缩进 primer_scope（S2）
+  l2_history: []       # 坍缩进 primer_scope（S2）
+
+  l3_debates:
+    - question: >
+        Q3 到底是"拐点已到"还是"结构恶化前的最后一季漂亮数字"？
+        多方看 Core 收入 +70%、Q4 指引大幅超预期、核心毛利指引 47-49%、核心营业利润率转正；
+        空方看 GAAP 硬件收入 -29%、硬件毛利 -84%、整体 GAAP 毛利 20%、营业利润率 -106%。
+        分歧本质是"用哪个口径定义这门生意"——是 Core 口径下的高增长平台，还是 GAAP 口径下的重资产低毛利代工？
+      source_hint: 10-Q + Q3 电话会 transcript + 卖方在财报后的模型修订（尤其对 Core/GAAP 桥接的处理）+ 做空报告（如有）
+    - question: >
+        "营收三倍到 2027"（约 $2.85B）是可兑现指引还是营销口径？
+        2026 全年 $940-960M → 2027 $2.85B 需要 3x。以 700MW 已签容量、制造产能 10x 扩产、Microsoft 2027Q1 起贡献为支撑；
+        但 2026 前九月收入只有 $584M，且增长来自毛利 24% 的云。$2.85B 里云占多少？云毛利 24% 时这个收入结构的 EBIT 是多少？
+      source_hint: 管理层 2027 指引的原文表述与限定条件（"more than triple" 的确切主语是 core revenue）+ 产能-收入换算模型（MW → $/MW/年）+ 卖方对 2027 的分部假设
+    - question: >
+        市场对 CBRS 的估值锚到底是哪个？——半导体（NVDA/AVGO 的 25-40x PE）、neocloud（CoreWeave/Nebius 的 8-15x EV/S）、
+        还是高增长软件（20x+ P/S）？同一家公司，三种锚给出的合理价差 5 倍以上。
+        卖方目标价 $178-250 用的是哪个？市场现价 $96 又隐含了哪个？
+      source_hint: 各券商模型的分部估值法（SOTP？EV/S？）+ 可比公司组的选取理由 + 现价反推的隐含假设
+    - question: >
+        客户集中度"旋转"到 OpenAI，是风险下降还是上升？
+        UAE 系占比从 84% 降到 45%（分散化方向正确），但 OpenAI 一家占 34% 且贡献 RPO 的绝大部分，
+        同时它既是客户又是债权人（$1.0B 本票）又是股东（Class N 权证）。
+        这种"三重身份"的对手方，在它自己融资/现金流承压时，会先砍什么？
+      source_hint: 10-Q 客户表 + OpenAI 自身财务状况的公开报道（它承诺的总算力支出 vs 收入）+ 权证条款细节（行权价/数量/归属条件）
+    - question: >
+        "AI 资本开支见顶"叙事对 Cerebras 是顺风还是逆风？
+        若 2027 年 hyperscaler capex 增速放缓，推理需求仍增长但价格竞争加剧；
+        Cerebras 的定位是"最贵的延迟"——在预算收缩时会被优先砍掉，还是因为能降低单位推理成本而被保留？
+        历史上的专用加速卡（如当年的 FPGA 加速、Tensor 卡）在资本开支收缩期表现如何？
+      source_hint: hyperscaler 2027 capex 指引 + 推理支出占比的第三方测算 + 历史专用加速卡周期复盘
+
+  l4_hunting:
+    - question: >
+        OpenAI MRA（750MW/3-4 年/$1.0B 本票/N 类权证）的条款里，有多少是"take-or-pay"的硬承诺、
+        多少是可重新议价的容量预约？$26.1B RPO 中来自 OpenAI 的部分，隐含的价格是 $/MW 多少，与市场价相比是溢价还是折价？
+      addresses: [K1]
+      search_keywords: [OpenAI Cerebras MRA 条款, RPO 26.1 billion, 750MW committed capacity]
+      source_hint: 10-Q Note（Revenue / Common Stock / Debt）+ S-1 中 OpenAI 合同的早期披露 + 后续 8-K/10-Q 的合同修订
+    - question: >
+        2026Q4 / 2027Q1 的 RPO 增量里，非 OpenAI 部分能否超过 50%？
+        Microsoft（2026-10 签、2027Q1 起确认）、Amazon、Oracle、Bilt 各自的合同规模是多少？
+        有没有一家达到"10% of revenue"的披露门槛？
+      addresses: [K2]
+      search_keywords: [Cerebras Microsoft deal 2027, Cerebras Amazon Oracle contract, new customer 10% revenue]
+      source_hint: 季度 10-Q 客户表（Customer A/B/C 的占比变化）+ 各家云厂商自己的公告/AWS Marketplace 条目
+    - question: >
+        云的 GAAP 毛利能否在 2027 上半年站上 50%？
+        Q2 的毛利下滑管理层归因于"回租系统"（rented-back systems），Q4 起自有系统上线。
+        自建 vs 回租的产能占比、单 MW 的 capex、电力成本、折旧年限各是多少？折旧政策改变会不会让"改善"只是会计口径？
+      addresses: [K3]
+      search_keywords: [Cerebras cloud gross margin rented back systems, datacenter capex per MW, depreciation policy]
+      source_hint: 10-Q Property & Equipment 附注 + MD&A 毛利变动归因 + 电话会 Q&A 中关于 self-owned vs leased 的追问
+    - question: >
+        未来 12 个月内会不会有一次 ≥$30 亿的股权或可转债融资？发行价相对现价折价多少？
+        锁定期已于 2026-11-10 全面到期，Form 144 已披露约 $84M 减持，CTO 单笔申报 $153M——
+        SBC 前九个月 $376.8M，全年 SBC/收入比是多少？稀释速度是否已经超过收入增速？
+      addresses: [K4]
+      search_keywords: [Cerebras financing equity raise 2027, SBC dilution, Form 144 insider selling]
+      source_hint: 10-Q 股东权益变动表 + 后续 8-K（融资公告）+ Form 4/144 逐笔 + 卖方对稀释的建模
+    - question: >
+        Groq 被英伟达 acquihire 之后，"独立快速推理芯片公司"这个位置的竞争强度是下降还是上升？
+        NVIDIA Rubin + Dynamo、OpenAI-Broadcom Titan、Google TPU 外供、Etched 的出货节奏，
+        多快能把"单请求延迟"做成不构成溢价的能力？18 个月内会不会出现"延迟已被抹平"的公开基准？
+      addresses: [K5]
+      search_keywords: [Groq Nvidia acquihire, inference latency benchmark 2027, OpenAI Broadcom Titan inference]
+      source_hint: MLPerf Inference 榜单 + NVIDIA GTC 发布 + 独立基准（Artificial Analysis / SemiAnalysis）+ 竞品融资与客户公告
+
+material_priority:
+  tier1:
+    - title: "Cerebras 2026 Q3 10-Q（含 RPO / OpenAI MRA / 客户集中度 / 分部毛利 / 现金流）"
+      type: annual-report
+      ticker: CBRS
+      source: "SEC EDGAR"
+      why: "命门1/命门2 的唯一一手来源；媒体口径与 GAAP 口径的全部差异都在这里"
+      addresses: ["K1","K2","K3"]
+    - title: "Cerebras 2026 Q1/Q2 10-Q + 各季 8-K 业绩稿（纵向看结构反转与毛利路径）"
+      type: annual-report
+      ticker: CBRS
+      source: "SEC EDGAR"
+      why: "单季快照会被叙事误导；三季纵向才能看出硬件是否结构性下滑、云毛利是否真的在爬"
+      addresses: ["K1","K3"]
+    - title: "S-1 / 招股书原文（G42 时代合同、风险因素、权证与股权结构）"
+      type: annual-report
+      ticker: CBRS
+      source: "SEC EDGAR"
+      why: "IPO 前的客户集中度与合同形态基线；也是管理层风险披露的原话"
+      addresses: ["K1","K4"]
+    - title: "卖方深度：财报后各家目标价与 2027 分部模型（MS/UBS/Wedbush/Needham）"
+      type: sell-side-note
+      source: "券商研报或公开转载（MarketBeat/MarketScreener/Yahoo 汇总）"
+      why: "环④估值锚：每家用什么方法、凭什么倍数、2027 怎么拆硬件与云"
+      addresses: ["K2","K4"]
+    - title: "AWStats/电话会逐字稿：Q1/Q2/Q3 三期（管理层对回租、2027 三倍、融资的原话）"
+      type: industry-research
+      source: "Yahoo Finance transcript / Motley Fool / Seeking Alpha"
+      why: "命门2 的因果链只在 Q&A 里；财报稿是公关版本"
+      addresses: ["K1","K3"]
+
+  tier2:
+    - title: "OpenAI 自身财务状况与算力承诺的公开报道（承诺总额 vs 收入 vs 融资）"
+      type: industry-research
+      source: "Bloomberg/FT/The Information/Reuters 报道"
+      why: "K1：对手方的偿付能力决定 $26.1B 的成色"
+      addresses: ["K1"]
+    - title: "AI 推理市场测算与 token 价格曲线（Gartner / SemiAnalysis / Epoch AI）"
+      type: industry-research
+      source: "公开报告与博客"
+      why: "K3/K5：价格通缩速度决定云的长期毛利天花板"
+      addresses: ["K3","K5"]
+    - title: "快速推理竞争格局与基准（MLPerf Inference、Artificial Analysis、Groq 收购细节）"
+      type: industry-research
+      source: "官方榜单 + 独立测评"
+      why: "K5：延迟溢价的稀缺性还能维持多久"
+      addresses: ["K5"]
+    - title: "AI 芯片挑战者商业结局复盘（Graphcore / SambaNova / Tenstorrent / Cerebras 自身 2022 撤回 IPO）"
+      type: industry-research
+      source: "深度报道 + 行业分析"
+      why: "historical-mirror：喂环⑤，看「技术领先但商业失败」的剧本重复率"
+      addresses: ["K5","K4"]
+    - title: "数据中心电力与 PPA 成本结构（AI 数据中心 $/MW capex 与电价）"
+      type: industry-research
+      source: "Dell'Oro / Uptime Institute / 电力行业分析"
+      why: "命门2 的成本底座；700MW 的真实资本强度"
+      addresses: ["K3"]
+
+  tier3:
+    - title: "TSMC 先进制程产能分配与晶圆价格（5nm/3nm 2026-2027）"
+      type: industry-research
+      source: "TrendForce / 供应链媒体"
+      why: "命门3：Cerebras 是被优先满足还是被挤压的边缘客户"
+      addresses: ["K3"]
+    - title: "美国对华 AI 芯片出口管制最新规则（是否覆盖 wafer-scale / 超大内存芯片）"
+      type: policy
+      source: "BIS 规则文本 + 律所简报"
+      why: "尾部风险：G42 历史的合规阴影 + 新管制可能切断部分市场"
+      addresses: ["K1"]
+    - title: "做空报告 / 空头论点汇总（如有）"
+      type: industry-research
+      source: "公开报道"
+      why: "检验我方看空逻辑是否与已知空头重合——重合意味着已被定价"
+      addresses: ["K5","K2"]
+
+key_risks_to_monitor:
+  - "OpenAI 合同缩量/延期/重议（K1，最高权重）"
+  - "RPO 增量继续由单一客户贡献，分散化证伪（K2）"
+  - "云 GAAP 毛利回落到 40% 以下或长期停在 20% 区间（K3）"
+  - "12 个月内大额股权融资 + 内部人持续减持（K4）"
+  - "NVIDIA/TPU/自研 ASIC 把延迟差距压到无溢价（K5）"
+  - "台积电 5nm 产能优先级被挤压导致交付不及 RPO 节奏（供给侧）"
+  - "AI 资本开支见顶叙事导致估值锚整体下移（宏观）"
+
+analogies_to_study:
+  - name: "Graphcore（英国，2016-2024）"
+    logic: "同为'技术被公认为优秀但商业化失败'的 AI 芯片挑战者；同样高度依赖少数大客户/单一市场；最终被软银低价收购"
+    limit: "Graphcore 从未拿到过 $26B 级别的合同承诺，也没有主权 AI 客户；Cerebras 的 RPO 与产能落地是 Graphcore 没有的"
+  - name: "NVIDIA 2017-2019 加密泡沫后的库存周期"
+    logic: "需求由单一投机性叙事（当时是加密挖矿，现在是 AI 资本开支）驱动，估值先于现金流大幅扩张，随后需求预期反转导致腰斩"
+    limit: "当时的 NVIDIA 已有稳定盈利与宽阔客户群；Cerebras 是单一客户结构，波动只会更大而非更小"
+  - name: "Solyndra / 早期薄膜光伏（美国，2008-2011）"
+    logic: "技术路线差异化真实，但成本曲线跑不过主流路线的规模化降本；靠政府/大客户订单支撑，订单一撤即刻崩塌"
+    limit: "光伏是标准化商品、价格竞争极致；推理延迟是有差异化的性能维度，不一定完全商品化"

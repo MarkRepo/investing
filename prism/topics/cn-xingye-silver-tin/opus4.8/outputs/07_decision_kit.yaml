@@ -3,79 +3,126 @@ variant: opus4.8
 topic_type: company
 display_name: 兴业银锡 (000426.SZ)
 ticker: SZSE_000426
-generated: 2026-07-19T06:00:00Z
-data_freshness: 2026-Q2
+version: 5
+generated: 2026-11-25T23:50:00+08:00
+data_freshness: 2026-11-25
+data_freshness_basis: 2026Q3季报(10-27) + 11/25收盘(股价17.77/沪银9438/沪锡288990) + 11月公告与调研(威领控权11/6、捐赠3.5亿11/6、增持≥3亿11/20、11/18-19调研)
 
 buy_box:
-  strong_buy_max: 24
-  accumulate_min: 24
-  accumulate_max: 27
-  hold_min: 27
-  hold_max: 30
-  current_price: 27.9
-  price_as_of: 2026-07-17
-  current_zone: hold
+  strong_buy_max: 11.0
+  accumulate_min: 11.0
+  accumulate_max: 12.2
+  hold_min: 12.2
+  hold_max: 14.0
+  current_price: 17.77
+  price_as_of: 2026-11-25
+  current_zone: above_hold
+  price_link_note: >-
+    框线为相对规则(非绝对价)：FV = 13.9 + 2.4×(沪银元/kg−10000)/1210 + 0.9×(沪锡元/t−310000)/31000，按当日商品价重算。
+    标准买入=沪银20日均≥9600且沪锡20日均≥300000 且 现价≤0.90×FV；试探=同比值≤1.00×FV；减仓=现价>1.15×FV且商品未回$47。
+    今日(现货9438/288990) FV≈12.2 → 标准买≤11.0/试探≤12.2/观察12.2-14.0/减仓>14.0，均按今日价格换算，商品移动后须重算。
+    例外：商品处于破位(20日均下行且连续10日新低)时，规则只产生"不加仓"，不产生"减仓"动作。
+    注意：FV对银的弹性(2.4元/$)与股价弹性同量级，两条触发条件近似共线，本质是"等跌到11元"的动量规则。
 
 position_framework:
-  position_tier: 试探
-  sizing_rationale: 现价EV≈−7%(基准目标价≈现价、下行档破坏力放大)→现价仅配试探级≤2%;方向看多+量增确定性+资产质量硬+回调后EV转正(24元EV+8%)→回调至<27进入买入区升标准档3-4%。不上重仓:信心中偏谨慎+承重缺口未解(C1已成决定深跌幅度的悬案/资源量口径)+成本地板抗跌经05-critic降级为待证实+治理折价+价格β高。现价已贴52周低、破位途中,回调可能不止于24
-  initial_max_pct: 2
-  full_max_pct: 6
-  add_ladder_prices: [24, 21, 18]
+  position_tier: 观察
+  sizing_rationale: >-
+    2027E中性归母14.5亿(修正成本函数后)，加权公允值15.2、EV−14%；但商品锚极敏感：11月均价基准18.7(EV+5%)、现货基准13.7(EV−23%)，盈亏平衡银价$47.2；
+    现价=「银回$45-50」×「22x倍数」的交集，两条都不愿付；同时8/24以来比锡业/盛达多跌10-13pp、TTM ROE四家最高，破位处减仓等于把商品下跌再罚一次。
+    故：不给首仓，也不在破位处劝减；反弹20-21元(≈银$55)再减。
+  initial_max_pct: null
+  full_max_pct: 3
+  add_ladder_prices: [11.0, 10.4, 9.8]
   max_cluster_pct: 15
 
 valuation_models:
-  - name: normalized_pe
-    label: Normalized PE（周期均值利润法，下尾计经营去杠杆）
-    bull_fair_value: [32, 38]
-    base_fair_value: [21, 23]
-    bear_fair_value: [13, 15]
-  - name: peer_cross_section
-    label: 同业横截面（治理净折价，非中位对冲）
-    bull_fair_value: [32, 38]
-    base_fair_value: [26, 30]
-    bear_fair_value: [22, 24]
-  - name: nav_resource
-    label: NAV/资源价值法
-    bull_fair_value: [33, 35]
-    base_fair_value: [28, 30]
-    bear_fair_value: [24, 25]
+  - name: pe_2027e_commodity_linked
+    label: 2027E(中性沪银10000/沪锡310000为原点,情景联动)×成本16.88+9.99v×周期股PE15-19x(深空用1.3xPB=8.7地板)
+    bull_fair_value: [21.5, 30.4]
+    base_fair_value: [12.2, 15.5]
+    bear_fair_value: [8.7, 8.7]
+  - name: commodity_anchor_sensitivity
+    label: 敏感性(全档平移):现货锚加权13.7(EV−23%)/中性锚15.2(−14%)/11月均价锚18.7(+5%)；盈亏平衡银$47.2
+    bull_fair_value: [null, null]
+    base_fair_value: [13.7, 18.7]
+    bear_fair_value: [null, null]
+  - name: multiple_sensitivity
+    label: PE敏感性@中性:15x=12.2/17x=13.9/19x=15.5/21x=17.1/23.5x=19.2；现价对应21.8x中性EPS
+    bull_fair_value: [null, 19.2]
+    base_fair_value: [12.2, 17.1]
+    bear_fair_value: [null, null]
+  - name: expansion_option_2029
+    label: 期权(不计入12个月公允值):银漫二期达产银700t/锡9000t@现货→2029E归母约40亿,12x折3年=20.4/17x=28.9
+    bull_fair_value: [null, 28.9]
+    base_fair_value: [20.4, 20.4]
+    bear_fair_value: [null, null]
 
 kill_criteria:
-  - id: price_break
-    description: 银跌破$42/oz或锡跌破$42k/吨且持稳≥1季度→减仓
+  - id: valuation_kill
+    description: 【估值层】银<$42/oz(沪银约10150元/kg)或锡<$42k/吨,持稳≥1季度→切深空情景、停止加仓(不含割肉指令)
+    status: triggered_bear
+    check_at: 2027-02
+    note: 11/20起双双击穿(11/25 银$39.6、锡$38.4k)；v5把v3的单层KILL拆为估值层/生存层
+  - id: solvency_kill
+    description: 【生存层】银<$25/oz或锡<$22k,跌破成本+税+三费→重估资产、期权归零
     status: pending
-    check_at: 2026-Q4
-  - id: capacity_delay
-    description: 银漫二期主体较2028Q4延期>2季度，或2026年银产量不及300吨→降级量逻辑
+    check_at: 2027-06
+    note: 银单位成本约$16.5/oz,离生存线还有距离
+  - id: volume_safety
+    description: 2027银<340吨或锡<4500吨;或12个月内再发致停产>1个月的安全事故
     status: pending
-    check_at: 2026-Q4
-  - id: governance_blowup
-    description: 控股股东质押率回升/H股折价发行>30%/集团债务违约传导上市公司
+    check_at: 2027-12
+  - id: governance_weiling
+    description: 威领投入>18亿,或公告口径担保/借款>10亿;控股股东质押回升;集团债务违约传导
     status: pending
-    check_at: 2026-Q4
+    check_at: 2026-12-31
+    note: 已取得控制权(11/6)+公告捐赠3.5亿=累计约10.9亿；"5亿担保额度"仅媒体口径,未见公告,待证；12/31为捐赠协议生效截止
   - id: resource_downgrade
-    description: H股重递招股书暴露资源量口径被监管实质下修→NAV逻辑动摇
+    description: H股招股书或年报显示资源量口径被实质下修(v5已改年报口径2.98万吨银/39.16万吨锡)
     status: pending
-    check_at: 2026-Q3
+    check_at: 2027-04
+  - id: capacity_v2
+    description: (v2)2026年银产量<300吨或银漫二期延期>2季度
+    status: triggered_bear
+    check_at: 2027-04
+    note: 9M银218吨+Q4估约72吨≈290吨,已实质触发(事故停产所致)
 
 signposts:
-  - date: 2026-Q3
-    event: H股是否如期重递（公司承诺本季度内）
-    bull_signal: 如期重递→执行力+资产质量确认
-    bear_signal: 再度发回/爽约→治理与披露质量负面
-  - date: 2026-08
-    event: 2026半年报正式披露
-    bull_signal: H1扣非落地符合/超预告、分金属成本可控
-    bear_signal: 扣非不及预告、毛利率进一步下滑
-  - date: 2026-Q4
-    event: 银锡价格路径+社库/加工费+宇邦季度产量爬坡
-    bull_signal: 价格维持高位、宇邦放量兑现
-    bear_signal: 价格向中枢回落、社库继续高企
+  - date: 2026-11-20
+    event: 控股股东拟增持≥3亿元(11/23起6个月内)
+    bull_signal: 真实增持且股价企稳
+    bear_signal: 只托质押不托价值;增持后仍跌破16
+    triggered: null
+  - date: 2026-12-09
+    event: FOMC(市场一度给12月加息25bp 96.7%概率)
+    bull_signal: 不加息/鸽派→银回$45+
+    bear_signal: 加息(尤其50bp)→银跌向$30
+    triggered: null
+  - date: 2026-12-31
+    event: 威领3.5亿捐赠协议生效截止
+    bull_signal: 条件未满足自动解除
+    bear_signal: 如期付款
+    triggered: null
+  - date: 2027-01
+    event: 2026年业绩预告(我估归母27.8亿)
+    bull_signal: 归母≥30亿
+    bear_signal: 归母<25亿
+    triggered: null
+  - date: 2027-02
+    event: 估值KILL"持稳一季"到期判定
+    bull_signal: 银回$42上方
+    bear_signal: 仍在$42下方→切深空、停止加仓
+    triggered: null
+  - date: 2027-04
+    event: 2026年报+2027Q1
+    bull_signal: 2027银≥400吨/锡≥6000吨+分金属成本可控
+    bear_signal: 锡继续下滑/成本抬升/威领并表亏损
+    triggered: null
   - date: 2028-Q4
-    event: 银漫二期带料试车节点
-    bull_signal: 按期或提前试车
+    event: 银漫二期(297万吨/年)带料试车
+    bull_signal: 按期或提前
     bear_signal: 延期>2季度
+    triggered: null
 
 cluster_tags: [precious-metals, silver, tin, china-resource, ai-compute-tin]
 
@@ -88,20 +135,33 @@ chain_links:
 honest_gaps:
   - ring: 1
     kind: data-missing
-    note: 分金属副产法真实C1未拆（现为共产品分摊口径反推近似值）——经05-critic升级为P0承重悬案:决定"成本地板是否成立/深跌封顶幅度",共生金属同跌时抵扣可能崩塌使单位成本不降反升。已挂P0 suggested_drilldown待H股招股书Q3
-  - ring: 2
+    note: 一手分金属C1仍未取得(H股未重递)；成本用H1+Q3两点校准的16.88+9.99v,两点均过
+  - ring: 3
     kind: data-missing
-    note: H股招股书完整产能时间表+资源量分级口径可信度未取，影响NAV模型分母
+    note: 锡产量9M仅3331吨(-41%),下滑是品位/采区还是停产所致未拆清,影响2027锡量(±1500吨≈±2.5元/股)
+  - ring: 5
+    kind: data-missing
+    note: 威领已获控制权(13.33%+董事会过半)→大概率并表;担保/借款规模与并表方式待公告
+  - ring: 4
+    kind: model-choice
+    note: 中性商品锚($41.3/31万)是判断而非事实；11月均价锚下EV+5%、现货锚−23%，盈亏平衡银$47.2——结论对锚高度敏感,已并列三口径
+  - ring: 4
+    kind: model-choice
+    note: 2029扩产期权按现货价+12x/17x现值20.4/28.9元,未计入12个月公允值；若计入则现价可被解释
   - ring: 5
     kind: training-estimate
-    note: 历史失败镜鉴(资源顶部追高/高质押爆仓)为训练知识估算，非公开实证复盘专文
+    note: 镜鉴2(资源股顶部追高)为训练知识估算
 
 market_implied:
-  metric: implied_2026e_kf_pe
-  value: 14
+  metric: implied_silver_price_2027e
+  value: 11986
+  unit: 元/kg
+  note: >-
+    现价17.77反解2027E归母：17x→18.6亿(隐含沪银11986/$49.5)、19.5x→16.2亿(10830/$44.8)、21x→15.0亿(10268/$42.4)、23.5x→13.4亿(9491/$39.2)。
+    现价对应中性EPS(0.82)的21.8x。市场隐含分布约=强多15/温和多35/中性30/空20,比我方(10/20/35/25/10)乐观约15pp。
 
 my_vs_market_delta:
-  metric: implied_2026e_kf_pe
-  my_value: 14
-  delta: "现价27.9落base中枢偏上沿(normalized EPS 1.5-1.6×15-16x≈25-29元)，市场定价中性偏贵、EV≈−7%(v2较v1的−3.6%下修:深跌档撤成本地板封顶−39%→−46%中枢)；edge在量增确定性+市场未定价银漫二期期权(成本地板抗跌经05-critic撤为待证实)，安全边际全在回调(<24元EV+8%、21元+24%)"
-  direction: long
+  metric: fair_value_vs_price
+  my_value: 15.2
+  delta: "-2.6元(-14%)；但11月均价锚下为+5%、现货锚下−23%，盈亏平衡银$47.2；分歧=商品锚(我$41.3 vs 11月均$47.7)与倍数(我17x vs 现价隐含21.8x)各占一半"
+  direction: neutral

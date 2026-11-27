@@ -1,23 +1,21 @@
-as_of_regime_version: 3
-regime_composite: 中美背离·risk-on但脆弱(fragility high)/中宽货币紧信用；对高久期pre-profit创新药：美实际利率高位是估值硬约束、风险偏好脆弱放大生物科技波动、命门在管线读出而非宏观
+as_of_regime_version: 5
+regime_composite: 中美背离加剧·美再紧缩(Fed 9-17重启加息+油价冲击)·偏防御压久期压信用β；对高久期pre-profit创新药：美10Y实际利率抬升是估值硬约束、板块β已被康方CRL事件二次打击
 depends_on_states:
-- conclusion: fx_cny
-  state: 企稳偏弱·区间震荡·中性偏友好转弱
-  role: confirming
 - conclusion: rates_us
-  state: 高位企稳·长端牛平·曲线续平
+  state: 重启加息(3.75-4.00%)·官方市场双鹰加码·长端10月尖峰(5.31)后高位震荡·5y5y锚定=Fed信誉完好
   role: load_bearing
 - conclusion: liquidity_cn
-  state: 宽货币×紧信用·信贷脉冲转负
+  state: 宽货币×紧信用×制造业转收缩(PMI 49.3破线)
   role: confirming
+- conclusion: fx_cny
+  state: 人民币真强(资金流驱动)·PBoC逆向压升值·利差链彻底失效
+  role: background
 discount_rate:
   risk_free: 2.16
   applied_wacc: 7.1
-  rate_sensitivity: 高久期pre-profit：贴现率+50bp对rNPV/DCF估值弹性大(定性,现金流极远置);华泰DCF用WACC7.1%/永续3%
-  source_input: macro 10Y实际利率(TIPS)2.16% + 华泰卖方DCF口径
+  rate_sensitivity: 高久期pre-profit：贴现率+50bp对rNPV估值弹性大(定性,现金流极远置)；本case情景rNPV用10%贴现、峰值年2031-2033
+  source_input: macro v5 rates_us(10Y峰值5.31→高位震荡) + 华泰卖方DCF口径WACC7.1%/永续3%
 slug: cn-baili-688506
 variant: opus4.8
-stamped_at: '2026-07-03T09:29:16.634905+00:00'
-stale: true
-stale_reason: 依赖的『企稳偏弱·区间震荡·中性偏友好转弱』已变『企稳偏强·逆周期因子越带·套利链失灵(利差走阔而人民币升)·外资参与度收缩(北向塌/南向负)』(regime
-  v3→v4)
+stamped_at: '2026-11-25T00:00:00+00:00'
+stale: false

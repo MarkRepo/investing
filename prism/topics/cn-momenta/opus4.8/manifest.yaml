@@ -1,6 +1,6 @@
 slug: cn-momenta
 variant: opus4.8
-updated: '2026-09-02T04:40:51.603839+00:00'
+updated: '2026-11-01T12:05:39.210206+00:00'
 materials:
 - id: mat-c40eb1
   filename: 2026-06-29_momenta开启招股-拟募资59亿港元-7月8日上市-gic奔驰比亚迪认购.md
@@ -2088,3 +2088,283 @@ materials:
     stale_at: '2026-10-02T04:40:51.502836+00:00'
     expire_at: '2026-12-01T04:40:51.502836+00:00'
     triggered_by: 05-critic
+- id: mat-d59370
+  filename: 2026-11-01_10月初-中银国际研报提到-据报道-比亚迪希望大幅降低momenta的单车软件授权费---雪球.md
+  source_type: web-search
+  added: '2026-11-01T12:05:25.838614+00:00'
+  processed: true
+  notes: query='比亚迪 要求 Momenta 下调 单车软件授权费'
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K2
+  rings:
+  - consensus
+  confidence: 0.9
+  search_meta:
+    query: 比亚迪 要求 Momenta 下调 单车软件授权费
+    url: https://www.xueqiu.com/6237415264/412343315
+    domain: xueqiu.com
+    domain_tier: whitelist
+    searched_at: '2026-11-01T12:05:25.798972+00:00'
+    stale_at: '2026-12-01T12:05:25.798972+00:00'
+    expire_at: '2027-01-30T12:05:25.798972+00:00'
+    triggered_by: 04-synth
+- id: mat-dd9ab9
+  filename: 2026-11-01_momenta-interim-results-announcement-for-the-six-m.md
+  source_type: web-search
+  added: '2026-11-01T12:05:26.027746+00:00'
+  processed: true
+  notes: query='Momenta 2026中期 主要客户 应收 现金储备'
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K2
+  confidence: 0.9
+  search_meta:
+    query: Momenta 2026中期 主要客户 应收 现金储备
+    url: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0831/2026083100730.pdf
+    domain: www1.hkexnews.hk
+    domain_tier: whitelist
+    searched_at: '2026-11-01T12:05:25.987126+00:00'
+    stale_at: '2026-12-01T12:05:25.987126+00:00'
+    expire_at: '2027-01-30T12:05:25.987126+00:00'
+    triggered_by: 04-synth
+- id: mat-a25839
+  filename: 2026-11-01_momenta的收入-究竟靠哪几家车企---雪球.md
+  source_type: web-search
+  added: '2026-11-01T12:05:26.138744+00:00'
+  processed: true
+  notes: query='Momenta 2026中期 主要客户 应收 现金储备'
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K2
+  confidence: 0.9
+  search_meta:
+    query: Momenta 2026中期 主要客户 应收 现金储备
+    url: https://www.xueqiu.com/2329935839/412994255
+    domain: xueqiu.com
+    domain_tier: whitelist
+    searched_at: '2026-11-01T12:05:26.098618+00:00'
+    stale_at: '2026-12-01T12:05:26.098618+00:00'
+    expire_at: '2027-01-30T12:05:26.098618+00:00'
+    triggered_by: 04-synth
+- id: mat-c3faa0
+  filename: 2026-11-01_金九银十消失-车市价格战还能打多久-新浪财经.md
+  source_type: web-search
+  added: '2026-11-01T12:05:26.441797+00:00'
+  processed: true
+  notes: query='2026年10月 乘用车 零售 同比 乘联分会'
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K5
+  confidence: 0.9
+  search_meta:
+    query: 2026年10月 乘用车 零售 同比 乘联分会
+    url: https://finance.sina.com.cn/jjxw/2026-10-22/doc-iniwaezr5203580.shtml
+    domain: finance.sina.com.cn
+    domain_tier: whitelist
+    searched_at: '2026-11-01T12:05:26.394649+00:00'
+    stale_at: '2026-12-01T12:05:26.394649+00:00'
+    expire_at: '2027-01-30T12:05:26.394649+00:00'
+    triggered_by: 04-synth
+- id: mat-3ce2aa
+  filename: 2026-11-01_大行-中銀國際-momenta-06880-hk-上市後股價回調逾50-維持-買入-評級.md
+  source_type: web-search
+  added: '2026-11-01T12:05:37.636542+00:00'
+  processed: true
+  notes: query='Momenta 10月重估：比亚迪压价/车市-22%/份额与解禁（H2救回）' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K2
+  - K3
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: Momenta 10月重估：比亚迪压价/车市-22%/份额与解禁（H2救回）
+    url: https://hk.finance.yahoo.com/news/%E5%A4%A7%E8%A1%8C-%E4%B8%AD%E9%8A%80%E5%9C%8B%E9%9A%9B-momenta-06880-hk-034032528.html
+    domain: hk.finance.yahoo.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:05:37.596202+00:00'
+    stale_at: '2026-12-01T12:05:37.596202+00:00'
+    expire_at: '2027-01-30T12:05:37.596202+00:00'
+    triggered_by: 04-synth
+- id: mat-ffca01
+  filename: 2026-11-01_头部智驾供应商要重算规模化这笔账-界面新闻.md
+  source_type: web-search
+  added: '2026-11-01T12:05:37.750943+00:00'
+  processed: true
+  notes: query='Momenta 10月重估：比亚迪压价/车市-22%/份额与解禁（H2救回）' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K2
+  - K3
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: Momenta 10月重估：比亚迪压价/车市-22%/份额与解禁（H2救回）
+    url: https://www.jiemian.com/article/15045412.html
+    domain: jiemian.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:05:37.710222+00:00'
+    stale_at: '2026-12-01T12:05:37.710222+00:00'
+    expire_at: '2027-01-30T12:05:37.710222+00:00'
+    triggered_by: 04-synth
+- id: mat-6e9df8
+  filename: 2026-11-01_momenta财报喜忧参半-营收大涨-经调整亏损近乎抹平-六成收入靠项目制-含易车榜份额---维科号.md
+  source_type: web-search
+  added: '2026-11-01T12:05:37.868228+00:00'
+  processed: true
+  notes: query='Momenta 10月重估：比亚迪压价/车市-22%/份额与解禁（H2救回）' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K2
+  - K3
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: Momenta 10月重估：比亚迪压价/车市-22%/份额与解禁（H2救回）
+    url: https://mp.ofweek.com/ai/a456714346667
+    domain: mp.ofweek.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:05:37.827158+00:00'
+    stale_at: '2026-12-01T12:05:37.827158+00:00'
+    expire_at: '2027-01-30T12:05:37.827158+00:00'
+    triggered_by: 04-synth
+- id: mat-255a2c
+  filename: 2026-11-01_车市扫描-2026年10月19日-10月25日--中国汽车流通协会.md
+  source_type: web-search
+  added: '2026-11-01T12:05:37.984517+00:00'
+  processed: true
+  notes: query='Momenta 10月重估：比亚迪压价/车市-22%/份额与解禁（H2救回）' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K2
+  - K3
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: Momenta 10月重估：比亚迪压价/车市-22%/份额与解禁（H2救回）
+    url: https://www.cada.cn/Trends/info_91_10590.html
+    domain: cada.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:05:37.943661+00:00'
+    stale_at: '2026-12-01T12:05:37.943661+00:00'
+    expire_at: '2027-01-30T12:05:37.943661+00:00'
+    triggered_by: 04-synth
+- id: mat-d71125
+  filename: 2026-11-01_2026年9月份全国乘用车市场分析-中国汽车流通协会.md
+  source_type: web-search
+  added: '2026-11-01T12:05:38.102351+00:00'
+  processed: true
+  notes: query='Momenta 10月重估：比亚迪压价/车市-22%/份额与解禁（H2救回）' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K2
+  - K3
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: Momenta 10月重估：比亚迪压价/车市-22%/份额与解禁（H2救回）
+    url: https://www.cada.cn/Trends/info_91_10580.html
+    domain: cada.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:05:38.060152+00:00'
+    stale_at: '2026-12-01T12:05:38.060152+00:00'
+    expire_at: '2027-01-30T12:05:38.060152+00:00'
+    triggered_by: 04-synth
+- id: mat-c2fc02
+  filename: 2026-11-01_一周回顾-momenta-w-累跌-5-7-一致目标价高于现价-长桥证券.md
+  source_type: web-search
+  added: '2026-11-01T12:05:38.222361+00:00'
+  processed: true
+  notes: query='Momenta 10月重估：比亚迪压价/车市-22%/份额与解禁（H2救回）' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K2
+  - K3
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: Momenta 10月重估：比亚迪压价/车市-22%/份额与解禁（H2救回）
+    url: https://longbridge.com/zh-CN/news/302947915
+    domain: longbridge.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:05:38.179442+00:00'
+    stale_at: '2026-12-01T12:05:38.179442+00:00'
+    expire_at: '2027-01-30T12:05:38.179442+00:00'
+    triggered_by: 04-synth
+- id: mat-496c94
+  filename: 2026-11-01_港股異動-momenta-w-將爲標緻-jeep車型研發高階智能駕駛輔助系統.md
+  source_type: web-search
+  added: '2026-11-01T12:05:38.342701+00:00'
+  processed: true
+  notes: query='Momenta 10月重估：比亚迪压价/车市-22%/份额与解禁（H2救回）' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K2
+  - K3
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: Momenta 10月重估：比亚迪压价/车市-22%/份额与解禁（H2救回）
+    url: https://hk.investing.com/news/stock-market-news/article-1697778
+    domain: hk.investing.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:05:38.299846+00:00'
+    stale_at: '2026-12-01T12:05:38.299846+00:00'
+    expire_at: '2027-01-30T12:05:38.299846+00:00'
+    triggered_by: 04-synth
+- id: mat-5353d6
+  filename: 2026-11-01_momenta交出上市后首份中报-四大客户吃掉六成营收-研发烧11亿.md
+  source_type: web-search
+  added: '2026-11-01T12:05:38.465782+00:00'
+  processed: true
+  notes: query='Momenta 10月重估：比亚迪压价/车市-22%/份额与解禁（H2救回）' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K2
+  - K3
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: Momenta 10月重估：比亚迪压价/车市-22%/份额与解禁（H2救回）
+    url: https://www.163.com/dy/article/L5MNQT9D05563XYK.html
+    domain: 163.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:05:38.422696+00:00'
+    stale_at: '2026-12-01T12:05:38.422696+00:00'
+    expire_at: '2027-01-30T12:05:38.422696+00:00'
+    triggered_by: 04-synth
+- id: mat-9a84c1
+  filename: 2026-11-01_momenta市值较上市高点近乎腰斩-物理ai还剩什么---网易.md
+  source_type: web-search
+  added: '2026-11-01T12:05:38.588901+00:00'
+  processed: true
+  notes: query='Momenta 10月重估：比亚迪压价/车市-22%/份额与解禁（H2救回）' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K2
+  - K3
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: Momenta 10月重估：比亚迪压价/车市-22%/份额与解禁（H2救回）
+    url: https://www.163.com/dy/article/L9OON0J90556AWMQ.html
+    domain: 163.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-01T12:05:38.545669+00:00'
+    stale_at: '2026-12-01T12:05:38.545669+00:00'
+    expire_at: '2027-01-30T12:05:38.545669+00:00'
+    triggered_by: 04-synth

@@ -3,7 +3,7 @@ display_name: Alphabet 谷歌 (GOOGL, NASDAQ)
 type: company
 created: '2026-07-23T09:48:34.778421+00:00'
 status: active
-stage: 04-post-synthesis
+stage: 05-critic-review
 canonical: true
 parent_topic: null
 monitoring_tier: dormant
@@ -52,43 +52,46 @@ outputs_state:
     last_error: null
     critic_passed: true
   c_investment_case:
-    version: 3
-    last_updated: '2026-07-23T16:15:15.804581+00:00'
+    version: 4
+    last_updated: '2026-11-01T12:35:12.875249+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
     - mat-022644
-    - mat-07b2b5
-    - mat-0d4f17
-    - mat-270d40
-    - mat-5793c9
-    - mat-5cef02
+    - mat-03b72b
+    - mat-03c3d1
+    - mat-19006a
+    - mat-28a946
+    - mat-355730
+    - mat-3a2d03
+    - mat-6cd799
     - mat-6f5dbd
     - mat-709e60
-    - mat-7355cb
-    - mat-7b9558
-    - mat-822e13
-    - mat-83035e
+    - mat-76f5bb
+    - mat-83d8b2
     - mat-8659d8
-    - mat-8ae32a
     - mat-8eefb0
+    - mat-a21f8f
     - mat-c02c68
-    - mat-cefd09
     - mat-d0097b
-    - mat-eb9123
-    - mat-f9e6cc
+    - mat-ea3d86
     last_error: null
   07_decision_kit:
-    version: 3
-    last_updated: '2026-07-23T16:15:15.836047+00:00'
+    version: 4
+    last_updated: '2026-11-01T12:35:12.900554+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
-    - mat-5cef02
-    - mat-6f5dbd
-    - mat-7355cb
-    - mat-eb9123
-    - mat-f9e6cc
+    - mat-03b72b
+    - mat-03c3d1
+    - mat-19006a
+    - mat-28a946
+    - mat-3a2d03
+    - mat-6cd799
+    - mat-76f5bb
+    - mat-83d8b2
+    - mat-a21f8f
+    - mat-ea3d86
     last_error: null
   08_living_feed:
     version: 5
@@ -99,8 +102,10 @@ outputs_state:
     last_error: null
 parent_materials: []
 next_actions:
-- 说「评审 us-google」对 v3 做对抗式复评（去循环化 kill + EV 保守化后）
-- Q3'26 财报盯 FCF 是否连续第二季为负（fcf_negative 触发线）
+- 说「评审 us-google」对 v4 做对抗式复评（重点：反向检查——不持有是否被股价 −13% 带着走；强多 14% 是否过低；一致预期 −10% 的折旧假设）
+- 2027-02-02 Q4'26 财报：2027 capex 指引 ≤$320B？backlog 环比 ≥+5%？Search 同比 ≥+10%？三者同时满足
+  → ≤$299 买标准仓 3%
+- 每季追踪 TTM FCF（2027 Q4 前破 −$80B 则锁死再入场）、12 个月股本净增（>2%）、Cloud 利润率（<30%）、Search 环比
 user_todos:
 - task: Alphabet 10-K FY2025 + 10-Q Q2 2026（SEC EDGAR）：分部收入/TAC/Cloud利润率/capex/FCF
   priority: P0
@@ -383,6 +388,33 @@ suggested_drilldowns:
   priority: P0
   status: open
   suggested_at: '2026-07-23T14:34:35.334315+00:00'
+- question: Search Q3 环比 +0.1%（去年同段 +4.5%）的原因拆分：AI 界面单次查询货币化 vs 汇率 vs 2026 世界杯 Q2
+    基数
+  rationale: 决定 K1 是噪音还是结构性下行；直接影响基准情景
+  source: critic_weak_k
+  related:
+  - K1
+  priority: P0
+  status: open
+  suggested_at: '2026-11-01T12:35:12.926624+00:00'
+- question: 2027 一致预期 EPS 的折旧假设：卖方模型用的折旧路径 vs 管理层 6 年服务器寿命 + capex $300-350B 推出的约
+    $73B 年化
+  rationale: 作者下修 10% 是基准情景的承重假设
+  source: critic_weak_k
+  related:
+  - K3
+  priority: P0
+  status: open
+  suggested_at: '2026-11-01T12:35:12.926624+00:00'
+- question: Cloud backlog 客户结构：Anthropic 约 22%（Scotiabank）之外的前五大客户与合同期限
+  rationale: backlog 是多头最硬的证据，集中度决定其质量
+  source: critic_weak_k
+  related:
+  - K2
+  - K3
+  priority: P1
+  status: open
+  suggested_at: '2026-11-01T12:35:12.926624+00:00'
 monitoring:
   enabled: false
   cadence: daily
@@ -393,8 +425,8 @@ critic:
   thesis_version: 1
   next_stage: 04-synthesizing
 decomposition:
-  current_version: 1
-  last_updated: '2026-07-23T13:38:55.736899+00:00'
+  current_version: 2
+  last_updated: '2026-11-01T12:26:33.680829+00:00'
   history:
   - version: 0
     stage_set_at: 00-research-pending
@@ -409,9 +441,16 @@ decomposition:
     convergence_status: capped
     changelog: v0→v1：命门1(搜索货币化)当期证伪→降级；命门2(capex ROI)升头号；命门3(反垄断)尾部收敛；新增估值层张力(假便宜还原)；primer
       12条无增删。capped原因：命门1(AI ARPU量化)+命门2(capex ROI兑现)两轮收料仍无一手数据,属研究阶段本身未知。
+  - version: 2
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-11-01T12:26:33.680839+00:00'
+    summary: 命门1=capex资本回报(当期增量ROIC正、折旧追上后未知)；1b=融资与稀释；2=搜索单次查询货币化(+17→+12%量价背离)；反垄断出清
+    convergence_status: open
+    changelog: K3证据由无→当期增量ROIC粗算正(凭mat-76f5bb)且fcf_negative触发；加融资稀释子命门(凭mat-03b72b/19006a)；K1回升为观察重点(凭mat-355730当期减速，非震荡)；K4出清移出(凭mat-a21f8f)；open待2027-02-02
+      capex指引
 thesis:
-  current_version: 1
-  last_updated: '2026-07-23T13:38:55.694407+00:00'
+  current_version: 2
+  last_updated: '2026-11-01T12:35:12.832211+00:00'
   history:
   - version: 0
     stage_set_at: 01-roadmap-pending
@@ -424,6 +463,16 @@ thesis:
     set_at: '2026-07-23T13:38:55.694589+00:00'
     summary: 买入 GOOGL(强度6/10)：业务面已证伪AI侵蚀搜索空头(Search+13→19%加速、Cloud利润率14→33%拐点)、搜索案最坏情形(拆Chrome)出清；但股价已再定价到$4.17T、干净PE~30x(headline17x是股权收益假便宜)，EV~+8%正但薄。核心张力从K1搜索侵蚀迁移到K3
       capex ROI/FCF+K4 ad-tech拆分。标准仓、主力逢回调建仓。
+  - version: 2
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-11-01T12:26:33.645834+00:00'
+    summary: 试探仓/观望 GOOGL(强度4/10)：v1自设fcf_negative kill在Q3'26触发(FCF连两季负)，买入论点作废；业务仍强(Cloud+103%/利润率36%/backlog$561B)但零回购+增发$84.75B+2027
+      capex再升；现价$280≈三模型中枢$285，EV年化+4.8%仅略胜现金→≤1%试探，2027-02-02 capex指引为强制复评点
+  - version: 2
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-11-01T12:35:12.832438+00:00'
+    summary: 不持有 GOOGL(强度3/10)：v1自设fcf_negative kill在Q3'26触发→清仓；业务仍强(Cloud+103%/36%/backlog$561B)但零回购+增发$84.75B+Search环比停滞；一致预期-10%后中枢~$250，现价$280溢价~10%，年化+0.4%<现金4%；再入场看2027-02-02
+      capex指引(≤$320B且backlog≥+5%且Search≥+10%→≤$299买3%)
 stage_history:
 - stage: 01-roadmap-pending
   entered_at: '2026-07-23T09:59:06.309614+00:00'
@@ -481,6 +530,14 @@ stage_history:
     empty_pending_decision: 0
 - stage: 04-post-synthesis
   entered_at: '2026-07-23T16:15:15.850977+00:00'
+  exited_at: '2026-11-01T12:26:44.628976+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 1
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-11-01T12:26:44.628976+00:00'
   exited_at: null
   gap_snapshot:
     uncovered_ks: []
@@ -495,9 +552,4 @@ prescan_log:
   queries_run: 8
   queries_with_hits: 8
   failure_reason: 01-prescan L4槽全由同日(Q2财报次日)00/01 deep-fetch K#料覆盖，log-skip-covered
-pending_thesis_review:
-  since: '2026-08-05T21:04:34.301288+00:00'
-  reason: 依赖的『fed funds 3.75%、长端牛平』已变『高位·官方/市场/长端同向再上·再通胀式熊陡(2s10s+34bp)·10Y实际利率2.43创周期新高』(regime
-    v3→v4)
-  proposal_id: c30e56307ae4
-  locator: rates_us
+pending_thesis_review: null

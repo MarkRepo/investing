@@ -47,72 +47,64 @@ outputs_state:
       - 缺自检清单节
       - 未过 critic（set_output_critic_passed 未置位）
   c_investment_case:
-    version: 1
-    last_updated: '2026-07-24T00:57:10.709852+00:00'
+    version: 2
+    last_updated: '2026-11-12T07:20:58.149351+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
-    - mat-211826
     - mat-2e1732
     - mat-3644ae
     - mat-495eaa
-    - mat-5f3287
-    - mat-64ffdb
-    - mat-6787a2
-    - mat-6a2059
-    - mat-6e3eea
-    - mat-7205ca
+    - mat-68694f
     - mat-74ec46
-    - mat-960d53
+    - mat-8ecbe4
     - mat-a048c7
-    - mat-a1ff4a
-    - mat-b818ba
+    - mat-b5e690
     - mat-c138a5
     - mat-c1a75f
+    - mat-cfb895
     - mat-cfcbc6
     - mat-d0bfc5
     - mat-d6214a
+    - mat-d7f5f4
     - mat-d98abd
-    - mat-e439b9
-    - mat-ea3a1f
+    - mat-e9498b
     - mat-ed0097
+    - mat-eff7db
     - mat-f39ae9
     - mat-f3c93c
-    - mat-f76641
+    - mat-f90794
+    - mat-ff0402
     last_error: null
   07_decision_kit:
-    version: 1
-    last_updated: '2026-07-24T00:57:10.726170+00:00'
+    version: 2
+    last_updated: '2026-11-12T07:20:58.178577+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
-    - mat-211826
     - mat-2e1732
     - mat-3644ae
     - mat-495eaa
-    - mat-5f3287
-    - mat-64ffdb
-    - mat-6787a2
-    - mat-6a2059
-    - mat-6e3eea
-    - mat-7205ca
+    - mat-68694f
     - mat-74ec46
-    - mat-960d53
+    - mat-8ecbe4
     - mat-a048c7
-    - mat-a1ff4a
-    - mat-b818ba
+    - mat-b5e690
     - mat-c138a5
     - mat-c1a75f
+    - mat-cfb895
     - mat-cfcbc6
     - mat-d0bfc5
     - mat-d6214a
+    - mat-d7f5f4
     - mat-d98abd
-    - mat-e439b9
-    - mat-ea3a1f
+    - mat-e9498b
     - mat-ed0097
+    - mat-eff7db
     - mat-f39ae9
     - mat-f3c93c
-    - mat-f76641
+    - mat-f90794
+    - mat-ff0402
     last_error: null
   08_living_feed:
     version: 4
@@ -123,10 +115,10 @@ outputs_state:
     last_error: null
 parent_materials: []
 next_actions:
-- 研究主题已闭环，下一步「监控 us-nvidia」启动 06-daily-monitor
-- thesis_v1 已通过 critic-review
-- critic 评审：round-2重写后定稿:两漏洞已闭合(终值倍数梁压测+分布与去重声明自洽+尾部按自身历史基率23%+Lucent镜鉴).结论=审慎中性(长期温和偏建设性),EV演进+14%→+5%→−3%,现价$208.76无正edge/略负偏斜、明确不新建,正赔率仅$175以下.末轮定稿,空头AVOID/−9%已判过火不采纳.命门②与终值倍数正常化并行挂P0
-  drilldown
+- case v2.1(2026-11-12)已按最新信息重估并过chain-critic(revise-major已修):温和偏多5/10,年化+10.6%,按4%规则现价在标准买入带
+- 11/17 Q3财报后复核K-2(Q4指引≥$118B?)决定第二批加仓
+- 可选:「评审 us-nvidia」跑05对抗式重审(重点攻WMBT-6倍数重估)
+- thesis_v1未随v2重写,下次评审时一并升thesis_v2
 user_todos:
 - task: 下载 NVIDIA FY2026 10-K 年报（截至 2026-01）
   priority: P0

@@ -109,3 +109,31 @@ def test_detail_page_links_checkup_tab(prism_client):
     r = prism_client.get(f"/prism/cn-pet/{VARIANT}")
     assert r.status_code == 200
     assert f"/prism/cn-pet/{VARIANT}/checkup" in r.text
+
+
+def test_prism_radar_page_empty_200(prism_client, tmp_path, monkeypatch):
+    """/prism/radar 必须在 /{slug} 通配之前注册；无数据时也要能打开。"""
+    import prism.scripts.radar as radar
+    monkeypatch.setattr(radar, "_RADAR_ROOT", tmp_path / "prism" / "radar")
+    r = prism_client.get("/prism/radar")
+    assert r.status_code == 200
+    assert "行业雷达" in r.text and "还没有扫描" in r.text
+
+
+def test_prism_radar_page_with_scan(prism_client, tmp_path, monkeypatch):
+    import yaml
+    import prism.scripts.radar as radar
+    monkeypatch.setattr(radar, "_RADAR_ROOT", tmp_path / "prism" / "radar")
+    (radar._RADAR_ROOT).mkdir(parents=True)
+    (radar._RADAR_ROOT / "universe.yaml").write_text(yaml.safe_dump({"industries": [
+        {"slug": "cn-copper", "name": "铜", "market": "CN", "archetypes": ["supply_demand"], "etf": None}]},
+        allow_unicode=True), encoding="utf-8")
+    p = radar.init_scan("2026-11-01", "monthly")
+    (p / "drivers.md").write_text("filled", encoding="utf-8")
+    radar.seal_drivers("2026-11-01")
+    (p / "report.md").write_text("# r\n本期不立项", encoding="utf-8")
+    radar.set_status("cn-copper", "watch", reason="top5", driver="d1")
+    r = prism_client.get("/prism/radar")
+    assert r.status_code == 200
+    assert "铜" in r.text and "本期不立项" in r.text and "2026-11-01" in r.text
+    assert prism_client.get("/prism/radar?scan=1999-01-01").status_code == 404

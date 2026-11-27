@@ -1,15 +1,18 @@
-as_of_regime_version: 4
-regime_composite: 偏松但缓冲抽干(v4)：降息已兑现为对COIN经常性收入的逆风——USDC余额ATH但stablecoin利息收入被压缩，S&S连2季同比负。风险偏好脆弱放大交易量顺周期下行。
+as_of_regime_version: 5
+regime_composite: 'regime v5(2026-11-01)本身已早于 11 月加密崩盘：Fed 9-16 加息至 3.75-4.00%、10-28 按兵、12-09 市场计价再加息
+  ~88.5%；11 月流动性抽水+AI 股回调+ETF 流出 → BTC 自 9 月高点 -31%/距 ATH -53%、VIX 27、HY OAS 走阔。对 COIN：利率腿对 USDC
+  储备收益是顺风，但被稳定币供给 30 日 -$14.9B 抵消；真正主导的是风险偏好与流动性（高 beta 承压）。需 macro topic 出 regime v6。'
 depends_on_states:
 - conclusion: rates_us
-  state: 降息路径压缩USDC/利息类S&S收入
+  state: 重启加息(3.75-4.00%)、12-09 再加息 ~88.5% 计价：USDC 单位储备收益顺风，但折现率与高 beta 估值承压
   role: load_bearing
 - conclusion: liquidity_us
-  state: 缓冲抽干+risk-off脆弱=交易量顺周期承压
-  role: confirming
+  state: 净流动性首次转降 + TGA 抽水 + 现货 BTC ETF 11 月流出 ~$35 亿 + 稳定币供给 2022 年以来最快收缩 → 加密 risk-off
+  role: load_bearing
 discount_rate: null
 slug: us-coinbase
 variant: opus4.8
-stamped_at: '2026-08-03T01:56:14.650553+00:00'
-stale: false
-stale_reason: null
+stamped_at: '2026-11-25T15:30:00+00:00'
+stale: true
+stale_reason: 'v5(11-01) 早于 11 月崩盘：未反映 12 月加息计价升至 ~88.5%、ETF 全月 -$35 亿、稳定币供给 -$14.9B/30d、VIX
+  27；v5 所称"股票波动是最后一道未破的缓冲"已破。依赖读数需 regime v6 重出，出后复核本戳。'

@@ -1,0 +1,140 @@
+slug: us-cbrs
+variant: opus5.5
+topic_type: company
+display_name: 'Cerebras Systems (NASDAQ: CBRS) 晶圆级AI推理'
+ticker: US_CBRS
+generated: '2026-11-13T14:02:23.049313+00:00'
+data_freshness: '2026-11-13'
+buy_box:
+  strong_buy_max: 60
+  accumulate_min: 60
+  accumulate_max: 80
+  hold_min: 80
+  hold_max: 87
+  current_price: 108.02
+  price_as_of: '2026-11-13'
+  current_zone: above_hold
+position_framework:
+  position_tier: 不建仓
+  sizing_rationale: 中性不建仓：我对 2028 的判断与市场一致（加权每股 $108.8 vs 股价 $108.02），无信息优势；不建仓只因要求 12% 年化回报。$72-80 且 KILL-1/3 未触发才转试探档。不做空（无 edge 时做空=用风险偏好冒充 alpha，且有并购托底）。
+  initial_max_pct: null
+  full_max_pct: null
+  add_ladder_prices:
+  - 80
+  - 72
+  - 60
+  max_cluster_pct: null
+valuation_models:
+- name: ev_s_scenario
+  label: EV/S 情景法（243M 股一致口径 + 12% 折现 2 年）
+  bull_fair_value:
+  - 133
+  - 197
+  base_fair_value:
+  - 88
+  - 111
+  bear_fair_value:
+  - 35
+  - 54
+- name: sotp
+  label: 分部估值（硬件 6x + 云 8x EV/S）
+  bull_fair_value:
+  - 150
+  - null
+  base_fair_value:
+  - 110
+  - 120
+  bear_fair_value:
+  - null
+  - 70
+- name: terminal_dcf
+  label: 终值折现（2030 收入 $8B、净利率 12%、25x PE）
+  bull_fair_value:
+  - 70
+  - null
+  base_fair_value:
+  - 51
+  - 60
+  bear_fair_value:
+  - null
+  - 35
+kill_criteria:
+- id: rpo_tranche_terminated
+  description: 任一季报出现 capacity tranche terminated（批次被终止）——注意：单看 RPO 环比下降不算（收入加速时转化更多，RPO 反而易降）
+  status: pending
+  check_at: '2027-02-15'
+- id: openai_selfchip_production
+  description: OpenAI 公开宣布自研推理芯片投产时间表，或 OpenAI 收入占比连续两季下降
+  status: pending
+  check_at: '2027-06-30'
+- id: q4_2026_revenue_miss
+  description: Q4 2026 core 收入低于 $300M（指引下限 $310M 未达）
+  status: pending
+  check_at: '2027-02-15'
+- id: large_dilutive_raise
+  description: 宣布 30 亿美元以上股权融资且发行价低于届时股价 15%（原价或溢价战略融资反而是正面信号）
+  status: pending
+  check_at: '2027-11-13'
+- id: cloud_gm_below_45_two_quarters
+  description: Cloud Core 毛利率连续两季低于 45%
+  status: pending
+  check_at: '2027-08-15'
+signposts:
+- date: '2027-02-15'
+  event: Q4 2026 财报
+  bull_signal: core 收入达到或超过 $330M，RPO 环比加速，云 Core 毛利到 47-49%
+  bear_signal: core 收入低于 $310M，RPO 环比继续低于 5%，云 Core 毛利低于 45%
+  triggered: null
+- date: '2027-03-31'
+  event: 锁定期后内部人减持披露
+  bull_signal: Form 144 规模显著低于已披露的 $84M，无新增内部人减持
+  bear_signal: 新增减持超过 $200M 或创始人层面减持
+  triggered: null
+- date: '2027-04-30'
+  event: Microsoft / Amazon 收入起量
+  bull_signal: Microsoft 进入 10% 收入客户表
+  bear_signal: 仍未进入且管理层不再重申时间表
+  triggered: null
+- date: '2027-06-30'
+  event: 融资公告
+  bull_signal: 无股权融资，或融资为项目融资/债务且不摊薄
+  bear_signal: 大额股权融资且折价发行
+  triggered: null
+cluster_tags:
+- ai-compute
+- ai-inference
+- us-semi
+- neocloud
+- wafer-scale
+chain_links:
+  rings_present:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  r4_anchors_r2: true
+  r6_takes_r4_ev: true
+  r5_has_kill_signpost: true
+honest_gaps:
+- ring: 2
+  kind: data-missing
+  note: 7 份券商材料无一家披露估值方法（P/S / EV/S / SOTP 全部未知），倍数反推为主 agent 自算
+- ring: 1
+  kind: data-missing
+  note: 回租系统的对手方未披露；有材料暗示可能是 G42，但 10-Q 关联方附注未证实
+- ring: 3
+  kind: data-missing
+  note: 700MW 的自建 vs 回租比例、电力成本、PPA 条款完全未披露
+- ring: 5
+  kind: data-missing
+  note: OpenAI 合同的 excused delays 豁免范围未披露，无法量化 10/1 起累积的服务信用规模
+market_implied:
+  metric: ev_to_2028_revenue_multiple
+  value: 7.0
+my_vs_market_delta:
+  metric: ev_to_2028_revenue_multiple
+  my_value: 6.5
+  delta: -0.5x (-7%)
+  direction: neutral

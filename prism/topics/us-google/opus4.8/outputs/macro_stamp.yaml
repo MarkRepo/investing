@@ -1,16 +1,16 @@
-as_of_regime_version: 3
-regime_composite: regime v3 象限过热→降温、利率预期差转鹰但长端牛平、fed funds 3.75%；对长久期成长股中性偏顺（长端牛平利好贴现），但AI资本开支周期是个股特异风险高于宏观beta
+as_of_regime_version: 5
+regime_composite: regime v5 美再紧缩(Fed 9-17重启加息3.75-4.00%、10Y 4.98/实际2.63、MOVE 100、HY走阔)：对FCF转负、长久期的AI
+  capex重仓股为逆风(case环⑤盲点3、折现取9%股权成本)；现金利率~4%即用户买入门槛
 depends_on_states:
 - conclusion: rates_us
-  state: fed funds 3.75%、长端牛平
-  role: confirming
-- conclusion: fx_cny
-  state: USD 企稳偏弱
-  role: confirming
-discount_rate: null
+  state: 重启加息(3.75-4.00%)·官方市场双鹰加码·长端10月尖峰(5.31)后高位震荡·5y5y锚定=Fed信誉完好
+  role: background
+- conclusion: liquidity_us
+  state: 由松转紧第一阶段·SOFR-IORB转正已咬合·净流动性首降·HY离开地板·NFCI收紧中(仍宽松区)
+  role: background
+discount_rate: 0.09
 slug: us-google
 variant: opus4.8
-stamped_at: '2026-07-23T13:26:19.042275+00:00'
-stale: true
-stale_reason: 依赖的『fed funds 3.75%、长端牛平』已变『高位·官方/市场/长端同向再上·再通胀式熊陡(2s10s+34bp)·10Y实际利率2.43创周期新高』(regime
-  v3→v4)
+stamped_at: '2026-11-01T12:26:33.553397+00:00'
+stale: false
+stale_reason: null

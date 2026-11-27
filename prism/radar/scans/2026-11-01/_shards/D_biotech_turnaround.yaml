@@ -1,0 +1,190 @@
+# 分片 D（biotech / turnaround）深评 · scan 2026-11-01 · 月扫
+# 市值口径：本地 prism market_data（get_quote_by_ticker）2026-10-30 收盘；ETF 位置取自分片 txt（radar.etf_position）
+# 港股代码据公开信息，本期未逐一复核；不影响 veto 结论（结论只依赖“A股/美股无≥3只纯标的”）
+industries:
+  - slug: cn-adc
+    status: vetoed
+    veto: hk_only
+    reason: "A股里ADC纯标的只有迈威生物(688062，89亿，核心管线是Nectin-4 ADC 9MW2821)这一只。百利天恒(688506)市值1008亿、荣昌生物(688331)520亿，都超过300亿阈值，而且荣昌收入以泰它西普为主。ADC平台型纯标的科伦博泰(6990.HK)、映恩生物(9606.HK)、药明合联(2268.HK)、东曜药业(1875.HK)、乐普生物(2157.HK)都只在港股上市，宜联、多禧还没上市。科伦博泰2026H1首次盈利(收入9.78亿)，佐证龙头在港股：http://www.bppa.org.cn/xhdt/613.html 。另外，商务部第48号公告拟列管的生物医药技术只有CGT、siRNA、病原微生物三类，不含ADC：https://www.lexology.com/library/detail.aspx?g=833ee2f0-66c6-4a7f-85cc-5f36879c84f3 。所以否决的原因是港股限制，不是政策。"
+  - slug: cn-bispecific
+    status: vetoed
+    veto: hk_only
+    reason: "PD-1/VEGF双抗的纯标的康方生物(9926.HK，依沃西)、三生制药(1530.HK，SSGJ-707的70%权益方)、宜明昂科(1541.HK)、康宁杰瑞(9966.HK)、信达生物(1801.HK)都只在港股。A股只有两只沾边。三生国健(688336，282亿)享有SSGJ-707辉瑞交易30%的收益，但这是一次性BD款：2025年收入41.99亿中28.90亿是授权首付款，扣除后主业约10亿/年，以自免为主(https://caifuhao.eastmoney.com/news/20261007192123398364730 ；https://www.3s-guojian.com/news/details/230.html)。君实生物(688180，297亿)的双抗JS207还在研发管线里，收入主体是PD-1单抗。满足条件的A股/美股纯标的不到3只。"
+  - slug: us-biotech-smallcap
+    status: vetoed
+    veto: macro_headwind_financing
+    reason: "体制逆风加上普遍依赖融资，两个条件同时命中。逆风：美联储9/16加息至3.75–4.00%，FOMC 18人中16人预计年内至少再加一次；XBI Q3持平，但临床阶段公司Q3下跌11%，小中盘跑输；Q3 follow-on只有26笔、合计59亿美元，是近5个季度最低(William Blair Q3 2026：https://www.williamblair.com/~/media/Downloads/IB/2026/WilliamBlair_Biopharma-Quarterly-Review-Q3-2026.pdf)。10Y美债9月底5.29%，市场对12月加息的定价约71%(https://www.theclosingprint.net/2026/10/biotech-sector-outlook/)。依赖融资：XBI成分股大多没有利润，靠卖股续命；IIR 10月称融资窗口“只对有证据的公司开放”，cash-box群体在扩大，过去一个月样本中位数-15.1%，XBI同期-3.5%(https://iirequity.com/newsletters/biotechnology-october-2026.pdf ；https://www.biostockinfo.com/biotech-catalyst-ai-scanner-october-wk-5/)。注：XBI ret250=+42.0%、pos=77.9，没有触发priced_in；有融资覆盖到读出的个股(如mRNA方向)留给公司层面去评。"
+  - slug: cn-innovative-drug
+    status: scored
+    archetype: catalyst
+    items:
+      change_intensity:
+        score: 2
+        evidence: "BD总额仍在创新高，但二阶导已经转负。2025全年license-out 1357亿美元/157笔；2026Q1 614亿(同比+73%)，H1 997亿，推算Q2约383亿，比Q1少；截至10月累计超1400亿(https://zhuanlan.zhihu.com/p/2060317461401097213 ；https://www.sohu.com/a/1088894993_714642)。7–10月月均约100亿，Q1月均约205亿。首付款占比仍只有约6%(https://www.163.com/dy/article/LAEEP1FB05199NPP.html)。"
+        proxy: false
+      elasticity:
+        score: 4
+        evidence: "A股纯创新药小市值标的很多，单个资产的BD或读出就能重估：泽璟216亿、迪哲259亿、微芯88亿、益方72亿(PS 101x)、首药48亿(PS 48x)、前沿48亿、迈威89亿、智翔金泰85亿(本地market_data 2026-10-30)。前沿生物曾凭一笔GSK授权(总额超10亿美元)在2026H1扭亏(https://caifuhao.eastmoney.com/news/20261018082440953027800)。"
+        proxy: false
+      unpriced:
+        score: 2
+        evidence: "2025年已经整体重估过一轮，BD叙事是共识，卖方覆盖密集。纯标的PS普遍在13–100x(本地market_data)。代表ETF 512010(医药宽基，不是纯创新药)ret250=-10.0%、pos=55.3，处于中位。10/30创新药板块是作为防御资金的去处被拉起，主力净流入超15亿(https://k.sina.com.cn/article_7857201856_1d45362c001908t11c.html?from=finance)，不算未被认知。"
+        proxy: false
+      macro:
+        score: 2
+        evidence: "有利的一面：10月A股极致防御，医药/CRO是资金逆势流入的少数方向(https://wap.eastmoney.com/a/202610303916421913.html)。不利的一面：商务部第48号公告要求即日起出口前登记，覆盖“境内技术授权境外使用”，拟列管范围仅CGT/siRNA，单资产out-license基本不受影响(https://www.mofcom.gov.cn/syxwfb/art/2026/art_a4acff07e134447fbe7bbeb486df3ea6.html)；美财政部10/22发布NPRM，把生物技术纳入对外投资审查，NewCo/Co-Co模式进入风险区(https://www.163.com/dy/article/LAC1EUC40534V0M1.html)。两边方向相反，相互抵消。"
+        proxy: false
+      catalyst:
+        score: 4
+        evidence: "有日期可锚的事件：2026版国家医保目录和商保创新药目录预计11月发布，2027-01-01执行，124个目录外药品进了谈判(https://cn.chinadaily.com.cn/a/202609/09/WS6aa10831e4b09a165c788ea7.html)；出口目录征求意见11/15截止；迪哲DZD6008多个队列2026Q4/2027Q1主要数据读出(港交所文件 https://www1.hkexnews.hk/app/sehk/2026/108823/documents/sehk26082702221_c.pdf)；12月ASH年会。"
+        proxy: false
+      falsifiability:
+        score: 4
+        evidence: "医药魔方NextPharma按月统计BD笔数、总额和首付款，季度有汇总，月度可以观测；医保目录结果是一次性公布的硬数据。"
+        proxy: false
+    total: 18
+    counter_evidence: "①BD的二阶导已经转负：Q2比Q1少，7–10月月均只有Q1的一半左右；首付款占比约6%，历史上约40%的授权项目最终没能拿全里程碑(https://zhuanlan.zhihu.com/p/2058188247910586221)，总额大不等于现金多。②中美两边都在加监管：48号公告的登记已经生效、正式目录还没定稿，美方BINSA/NPRM直接针对NewCo，最热的交易结构有被卡住的风险。③A股纯标的PS已经13–100x，行业整体再涨5倍，需要多个资产全球三期成功并实现商业化，1–2年内的概率很低。④医保统筹基金支出5/6月同比-4.7%/-13.3%，国内支付端在收紧(https://www.sohu.com/a/1092858613_223785)。⑤A股之外的龙头(恒瑞3216亿、百济3844亿)市值太大，没有5倍弹性；有弹性的小票是单资产二元押注。"
+    pure_names: ["688266 泽璟制药 216亿", "688192 迪哲医药 259亿", "688321 微芯生物 88亿", "688382 益方生物 72亿", "688197 首药控股 48亿", "688221 前沿生物 48亿", "688062 迈威生物 89亿", "688443 智翔金泰 85亿", "688278 特宝生物 179亿", "688336 三生国健 282亿"]
+    indicators:
+      - {id: cn-innovative-drug-bd-monthly, name: "中国创新药license-out月度交易总额与首付款", source: "医药魔方NextPharma月报 / 21世纪经济报道转引", cadence: monthly, heat_rule: "单月披露首付款≥10亿美元，且连续2个月总额同比转正(二阶导回正)", drop_rule: "连续2个月总额同比≤-30%，或连续2个月单月首付款<3亿美元", latest: "2026H1总额997亿美元、首付款约50–64.5亿美元；截至10月累计超1400亿美元(7–10月月均约100亿，Q1月均约205亿)", latest_url: "https://www.sohu.com/a/1088894993_714642", as_of: "2026-10-17"}
+      - {id: cn-innovative-drug-export-catalog, name: "《禁止出口限制出口技术目录》生物医药条目正式文本", source: "商务部/科技部公告(48号公告后续正式版)", cadence: monthly, heat_rule: "正式文本保持单资产out-license、CDMO、靶点授权走自动许可，且列管范围仍限于CGT/siRNA/病原微生物", drop_rule: "正式文本把ADC/双抗/小分子等常规管线授权纳入许可审批，或公布后出现≥2笔已签BD因登记/许可延期或终止", latest: "征求意见中(截止11/15)；临时登记10/16起生效；官方答问称单资产授权可正常开展", latest_url: "https://www.lexology.com/library/detail.aspx?g=833ee2f0-66c6-4a7f-85cc-5f36879c84f3", as_of: "2026-10-19"}
+      - {id: cn-innovative-drug-nrdl, name: "2026版医保目录和商保创新药目录新增数量与降价幅度", source: "国家医保局公告", cadence: monthly, heat_rule: "商保创新药目录纳入≥10个，且基本医保新增谈判成功率≥75%", drop_rule: "商保目录纳入≤5个，或平均降价幅度>65%", latest: "124个目录外药品入围谈判、12个进入商保价格协商；10/20起签约，11月公布", latest_url: "https://www.163.com/dy/article/L9OUDSFI0512D3VJ.html", as_of: "2026-10-20"}
+  - slug: us-glp1
+    status: scored
+    archetype: s_curve
+    items:
+      change_intensity:
+        score: 3
+        evidence: "减重用GLP-1周处方135万张(week ending 10/9)，13周同比+84.2%，4周环比+4.6%(Guggenheim/IQVIA：https://www.fxbaogao.com/detail/5803561)。但总GLP-1的4周滚动环比从1.8%放缓到1.5%(Bernstein：https://www.xxquant.com/en/institution/institutional-research/da1972fa47f9a9c72ec2111285338455)。口服药放量也在放缓：Foundayo第29周63,110张，没超过第25周64,268张的峰值(https://www.fiercepharma.com/pharma/oral-glp-1-tracker-launch-trajectories-lilly-foundayo-novo-wegovy-pill)。量在高增，加速度在减弱。"
+        proxy: false
+      elasticity:
+        score: 3
+        evidence: "小于50亿美元的纯标的：VKTX 34.8亿、MBX 26.9亿、KLRA 16.7亿、GPCR 15.6亿、ALT 4.0亿(本地market_data 2026-10-30)。都是临床阶段、单资产、没有收入，弹性来自二元读出或被收购，不是经营杠杆。产业利润主要落在LLY(上调全年指引到910–920亿美元)和NVO。"
+        proxy: false
+      unpriced:
+        score: 3
+        evidence: "小盘一年回撤：VKTX -33%、GPCR -26%、KLRA -51%、ALT -50%(https://fullstockdata.com/stocks/theme/glp-1-and-obesity，取数日期未标)；VKTX在10月完成5.75亿美元股票加可转债融资后跌到52周低点$24(https://www.theclosingprint.net/2026/10/biotech-sector-outlook/)，现在$27.28。不过卖方覆盖很密集，算不上无人问津。"
+        proxy: false
+      macro:
+        score: 1
+        evidence: "利率体制逆风：临床阶段biotech Q3下跌11%，美联储加息(William Blair Q3)。部分对冲：Medicare GLP-1 Bridge 7/1起覆盖减重药，龙头VKTX/GPCR有现金撑到2027–2028读出，不用在逆风里被迫融资(VKTX 10/28 Q3新闻稿：https://www.prnewswire.com/news-releases/viking-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update-302922632.html)。"
+        proxy: false
+      catalyst:
+        score: 3
+        evidence: "VKTX的VANQUISH-1/2(78周，共约5500人)公司指引2027年完成，大概率落在24个月窗口内，但没有精确日期；GPCR的ACCOMPLISH顶线在2H2028，KLRA的三期在mid-2028，都在窗口外(https://www.onedayadvisor.com/2026/10/merger-acquisition-biotech-obesity.html)。并购有先例：Pfizer收Metsera约70亿美元EV，Roche/Zealand合作53亿美元，但没有日期。"
+        proxy: false
+      falsifiability:
+        score: 4
+        evidence: "IQVIA每周TRx/NBRx经Citi、Jefferies、Guggenheim周报公开转引，可以按周观测市场端。小盘个股本身的成败靠临床读出，不能按周观测。"
+        proxy: false
+    total: 17
+    counter_evidence: "①价值落在LLY/NVO：两款口服药(Foundayo、Wegovy片)已经上市，小盘的口服或注射资产是第3–5个进场者，Structure的case已经承认疗效不领先。②净价塌缩：自费价降到$149–299/月(https://semaglutides.org/pipeline/lilly-vs-novo-the-obesity-drug-war-explained/)，压低了后来者的峰值销售。③多数小盘的关键三期在2028年，在1–2年窗口外，窗口内只有VKTX一个大读出，而且它刚稀释过。④美股小盘融资环境逆风，现金撑不到读出的名字会被迫折价融资。要做到5倍，需要收购溢价或读出大幅超预期，基础概率低。"
+    pure_names: ["VKTX Viking Therapeutics $3.48B", "MBX MBX Biosciences $2.69B", "KLRA Kailera Therapeutics $1.67B", "GPCR Structure Therapeutics $1.56B", "ALT Altimmune $0.40B"]
+    indicators:
+      - {id: us-glp1-obesity-trx-weekly, name: "美国减重用GLP-1周处方TRx(13周同比与4周环比)", source: "IQVIA，经Guggenheim/Citi/Jefferies周报转引", cadence: weekly, heat_rule: "13周同比≥+80%，且4周环比连续2期回升到≥+5%", drop_rule: "13周同比跌破+40%，或4周环比连续4周≤0", latest: "减重GLP-1 135万张/周，13周同比+84.2%，4周环比+4.6%(WE 10/9)", latest_url: "https://www.fxbaogao.com/detail/5803561", as_of: "2026-10-09"}
+      - {id: us-glp1-oral-trx-weekly, name: "口服GLP-1(Foundayo + Wegovy片)周TRx合计", source: "IQVIA via Citi，FiercePharma Oral GLP-1 Tracker", cadence: weekly, heat_rule: "合计≥30万张/周，且Foundayo创新高(>64,268)", drop_rule: "合计连续4周环比下降，或跌破20万张/周", latest: "Foundayo 63,110 + Wegovy片约183K，合计约24.6万张/周(第29周)", latest_url: "https://www.fiercepharma.com/pharma/oral-glp-1-tracker-launch-trajectories-lilly-foundayo-novo-wegovy-pill", as_of: "2026-10-23"}
+      - {id: us-glp1-smallcap-mna, name: "肥胖小盘并购/大额授权(EV或首付≥10亿美元)", source: "公司8-K/新闻稿，BioSpace/Fierce交易追踪", cadence: monthly, heat_rule: "滚动6个月内≥1笔EV≥30亿美元的肥胖小盘收购", drop_rule: "滚动12个月没有肥胖资产≥10亿美元的交易，且VKTX/GPCR再次折价融资", latest: "最近一笔大额是Pfizer/Metsera(2025-11收购完成，约70亿美元EV)；Roche/Zealand合作53亿美元；2026年内未见新的肥胖小盘收购", latest_url: "https://www.onedayadvisor.com/2026/10/merger-acquisition-biotech-obesity.html", as_of: "2026-10-24"}
+  - slug: us-gene-editing
+    status: scored
+    archetype: catalyst
+    items:
+      change_intensity:
+        score: 3
+        evidence: "监管在加速。NTLA的lonvo-z(HAE)BLA获优先审评，PDUFA 2027-03-10，不开顾问委员会(https://www.biopharmawatch.com/news/NTLA/intellia-fda-acceptance-lonvo-z-hae)；FDA 10/28发布个体化基因编辑的平台化申报指南草案，PRME当日+20%、BEAM +14%(https://stocktwits.com/news-articles/markets/equity/prme-beam-edit-ntla-crsp-stocks-gain-as-fda-signals-faster-route-for-patient-specific-gene-edits)。没有连续的领先指标，方向靠离散事件判断。"
+        proxy: true
+      elasticity:
+        score: 3
+        evidence: "小于50亿美元的纯标的：NTLA 17.5亿、BEAM 28.1亿、PRME 8.6亿、EDIT 4.1亿，CRSP 49.7亿刚好在阈值边上(本地market_data 2026-10-30)。都没有产品收入或收入很少，弹性来自审批和商业化的二元结果。"
+        proxy: false
+      unpriced:
+        score: 2
+        evidence: "ARKG ret250=+67.6%、pos=83.2，接近priced_in阈值(85)；NTLA一致评级是“持有”，23家机构，均价目标$20.72(https://h5.ainvest.com/frontPage/regular/news-page/index.html?id=intellia-crispr-launch-close-paying-11-2610)。复苏已经有一部分进了价格。"
+        proxy: false
+      macro:
+        score: 1
+        evidence: "利率逆风，每季度烧钱约1亿美元：NTLA 2026-04股权融资后6个月股本+20.4%，又借了OrbiMed 4亿美元担保贷款，最低利率9.15%(https://pxsresearch.com/companies/intellia-therapeutics/)；BEAM借Sixth Street 5亿美元，利率约10%，全资产抵押(https://aibio.space/companies/beam-therapeutics/desk-view/)。龙头靠债务把现金撑到2028–2029，所以没有触发融资否决，但资金成本高。"
+        proxy: false
+      catalyst:
+        score: 4
+        evidence: "NTLA lonvo-z PDUFA 2027-03-10；BEAM risto-cel BLA最早2026年底递交；CRSP 11/8 ACR、11/9 AHA(CTX310)读数；NTLA计划1H2027在美国上市(https://longbridge.com/en/news/303368891)。"
+        proxy: false
+      falsifiability:
+        score: 2
+        evidence: "批准前没有周度或月度的连续指标，只能按日期跟踪离散事件；上市后的放量要看季度财报，CRSP的Casgevy终端销售计在Vertex报表里。"
+        proxy: true
+    total: 15
+    counter_evidence: "①一次性疗法商业化慢有先例：Casgevy获批两年，FY2025销售只有1.16亿美元，CRSP自己确认的收入每季度约1000万美元(https://longbridge.com/en/news/303368891)。②lonvo-z进入的是已有多款长效预防药的HAE市场，峰值有限；nex-z因肝酶问题重新入组，平台安全性仍有疑问。③ARKG pos=83.2，反弹已经过半；高息担保债锁住了资产，股东排在债权人之后。④1–2年内要5倍，需要审批、放量、第二管线三件事同时兑现。"
+    pure_names: ["NTLA Intellia $1.75B", "BEAM Beam Therapeutics $2.81B", "PRME Prime Medicine $0.86B", "EDIT Editas $0.41B", "CRSP CRISPR Therapeutics $4.97B(阈值边上)"]
+    indicators:
+      - {id: us-gene-editing-lonvoz-pdufa, name: "Intellia lonvo-z(HAE)FDA审批结果", source: "FDA/公司8-K", cadence: monthly, heat_rule: "2027-03-10前后按期获批，且没有黑框/REMS限制", drop_rule: "收到CRL，或PDUFA延期≥3个月", latest: "BLA已受理、优先审评，PDUFA 2027-03-10，不开顾问委员会", latest_url: "https://www.biopharmawatch.com/news/NTLA/intellia-fda-acceptance-lonvo-z-hae", as_of: "2026-09-08"}
+      - {id: us-gene-editing-beam-bla, name: "BEAM risto-cel BLA递交与受理", source: "公司新闻稿/8-K", cadence: monthly, heat_rule: "2026-12-31前递交，60天内获受理(优先审评加分)", drop_rule: "递交推迟到2027-06之后，或FDA拒绝受理(RTF)", latest: "计划最早2026年底递交BLA；现金加Sixth Street额度可支撑到mid-2029", latest_url: "https://aibio.space/companies/beam-therapeutics/desk-view/", as_of: "2026-10-22"}
+      - {id: us-gene-editing-casgevy-sales, name: "Casgevy季度销售(一次性基因编辑疗法商业化的代理)", source: "Vertex季报", cadence: monthly, heat_rule: "单季销售≥1亿美元，且环比连续2季增长≥25%", drop_rule: "单季环比下降，或连续2季增长<10%", latest: "2025Q4 5400万美元，FY2025 1.16亿美元，全年147名患者启动治疗", latest_url: "https://longbridge.com/en/news/303368891", as_of: "2025-12-31"}
+  - slug: cn-pv-anti-involution
+    status: scored
+    archetype: turnaround
+    items:
+      change_intensity:
+        score: 2
+        evidence: "政策在加速：8/6八家龙头签《反内卷倡议书》；10/11杭州会议定下硅料含税价不低于4.3万元/吨(https://caifuhao.eastmoney.com/news/20261015160021161687220)；10/16工信部《光伏制造行业规范条件》征求意见，组件改扩建效率门槛提到24%(https://timeline.sohu.com/news/vBXaAyKEp2)。价格没有跟上：n型复投料10/28成交4.30万元/吨，环比持平，成交只有2–3家；PS2611期货10/13跌到34,020元，4月以来新低(https://mp.ofweek.com/solar/a356714918607)；多晶硅库存超56万吨，还在累库(https://www.sohu.com/a/1091112869_115863)。"
+        proxy: false
+      elasticity:
+        score: 4
+        evidence: "小市值、低PS、亏损中的高经营杠杆标的多：钧达124亿(PS 1.7)、聚和101亿(PS 0.54)、弘元88亿(PS 1.0)、双良74亿(PS 1.2)、京运通64亿、帝科63亿(PS 0.28)、中来54亿、亿晶15亿(本地market_data 2026-10-30)。卖方测算龙头2027年转正，按15–20倍估值有1–2年翻倍以上的弹性(https://finance.sina.com.cn/roll/2026-10-21/doc-inivysyi5462801.shtml)。"
+        proxy: false
+      unpriced:
+        score: 4
+        evidence: "代表ETF 515790 ret250=-27.7%、pos=0.0，处在250日最低位；Q3光伏指数-14.87%，跑输沪深300(-12.49%)，99只成分股里77只下跌(https://finance.eastmoney.com/a/202610043888569083.html)。市场明显不相信反内卷能兑现。"
+        proxy: false
+      macro:
+        score: 2
+        evidence: "10月A股极致防御，创业板-23%，对弹性品种不利。行业已经不再扩产融资，而是在收缩。48号公告把单线≥3万吨/年的多晶硅工程技术列为限制出口，等于给国内产能加了一道护城河(https://www.mofcom.gov.cn/syxwfb/art/2026/art_a4acff07e134447fbe7bbeb486df3ea6.html)。尾部企业偿债指标从2026年起快速恶化，项目贷集中到期(新浪纪要同上)。"
+        proxy: false
+      catalyst:
+        score: 3
+        evidence: "卖方预期能耗、能效强制标准和制造规范在2027-01-01执行，尾部产能可能收缩30%以上(https://finance.sina.com.cn/roll/2026-10-21/doc-inivysyi5462801.shtml，这个日期是卖方口径，正式文本未查到)；技术出口目录征求意见11/15截止；Q4减产已经落地，大全Q4指引产量3.5–4.5万吨(https://mp.ofweek.com/solar/a356714918607)。"
+        proxy: false
+      falsifiability:
+        score: 5
+        evidence: "硅业分会/安泰科每周公布多晶硅、硅片、电池、组件成交价，库存按周统计；广期所多晶硅期货有日度价格，可以按周甚至按日证伪。"
+        proxy: false
+    total: 20
+    counter_evidence: "①产能没有真正出清：价格一回到现金成本以上，产能就会复产；56–57万吨库存约等于半年需求(https://caifuhao.eastmoney.com/news/20261015160021161687220)。②挺价靠企业自律，碰到反垄断红线；期货和现货价差约9000元/吨，说明实际成交可能低于公布价，大全Q3出货是Q1的10倍，抛货行为说明龙头自己不看涨(https://mp.ofweek.com/solar/a356714918607)。③需求端：2027年全球需求只有约10%增长，国内装机刚从深坑里爬出来，不是电价拐点。④A股纯多晶硅标的里，大全344亿、通威498亿都超过300亿，协鑫和新特在港股；小市值标的多是辅材和电池，受益要靠全产业链价格传导，传导链条长。⑤反内卷已经喊了15个月以上，ETF仍在250日最低位，政策落地的可信度本身就是风险。"
+    pure_names: ["002865 钧达股份 124亿", "688503 聚和材料 101亿", "603185 弘元绿能 88亿", "600481 双良节能 74亿", "601908 京运通 64亿", "300842 帝科股份 63亿", "300393 中来股份 54亿", "600537 亿晶光电 15亿", "600732 爱旭股份 250亿"]
+    indicators:
+      - {id: cn-pv-polysilicon-price-weekly, name: "n型复投料多晶硅周成交均价(含税)", source: "中国有色金属工业协会硅业分会/安泰科周报", cadence: weekly, heat_rule: "≥4.5万元/吨，且成交企业≥5家，连续2周站稳", drop_rule: "跌破3.8万元/吨，或连续3周成交企业≤2家", latest: "4.30万元/吨，环比持平，成交2–3家", latest_url: "https://mp.ofweek.com/solar/a356714918607", as_of: "2026-10-28"}
+      - {id: cn-pv-polysilicon-inventory, name: "多晶硅行业库存", source: "InfoLink/集邦光储周报，硅业分会", cadence: weekly, heat_rule: "连续4周去库，且库存回落到≤45万吨", drop_rule: "库存突破60万吨，或连续8周累库", latest: "56万吨以上，继续累库，10月环比减产约2万吨", latest_url: "https://www.sohu.com/a/1091112869_115863", as_of: "2026-10-22"}
+      - {id: cn-pv-polysilicon-futures, name: "广期所多晶硅主力合约价格(相对现货的贴水)", source: "广州期货交易所行情", cadence: weekly, heat_rule: "主力合约≥4.2万元/吨(贴水收敛到5%以内)", drop_rule: "主力合约<3.2万元/吨", latest: "PS2611 10/13盘中最低34,020元/吨，4月以来新低，较现货贴水约20%", latest_url: "https://caifuhao.eastmoney.com/news/20261015160021161687220", as_of: "2026-10-13"}
+  - slug: cn-chemicals
+    status: scored
+    archetype: supply_demand
+    items:
+      change_intensity:
+        score: 1
+        evidence: "涨价品种在降温：三代制冷剂R134a/R125/R32/R410a 10/24季度涨幅分别为0/0/+0.78%/0，Q4长协只加500元/吨(https://zx.uptougu.com/report/details/7001323829)；尿素10/30出厂价1660–1700元/吨，弱势(https://www.enongzi.com/news)；硫磺价格指数几天内从5698跌到5295，-7%(同源)；化肥Q3价格下行、利润走弱(https://www.163.com/dy/article/L9S657800550WHYR.html)。二阶导为负。"
+        proxy: false
+      elasticity:
+        score: 2
+        evidence: "配额品种的小市值标的：永和139亿(PE约13.6x)、三美281亿、金石资源97亿(萤石)、永安药业36亿(牛磺酸)(本地market_data 2026-10-30；永和PE见 http://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/lastest/rptid/845867532714/index.phtml)。制冷剂价格已经在高位横盘，盈利再提升的空间有限。“涨价化工”这个篮子很杂，没有单一主线。"
+        proxy: true
+      unpriced:
+        score: 3
+        evidence: "代表ETF 516020 ret250=-2.5%、pos=0.0，处在250日最低；永和2026E PE 13.6x，处于低位。不过制冷剂景气是券商共识，东方/华安都在持续覆盖。"
+        proxy: false
+      macro:
+        score: 2
+        evidence: "霍尔木兹二阶效应对海湾尿素和硫磺供给构成冲击(drivers G2)，但国内尿素受出口配额限制，传导不到出厂价；Brent 117美元抬高下游原料成本，高油价不等于高利润(https://hk.investing.com/news/stock-market-news/article-1694082)。方向混杂。"
+        proxy: false
+      catalyst:
+        score: 1
+        evidence: "2027年HFC配额总量与2026年相同，已公布、市场已知(东方证券同上)；12–24个月内没有日期可锚的新增供给侧事件，霍尔木兹升级或和谈本身无法预判日期。"
+        proxy: false
+      falsifiability:
+        score: 4
+        evidence: "百川盈孚、卓创、金联创按周或按日公布制冷剂、尿素、硫磺价格；空调厂季度长协价有明确的公布节点。"
+        proxy: false
+    total: 13
+    counter_evidence: "①“涨价”叙事已经过了顶：制冷剂季度涨幅接近0，化肥和硫磺在跌，Q2由战争驱动的饲料添加剂出口在Q3回落了37.5%(https://www.163.com/dy/article/L9S657800550WHYR.html)。②高油价压缩下游化工的价差，不是全行业受益。③配额品种的利润已经体现在报表里(永和前三季度净利+74%)，是低PE的价值股，不是5倍的结构。④篮子太杂，找不到单一领先指标。"
+    pure_names: ["605020 永和股份 139亿", "603379 三美股份 281亿", "603505 金石资源 97亿", "002365 永安药业 36亿"]
+    indicators:
+      - {id: cn-chemicals-r32-price, name: "R32制冷剂现货价与季度长协价", source: "百川盈孚，空调厂季度长协", cadence: weekly, heat_rule: "现货≥7万元/吨，或2027Q1长协环比加价≥2000元/吨", drop_rule: "现货<6万元/吨，或长协环比下调", latest: "现货64,500元/吨(季度+0.78%)，Q4长协65,000元/吨(+500)", latest_url: "https://zx.uptougu.com/report/details/7001323829", as_of: "2026-10-24"}
+      - {id: cn-chemicals-urea-price, name: "国内小颗粒尿素出厂价(山东/河南/河北)", source: "安云思/金联创化肥日报", cadence: weekly, heat_rule: "≥2000元/吨，且尿素出口配额扩大", drop_rule: "<1600元/吨", latest: "1660–1700元/吨，弱势僵持", latest_url: "https://www.enongzi.com/news", as_of: "2026-10-30"}

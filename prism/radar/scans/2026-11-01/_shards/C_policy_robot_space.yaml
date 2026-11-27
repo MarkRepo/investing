@@ -1,0 +1,93 @@
+# 分片 C · policy/robot/space · 深评 2026-11-01
+# 市值口径：prism market_data.get_quote_by_ticker，收盘 2026-10-30（A 股元 / 美股美元）
+industries:
+  - slug: cn-humanoid-robot
+    status: vetoed
+    veto: no_pure_smallcap
+    reason: "A 股唯一人形整机纯标的宇树科技(688836)上市首日市值 3418 亿元(https://finance.sina.com.cn/roll/2026-08-19/doc-ininvwqs2581794.shtml)，远超 300 亿；零部件链人形收入占比均远低于 50%——2026H1 全球人形市场收入仅 5.4 亿美元(弗若斯特沙利文，https://www.sina.cn/news/detail/5356056353179169.html)，不足以让任何上市零部件商人形占比过半。候选(市值 2026-10-30)：688836 宇树 ~3400亿(超限)、688017 绿的谐波 466亿(超限，工业谐波为主)、002896 中大力德 109亿、003021 兆威机电 242亿、603728 鸣志电器 242亿、603662 柯力传感 139亿、688165 埃夫特 73亿(工业机器人)、300024 机器人 201亿(工业/洁净)——后六家人形占比均为个位数(LLM 估计，依据上述市场规模推算)。"
+  - slug: cn-roller-screw
+    status: vetoed
+    veto: no_pure_smallcap
+    reason: "唯一现役 Tesla PRS Tier1 新剑传动尚在创业板问询、未上市(https://m.jrj.com.cn/madapter/stock/2026/10/19075958767137.shtml)；上市公司 PRS 业务占比极小且负毛利(五洲 -9.33%、恒而达 -11.16%、恒立 PRS 仅约 750 根/年，来源 prism/topics/global-roller-screw/opus4.8/outputs/a_arena_case.md 与 glm5.2/peer_matrix.yaml)。候选：300946 恒而达 50亿、603667 五洲新春 189亿、300100 双林股份 116亿、603009 北特科技 168亿、601100 恒立液压(主业液压，超限)——均无一家 PRS 收入 >50%。"
+  - slug: cn-commercial-rocket
+    status: vetoed
+    veto: no_pure_smallcap
+    reason: "纯火箭标的全部未上市：蓝箭航天、中科宇航 9/30 同日转「中止(财报更新)」，挂牌或跨入 2027(https://www.guancha.cn/CaiJing/2026_10_01_902925.shtml)；天兵/星河动力/星际荣耀仅在辅导。A 股供应商火箭收入占比均 <50%(LLM 估计)：688102 斯瑞新材 205亿(铜合金为主)、688539 高华科技 39亿(传感器，航天仅一部分)、301005 超捷股份 107亿(汽车紧固件为主)、688523 航天环宇 138亿(卫星/航空为主)。蓝箭挂牌后应重评。"
+  - slug: us-defense-europe
+    status: vetoed
+    veto: no_pure_smallcap
+    reason: "欧洲重整军备纯标的(Rheinmetall、Hensoldt、Renk、Saab、Leonardo、Kongsberg)只在欧洲交易所挂牌，用户不能交易；EUAD 持仓即为欧洲本地股。美股可交易的近似标的市值都超过 50 亿美元，且以美国政府订单为主：KTOS 77亿美元、AVAV 64亿美元、KRMN 53亿美元(market_data 2026-10-30)。找不到 3 只合格标的。"
+  - slug: us-rare-earth
+    status: vetoed
+    veto: macro_headwind_financing
+    reason: "体制逆风：10Y 美债 >5%、9 月已加息，资本密集的稀土项目被当作风险资产抛售，REMX 30 日 -27%(https://tickeron.com/blogs/vaneck-rare-earth-and-strategic-metals-etf-remx-slides-27-as-lithium-exposure-weighs-20900/)。行业普遍依赖外部融资：在建者「支出超过收入、对融资条件高度敏感」(https://www.gate.com/blog/rare-earth-stocks-fall-29-percent-ford-jpmorgan-lift-initiative)；CRML 有持续经营疑虑且换股收购将摊薄(https://247wallst.com/investing/2026/10/22/critical-metals-sinks-7-despite-shareholder-approval-of-european-lithium-deal-usa-rare-earth-drops-5-united-states-antimony-falls-3/)；USAR 靠里程碑式政府拨款(https://247wallst.com/investing/2026/10/15/usa-rare-earth-climbs-4-as-month-long-selloff-pauses-mp-materials-ticks-up-united-states-antimony-dips/)。候选：MP 70亿美元(超限)、USAR 36亿、UUUU 20亿、CRML 10.6亿、NB 4.9亿、UAMY 4.5亿。DoD 价格底与持股只部分对冲了融资风险。"
+
+  - slug: cn-rare-earth
+    status: scored
+    archetype: policy_geo
+    items:
+      change_intensity: {score: 1, evidence: "镨钕氧化物包头价 10/13 74.25万 → 10/30 71.0万，月内逐日走低，较 2 月高点约 89 万回落约 20%(https://www.100ppi.com/mprice/detail-22914606.html ；https://www.cnfin.com/gs-lb/detail/20261013/4479842_1.html)；Q4 精矿价环比只 +0.53%，此前已终结连续 7 个季度上涨。9 月磁材出口 +23% 环比，但 SMM 认为主要是 7–8 月积压订单集中放行，新增订单温和(https://news.metal.com/newscontent/104168834)。方向走平偏下，二阶导为负。", proxy: false}
+      elasticity: {score: 3, evidence: "纯磁材小盘股多(2026-10-30)：688077 大地熊 25亿、301141 中科磁业 41亿、300127 银河磁体 69亿、603072 天和磁材 74亿、600366 宁波韵升 107亿、000970 中科三环 119亿、300224 正海磁材 118亿。但磁材是加工费模式，对稀土价格弹性有限；资源端弹性在北方稀土(1260亿，超限)：Q3 净利 +161%(https://feng.ifeng.com/c/8xSbmLdt7n9)。", proxy: false}
+      unpriced: {score: 3, evidence: "代表 ETF sh516150 ret250 -23.5%、位置分位 0(本期 shard)，但盈利端走强：北方稀土 Q3 +161%、中国稀土 Q3 +462%(https://finance.sina.com.cn/jjxw/2026-10-27/doc-iniwruys2106070.shtml)，价格和盈利背离。磁材 PE 24–41 倍(宁波韵升 24、正海 31、银河 34、大地熊 41)，不算历史低位。一致预期修正方向未查到。", proxy: false}
+      macro: {score: 2, evidence: "A 股 10 月极致防御(封存后补记：创业板 -23%、科创 50 -24%)；美方称中美休战延到 2027-01-10，削弱地缘溢价(https://kechang.fm/news/2026/10/19/%E7%A8%80%E5%9C%9F-%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6-%E6%9A%82%E5%81%9C-11%E6%9C%8810%E6%97%A5-%E7%AC%AC70%E5%8F%B7%E5%85%AC%E5%91%8A)；东吴证券判断下游需求偏弱、镨钕成交清淡(同上 sina 链接)。行业不依赖外部融资，是唯一缓冲。", proxy: true}
+      catalyst: {score: 3, evidence: "11/10 第 70 号公告暂停期到期，至 10/19 未见延期文本(kechang.fm 同上)；2027-01-10 吉隆坡安排延期节点；2027Q1 北方稀土精矿定价(1 月初公告)。日期明确，但方向不确定：恢复管制反而会给中国磁材出口增加许可摩擦。", proxy: false}
+      falsifiability: {score: 4, evidence: "镨钕价格每日可查(100ppi/SMM)；包头稀土价格指数每周发布(https://indices.cnfin.com/jgzs/wenzixiangqingye/detail/20261012/4479596_1.html)；海关磁材出口每月 20 日左右发布(https://news.smm.cn/news/104167086)。", proxy: false}
+    total: 16
+    counter_evidence: "1) 稀土价格 2 月见顶后 3 次冲高回落，10 月仍在下行。中国「控量控价」的政策目标是价格稳定，不是暴涨，资源端 5 倍需要镨钕翻倍以上，这个情景缺乏证据。2) 磁材厂赚加工费，原料涨价对它们是成本压力(「磁材企业对高价原料接受能力有限」)。3) 管制工具政治化：管制收紧伤磁材出口，管制放松又削弱地缘溢价，两种结果都不是单边利好。4) 海外产能(MP、Lynas 加美国价格底)持续建设，长期削弱中国份额溢价。5) 北方稀土市值 1260 亿，5 倍就是 6300 亿，空间不现实；小盘磁材的盈利弹性又不够。"
+    pure_names: ["688077 大地熊 25亿", "301141 中科磁业 41亿", "300127 银河磁体 69亿", "603072 天和磁材 74亿", "000795 英洛华 92亿", "600366 宁波韵升 107亿", "300224 正海磁材 118亿", "000970 中科三环 119亿"]
+    indicators:
+      - {id: cn-rare-earth-ndpr, name: "镨钕氧化物 包头市场价", source: "生意社 100ppi 包头稀土市场报价 / SMM", cadence: weekly, heat_rule: "周均价 >= 78 万元/吨，且连续 4 周环比为正", drop_rule: "周均价 < 65 万元/吨，且连续 2 周(跌破 2026 年 3 月低点约 68 万)", latest: "71.0 万元/吨(10/30，月初为 74 万)", latest_url: "https://www.100ppi.com/mprice/detail-22914606.html", as_of: "2026-10-30"}
+      - {id: cn-rare-earth-magnet-export, name: "中国稀土永磁月度出口量", source: "海关总署(SMM 转引)", cadence: monthly, heat_rule: "连续 2 个月 >= 6000 吨，且同比 > +10%", drop_rule: "单月 < 4500 吨，或同比 < -15%(管制收紧或需求塌陷)", latest: "9 月 6165 吨，环比 +23%、同比 +6.7%；1–9 月 48055 吨，同比 +20%", latest_url: "https://news.smm.cn/news/104167086", as_of: "2026-10-20"}
+      - {id: cn-rare-earth-price-index, name: "包头稀土产品交易所 稀土综合价格指数", source: "新华指数 / 包头稀土产品交易所", cadence: weekly, heat_rule: "连续 4 期环比上涨，且 >= 1250 点", drop_rule: "< 1080 点", latest: "1164 点(9/28–10/11 期，环比 +0.43%)；轻稀土 1854 点、中重稀土 987 点", latest_url: "https://indices.cnfin.com/jgzs/wenzixiangqingye/detail/20261012/4479596_1.html", as_of: "2026-10-12"}
+
+  - slug: cn-minor-metals
+    status: scored
+    archetype: supply_demand
+    items:
+      change_intensity: {score: 0, evidence: "三条腿同时下跌且在加速：65% 黑钨精矿 31.5 万元/标吨，较 3/12 峰值约 105 万回落 70%，10 月上半月单月 -7.5 万(https://finance.eastmoney.com/a/202610143895243057.html ；https://news.metal.com/newscontent/104161993)；电解钴 10/29 21.43 万，10 月 -18.8%，为年内最大单月跌幅(https://www.100ppi.com/dzh/10012/detail-20261029-209495.html)；锑锭 10 月 -13%(https://ti.100ppi.com)。二阶导为负。", proxy: false}
+      elasticity: {score: 3, evidence: "纯小盘多(2026-10-30)：002842 翔鹭钨业 76亿、300618 寒锐钴业 69亿、601020 华钰矿业(锑) 111亿、301219 腾远钴业 114亿、002378 章源钨业 195亿、600301 华锡有色 263亿。经营杠杆极高，两个方向都放大：翔鹭 Q3 净利环比 -95%(https://www.caiwennews.com/article/1650285.shtml)。", proxy: false}
+      unpriced: {score: 1, evidence: "代表 ETF sh561330 ret250 -9.7%、位置分位 0；但价格仍高于历史中枢：钨精矿 31.5 万对比 2025 年初 14.3 万，欧洲 APT 年内仍 +193%(eastmoney 同上)。盈利与一致预期大概率还要下修，属于「价格已跌、盈利未跌」。一致预期数据未查到。", proxy: true}
+      macro: {score: 1, evidence: "中国 10 月制造业 PMI 49.3，环比 -0.8(https://www.caiwennews.com/article/1650285.shtml 页内快讯)；硬质合金需求疲弱、按需采购；磷酸铁锂继续挤压三元，9 月三元装车占比 14.1%(100ppi 钴价文)。冶炼厂 APT 仓单质押触及平仓线，资金链紧张(SMM 10/15)。", proxy: false}
+      catalyst: {score: 2, evidence: "Benchmark 渠道传 DRC 2027 钴出口配额可能削减约 25%，宣布时间说法不一，10 月底到 2027 年 1–2 月(https://source.benchmarkminerals.com/article/weak-cobalt-pricing-sentiment-across-antaike-cobalt-forum-and-lme-week-driven-by-low-lco-demand-and-large-inventories)；中国 2027 钨开采指标通常在上半年下发。均为传闻，或没有确切日期。", proxy: false}
+      falsifiability: {score: 4, evidence: "钨、钴、锑现货价每日可查(SMM、中钨在线、生意社)；钨精矿进口每月 20 日发布(https://hq.smm.cn/h5/tungsten-concentrate-price)。", proxy: false}
+    total: 11
+    counter_evidence: "这一轮是泡沫破裂叠加库存周期：钨 3 月见顶后跌了 70%，进口矿 +118% 打破了「配额偏紧」叙事；钴的 DRC 配额压不住印尼 MHP 和再生钴(替代率 34%)，华友、腾远等已停产金属钴；锑的光伏需求也在退潮。见底信号(冶炼减产扩大、硬质合金订单回暖、进口回落)目前一个都没出现。即使见底，回到 3 月高位也只是修复，不是新一轮 5 倍；小盘股的盈利在 2026Q1 已经处在峰值。"
+    pure_names: ["002842 翔鹭钨业 76亿", "300618 寒锐钴业 69亿", "601020 华钰矿业 111亿", "301219 腾远钴业 114亿", "002378 章源钨业 195亿", "600301 华锡有色 263亿"]
+    indicators:
+      - {id: cn-minor-metals-tungsten, name: "65% 黑钨精矿价格", source: "中钨在线 / SMM", cadence: weekly, heat_rule: "连续 4 周止跌，且回到 >= 40 万元/标吨", drop_rule: "< 25 万元/标吨", latest: "31.5 万元/标吨(较峰值 -70%)", latest_url: "https://finance.eastmoney.com/a/202610143895243057.html", as_of: "2026-10-14"}
+      - {id: cn-minor-metals-cobalt, name: "国内电解钴现货价 + DRC 2027 配额", source: "生意社 / SMM / ARECOMS 公告", cadence: weekly, heat_rule: "电解钴 >= 26 万元/吨，且 DRC 正式宣布 2027 配额削减 >= 20%", drop_rule: "电解钴 < 18 万元/吨，或 DRC 维持 96600 吨不变", latest: "21.43 万元/吨(10/29，10 月 -18.8%)；2026 配额 96600 吨未变", latest_url: "https://www.100ppi.com/dzh/10012/detail-20261029-209495.html", as_of: "2026-10-29"}
+      - {id: cn-minor-metals-antimony, name: "1# 锑锭 上海市场价", source: "生意社锑频道", cadence: weekly, heat_rule: ">= 10.5 万元/吨，且连续 3 周上涨", drop_rule: "< 7.5 万元/吨", latest: "8.85 万元/吨(10/1 为 10.38 万)", latest_url: "https://ti.100ppi.com", as_of: "2026-10-30"}
+
+  - slug: cn-satellite-internet
+    status: scored
+    archetype: policy_geo
+    items:
+      change_intensity: {score: 3, evidence: "2026 年至 10/31，国内通信星座组网 29 次、260 颗，去年同期 21 次，已超过 2025 全年 226 颗；千帆在轨 257、国网 231，10/10 和 10/25 国网两连发(https://satnet.news/launches ；https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_b5402cdeee5446e4b3f10720c793164d.html)；民营火箭 9 月首次执行规模化组网(朱雀二号改 10 星、引力一号 8 星)。不过国网 2026 年仅约 86 颗，远低于 300–500 颗目标；千帆距 2026 年 324 颗目标也有差距。方向向上，但兑现落后于计划。", proxy: false}
+      elasticity: {score: 3, evidence: "载荷/芯片小盘(2026-10-30)：001270 铖昌科技 165亿(收入几乎全部是相控阵 T/R，以星载为基础)、688270 臻镭科技 148亿(星载电源管理芯片约 51%)(https://www.cbinsights.com/company/feixun-technology)、300762 上海瀚讯 150亿(千帆核心载荷供应商)、688523 航天环宇 138亿。经营杠杆高(臻镭此前净利 +582%)，但收入跟随星座招标和交付节奏，起伏大(华泰 9/2：瀚讯「业绩修复仍待需求回暖和订单交付」，https://stock.finance.sina.com.cn/stock/go.php/vReport_List/kind/search/index.phtml?t1=2&symbol=sz300762)。纯度依据公司披露加 LLM 估计。", proxy: false}
+      unpriced: {score: 3, evidence: "代表 ETF sh563230 ret250 -8.4%、位置分位 0(本期 shard)；个股已从 2025-11 至 2026-01 的主题高点(航天环宇 +109%、中国卫星 +136%，https://static.weeklyonstock.com/26/0108/qdy143522.html)大幅回落，例如上海瀚讯 48→23 元。但估值仍高：铖昌 PE 136、臻镭 100，瀚讯和星图亏损。一致预期修正未查到。", proxy: false}
+      macro: {score: 2, evidence: "政策顺风：十五五把空间信息基础设施列为重点，需求方是国资星网和地方国资垣信，不依赖市场融资(drivers P1)。逆风：A 股 10 月成长股杀估值(封存后补记)，商业航天 IPO 三家同日中止(https://www.guancha.cn/CaiJing/2026_10_01_902925.shtml)，资本化节奏放缓。", proxy: true}
+      catalyst: {score: 4, evidence: "日期可锚：朱雀三号复用飞行目标在 2026Q4 至 2027-02(https://www.21jingji.com/article/20260819/herald/5081db08c9eec3baff8d5cef84d9e813.html)；千帆一期区域覆盖目标 2026 年底、二期 2027 年(https://k.sina.cn/article_7879849057_1d5acf461068049c2s.html)；ITU 里程碑倒逼国网 2029-09 前部署约 1300 颗(http://www.china.com.cn/opinion/2026-07/14/content_118597704.html)；规划 2027 年发射量破 1000 颗(http://www.chinaaet.com/article/3000175390)；蓝箭补齐半年报后恢复审核。", proxy: false}
+      falsifiability: {score: 4, evidence: "每次组网发射有工信部、国家航天局通稿，satnet.news 按 CelesTrak 每日更新在轨数，可按月统计颗数；供应商营收按季度可验证。", proxy: false}
+    total: 19
+    counter_evidence: "1) 兑现落后于计划：国网 2026 年仅约 86 颗，对比 300–500 颗目标；运力是硬瓶颈，可复用火箭要到 2027 年后才能常态化(蓝箭自己预计 2029 年)，发射量的数量级跃升可能推迟。2) 价值量分布不利：全球价值链约 89% 在地面设备和服务(prism/topics/cn-commercial-aerospace)，载荷芯片单星价值量有限，国网又以五院等体制内配套为主，民企份额不确定。3) 估值没有出清：铖昌 PE 136、臻镭 PE 100，5 倍需要盈利 5 倍以上加上估值维持。4) 上海瀚讯等收入一半以上来自军工专网，卫星纯度存疑；军品审价和交付节奏会干扰业绩。5) 2025-11 至 2026-01 已有一轮主题炒作，筹码有记忆。"
+    pure_names: ["001270 铖昌科技 165亿", "688270 臻镭科技 148亿", "300762 上海瀚讯 150亿", "688523 航天环宇 138亿", "300045 华力创通 89亿"]
+    indicators:
+      - {id: cn-satellite-internet-monthly-sats, name: "国网+千帆 月度组网入轨颗数", source: "satnet.news(CelesTrak 编目) / 工信部、国家航天局通稿", cadence: monthly, heat_rule: "连续 3 个月月均 >= 40 颗(达到全年 500 颗所需节奏)", drop_rule: "连续 2 个月 < 10 颗，或 2027Q1 单季 < 60 颗", latest: "2026 年至今 29 次、260 颗；10 月国网 2 发共 18 颗；在轨千帆 257、国网 231", latest_url: "https://satnet.news/launches", as_of: "2026-10-31"}
+      - {id: cn-satellite-internet-private-launch, name: "民营火箭执行星座组网发射次数", source: "satnet.news / 国家航天局", cadence: monthly, heat_rule: "单月 >= 2 次，或朱雀三号复用飞行成功", drop_rule: "连续 3 个月 0 次，或朱雀三号复飞推迟到 2027-03 以后", latest: "9 月 2 次(朱雀二号改 10 星、引力一号 8 星)，10 月 0 次；朱雀三号复飞尚未进行", latest_url: "https://satnet.news/launches", as_of: "2026-10-31"}
+
+  - slug: us-space
+    status: scored
+    archetype: s_curve
+    items:
+      change_intensity: {score: 2, evidence: "产业端偏正：Starship 9/28 首次入轨并部署 26 颗 Starlink V3，SpaceX Q3 营收和利润超预期(https://www.orbitalpha.cloud/newsletter/issue-25 ；https://247wallst.com/investing/2026/10/21/space-stocks-rally-as-spacex-results-lift-sector-intuitive-machines-advances-5-redwire-and-planet-labs-climb-4/)；RKLB 拿到 3.97 亿美元跟踪卫星合同。但没有一个可连续观测的小盘层领先指标(订单和积压只按季度披露)，新太空股 10 月平均约 -26%(https://finance.yahoo.com/markets/article/spacex-stock-soars-to-its-best-day-in-2-months-while-space-peers-climb-out-of-a-26-hole-142710403.html)。", proxy: true}
+      elasticity: {score: 3, evidence: "纯小盘多(2026-10-30，美元)：BKSY 7.3亿、SPIR 3.5亿、SATL 5.1亿、RDW 21亿、LUNR 17亿、VOYG 16亿、FLY 30亿、PL 49亿。高 beta，经营杠杆大；但普遍还在烧钱，弹性依赖持续融资。", proxy: false}
+      unpriced: {score: 2, evidence: "代表 ETF UFO ret250 +9.3%、位置分位 24.2(本期 shard)；覆盖并不少，卖方目标价已普遍是现价 2 倍以上(LUNR 29.25 对比 10.67、BKSY 38.42 对比 17.87、FLY 38.6 对比 17.9，https://www.orbitalpha.cloud/newsletter/issue-25)，不存在「上修滞后」的错配。P/S 也不便宜：PL 13 倍、FLY 10 倍、VOYG 9 倍。", proxy: false}
+      macro: {score: 1, evidence: "10Y 美债 >5%、9 月加息、10/28 有两票主张再加(drivers M1)；「在利率重置之前，新太空股会继续作为市场上最高 beta 的宏观表达」(https://www.spacebottlenecks.com/brief/2026-10-15)；SpaceX 上市后虹吸了主题资金。接近 macro_headwind_financing，但多数标的已有收入和积压，所以没有否决。", proxy: false}
+      catalyst: {score: 3, evidence: "Neutron 首飞窗口 2026Q4；NRO 商业增强合同 2026 年底授予；SpaceX 锁定期 12/9 全部到期(供给压力，属负面催化)(https://www.spacebottlenecks.com/brief/2026-10-15)；11/3 中期选举决定国防和 Golden Dome 预算走向(drivers M2)。", proxy: false}
+      falsifiability: {score: 3, evidence: "发射次数和合同授予可按月跟踪(Space-Track、SAM.gov、公司公告)，积压和收入按季度；没有现成的周频行业指标。", proxy: true}
+    total: 14
+    counter_evidence: "1) 资金结构：SpaceX(市值超过 2 万亿美元)上市后吸走了主题资金，小盘股 10 月 -26% 而 SPCX 只 -2%，小盘「替代 SpaceX」的逻辑被削弱；12/9 锁定期全部到期是新的供给。2) 利率不降，长久期、烧钱的标的很难重估，增发和可转债会持续摊薄(LUNR、ASTS 等都有先例)。3) 卖方目标价已经透支乐观，5 倍需要市值从 10–50 亿美元涨到 50–250 亿美元，同时 Starship 降本会压缩发射和卫星制造的单价。4) 政府预算(NASA 削减、国防预算)受中期选举影响，存在不确定性。"
+    pure_names: ["BKSY BlackSky 7.3亿美元", "SPIR Spire 3.5亿美元", "SATL Satellogic 5.1亿美元", "RDW Redwire 21亿美元", "LUNR Intuitive Machines 17亿美元", "VOYG Voyager 16亿美元", "FLY Firefly 30亿美元", "PL Planet Labs 49亿美元"]
+    indicators:
+      - {id: us-space-10y-yield, name: "美国 10 年期国债收益率(体制闸门)", source: "FRED DGS10 / Treasury", cadence: weekly, heat_rule: "周均 < 4.5%，且 FOMC 点阵转向降息", drop_rule: "周均 > 5.25%，或 12 月 FOMC 再次加息", latest: "> 5%(10 月下旬)", latest_url: "https://tickeron.com/blogs/vaneck-rare-earth-and-strategic-metals-etf-remx-slides-27-as-lithium-exposure-weighs-20900/", as_of: "2026-10-23"}
+      - {id: us-space-neutron, name: "Rocket Lab Neutron 首飞及非 SpaceX 商业发射月度次数", source: "Rocket Lab / Firefly 公告，Space-Track", cadence: monthly, heat_rule: "Neutron 2026Q4 首飞成功，且 2027Q1 完成第二飞", drop_rule: "首飞推迟到 2027Q2 以后，或首飞失败", latest: "Q4 首飞窗口内，尚未发射；非 SpaceX 月度发射次数未查到", latest_url: "https://www.spacebottlenecks.com/brief/2026-10-15", as_of: "2026-10-15"}

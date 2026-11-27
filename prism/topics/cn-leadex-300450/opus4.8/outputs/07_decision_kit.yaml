@@ -3,80 +3,95 @@ variant: opus4.8
 topic_type: company
 display_name: 先导智能 (Leadex, SZSE 300450 + HKEX 00470)
 ticker: SZSE_300450
-generated: 2026-07-28T12:30:00+08:00
-data_freshness: 2026-Q1
+version: 2
+generated: 2026-11-24T23:30:00+08:00
+data_freshness: 2026-Q3
+data_freshness_basis: 2026Q3季报(10-29盘后) + 2026半年报 + 中报交流会纪要(08-28) + 卖方10-11月点评(东吴/华泰/中金/大摩/JPM/花旗) + 行情2026-11-24收盘
 
 buy_box:
-  strong_buy_max: 27
-  accumulate_min: 27
-  accumulate_max: 31
-  hold_min: 31
-  hold_max: 37
-  current_price: 33.03
-  price_as_of: 2026-07-28
-  current_zone: hold
+  strong_buy_max: 24
+  accumulate_min: 24
+  accumulate_max: 27.9
+  hold_min: 27.9
+  hold_max: 32
+  current_price: 27.09
+  price_as_of: 2026-11-24
+  current_zone: accumulate
+  rule: 标准档=年化≥4%(含~1%股息,用户规则);EV≥0口径备查线28.8;若2026订单口径核实为~355亿则标准线降至~26;强力档须最近季报合同负债环比未降(防逆向选择)
+  h_share_equiv_hkd: {strong_buy_max: 16.0, accumulate_max: 18.6, hold_max: 21.4, current: 18.08, ah_premium: 0.77, hkdcny: 0.8482}
 
 position_framework:
   position_tier: 试探
-  sizing_rationale: 固态期权零收入未兑现(黑箱)+consensus25亿远高于Q1年化16亿+现价EV+4%是2-3年到位年化<无风险利率;故现价33观望不建仓,首仓触发≤31(年化EV才转可接受),试探档封顶6%
-  initial_max_pct: 3
-  full_max_pct: 6
-  add_ladder_prices: [31, 28, 26]
+  sizing_rationale: 利润已兑现(9M+34%/合同负债190亿)但2026大概率是订单峰值年;加权价值28.83(critic修正毛利倒挂后),EV+6.4%/13月(年化~6.8%含股息)刚过4%门槛;基准≈市场隐含(2028E~27.7亿vs我27亿),edge仅来自经营杠杆上行不对称且对订单基数敏感;左尾30%均-45%→现价≤2%试探
+  initial_max_pct: 2
+  full_max_pct: 5
+  add_ladder_prices: [27, 25.5, 24]
   max_cluster_pct: 10
 
 valuation_models:
-  - name: reverse_pe_dcf
-    label: 逆向PE-DCF(终值PE20x/r10%)
-    bull_fair_value: [42, 48]
-    base_fair_value: [30, 34]
-    bear_fair_value: [22, 25]
-  - name: base_plus_option_split
-    label: 基本盘+固态期权拆解(成功率50%)
+  - name: cycle_pe_2028e_scenario
+    label: 2028E情景净利(订单→收入转化见顶后0.58-0.61,毛利率随情景30.5/29.5/28.3/27%,固定费用经营杠杆)×17x(强牛18x),2027年底定价
+    bull_fair_value: [37.1, 50.1]
+    base_fair_value: [27.4, 30.2]
+    bear_fair_value: [15.0, 15.0]
+  - name: sellside_consensus
+    label: 卖方共识版(2028E 37亿×17x)
     bull_fair_value: [40, 45]
-    base_fair_value: [28, 30]
-    bear_fair_value: [16, 18]
-  - name: peer_cross_section
-    label: 同业横截面(龙头溢价15-25%)
-    bull_fair_value: [38, 42]
-    base_fair_value: [31, 35]
-    bear_fair_value: [22, 25]
+    base_fair_value: [36.6, 37.6]
+    bear_fair_value: [null, null]
+  - name: pb_floor
+    label: PB底(2027末BVPS~12.5×1.2-1.5x,2024谷底估值带)
+    bull_fair_value: [null, null]
+    base_fair_value: [null, null]
+    bear_fair_value: [15, 19]
 
 kill_criteria:
+  - id: cycle_peak_confirmed
+    description: 2026Q4或2027Q1合同负债环比下降 且 单季新签订单同比转负→降观望,试探仓减半
+    status: pending
+    check_at: 2027-04
+  - id: gross_margin_slide
+    description: 单季毛利率<28%(Q3为29.5%,已三连降)且公司不再归因海外运费
+    status: pending
+    check_at: 2027-04
   - id: ss_zero_revenue_2026ar
-    description: 2026年报固态仍零收入披露+无带金额量产订单,固态期权thesis削弱
+    description: 2026年报固态仍不单列收入+无带金额整线订单,固态期权继续缩水
     status: pending
-    check_at: 2027-03
-  - id: cycle_double_dip
-    description: 2026H2新增订单额yoy转负+应收周转回升>250天,周期二次探底确认
-    status: pending
-    check_at: 2027-03
+    check_at: 2027-04
   - id: consensus_davis_double_kill
-    description: 券商consensus(2026 25亿)大幅下修+固态无进展,EPS与估值戴维斯双杀
-    status: pending
+    description: (v1)券商consensus大幅下修+固态无进展
+    status: not_triggered
     check_at: 2026-08
+    resolution: 2026E consensus 25.2→23.5亿(-7%,温和);Q2/Q3利润加速,未触发
   - id: ss_order_disclosed_bull
-    description: 固态带金额量产订单披露(客户名+金额),上修至标准/重仓
+    description: 固态带金额整线订单披露且单GWh价值量明显高于JPM的+10%口径→强牛概率+5pp
     status: pending
-    check_at: 2026-12
+    check_at: 2027-03
 
 signposts:
   - date: 2026-08
     event: 2026中报
-    bull_signal: Q2净利向consensus25亿收敛(证H2加速)+固态单独披露收入
-    bear_signal: Q2继续+11%放缓(年化16亿)+固态仍零收入+应收账龄回升
+    bull_signal: Q2净利向consensus收敛+固态单独披露收入
+    bear_signal: Q2继续+11%放缓
+    triggered: bull
+    note: Q2+47%/Q3+42%,9M 15.88亿;固态仍未单列收入
+  - date: 2027-01
+    event: 2026业绩预告
+    bull_signal: 全年≥23亿且Q4毛利回升
+    bear_signal: 全年<21亿或Q4毛利<29%
     triggered: null
-  - date: 2027-03
-    event: 2026年报
-    bull_signal: 固态收入单列+全年净利达25亿consensus
-    bear_signal: 固态零收入+全年净利<18亿(consensus证伪)
+  - date: 2027-04
+    event: 2026年报+2027Q1季报(订单/合同负债/毛利三件套)
+    bull_signal: 2027Q1订单同比增长+合同负债环比升+毛利≥31%→基准改订单持平,框上移~6元
+    bear_signal: 合同负债环比降+订单同比负→Kill
     triggered: null
-  - date: 2027
-    event: CATL全固态小批量节奏
-    bull_signal: 如期2027小批量,带动先导固态订单
-    bear_signal: 节奏推迟,固态兑现节点后移
+  - date: monthly
+    event: 碳酸锂/国内新能源零售/锂电排产/CATL资本开支表述
+    bull_signal: 排产环比回升,电池厂扩产审批放行
+    bear_signal: 排产连续下滑,储能扩产限制加码
     triggered: null
 
-cluster_tags: [solid-state-battery, equipment, ev-supply-chain, china-equipment, picks-and-shovels]
+cluster_tags: [solid-state-battery, equipment, ev-supply-chain, china-equipment, picks-and-shovels, energy-storage]
 
 chain_links:
   rings_present: [1, 2, 3, 4, 5, 6]
@@ -87,14 +102,23 @@ chain_links:
 honest_gaps:
   - ring: 4
     kind: data-missing
-    note: 固态单GWh价值量/带金额订单/客户名全缺(公司年报+招股书均未披露),期权价值只能按NPV粗估,是终局唯一data-missing维
+    note: 2027订单方向仅有管理层/JPM/大摩口径 vs 花旗产能模型,无第三方订单数据;是全案杠杆最大变量
+  - ring: 2
+    kind: source-conflict
+    note: 固态单GWh价值量JPM口径+10% vs v1/媒体"3-5倍",未解决
+  - ring: 2
+    kind: source-conflict
+    note: 2026订单基数JPM口径9M280亿/+56% vs 招股书9M2025 142亿;若实为~355亿,加权价值降~1.5-2元至~27
+  - ring: 0
+    kind: process
+    note: v2新增web来源未登记manifest/未经03抽取,以[W#]标注
 
 market_implied:
-  metric: implied_net_cagr_5y
-  value: 23
+  metric: implied_net_2028e_bn_cny
+  value: 27.7
 
 my_vs_market_delta:
-  metric: implied_net_cagr_5y
-  my_value: 17
-  delta: "-6pct"
-  direction: long
+  metric: implied_net_2028e_bn_cny
+  my_value: 27
+  delta: "基准≈0;卖方2028E 35.5-37亿,差距~95%在净利率(15.4% vs 我12%)而非订单"
+  direction: neutral

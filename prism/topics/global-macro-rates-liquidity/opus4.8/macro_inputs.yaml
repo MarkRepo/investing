@@ -1,6 +1,6 @@
 slug: global-macro-rates-liquidity
 variant: opus4.8
-updated: '2026-09-22T22:07:07.591786+00:00'
+updated: '2026-11-26T23:25:19.804636+00:00'
 inputs:
 - name: 联邦基金目标区间
   tier: A
@@ -22,8 +22,8 @@ inputs:
   fred_series_id: DFEDTARU
   observed:
     value: 4.0
-    as_of: '2026-09-22'
-    checked_at: '2026-09-22T22:00:24.274494+00:00'
+    as_of: '2026-11-26'
+    checked_at: '2026-11-26T22:10:29.762384+00:00'
     streak: 0
     prev_value: 4.0
   authority: official
@@ -56,7 +56,7 @@ inputs:
     as_of: '2026-09-16'
     evidence: March 17-18, 2026 SEP（2026-03-18 发布）Table 1 中位联邦基金利率：2026=3.4%, 2027=3.1%,
       2028=3.1%, 长期=3.1%（较 12 月点阵图持平）。源：Fed fomcprojtabl20260318.htm
-    checked_at: '2026-09-22T22:06:41.943688+00:00'
+    checked_at: '2026-11-26T23:09:16.807602+00:00'
     streak: 0
     prev_value: 4.1
   family: 货币政策
@@ -83,13 +83,13 @@ inputs:
   availability: scripted
   source_url: https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html
   observed:
-    value: 4.225
-    as_of: '2026-09-22'
+    value: 4.15
+    as_of: '2026-11-26'
     evidence: Investing.com Fed Rate Monitor (mirrors CME FedWatch 30-Day Fed Fund
       futures), Dec 2026 contract price 96.145 → 隐含利率 3.855%
-    checked_at: '2026-09-22T22:06:40.318561+00:00'
+    checked_at: '2026-11-26T23:09:15.245782+00:00'
     streak: 0
-    prev_value: 4.225
+    prev_value: 4.14
     acq_note: 从 Investing.com Fed Rate Monitor 获取 Dec 2026 联邦基金期货价格 96.145，隐含利率 100-96.145
       = 3.855%，四舍五入 3.86%。当前目标区间 3.50-3.75%，Dec 隐含 3.86% 反映市场定价年内约一次加息 (25bp)；数据截至于
       2026-06-09。
@@ -194,11 +194,11 @@ inputs:
     enabled: true
   fred_series_id: PAYEMS
   observed:
-    value: 159075.0
-    as_of: '2026-08-01'
-    checked_at: '2026-09-22T22:00:36.801693+00:00'
+    value: 159293.0
+    as_of: '2026-10-01'
+    checked_at: '2026-11-26T22:10:30.690917+00:00'
     streak: 0
-    prev_value: 159075.0
+    prev_value: 159293.0
   authority: official
   availability: scripted
   source_url: https://fred.stlouisfed.org/series/PAYEMS
@@ -225,8 +225,8 @@ inputs:
   fred_series_id: UNRATE
   observed:
     value: 4.1
-    as_of: '2026-08-01'
-    checked_at: '2026-09-22T22:00:53.716341+00:00'
+    as_of: '2026-10-01'
+    checked_at: '2026-11-26T22:10:31.393090+00:00'
     streak: 0
     prev_value: 4.1
   authority: official
@@ -254,11 +254,11 @@ inputs:
     enabled: true
   fred_series_id: ICSA
   observed:
-    value: 196000.0
-    as_of: '2026-09-12'
-    checked_at: '2026-09-22T22:01:06.869585+00:00'
+    value: 189000.0
+    as_of: '2026-11-21'
+    checked_at: '2026-11-26T22:10:32.046258+00:00'
     streak: 0
-    prev_value: 196000.0
+    prev_value: 189000.0
   authority: official
   availability: scripted
   source_url: https://fred.stlouisfed.org/series/ICSA
@@ -284,11 +284,11 @@ inputs:
     enabled: true
   fred_series_id: JTSJOL
   observed:
-    value: 7271.0
-    as_of: '2026-07-01'
-    checked_at: '2026-09-22T22:01:18.801661+00:00'
+    value: 7523.0
+    as_of: '2026-09-01'
+    checked_at: '2026-11-26T22:10:32.730402+00:00'
     streak: 0
-    prev_value: 7271.0
+    prev_value: 7523.0
   authority: official
   availability: scripted
   source_url: https://fred.stlouisfed.org/series/JTSJOL
@@ -316,31 +316,35 @@ inputs:
   availability: scripted
   fetch_method: recipe
   fetch_recipe:
-    kind: html
-    url: https://sc.macromicro.me/series/265/ism-pmi
+    kind: html_list
+    list_url: https://www.prnewswire.com/search/news/?keyword=manufacturing%20pmi&page=1
     headers:
       User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/124.0 Safari/537.36
+        (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
     parse:
-      value_regex: chart-stat-lastrows.*?<span class="val">([\d.,]+)
-      date_regex: chart-stat-lastrows.*?date-label">(\d{4}-\d{2})
-  source_url: https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/
+      list_item_regex: href="(/?news-releases/(manufacturing-pmi[a-z0-9\-]*\.html))"
+      title_match_regex: pmi
+      detail_url_template: https://www.prnewswire.com/{id}
+      value_regex: PMI\W{0,3}at\s*([\d.]+)\s*%
+      date_regex: '"datePublished"\s*:\s*"(\d{4}-\d{2}-\d{2})'
+  source_url: https://www.prnewswire.com/search/news/?keyword=Manufacturing%20PMI&page=1
   observed:
-    value: 55.6
-    as_of: 2026-07
+    value: 55.5
+    as_of: '2026-11-02'
     evidence: https://www.prnewswire.com/news-releases/manufacturing-pmi-at-54-may-2026-ism-manufacturing-pmi-report-302786165.html
     acq_note: ISM 官网 redirect 至付费墙登录页；值从 PRNewswire 新闻稿确认。5月值 54.0，发布于 2026-06-01。
-    checked_at: '2026-08-14T22:04:47.922741+00:00'
+    checked_at: '2026-11-19T22:03:57.101001+00:00'
     streak: 0
-    prev_value: 55.6
+    prev_value: 55.5
     fetch_error:
-      msg: 'Client error ''403 Forbidden'' for url ''https://sc.macromicro.me/series/265/ism-pmi''
+      msg: 'Client error ''403 Forbidden'' for url ''https://www.prnewswire.com/search/news/?keyword=manufacturing%20pmi&page=1''
 
         For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403'
-      at: '2026-09-22T22:06:43.841086+00:00'
-  note: macromicro 镜像(series/265)html recipe 取值,零 LLM；带 Chrome UA 过 Cloudflare,正则锚
-    chart-stat-lastrows 侧栏取最新期值。原 FRED NAPM 停更/ISM 官网付费墙/DBnomics 坏尾,故曾退回 LLM 读新闻稿(2026-06-10
-    改脚本)。
+      at: '2026-11-26T23:09:18.893587+00:00'
+  note: ISM 制造业 PMI（PMI® at XX.X%；>50 扩张）。源=PRNewswire 的 ISM 官方新闻稿（ISM 自己发布的原稿，权威
+    primary）。取数：html_list 两步——搜「Manufacturing PMI」→ 取最新一篇 slug → 正文首行 `PMI® at XX.X%`。改用原因：MacroMicro
+    图 265 自 2026-10-31 起全站 Cloudflare challenge(403)；ISM 官网 reCAPTCHA+SSO 登录墙；FRED
+    NAPM 停更；jin10 上游 502。
   family: 增长就业
   gloss:
     define: 供应管理协会月度制造业景气调查，50 为荣枯线
@@ -364,32 +368,35 @@ inputs:
   availability: scripted
   fetch_method: recipe
   fetch_recipe:
-    kind: html
-    url: https://sc.macromicro.me/series/293/ism-nmi
+    kind: html_list
+    list_url: https://www.prnewswire.com/search/news/?keyword=services%20pmi&page=1
     headers:
       User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/124.0 Safari/537.36
+        (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
     parse:
-      value_regex: chart-stat-lastrows.*?<span class="val">([\d.,]+)
-      date_regex: chart-stat-lastrows.*?date-label">(\d{4}-\d{2})
-  source_url: https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/
+      list_item_regex: href="(/?news-releases/(services-pmi[a-z0-9\-]*\.html))"
+      title_match_regex: pmi
+      detail_url_template: https://www.prnewswire.com/{id}
+      value_regex: PMI\W{0,3}at\s*([\d.]+)\s*%
+      date_regex: '"datePublished"\s*:\s*"(\d{4}-\d{2}-\d{2})'
+  source_url: https://www.prnewswire.com/search/news/?keyword=Services%20PMI&page=1
   observed:
-    value: 54.1
-    as_of: 2026-07
+    value: 54.5
+    as_of: '2026-11-04'
     evidence: https://www.prnewswire.com/news-releases/services-pmi-at-54-5-may-2026-ism-services-pmi-report-302789082.html
     acq_note: ISM 官网有 SSO 墙无法直接抓，转从 PR Newswire 新闻稿取得。2026年5月服务业 PMI = 54.5（前值53.6），为连续第23个月扩张。Business
       Activity 57.7%，New Orders 57.3%，Employment 47.9%。
-    checked_at: '2026-08-14T22:04:49.273235+00:00'
+    checked_at: '2026-11-19T22:04:04.336091+00:00'
     streak: 0
-    prev_value: 54.1
+    prev_value: 54.5
     fetch_error:
-      msg: 'Client error ''403 Forbidden'' for url ''https://sc.macromicro.me/series/293/ism-nmi''
+      msg: 'Client error ''403 Forbidden'' for url ''https://www.prnewswire.com/search/news/?keyword=services%20pmi&page=1''
 
         For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403'
-      at: '2026-09-22T22:06:44.193771+00:00'
-  note: macromicro 镜像(series/293, NMI)html recipe 取值,零 LLM；带 Chrome UA 过 Cloudflare,正则锚
-    chart-stat-lastrows 侧栏取最新期值。ISM 官网 SSO 墙,故曾退回 LLM 读 PRNewswire 新闻稿(2026-06-10
-    改脚本)。
+      at: '2026-11-26T23:09:19.210089+00:00'
+  note: ISM 服务业 PMI（NMI，PMI® at XX.X%）。源=PRNewswire 的 ISM 官方新闻稿（ISM 自发布原稿，primary）。取数：html_list
+    两步——搜「Services PMI」→ 取最新一篇 slug → 正文首行 `PMI® at XX.X%`。改用原因同上：MacroMicro 图 293
+    被 Cloudflare 全站拦截；ISM 官网 SSO 墙。
   family: 增长就业
   gloss:
     define: 供应管理协会月度服务业景气调查，50 荣枯线（占比最大部门）
@@ -412,11 +419,11 @@ inputs:
     enabled: true
   fred_series_id: RSAFS
   observed:
-    value: 773947.0
-    as_of: '2026-08-01'
-    checked_at: '2026-09-22T22:01:31.561878+00:00'
+    value: 748220.0
+    as_of: '2026-10-01'
+    checked_at: '2026-11-26T22:10:33.392453+00:00'
     streak: 0
-    prev_value: 773947.0
+    prev_value: 748220.0
   authority: official
   availability: scripted
   source_url: https://fred.stlouisfed.org/series/RSAFS
@@ -445,16 +452,11 @@ inputs:
   availability: scripted
   source_url: https://fred.stlouisfed.org/series/GDPNOW
   observed:
-    value: 5.0796
-    as_of: '2026-07-01'
-    checked_at: '2026-09-21T22:02:19.172873+00:00'
+    value: 2.9019
+    as_of: '2026-10-01'
+    checked_at: '2026-11-26T22:10:34.075451+00:00'
     streak: 0
-    prev_value: 5.0796
-    fetch_error:
-      msg: 'GDPNOW: Server error ''502 Bad Gateway'' for url ''https://api.stlouisfed.org/fred/series/observations?series_id=GDPNOW&api_key=e97b039212bb4dd74e8420471319db9a&file_type=json&sort_order=desc&limit=1''
-
-        For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502'
-      at: '2026-09-22T22:01:32.209009+00:00'
+    prev_value: 2.9019
   family: 增长就业
   gloss:
     define: 亚特兰大联储基于已公布数据实时拼出的当季 GDP 估计
@@ -477,11 +479,11 @@ inputs:
     enabled: true
   fred_series_id: CES0500000003
   observed:
-    value: 37.75
-    as_of: '2026-08-01'
-    checked_at: '2026-09-22T22:01:39.472991+00:00'
+    value: 38.0
+    as_of: '2026-10-01'
+    checked_at: '2026-11-26T22:10:34.766851+00:00'
     streak: 0
-    prev_value: 37.75
+    prev_value: 38.0
   authority: official
   availability: scripted
   source_url: https://fred.stlouisfed.org/series/CES0500000003
@@ -507,11 +509,11 @@ inputs:
     enabled: true
   fred_series_id: PCEPILFE
   observed:
-    value: 130.658
-    as_of: '2026-07-01'
-    checked_at: '2026-09-22T22:01:53.587420+00:00'
+    value: 131.312
+    as_of: '2026-10-01'
+    checked_at: '2026-11-26T22:10:35.604682+00:00'
     streak: 0
-    prev_value: 130.658
+    prev_value: 131.312
   authority: official
   availability: scripted
   source_url: https://fred.stlouisfed.org/series/PCEPILFE
@@ -537,11 +539,11 @@ inputs:
     enabled: true
   fred_series_id: CPILFESL
   observed:
-    value: 337.765
-    as_of: '2026-08-01'
-    checked_at: '2026-09-22T22:02:03.290015+00:00'
+    value: 339.9
+    as_of: '2026-10-01'
+    checked_at: '2026-11-26T22:10:36.271478+00:00'
     streak: 0
-    prev_value: 337.765
+    prev_value: 339.9
   authority: official
   availability: scripted
   source_url: https://fred.stlouisfed.org/series/CPILFESL
@@ -567,11 +569,11 @@ inputs:
     enabled: true
   fred_series_id: PCEPILFE
   observed:
-    value: 130.658
-    as_of: '2026-07-01'
-    checked_at: '2026-09-22T22:02:08.637142+00:00'
+    value: 131.312
+    as_of: '2026-10-01'
+    checked_at: '2026-11-26T22:10:36.953197+00:00'
     streak: 0
-    prev_value: 130.658
+    prev_value: 131.312
   authority: official
   availability: scripted
   source_url: https://fred.stlouisfed.org/series/PCEPILFE
@@ -597,11 +599,11 @@ inputs:
     enabled: true
   fred_series_id: PPIFIS
   observed:
-    value: 157.411
-    as_of: '2026-08-01'
-    checked_at: '2026-09-22T22:02:23.406673+00:00'
+    value: 160.254
+    as_of: '2026-10-01'
+    checked_at: '2026-11-26T22:10:37.601521+00:00'
     streak: 0
-    prev_value: 157.411
+    prev_value: 160.254
   authority: official
   availability: scripted
   source_url: https://fred.stlouisfed.org/series/PPIFIS
@@ -628,11 +630,11 @@ inputs:
     enabled: true
   fred_series_id: DCOILWTICO
   observed:
-    value: 107.02
-    as_of: '2026-09-15'
-    checked_at: '2026-09-22T22:02:26.070965+00:00'
+    value: 82.24
+    as_of: '2026-11-24'
+    checked_at: '2026-11-26T22:10:38.348182+00:00'
     streak: 0
-    prev_value: 107.02
+    prev_value: 82.24
   authority: official
   availability: scripted
   source_url: https://fred.stlouisfed.org/series/DCOILWTICO
@@ -658,11 +660,11 @@ inputs:
     enabled: true
   fred_series_id: T5YIFR
   observed:
-    value: 2.34
-    as_of: '2026-09-22'
-    checked_at: '2026-09-22T22:02:39.735878+00:00'
+    value: 2.11
+    as_of: '2026-11-25'
+    checked_at: '2026-11-26T22:10:39.109701+00:00'
     streak: 0
-    prev_value: 2.35
+    prev_value: 2.11
   authority: official
   availability: scripted
   source_url: https://fred.stlouisfed.org/series/T5YIFR
@@ -700,8 +702,8 @@ inputs:
     fingerprint: /news/press-releases/sb0489|/news/press-releases/sb0485
     verified_at: '2026-06-11T03:43:14.735227+00:00'
     fetch_error:
-      msg: 索引页未找到 Policy Statement（季度再融资声明）链接
-      at: '2026-09-22T22:07:03.563635+00:00'
+      msg: 取文未成功（fetcher 返回 ok=False）
+      at: '2026-11-26T23:25:14.644238+00:00'
   authority: official
   availability: llm
   text_fetch: qra
@@ -728,11 +730,11 @@ inputs:
     enabled: true
   fred_series_id: WTREGEN
   observed:
-    value: 877028.0
-    as_of: '2026-09-16'
-    checked_at: '2026-09-22T22:02:41.873028+00:00'
+    value: 916613.0
+    as_of: '2026-11-18'
+    checked_at: '2026-11-26T22:10:39.820780+00:00'
     streak: 0
-    prev_value: 877028.0
+    prev_value: 916613.0
   authority: official
   availability: scripted
   source_url: https://fred.stlouisfed.org/series/WTREGEN
@@ -758,11 +760,11 @@ inputs:
     enabled: true
   fred_series_id: MTSDS133FMS
   observed:
-    value: -166796.95227738
-    as_of: '2026-08-01'
-    checked_at: '2026-09-22T22:02:57.060481+00:00'
+    value: -404063.54787759
+    as_of: '2026-10-01'
+    checked_at: '2026-11-26T22:10:40.524824+00:00'
     streak: 0
-    prev_value: -166796.95227738
+    prev_value: -404063.54787759
   authority: official
   availability: scripted
   source_url: https://fred.stlouisfed.org/series/MTSDS133FMS
@@ -789,11 +791,11 @@ inputs:
     enabled: true
   fred_series_id: WALCL
   observed:
-    value: 6746548.0
-    as_of: '2026-09-16'
-    checked_at: '2026-09-22T22:03:11.493954+00:00'
+    value: 6741452.0
+    as_of: '2026-11-18'
+    checked_at: '2026-11-26T22:10:41.161407+00:00'
     streak: 0
-    prev_value: 6746548.0
+    prev_value: 6741452.0
   authority: official
   availability: scripted
   source_url: https://fred.stlouisfed.org/series/WALCL
@@ -819,11 +821,11 @@ inputs:
     enabled: true
   fred_series_id: RRPONTSYD
   observed:
-    value: 0.453
-    as_of: '2026-09-22'
-    checked_at: '2026-09-22T22:03:26.465513+00:00'
+    value: 0.3
+    as_of: '2026-11-25'
+    checked_at: '2026-11-26T22:10:41.898978+00:00'
     streak: 0
-    prev_value: 0.582
+    prev_value: 0.3
   authority: official
   availability: scripted
   source_url: https://fred.stlouisfed.org/series/RRPONTSYD
@@ -849,10 +851,10 @@ inputs:
     enabled: true
   fred_series_id: __DERIVED__
   observed:
-    value: 5869519.547
-    checked_at: '2026-09-22T22:04:49.002622+00:00'
+    value: 5824838.7
+    checked_at: '2026-11-26T22:26:24.998714+00:00'
     streak: 0
-    prev_value: 5869519.418
+    prev_value: 5824838.7
   authority: official
   availability: scripted
   source_url: null
@@ -879,11 +881,11 @@ inputs:
     enabled: true
   fred_series_id: WRESBAL
   observed:
-    value: 3013794.0
-    as_of: '2026-09-16'
-    checked_at: '2026-09-22T22:03:41.154475+00:00'
+    value: 2979656.0
+    as_of: '2026-11-18'
+    checked_at: '2026-11-26T22:10:42.631788+00:00'
     streak: 0
-    prev_value: 3013794.0
+    prev_value: 2979656.0
   authority: official
   availability: scripted
   source_url: https://fred.stlouisfed.org/series/WRESBAL
@@ -919,10 +921,10 @@ inputs:
     - SOFR
     - IORB
   observed:
-    value: -0.04999999999999982
-    checked_at: '2026-09-22T22:04:48.879860+00:00'
+    value: 0.040000000000000036
+    checked_at: '2026-11-26T22:26:24.890707+00:00'
     streak: 0
-    prev_value: -0.04999999999999982
+    prev_value: 0.040000000000000036
   family: 资金面咬合
   gloss:
     define: 担保隔夜利率减准备金利率的利差（FRED 日频）
@@ -970,11 +972,11 @@ inputs:
     stance: 中性
     evidence: 美联储 H.4.1 报表（2026-06-04）显示央行流动性互换余额仅 1.16 亿美元，处历史极低闲置水平，无明显美元流动性投放（Fed
       H.4.1，2026-06-04）。
-    value: 94.0
-    as_of: '2026-09-16'
-    checked_at: '2026-09-22T22:03:44.552677+00:00'
+    value: 146.0
+    as_of: '2026-11-18'
+    checked_at: '2026-11-26T22:10:43.286531+00:00'
     streak: 0
-    prev_value: 94.0
+    prev_value: 146.0
   authority: official
   availability: scripted
   fred_series_id: SWPT
@@ -1004,16 +1006,16 @@ inputs:
   fred_series_id: SUBLPDMBSXWBNQ
   source_url: https://fred.stlouisfed.org/series/SUBLPDMBSXWBNQ
   observed:
-    value: -5.7
-    as_of: '2026-07-01'
+    value: 6.0
+    as_of: '2026-10-01'
     evidence: Federal Reserve, Senior Loan Officer Opinion Survey on Bank Lending
       Practices (April 2026); FRED series SUBLPDMBSXWBNQ
     acq_note: Net percentage of domestic banks tightening standards on business loans,
       weighted by outstanding loan balances. Positive value indicates net tightening.
       Released May 4, 2026.
-    checked_at: '2026-09-22T22:03:46.802347+00:00'
+    checked_at: '2026-11-26T22:10:44.003671+00:00'
     streak: 0
-    prev_value: -5.7
+    prev_value: 6.0
   note: 已转脚本(fred-api 通道)：FRED series SUBLPDMBSXWBNQ=净占比国内银行收紧企业贷款标准(按未偿余额加权), 季度,正值=净收紧。零
     LLM 直拉(2026-06-11 核,尾值 2026-04-01=1.5 与 LLM 取值一致)。 官方 SLOOS 页 https://www.federalreserve.gov/data/sloos.htm
     仅作背景，单值取数走 FRED。
@@ -1039,11 +1041,11 @@ inputs:
     enabled: true
   fred_series_id: DGS10
   observed:
-    value: 4.96
-    as_of: '2026-09-21'
-    checked_at: '2026-09-22T22:03:48.165697+00:00'
+    value: 4.91
+    as_of: '2026-11-24'
+    checked_at: '2026-11-26T22:10:44.669497+00:00'
     streak: 0
-    prev_value: 5.01
+    prev_value: 4.91
   authority: official
   availability: scripted
   source_url: https://fred.stlouisfed.org/series/DGS10
@@ -1070,11 +1072,11 @@ inputs:
     enabled: true
   fred_series_id: DFII10
   observed:
-    value: 2.62
-    as_of: '2026-09-21'
-    checked_at: '2026-09-22T22:03:54.410615+00:00'
+    value: 2.79
+    as_of: '2026-11-24'
+    checked_at: '2026-11-26T22:10:45.595635+00:00'
     streak: 0
-    prev_value: 2.68
+    prev_value: 2.79
   authority: official
   availability: scripted
   source_url: https://fred.stlouisfed.org/series/DFII10
@@ -1104,11 +1106,11 @@ inputs:
   source_url: https://fred.stlouisfed.org/series/THREEFYTP10
   note: Kim-Wright 代理（FRED THREEFYTP10），非 NY Fed ACM
   observed:
-    value: 0.9595
-    as_of: '2026-09-18'
-    checked_at: '2026-09-22T22:03:59.701310+00:00'
+    value: 0.8888
+    as_of: '2026-11-20'
+    checked_at: '2026-11-26T22:10:46.277618+00:00'
     streak: 0
-    prev_value: 0.961
+    prev_value: 0.8888
   family: 利率·曲线结构
   gloss:
     define: 把名义利率拆出期限溢价分量（Kim-Wright 代理 THREEFYTP10）
@@ -1131,11 +1133,11 @@ inputs:
     enabled: true
   fred_series_id: T10Y2Y
   observed:
-    value: 0.25
-    as_of: '2026-09-22'
-    checked_at: '2026-09-22T22:04:06.909271+00:00'
+    value: 0.24
+    as_of: '2026-11-25'
+    checked_at: '2026-11-26T22:10:46.930164+00:00'
     streak: 0
-    prev_value: 0.2
+    prev_value: 0.24
   authority: official
   availability: scripted
   source_url: https://fred.stlouisfed.org/series/T10Y2Y
@@ -1161,11 +1163,11 @@ inputs:
     enabled: true
   fred_series_id: BAMLC0A0CM
   observed:
-    value: 0.77
-    as_of: '2026-09-18'
-    checked_at: '2026-09-22T22:04:08.442662+00:00'
+    value: 0.98
+    as_of: '2026-11-24'
+    checked_at: '2026-11-26T22:10:47.633975+00:00'
     streak: 0
-    prev_value: 0.77
+    prev_value: 0.98
   authority: official
   availability: scripted
   source_url: https://fred.stlouisfed.org/series/BAMLC0A0CM
@@ -1195,11 +1197,11 @@ inputs:
     level_alarm: 5.5
   fred_series_id: BAMLH0A0HYM2
   observed:
-    value: 2.68
-    as_of: '2026-09-18'
-    checked_at: '2026-09-22T22:04:09.970507+00:00'
+    value: 3.72
+    as_of: '2026-11-24'
+    checked_at: '2026-11-26T22:10:48.280025+00:00'
     streak: 0
-    prev_value: 2.68
+    prev_value: 3.72
   authority: official
   availability: scripted
   source_url: https://fred.stlouisfed.org/series/BAMLH0A0HYM2
@@ -1257,11 +1259,11 @@ inputs:
     field: Close
   observed:
     acq_note: yfinance ^MOVE（ICE BofA MOVE 指数，日频收盘）；Yahoo 发布、免费结构化，替代原"无源"判断。
-    value: 78.56089782714844
-    as_of: '2026-09-22'
-    checked_at: '2026-09-22T22:04:56.642601+00:00'
+    value: 97.54000091552734
+    as_of: '2026-11-25'
+    checked_at: '2026-11-26T22:26:32.820863+00:00'
     streak: 0
-    prev_value: 81.19740295410156
+    prev_value: 97.53710174560547
   family: 信用与风险偏好
   gloss:
     define: 美债期权隐含波动率指数（债市的 VIX）
@@ -1285,11 +1287,11 @@ inputs:
     enabled: true
   fred_series_id: VIXCLS
   observed:
-    value: 14.87
-    as_of: '2026-09-21'
-    checked_at: '2026-09-22T22:04:17.815266+00:00'
+    value: 26.36
+    as_of: '2026-11-24'
+    checked_at: '2026-11-26T22:10:48.916724+00:00'
     streak: 0
-    prev_value: 14.81
+    prev_value: 26.36
   authority: official
   availability: scripted
   source_url: https://fred.stlouisfed.org/series/VIXCLS
@@ -1315,11 +1317,11 @@ inputs:
     enabled: true
   fred_series_id: NFCI
   observed:
-    value: -0.56
-    as_of: '2026-09-11'
-    checked_at: '2026-09-22T22:04:19.765863+00:00'
+    value: -0.444
+    as_of: '2026-11-20'
+    checked_at: '2026-11-26T22:10:49.732174+00:00'
     streak: 0
-    prev_value: -0.56
+    prev_value: -0.444
   authority: official
   availability: scripted
   source_url: https://fred.stlouisfed.org/series/NFCI
@@ -1358,7 +1360,7 @@ inputs:
   observed:
     value: 39.41935320301406
     as_of: '2025-12-01'
-    checked_at: '2026-09-22T22:06:44.987705+00:00'
+    checked_at: '2026-11-26T23:09:19.802726+00:00'
     streak: 0
     prev_value: 39.41935320301406
   family: 跨资产代理
@@ -1447,12 +1449,12 @@ inputs:
   alert_band:
     z: 2.0
   observed:
-    value: -1868126.0
-    as_of: '2026-09-15'
-    z: -0.16356826870834473
-    checked_at: '2026-09-22T22:06:38.217104+00:00'
+    value: -2482443.0
+    as_of: '2026-11-17'
+    z: -1.697646749383204
+    checked_at: '2026-11-26T23:09:14.399717+00:00'
     streak: 0
-    prev_value: -1868126.0
+    prev_value: -2482443.0
 - name: 广义/EM加权美元(Fed DTWEXBGS)
   tier: A
   cadence_type: series
@@ -1471,11 +1473,11 @@ inputs:
     enabled: true
   fred_series_id: DTWEXBGS
   observed:
-    value: 119.5133
-    as_of: '2026-09-18'
-    checked_at: '2026-09-22T22:04:22.361034+00:00'
+    value: 123.5978
+    as_of: '2026-11-20'
+    checked_at: '2026-11-26T22:10:50.545225+00:00'
     streak: 0
-    prev_value: 119.5133
+    prev_value: 123.5978
   authority: official
   availability: scripted
   source_url: https://fred.stlouisfed.org/series/DTWEXBGS
@@ -1502,11 +1504,11 @@ inputs:
   fred_series_id: DTWEXAFEGS
   note: DXY 代理（Fed Advanced Foreign Economies 美元指数 DTWEXAFEGS，非 ICE DXY）
   observed:
-    value: 113.148
-    as_of: '2026-09-18'
-    checked_at: '2026-09-22T22:04:24.409261+00:00'
+    value: 116.7217
+    as_of: '2026-11-20'
+    checked_at: '2026-11-26T22:10:51.310340+00:00'
     streak: 0
-    prev_value: 113.148
+    prev_value: 116.7217
   authority: official
   availability: scripted
   source_url: https://fred.stlouisfed.org/series/DTWEXAFEGS
@@ -1536,11 +1538,11 @@ inputs:
   note: CIP 远期腿基准即期（USD/EUR）
   source_url: https://fred.stlouisfed.org/series/DEXUSEU
   observed:
-    value: 1.1464
-    as_of: '2026-09-18'
-    checked_at: '2026-09-22T22:04:26.434333+00:00'
+    value: 1.0981
+    as_of: '2026-11-20'
+    checked_at: '2026-11-26T22:10:51.985815+00:00'
     streak: 0
-    prev_value: 1.1464
+    prev_value: 1.0981
   family: 汇率·跨境套利
   gloss:
     define: 欧元兑美元即期汇率（CIP 远期腿的基准即期）
@@ -1567,11 +1569,11 @@ inputs:
   note: CIP 远期腿基准即期（JPY/USD）
   source_url: https://fred.stlouisfed.org/series/DEXJPUS
   observed:
-    value: 156.87
-    as_of: '2026-09-18'
-    checked_at: '2026-09-22T22:04:28.049112+00:00'
+    value: 158.76
+    as_of: '2026-11-20'
+    checked_at: '2026-11-26T22:10:52.640759+00:00'
     streak: 0
-    prev_value: 156.87
+    prev_value: 158.76
   family: 汇率·跨境套利
   gloss:
     define: 美元兑日元即期汇率（CIP 远期腿的基准即期）
@@ -1596,7 +1598,8 @@ inputs:
   fetch_method: barchart
   barchart:
     symbol: EURUSD.H
-  note: barchart .H = 3M 远期点(pips, ×1e-4)
+  note: barchart .H = 3M 远期点(pips, ×1e-4) **2026-11-01 源死**：barchart 全站 AWS WAF challenge(202)，core-api
+    直连 403 Forbidden；CME/MarketWatch/WSJ 均 401/403。旧值 39.4675@2026-08-28 保留。
   source_url: https://www.barchart.com/forex/quotes/EURUSD.H/price-history/historical
   observed:
     value: 39.4675
@@ -1606,7 +1609,7 @@ inputs:
     prev_value: 39.675
     fetch_error:
       msg: barchart 未取到 XSRF-TOKEN cookie（站点结构/反爬变更）
-      at: '2026-09-22T22:06:16.179809+00:00'
+      at: '2026-11-26T22:53:27.413420+00:00'
   family: 汇率·跨境套利
   gloss:
     define: 欧元兑美元 3 个月远期点（barchart，pips）
@@ -1631,7 +1634,8 @@ inputs:
   fetch_method: barchart
   barchart:
     symbol: USDJPY.H
-  note: barchart .H = 3M 远期点(pips, ×1e-2)
+  note: barchart .H = 3M 远期点(pips, ×1e-2) **2026-11-01 源死**：同 EURUSD——barchart AWS
+    WAF(202)/core-api 403。旧值 -111.028@2026-08-28 保留。
   source_url: https://www.barchart.com/forex/quotes/USDJPY.H/price-history/historical
   observed:
     value: -111.028
@@ -1640,8 +1644,9 @@ inputs:
     streak: 0
     prev_value: -111.012
     fetch_error:
-      msg: barchart 未取到 XSRF-TOKEN cookie（站点结构/反爬变更）
-      at: '2026-09-22T22:06:28.828412+00:00'
+      msg: '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol
+        (_ssl.c:1010)'
+      at: '2026-11-26T23:09:06.302593+00:00'
   family: 汇率·跨境套利
   gloss:
     define: 美元兑日元 3 个月远期点（barchart，pips）
@@ -1654,7 +1659,7 @@ inputs:
   - rates
   mechanism: CO
   importance: background
-  source: web
+  source: FRED
   state: 新增(CIP腿)
   causal_sentence: ''
   lag: 同步
@@ -1663,34 +1668,23 @@ inputs:
     enabled: false
   authority: secondary
   availability: scripted
-  fetch_method: recipe
-  fetch_recipe:
-    kind: html
-    url: https://en.macromicro.me/series/43597/us-overnight-indexed-swaps-3-months
-    headers:
-      User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
-      Accept-Language: en-US,en;q=0.9
-    parse:
-      value_regex: class="val"[^>]*>([\d.,]+)
-      date_regex: date-label[^>]*>\s*<time>(\d{4}-\d{2}-\d{2})
-  note: CIP 两对共用的 USD 腿；MM 图 115044 数据 API 付费墙(#1165)→爬单序列 43597 HTML
+  fetch_method: fred-api
+  note: CIP 两对共用的 USD 腿。**2026-11-01 换源**：原 MacroMicro 图 43597/115044 被 Cloudflare
+    全站 challenge(403)，改 FRED SOFR90DAYAVG（90 天平均 SOFR，日频）。口径差：SOFR 是有担保隔夜利率的 90 日均值，严格
+    OIS 是隔夜指数互换的 3M 期限利率——两者在正常市况下贴合，压力期 SOFR 溢价可能高几 bp；仅作 CIP 基差合成的 USD 腿、不单独读，该误差可接受且已在此留痕。
   observed:
-    value: 3.73
-    as_of: '2026-08-14'
-    checked_at: '2026-08-14T22:04:51.832535+00:00'
+    value: 3.85639
+    as_of: '2026-11-25'
+    checked_at: '2026-11-26T22:10:53.288273+00:00'
     streak: 0
-    prev_value: 3.75
-    fetch_error:
-      msg: 'Client error ''403 Forbidden'' for url ''https://en.macromicro.me/series/43597/us-overnight-indexed-swaps-3-months''
-
-        For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403'
-      at: '2026-09-22T22:06:45.386498+00:00'
+    prev_value: 3.85639
   family: 汇率·跨境套利
   gloss:
     define: 美元 3 个月隔夜指数掉期利率（两对基差共用 USD 腿）
     read: 美元无风险 3M 利率基准，供基差合成
     use: 仅作 CIP 基差合成输入、不单独读
+  fred_series_id: SOFR90DAYAVG
+  source_url: https://fred.stlouisfed.org/series/SOFR90DAYAVG
 - name: EUR 3M OIS
   tier: B
   cadence_type: series
@@ -1716,11 +1710,11 @@ inputs:
     ~13bp)→EUR/USD 基差算-层不可信
   source_url: https://data.ecb.europa.eu/data/datasets/MMSR
   observed:
-    value: 2.505
-    as_of: '2026-09-21'
-    checked_at: '2026-09-22T22:06:34.067939+00:00'
+    value: 2.537
+    as_of: '2026-11-25'
+    checked_at: '2026-11-26T23:09:09.815002+00:00'
     streak: 0
-    prev_value: 2.506
+    prev_value: 2.536
   family: 汇率·跨境套利
   gloss:
     define: 欧元 3 个月 OIS（€STR 锚混合估计，日频）
@@ -1747,16 +1741,18 @@ inputs:
     chart_id: '95219'
     series_index: 1
     page_url: https://sc.macromicro.me/charts/95219/japan-ois
-  note: MM 图 95219 第 2 档(series_index=1)=3M JPY TONA OIS
+  note: MM 图 95219 第 2 档(series_index=1)=3M JPY TONA OIS **2026-11-01 源死**：MacroMicro
+    图 95219 全站 Cloudflare challenge(403)，challenge 页含 JS 挑战，curl_cffi impersonate/Chrome
+    headless 均无法过。FRED 无 TONA/OIS 序列（series/search 0 命中）。旧值 1.3013@2026-10-23 保留待人工/付费源更新。
   observed:
-    value: 1.2388
-    as_of: '2026-09-15'
-    checked_at: '2026-09-16T22:03:00.750240+00:00'
+    value: 1.375
+    as_of: '2026-11-13'
+    checked_at: '2026-11-13T22:02:08.562300+00:00'
     streak: 0
-    prev_value: 1.2388
+    prev_value: 1.3469
     fetch_error:
       msg: MacroMicro 页面未找到 data-stk token（站点结构可能变更）
-      at: '2026-09-22T22:05:13.647044+00:00'
+      at: '2026-11-26T22:42:17.275668+00:00'
   family: 汇率·跨境套利
   gloss:
     define: 日元 3 个月 TONA OIS（MM 图 95219）
@@ -1833,11 +1829,11 @@ inputs:
       usd_role: base
   note: CIP 合成(bps)。信号较大(常态 ~-30/-50),合成验证 -21bp 量级合理。USD 腿与 EUR/USD 共用。
   observed:
-    value: -36.628291196527
-    as_of: '2026-08-14'
-    checked_at: '2026-09-22T22:07:00.119763+00:00'
+    value: -34.29591602998343
+    as_of: '2026-08-28'
+    checked_at: '2026-11-26T23:09:34.986083+00:00'
     streak: 0
-    prev_value: -36.628291196527
+    prev_value: -34.29591602998343
   family: 汇率·跨境套利
   gloss:
     define: 日元兑美元 3 个月跨币种基差，CIP 合成（bps）
@@ -1866,11 +1862,14 @@ inputs:
     level_alarm: 160
   fred_series_id: DEXJPUS
   observed:
-    value: 156.87
-    as_of: '2026-09-18'
-    checked_at: '2026-09-22T22:04:29.916958+00:00'
-    streak: 0
-    prev_value: 156.87
+    value: 158.76
+    as_of: '2026-11-20'
+    checked_at: '2026-11-25T22:09:00.978865+00:00'
+    streak: 16
+    prev_value: 158.76
+    fetch_error:
+      msg: 'DEXJPUS: Server disconnected without sending a response.'
+      at: '2026-11-26T22:26:21.553779+00:00'
   authority: official
   availability: scripted
   source_url: https://fred.stlouisfed.org/series/DEXJPUS
@@ -1963,11 +1962,11 @@ inputs:
   note: BIS SDMX REST CSV(季频,USD 对非银信用 YoY%),取 OBS_VALUE/TIME_PERIOD 最新一季。2026-06-10
     实测通。
   observed:
-    value: 7.298
-    as_of: 2026-Q1
-    checked_at: '2026-09-22T22:06:46.327379+00:00'
+    value: 8.03
+    as_of: 2026-Q2
+    checked_at: '2026-11-26T23:09:21.905372+00:00'
     streak: 0
-    prev_value: 7.298
+    prev_value: 8.03
   family: 流动性·数量
   gloss:
     define: BIS 季度跨境对非银的美元/欧元/日元信用（YoY%）
@@ -2003,11 +2002,11 @@ inputs:
   note: Treasury TIC Table5(月频,Tab 分隔,十亿美元),取 China, Mainland 行最新一列(中国持美债)。2026-06-10
     实测通。旧 mfh.txt 已冻结勿用。
   observed:
-    value: 618.0
-    as_of: 2026-07
-    checked_at: '2026-09-22T22:06:56.384713+00:00'
+    value: 563.9
+    as_of: 2026-09
+    checked_at: '2026-11-26T23:09:31.583063+00:00'
     streak: 0
-    prev_value: 618.0
+    prev_value: 563.9
   family: 汇率·跨境套利
   gloss:
     define: 美财政部 TIC 月度外国（含中国）持美债数据
@@ -2056,11 +2055,11 @@ inputs:
   availability: scripted
   source_url: https://fred.stlouisfed.org/series/CBBTCUSD
   observed:
-    value: 86396.74
-    as_of: '2026-09-21'
-    checked_at: '2026-09-22T22:04:37.213909+00:00'
+    value: 60643.93
+    as_of: '2026-11-25'
+    checked_at: '2026-11-26T22:26:22.126298+00:00'
     streak: 0
-    prev_value: 81253.37
+    prev_value: 61299.74
   family: 跨资产代理
   gloss:
     define: 比特币价格（流动性与风险偏好的边际代理）
@@ -2088,11 +2087,11 @@ inputs:
   note: 铜(PCOPPUSDM)为头条数;铁矿(PIORECRUSDM)为辅,需要可拆第二输入
   fred_series_id: PCOPPUSDM
   observed:
-    value: 13542.82086956522
-    as_of: '2026-07-01'
-    checked_at: '2026-09-22T22:04:38.848935+00:00'
+    value: 14473.05590909091
+    as_of: '2026-09-01'
+    checked_at: '2026-11-26T22:26:22.688485+00:00'
     streak: 0
-    prev_value: 13542.82086956522
+    prev_value: 14473.05590909091
   family: 跨资产代理
   gloss:
     define: 铜（头条）与铁矿石价格（FRED 月频）
@@ -2134,11 +2133,11 @@ inputs:
   note: eastmoney RPT_ECONOMY_PMI,官方制造业 PMI(MAKE_INDEX)/REPORT_DATE 取最新。2026-06-10
     实测通。非官方端点,失效则回落 llm。
   observed:
-    value: 49.8
-    as_of: '2026-08-01 00:00:00'
-    checked_at: '2026-09-22T22:06:56.773988+00:00'
+    value: 49.3
+    as_of: '2026-10-01 00:00:00'
+    checked_at: '2026-11-26T23:09:31.816976+00:00'
     streak: 0
-    prev_value: 49.8
+    prev_value: 49.3
   family: 中国增长·外需
   gloss:
     define: 国家统计局月度官方制造业 PMI，50 荣枯线（偏大中企业）
@@ -2214,8 +2213,8 @@ inputs:
   observed:
     acq_note: akshare macro_china_consumer_goods_retail（统计局直连），取「同比增长」月率。
     value: 0.4
-    as_of: 2026-08
-    checked_at: '2026-09-22T22:04:49.783204+00:00'
+    as_of: 2026-10
+    checked_at: '2026-11-26T22:26:25.857531+00:00'
     streak: 0
     prev_value: 0.4
   family: 中国增长·外需
@@ -2324,11 +2323,11 @@ inputs:
   note: eastmoney 数据中心 RPT_ECONOMY_CPI,全国 CPI 同比%(NATIONAL_SAME)/REPORT_DATE 取最新。2026-06-10
     实测通。非官方端点,失效则回落 llm。
   observed:
-    value: 0.8
-    as_of: '2026-08-01 00:00:00'
-    checked_at: '2026-09-22T22:06:57.001133+00:00'
+    value: 0.7
+    as_of: '2026-10-01 00:00:00'
+    checked_at: '2026-11-26T23:09:32.072061+00:00'
     streak: 0
-    prev_value: 0.8
+    prev_value: 0.7
   family: 中国增长·外需
   gloss:
     define: 国家统计局月度居民消费价格同比
@@ -2370,11 +2369,11 @@ inputs:
   note: eastmoney RPT_ECONOMY_PPI,PPI 同比%(BASE_SAME)/REPORT_DATE 取最新。2026-06-10 实测通。非官方端点,失效则回落
     llm。
   observed:
-    value: 3.8
-    as_of: '2026-08-01 00:00:00'
-    checked_at: '2026-09-22T22:06:57.206757+00:00'
+    value: 5.7
+    as_of: '2026-10-01 00:00:00'
+    checked_at: '2026-11-26T23:09:32.308271+00:00'
     streak: 0
-    prev_value: 3.8
+    prev_value: 5.7
   family: 中国增长·外需
   gloss:
     define: 国家统计局月度工业生产者出厂价同比
@@ -2397,31 +2396,41 @@ inputs:
     enabled: true
   authority: official
   availability: scripted
-  source_url: http://www.pbc.gov.cn/
-  fetch_method: macromicro
+  source_url: https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/index.html
+  fetch_method: recipe
   macromicro:
     chart_id: '53839'
     series_index: 0
     page_url: https://sc.macromicro.me/series/23233/china-reverse-repo-rate-7-day
   observed:
     value: 1.4
-    as_of: '2026-08-10'
+    as_of: 2026年10月30日
     evidence: https://www.nbd.com.cn/articles/2026-06-08/4419578.html - 央行6月8日开展2185亿元7天期逆回购操作，操作利率为1.40%
     acq_note: 央行6月8日公开市场操作公告；该利率自2025年5月8日起设定为1.40%，目前为政策利率锚点
-    checked_at: '2026-08-14T22:04:24.892722+00:00'
+    checked_at: '2026-11-01T22:03:09.570424+00:00'
     streak: 0
     prev_value: 1.4
     fetch_error:
-      msg: MacroMicro 页面未找到 data-stk token（站点结构可能变更）
-      at: '2026-09-22T22:05:30.057491+00:00'
-  note: 操作利率原始来源=PBoC 每日公开市场业务交易公告(http://www.pbc.gov.cn/)；官方/chinamoney 端点无稳定免费 JSON(akshare
-    原 macro_china_gksccz 已下线)，故经 MacroMicro 图 53839 取数—— series_index=0=7天逆回购操作利率(%)，series_index=1=操作量(亿)。MM
-    为商业镜像源、低频自用，已知 ToS 灰区。
+      msg: 'recipe 解析未取到值（源结构可能变更）: '
+      at: '2026-11-26T23:09:32.529101+00:00'
+  note: 7天逆回购操作利率＝PBoC 政策利率新锚。源=PBoC「公开市场业务交易公告」每日公告的操作情况表（7天期 操作利率列）。原源 MacroMicro
+    图 53839 已 403，改直连 PBoC 官方。
   family: 中国货币·流动性
   gloss:
     define: 央行 7 天逆回购操作利率，已升为政策利率新锚（每日）
     read: PBoC 政策意图的价格锚，传导 DR007 与 LPR
     use: 下调=宽松利好债与风险；上调=收紧信号
+  fetch_recipe:
+    kind: html_list
+    list_url: https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/index.html
+    headers:
+      User-Agent: Mozilla/5.0
+    parse:
+      list_item_regex: href=["']([^"']*?/index\.html?)["'][^>]*>\s*([^<]*公开市场业务交易公告\s*\[20\d\d\]第\d+号)
+      title_match_regex: 公开市场业务交易公告
+      detail_url_template: https://www.pbc.gov.cn{id}
+      value_regex: 逆回购操作情况.*?7\s*天\s*([\d.\s]+?)\s*%
+      date_regex: (\d{4}年\d{1,2}月\d{1,2}日)
 - name: MLF 利率
   tier: A
   cadence_type: event
@@ -2469,8 +2478,8 @@ inputs:
   observed:
     acq_note: akshare macro_china_lpr，value=LPR1Y（政策锚，企业贷款基准）；5Y(房贷锚)见独立项「LPR 5Y(房贷锚)」。
     value: 3.0
-    as_of: '2026-09-20'
-    checked_at: '2026-09-22T22:04:50.790378+00:00'
+    as_of: '2026-11-20'
+    checked_at: '2026-11-26T22:26:26.707366+00:00'
     streak: 0
     prev_value: 3.0
   family: 中国货币·流动性
@@ -2504,8 +2513,8 @@ inputs:
   observed:
     acq_note: akshare macro_china_lpr，value=LPR5Y（房贷锚，房贷/地产信贷基准）；1Y(政策锚)见独立项「LPR 1Y(政策锚)」。
     value: 3.5
-    as_of: '2026-09-20'
-    checked_at: '2026-09-22T22:04:51.630857+00:00'
+    as_of: '2026-11-20'
+    checked_at: '2026-11-26T22:26:27.487967+00:00'
     streak: 0
     prev_value: 3.5
   family: 中国货币·流动性
@@ -2535,7 +2544,7 @@ inputs:
     value: 9.0
     as_of: '2025-05-07'
     acq_note: akshare macro_china_reserve_requirement_ratio，value=大型金融机构调整后存准率（事件，最近一次降准）。
-    checked_at: '2026-09-22T22:04:51.859451+00:00'
+    checked_at: '2026-11-26T22:26:27.725670+00:00'
     streak: 0
     prev_value: 9.0
   authority: official
@@ -2591,11 +2600,11 @@ inputs:
     利差」。 DR007 为央行政策锚(带 2.2/2.5 即按 DR007 标定)。2026-06-11 实测尾值 2026-06-10 DR007=1.4152。
     实时盘中值另见 prr-md.json/weightedRate,本项改用结算日报以与 R007 同口径算利差。失效则回落 llm。
   observed:
-    value: 1.3841
-    as_of: '2026-09-22'
-    checked_at: '2026-09-22T22:06:57.429003+00:00'
+    value: 1.3655
+    as_of: '2026-11-26'
+    checked_at: '2026-11-26T23:09:32.780350+00:00'
     streak: 0
-    prev_value: 1.3953
+    prev_value: 1.374
   family: 中国货币·流动性
   gloss:
     define: 银行间存款类机构 7 天质押回购加权利率（chinamoney 日频）
@@ -2636,11 +2645,11 @@ inputs:
     恒在 index 1；若产品增删换位在此改 index。 日报为 T-1 结算值(date=data.lastDate),与 DR007(pr-dly-bltn-interbank-mark.json)同源同口径。
     2026-06-11 实测尾值 2026-06-10 R007=1.4156。失效则回落 llm。
   observed:
-    value: 1.423
-    as_of: '2026-09-22'
-    checked_at: '2026-09-22T22:06:57.694114+00:00'
+    value: 1.4178
+    as_of: '2026-11-26'
+    checked_at: '2026-11-26T23:09:33.003586+00:00'
     streak: 0
-    prev_value: 1.4329
+    prev_value: 1.4186
   family: 中国货币·流动性
   gloss:
     define: 全市场（含非银）7 天质押回购加权利率（日频）
@@ -2671,10 +2680,10 @@ inputs:
     - DR007/R007
   note: 派生=R007−DR007(同源结算日报,同口径加权)。利差走阔=非银融资成本相对走高、流动性分层加剧(压力信号)。 两腿落盘后在 recipe 抓取末段算。
   observed:
-    value: 0.038899999999999935
-    checked_at: '2026-09-22T22:07:00.225393+00:00'
+    value: 0.05230000000000001
+    checked_at: '2026-11-26T23:09:35.094526+00:00'
     streak: 0
-    prev_value: 0.03760000000000008
+    prev_value: 0.04459999999999997
   family: 中国货币·流动性
   gloss:
     define: R007 减 DR007 的利差（同源派生）
@@ -2713,11 +2722,11 @@ inputs:
   observed:
     acq_note: akshare bond_china_close_return，中债同业存单(AAA)到期收益率曲线、取 1 年期点（row_filter
       期限==1.0），@days_ago:20→@today 滚动窗取最新；CFETS/中债日频、约滞后 1 日。
-    value: 1.488
-    as_of: '2026-09-22'
-    checked_at: '2026-09-22T22:04:52.361191+00:00'
+    value: 1.4279
+    as_of: '2026-11-26'
+    checked_at: '2026-11-26T22:26:28.338601+00:00'
     streak: 0
-    prev_value: 1.4885
+    prev_value: 1.4229
   family: 中国货币·流动性
   gloss:
     define: 银行同业存单发行利率（日频）
@@ -2786,11 +2795,11 @@ inputs:
   note: eastmoney RPTA_WEB_TREASURYYIELD,中国 10Y CGB 收益率(EMM00166466)/SOLAR_DATE 取最新(同行
     EMG00001310 为美 10Y)。2026-06-10 实测通。非官方端点,失效则回落 llm。
   observed:
-    value: 1.6791
-    as_of: '2026-09-22 00:00:00'
-    checked_at: '2026-09-22T22:06:57.929642+00:00'
+    value: 1.5912
+    as_of: '2026-11-26 00:00:00'
+    checked_at: '2026-11-26T23:09:33.240439+00:00'
     streak: 0
-    prev_value: 1.6829
+    prev_value: 1.5914
   family: 中国货币·流动性
   gloss:
     define: 中国 10 年期国债收益率及配置盘需求（日频）
@@ -2842,10 +2851,12 @@ inputs:
   source_url: http://www.pbc.gov.cn/zhengcehuobisi/
   observed:
     stance: 偏松
-    evidence: https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026051118520164705/index.html
-    as_of: '2026-03-31'
-    acq_note: 央行2026年Q1货币政策执行报告已发布(2026-05-11)，内含GDP增长5%、M2增长8.5%、企业贷款利率3.1%等指标，但输入项名称「MPR」未指明具体数值指标，无法归一
-    checked_at: '2026-06-10T04:18:23.198491+00:00'
+    evidence: http://www.pbc.gov.cn/zhengcehuobisi/125207/125227/125957/2026nhbzczxbg/2026081218435062865/index.html（2026年第二季度中国货币政策执行报告，发布日
+      2026-08-12）：「继续实施好适度宽松的货币政策」「保持流动性充裕和社会融资条件相对宽松」，并下调结构性工具利率0.25pct、收窄临时正逆回购区间至50bp
+    as_of: '2026-08-12'
+    acq_note: 本地缓存 inbox/pbc_mpr_latest.md 为 PBoC 货政司 2026Q2 原文摘要；通篇定调「适度宽松」，且当期有降结构性工具利率、加码再贷款等增量宽松操作，故判
+      e_t 轴为「宽松」档（非「偏松」——官方定性与增量工具同向支持）。value 按输入要求留 null。
+    checked_at: '2026-11-01T05:45:13.936146+00:00'
   authority: official
   availability: llm
   text_fetch: pbc_mpr
@@ -2877,31 +2888,38 @@ inputs:
     enabled: true
   authority: official
   availability: scripted
-  source_url: http://www.pbc.gov.cn/
-  fetch_method: macromicro
+  source_url: https://www.pbc.gov.cn/diaochatongjisi/116219/116225/index.html
+  fetch_method: recipe
   macromicro:
     chart_id: '133274'
     series_index: 0
     page_url: https://sc.macromicro.me/charts/133274/China-Total-Social-Financing-amp-M2-M1-amp-10Year-Yield
-  note: 追踪口径＝社会融资规模**存量同比%**（下游 m_regime_read/regime_eval_log/00_primer 一律读"社融存量增速~7.8%"，绝对存量余额无人消费且无免费可脚本源）。经
-    MacroMicro 图 133274 取数——series_index=0=社融存量同比(%)，idx1=M2-M1 同比(倒置)，idx2=中国10Y收益率（series
-    漂移时据此排查）。MM 为商业镜像源、低频自用，已知 ToS 灰区（同 OMO 图53839/JPY-OIS 图95219 先例）。
+  note: 追踪口径＝社会融资规模**存量同比%**。源=PBoC 调查统计司「金融统计数据报告」月报正文首段（"一、社会融资规模存量同比增长X%"）。原源 MacroMicro
+    图 133274 于 2026-10-31 起全站 Cloudflare 403，改直连 PBoC 官方。
   observed:
     value: 7.2
-    as_of: '2026-08-01'
+    as_of: '2026-11-13'
     evidence: https://sc.macromicro.me/charts/133274/China-Total-Social-Financing-amp-M2-M1-amp-10Year-Yield
     acq_note: MacroMicro 图 133274 series0＝社融存量同比（口径由"存量余额456.89万亿"修正为下游真正消费的存量同比%）
-    checked_at: '2026-09-16T22:03:18.831258+00:00'
+    checked_at: '2026-11-26T23:09:33.417836+00:00'
     streak: 0
     prev_value: 7.2
-    fetch_error:
-      msg: MacroMicro 页面未找到 data-stk token（站点结构可能变更）
-      at: '2026-09-22T22:05:46.501361+00:00'
   family: 中国货币·流动性
   gloss:
     define: 社会融资规模存量同比增速（人行月度，实体融资总量总闸）
     read: 信用扩张/收缩的总量信号
     use: 同比回升/超预期=信用扩张利好风险；回落=信用收缩压增长
+  fetch_recipe:
+    kind: html_list
+    list_url: https://www.pbc.gov.cn/diaochatongjisi/116219/116225/index.html
+    headers:
+      User-Agent: Mozilla/5.0
+    parse:
+      list_item_regex: href=["']([^"']*?/index\.html?)["'][^>]*>\s*([^<]{2,60}?)\s*</a>
+      title_match_regex: 金融统计数据报告
+      detail_url_template: https://www.pbc.gov.cn{id}
+      value_regex: 社会融资规模存量[^。]{0,40}?同比增长\s*([\d.]+)\s*%
+      date_regex: createDate"\s+content="(\d{4}-\d{2}-\d{2})
 - name: M1/M2/剪刀差
   tier: A
   cadence_type: event
@@ -2927,11 +2945,11 @@ inputs:
   observed:
     acq_note: akshare macro_china_money_supply，value=M2 同比增长；剪刀差(M1−M2)需双列派生，暂存 M2
       同比。
-    value: 7.5
-    as_of: 2026-08
-    checked_at: '2026-09-22T22:04:52.637468+00:00'
+    value: 7.1
+    as_of: 2026-10
+    checked_at: '2026-11-26T22:26:28.636135+00:00'
     streak: 0
-    prev_value: 7.5
+    prev_value: 7.1
   family: 中国货币·流动性
   gloss:
     define: M1 与 M2 同比及其差（人行月度）
@@ -2971,7 +2989,7 @@ inputs:
   observed:
     value: -1.8500370005641809
     as_of: 2026-04
-    checked_at: '2026-09-22T22:06:42.942249+00:00'
+    checked_at: '2026-11-26T23:09:17.953135+00:00'
     streak: 0
     prev_value: -1.8500370005641809
 - name: 贷款增速
@@ -3013,11 +3031,11 @@ inputs:
     enabled: true
   fred_series_id: DEXCHUS
   observed:
-    value: 6.6975
-    as_of: '2026-09-18'
-    checked_at: '2026-09-22T22:04:41.817357+00:00'
+    value: 6.677
+    as_of: '2026-11-20'
+    checked_at: '2026-11-26T22:26:23.281206+00:00'
     streak: 0
-    prev_value: 6.6975
+    prev_value: 6.677
   authority: official
   availability: scripted
   source_url: https://fred.stlouisfed.org/series/DEXCHUS
@@ -3066,11 +3084,11 @@ inputs:
     read: PBoC 对汇率的政策意图直接表达；被管理的价格、是锚不是市场出清价
     use: 数字变大=中间价引导贬值；偏强(低)设定=稳汇率信号
   observed:
-    value: 6.7459
-    as_of: 2026-09-22 9:15
-    checked_at: '2026-09-22T22:06:58.086064+00:00'
+    value: 6.7096
+    as_of: 2026-11-26 9:15
+    checked_at: '2026-11-26T23:09:33.581924+00:00'
     streak: 0
-    prev_value: 6.7487
+    prev_value: 6.7088
 - name: 中间价偏离(逆周期因子代理)
   tier: A
   cadence_type: series
@@ -3105,10 +3123,10 @@ inputs:
     read: 负=中间价偏强/对抗贬值；正=中间价偏弱/对抗升值
     use: 绝对值走阔=PBoC 管理意图增强、稳汇率发力；符号给方向
   observed:
-    value: 0.045399999999999885
-    checked_at: '2026-09-22T22:07:00.373392+00:00'
-    streak: 67
-    prev_value: 0.05340000000000078
+    value: 0.04870000000000019
+    checked_at: '2026-11-26T23:09:35.222220+00:00'
+    streak: 138
+    prev_value: 0.04070000000000018
 - name: USDCNH(离岸即期)
   tier: B
   cadence_type: series
@@ -3136,11 +3154,11 @@ inputs:
       date_regex: fx_susdcnh="[^"]*?(\d{4}-\d{2}-\d{2})";
   source_url: https://finance.sina.com.cn/money/forex/hq/USDCNH.shtml
   observed:
-    value: 6.6978
-    as_of: '2026-09-23'
-    checked_at: '2026-09-22T22:06:58.247150+00:00'
+    value: 6.6602
+    as_of: '2026-11-27'
+    checked_at: '2026-11-26T23:09:33.774932+00:00'
     streak: 0
-    prev_value: 6.6931
+    prev_value: 6.6669
   family: 汇率·跨境套利
   gloss:
     define: 离岸人民币兑美元即期汇率
@@ -3173,11 +3191,11 @@ inputs:
       date_regex: fx_susdcny="[^"]*?(\d{4}-\d{2}-\d{2})";
   source_url: https://finance.sina.com.cn/money/forex/hq/USDCNY.shtml
   observed:
-    value: 6.7005
-    as_of: '2026-09-23'
-    checked_at: '2026-09-22T22:06:58.419636+00:00'
+    value: 6.6609
+    as_of: '2026-11-27'
+    checked_at: '2026-11-26T23:09:33.932602+00:00'
     streak: 0
-    prev_value: 6.6953
+    prev_value: 6.6681
   family: 汇率·跨境套利
   gloss:
     define: 在岸人民币兑美元即期成交价
@@ -3211,10 +3229,10 @@ inputs:
     - USDCNH(离岸即期)
     - USDCNY(在岸即期)
   observed:
-    value: -0.0026999999999999247
-    checked_at: '2026-09-22T22:07:00.493849+00:00'
+    value: -0.000700000000000145
+    checked_at: '2026-11-26T23:09:35.331051+00:00'
     streak: 0
-    prev_value: -0.0021999999999993136
+    prev_value: -0.0011999999999998678
   family: 汇率·跨境套利
   gloss:
     define: 离岸减在岸人民币汇率价差（同源日频）
@@ -3266,7 +3284,7 @@ inputs:
   observed:
     value: 3482385.620113452
     as_of: '2026-06-01'
-    checked_at: '2026-09-22T22:04:43.945264+00:00'
+    checked_at: '2026-11-26T22:26:23.865472+00:00'
     streak: 0
     prev_value: 3482385.620113452
   family: 汇率·跨境套利
@@ -3300,10 +3318,10 @@ inputs:
   note: 派生=中国 10Y(eastmoney recipe)−美国 10Y(2Y/10Y/30Y 国债 的 DGS10)。两腿落盘后在 recipe 抓取末段算。中国腿已有源
     → 转 scripted 派生。
   observed:
-    value: -3.2809
-    checked_at: '2026-09-22T22:07:00.630053+00:00'
+    value: -3.3188000000000004
+    checked_at: '2026-11-26T23:09:35.439379+00:00'
     streak: 0
-    prev_value: -3.3270999999999997
+    prev_value: -3.3186
   family: 汇率·跨境套利
   gloss:
     define: 中国 10Y 减美国 10Y 国债收益率（派生）
@@ -3351,34 +3369,40 @@ inputs:
     enabled: true
   authority: primary
   availability: scripted
-  source_url: https://www.hkex.com.hk/Mutual-Market/Stock-Connect?sc_lang=en
-  fetch_method: macromicro
+  source_url: https://data.eastmoney.com/hsgt/index.html
+  fetch_method: recipe
   macromicro:
     chart_id: '15249'
     series_index: 0
     page_url: https://sc.macromicro.me/charts/15249/cn-northbound-funds-and-sse-composite-index
-  note: 口径＝北向**成交额（成交活跃度，日频）**，非净流入方向。①北向**净买/卖（日频净额、历史累计）自约 2026-04-08 在原生源冻结、停发**——eastmoney
-    实时 dayNetAmtIn=0、RPT_MUTUAL_DEAL_HISTORY 北向 NET_DEAL_AMT=null/HOLD_MARKET_CAP=0、kamt.kline
-    累计 s2n 末次变化 2026-04-08 后恒定；akshare stock_hsgt_hist_em/hold_stock 北向亦全 NaN/报错。净流入无任何免费可脚本源可再刷新。②故口径改追踪
-    MacroMicro 图 15249 idx0=北向成交额（零负值=非方向、2017 起日频、鲜）；idx1=上证综指（series 漂移时据此排查）。MM
-    为商业镜像源、低频自用，已知 ToS 灰区（同 TSF 图133274 / OMO 图53839 / JPY-OIS 图95219 先例）。下游 m_regime_read/regime_eval_log
-    旧文案「北向~10998 创纪录净流入」属旧净流入口径，待下次合成/监控由 LLM 据本口径重写。
+  note: 口径＝北向**成交额（成交活跃度，日频，单位百万元）**，非净流入方向。MUTUAL_TYPE=005 即沪深股通合计成交额。原源 MacroMicro
+    图 15249 已 403，改东财 datacenter。
   observed:
     acq_note: 口径由「累计净买入 10998（已冻结的旧净流入口径）」修正为下游可持续消费的「北向成交额（活跃度）」，经 MacroMicro 图 15249
       series0 取数（单位以源为准）。value/as_of 由脚本实拉回填。
-    value: 264238.52
-    as_of: '2026-09-16'
-    checked_at: '2026-09-16T22:03:19.991622+00:00'
+    value: 207668.64
+    as_of: '2026-11-26'
+    checked_at: '2026-11-26T23:09:34.218039+00:00'
     streak: 0
-    prev_value: 229704.69
-    fetch_error:
-      msg: MacroMicro 页面未找到 data-stk token（站点结构可能变更）
-      at: '2026-09-22T22:06:02.859804+00:00'
+    prev_value: 219558.07
   family: 汇率·跨境套利
   gloss:
     define: 经陆股通的北向**成交额**（活跃度，日频）——净买/卖方向自约 2026-04 停发，改追踪成交额
     read: 外资参与 A 股的换手强度（非净买/净卖方向信号）
     use: 放量=外资参与活跃（方向须结合价格/CNH/结售汇等脚投票判）；缩量=参与度降
+  fetch_recipe:
+    kind: json_scan
+    url: https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_MUTUAL_DEAL_HISTORY&columns=ALL&pageSize=30&sortColumns=TRADE_DATE&sortTypes=-1
+    parse:
+      list_path:
+      - result
+      - data
+      match_field: MUTUAL_TYPE
+      match_regex: ^005$
+      value_field: DEAL_AMT
+      value_regex: ([\d.]+)
+      date_field: TRADE_DATE
+      date_regex: (\d{4}-\d{2}-\d{2})
 - name: 南向港股通
   tier: A
   cadence_type: series
@@ -3407,11 +3431,11 @@ inputs:
     agg: sum
   observed:
     acq_note: akshare stock_hsgt_fund_flow_summary_em，南向(港股通沪+深)成交净买额求和（日，亿元）。注：北向自2024停发、不可用。
-    value: 126.90632499999998
-    as_of: '2026-09-22'
-    checked_at: '2026-09-22T22:04:52.860034+00:00'
+    value: -213.508663
+    as_of: '2026-11-26'
+    checked_at: '2026-11-26T22:26:28.865398+00:00'
     streak: 0
-    prev_value: 40.738337
+    prev_value: 64.343335
   family: 汇率·跨境套利
   gloss:
     define: 经港股通南下配置港股的境内资金（日频）
@@ -3619,35 +3643,32 @@ inputs:
     enabled: true
   authority: secondary
   availability: scripted
-  note: 值=35城新房网签面积『周环比%』(非水平/非同比;增加+减少-)。单周噪声大(假期/低基数,如第19周-7.11% 致第20周+24.98%多为填坑),宏观上低权重:只看多周方向与政策宽松后的拐头,勿据单周下判;regime
-    更宜用同比/趋势(本免费源仅给环比%,同比需进正文两跳或付费源)。底层35城成交本身领先统计局月度销售2-3周、是房地产→居民中长贷/社融的nowcast。
-    取数:原中房网(fangchan.com)datalist.json 周报自2026-05-21(第20周)后停止转载(2026-07-27 确认,68天无更新,历史最长间隔仅54天/春节),已停更;
-    克而瑞本报告仍在持续更(2026-07-22/第28周口径已从"典型城市/30城"切到"35城"),改从好房点评网(haofangdp.com)两跳抓:先列表页
-    (currentCate=1574)按标题匹配取最新一条市场周报的 itemId,再拼详情页 URL 抓正文取「环比上周增加/减少X%」,日期取详情页 ld+json
-    里的 datePublished(html_list kind)。真·日度30城系仍需Wind/中指/iFinD token,免费源只有这个周频替代。
+  note: 值=35城新房网签面积『周环比%』(非水平/非同比;增加+减少-)。单周噪声大(假期/低基数),宏观上低权重:只看多周方向与政策宽松后的拐头,勿据单周下判。底层35城成交领先统计局月度销售2-3周,是房地产→居民中长贷/社融的
+    nowcast。取数(2026-11-01 修):走中房网 crawler API news.fangchan.com/api/datalist.json?subcolumn=市场报告（JSON，中文
+    unicode 转义）→ 正则挑最新「市场周报 | 35城…」条目的 url + 拼详情页 → 正文取「环比减少/增加 X%」。**勘误**：note 旧版称中房网自
+    2026-05-21 停更、改走 haofangdp——实测中房网仍在持续发克而瑞周报（最新 42 周 2026-10-29），haofangdp 站已无该口径文章。故回退中房网，haofangdp
+    仅备。
   fetch_method: recipe
   fetch_recipe:
     kind: html_list
-    list_url: https://www.haofangdp.com/fjdpwh/newslist?currentCate=1574&page=1
+    list_url: http://news.fangchan.com/api/datalist.json?subcolumn=%E5%B8%82%E5%9C%BA%E6%8A%A5%E5%91%8A
     headers:
-      User-Agent: Mozilla/5.0
+      User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
     parse:
-      list_item_regex: itemId=(\d+)"[^>]*>.*?alt="([^"]*)"
-      title_match_regex: 市场周报.*成交面积环比
-      detail_url_template: https://www.haofangdp.com/fjdpwh/newslist/reviewconsultation?itemId={id}
-      value_regex: 环比上周(?:增加|减少)\s*([0-9.]+)\s*%
+      list_item_regex: '"(?=[^}]*?"url":\s*"([^"]+)")[^}]*?"title":\s*"([^"]*\\u5e02\\u573a\\u5468\\u62a5[^"]*)"'
+      title_match_regex: \\u5e02\\u573a\\u5468\\u62a5
+      detail_url_template: '{id}'
+      value_regex: 环比(?:增加|减少)\s*([\d.]+)\s*%
       sign_negative_regex: 减少
-      date_regex: datePublished":"(\d{4}-\d{2}-\d{2})
-  source_url: https://www.haofangdp.com/fjdpwh/newslist?currentCate=1574&page=1
+      date_regex: 发布时间:\s*(?:</em>\s*<span>)?\s*(\d{4}-\d{2}-\d{2})
+  source_url: http://www.fangchan.com/data/13/
   observed:
-    value: -2.8
-    as_of: '2026-07-22'
-    checked_at: '2026-07-29T22:05:29.903038+00:00'
+    value: -8.0
+    as_of: '2026-11-25'
+    checked_at: '2026-11-26T23:09:34.785060+00:00'
     streak: 0
-    prev_value: -2.8
-    fetch_error:
-      msg: 'recipe 解析未取到值（源结构可能变更）: '
-      at: '2026-09-22T22:06:59.926844+00:00'
+    prev_value: -8.0
   family: 中国增长·外需
   gloss:
     define: 35 个城市新房网签面积（周环比%；原"典型城市/30城"口径，2026年7月起克而瑞切至"35城"，序列延续）
@@ -3700,11 +3721,11 @@ inputs:
     agg: mean
   observed:
     acq_note: akshare macro_china_new_house_price，70城新建商品住宅价格指数-环比的城市均值（100=持平，月）。
-    value: 100.1
-    as_of: '2026-08-01'
-    checked_at: '2026-09-22T22:04:53.212675+00:00'
+    value: 100.05000000000001
+    as_of: '2026-10-01'
+    checked_at: '2026-11-26T22:26:29.260284+00:00'
     streak: 0
-    prev_value: 100.1
+    prev_value: 100.05000000000001
   family: 中国增长·外需
   gloss:
     define: 国家统计局 70 个大中城市住宅价格指数（月度）
@@ -3861,12 +3882,14 @@ inputs:
   source_url: https://ustr.gov/about-us/policy-offices/press-office/press-releases
   observed:
     next_due: '2026-07-01'
-    evidence: USTR 2026-06-02 U.S.-China Board of Trade 征求意见 + 2026-05-18 访华历史性协议；project44
-      双边税率均回落至10%基线
-    acq_note: 关税双边降至10%、Section301海事调查暂停1年、178项技术转移豁免延至2026-11、设立Board of Trade →
-      关税/贸易维度明显缓和(de-escalation)，对fx偏支撑、对liquidity尾部风险下降。台海/科技管制/制裁不在缓存、本轮无信息，为贸易读数非完整地缘读数。
-    checked_at: '2026-06-11T09:00:26.178005+00:00'
-    as_of: '2026-06-02'
+    evidence: https://ustr.gov/about/policy-offices/press-office/press-releases/2026/september/ambassador-greer-issues-statement-announcement-recommendations-us-china-board-trade
+      — 中美贸易委员会(U.S.-China Board of Trade)在「30-for-30」框架下各自推荐约 300 亿美元非敏感商品，未来可适用更优惠关税待遇；Greer
+      称此举为约 30% 美国对华出口打开市场准入。另：project44 tracker 返回 403 Forbidden，税率行未取到。
+    acq_note: 缓存中 project44 聚合源 403 无数据；仅 USTR 一条官方新闻稿可用。该稿为实质性缓和动作（关税减让进入推荐清单阶段），但措辞为「could
+      benefit in the future」，尚未落地实施，且中方反制、科技管制/实体清单等广义地缘维度缓存未覆盖，故取「偏缓」而非「缓和」；因缺数值，value
+      置 null。
+    checked_at: '2026-11-01T05:45:25.793263+00:00'
+    as_of: '2026-09-27'
     stance: 缓和
   text_fetch: china_us
   local_cache_path: topics/global-macro-rates-liquidity/inbox/china_us_tariff_latest.md
@@ -3899,14 +3922,22 @@ inputs:
   local_cache_path: topics/global-macro-rates-liquidity/inbox/hfcaa_latest.md
   observed:
     next_due: '2026-07-01'
-    as_of: '2026-06-10'
+    as_of: '2022-12-29'
     evidence: https://www.sec.gov/rules-regulations/holding-foreign-companies-accountable-act
-      (via Tavily extract); PCAOB vacated determinations 2022-12-15
-    acq_note: SEC HFCAA 页面确认：Provisional list 无任何发行人；2022 年 PCAOB 撤销对中国大陆/香港的检查无法确定，故当前无发行人面临交易禁令或退市风险。无具体退市数值可取（为制度性为零，非取数失败）。脚本派生：临时清单空、最终清单174家但
-      current trading prohibition 全 Not applicable、PCAOB 对华/港完全准入 → 退市监管处缓和端(de-escalation)，对中概股/离岸资金偏支撑。升级触发=临时清单非空或任一行禁令生效或
-      PCAOB 出新认定。
+      — 『On December 15, 2022, the PCAOB vacated its 2021 determinations…』/『until
+      such time as the PCAOB issues any new determination, there are no issuers at
+      risk of having their securities subject to a trading prohibition under the HFCAA』；Trading
+      Prohibition Update 日期 December 29, 2022；本地缓存 hfcaa_latest.md 摘要：临时清单（Provisional）为空，最终清单（Conclusive）174
+      家历史名册，全部 current trading prohibition = Not applicable
+    acq_note: 读本地缓存 /prism/topics/global-macro-rates-liquidity/inbox/hfcaa_latest.md
+      判读：临时清单为空 = 前沿点名信号熄灭；174 家均无生效交易禁令 = 退市风险未重启，维持『制度性为零』；PCAOB 2021 年对华/港『无法完全检查』认定已于
+      2022-12-15 撤销且未出新认定，方向为对抗降温，故 geo_escalation 判『缓和』。该条属定性输入，按约定 value 恒为 null；as_of
+      取源页最后一次实质更新日 2022-12-29（本地缓存未记录抓取时间戳，若追踪表要求抓取日需调用方另填）。缓存中 PCAOB 认定页本次未取到，仅 SEC
+      单源落地，但 SEC 正文已直接复述 PCAOB 撤销事实，结论不受影响。可脚本化：SEC 该页两张表（Provisional/Conclusive +
+      交易禁令列）结构稳定，可写 recipe 抓取并按『临时清单非空或任一行禁令生效』派生态势；PCAOB 认定页需另一条抓取腿。因本条为 value=null
+      的定性判读，按规则 scriptable=false。
     stance: 缓和
-    checked_at: '2026-06-10T04:45:38.824243+00:00'
+    checked_at: '2026-11-01T05:45:40.477919+00:00'
   note: 事件型,无可解析数值;已转取文通道(text_fetch=hfcaa,2026-06-11)——脚本零LLM下 SEC 临时/最终清单+交易禁令状态
     及 PCAOB 对华/港认定叙述存本地缓存,LLM 读本地判退市风险升降(stance_scale=geo_escalation,缓和↔升级),不再每轮 live
     检索。
@@ -3986,10 +4017,13 @@ inputs:
   source_url: https://www.gov.cn/
   observed:
     stance: 偏松
-    evidence: https://english.www.gov.cn/news/ — 缓存文件内无新 readout
-    acq_note: 缓存文件 politburo_npc_latest.md 内无可取数据：本轮 feed 窗口无新政治局经济会议 readout，需等下次会议自动补抓
+    evidence: https://english.www.gov.cn/news/202610/30/content_WS6ae42759c6d00ca5f9a0df8f.html（政治局/要闻栏唯一命中，内容为二十届五中全会《关于坚持全面从严治党若干重大问题决议》起草说明）；NPC
+      政府工作报告栏：「（本 feed 无命中）」
+    acq_note: 缓存文件可用，但唯一命中是党务/全面从严治党决议解读，非经济政策信号；NPC 政策 feed 无命中，故无法据以判定 ease_tighten
+      立场，stance 留空不臆测。文件自带注记提示需在中文原文/中央经济工作会议全文上补判。
     fingerprint: 'polit:'
-    checked_at: '2026-06-11T10:16:02.553674+00:00'
+    checked_at: '2026-11-01T05:45:52.292261+00:00'
+    as_of: '2026-10-30'
   authority: official
   availability: llm
   text_fetch: politburo
@@ -4100,11 +4134,11 @@ inputs:
   state: 拆分自「结售汇 + 外汇占款 + 代客涉外收付」
   causal_sentence: 外汇占款=央行购汇投放的基础货币存量，其月度增减反映结售汇净额经央行的沉淀 → 经外汇供求与基础货币 → 驱动汇率与流动性。
   observed:
-    value: 217247.55
-    as_of: 2026-08
-    checked_at: '2026-09-22T22:04:55.637583+00:00'
+    value: 217216.39
+    as_of: 2026-10
+    checked_at: '2026-11-26T22:26:31.958878+00:00'
     streak: 0
-    prev_value: 217247.55
+    prev_value: 217216.39
   family: 汇率·跨境套利
   gloss:
     define: 央行购汇投放的基础货币存量（人行月度）
@@ -4133,11 +4167,11 @@ inputs:
   state: 拆分自「结售汇 + 外汇占款 + 代客涉外收付」
   causal_sentence: 银行结售汇差额=企业/居民经银行的净结汇（结汇−售汇）实际购售汇净额 → 直接计量境内外汇供求 → 驱动汇率。
   observed:
-    value: 484.8010999999999
-    as_of: 2026-08
-    checked_at: '2026-09-22T22:06:35.244569+00:00'
+    value: 549.9461999999999
+    as_of: 2026-10
+    checked_at: '2026-11-26T23:09:11.071251+00:00'
     streak: 0
-    prev_value: 484.8010999999999
+    prev_value: 549.9461999999999
   family: 汇率·跨境套利
   gloss:
     define: 银行代客及自身结汇减售汇的净额（外汇局月度）
@@ -4166,11 +4200,11 @@ inputs:
   state: 拆分自「结售汇 + 外汇占款 + 代客涉外收付」
   causal_sentence: 银行代客涉外收付差额=银行代客户的跨境收入−支出净额，计量实际跨境资金净流入流出 → 经外汇供求 → 驱动汇率。
   observed:
-    value: 623.5733078920975
-    as_of: 2026-08
-    checked_at: '2026-09-22T22:06:35.877845+00:00'
+    value: 769.0620162910009
+    as_of: 2026-10
+    checked_at: '2026-11-26T23:09:12.315212+00:00'
     streak: 0
-    prev_value: 623.5733078920975
+    prev_value: 769.0620162910009
   family: 汇率·跨境套利
   gloss:
     define: 银行代客户跨境收入减支出净额（外汇局月度）
@@ -4200,11 +4234,11 @@ inputs:
     read: 市场认为下次会议后政策利率落在哪
     use: 与当前利率比＝下次会议的方向与幅度定价
   observed:
-    value: 4.02
-    as_of: '2026-09-22'
-    checked_at: '2026-09-22T22:06:40.422432+00:00'
+    value: 4.15
+    as_of: '2026-11-26'
+    checked_at: '2026-11-26T23:09:15.355854+00:00'
     streak: 0
-    prev_value: 4.02
+    prev_value: 4.14
   family: 货币政策
 - tier: B
   cadence_type: series
@@ -4231,8 +4265,8 @@ inputs:
     use: 概率骤升=宽松预期升温；与实际点阵/数据背离时是预期差交易点
   observed:
     value: 0.0
-    as_of: '2026-09-22'
-    checked_at: '2026-09-22T22:06:40.545209+00:00'
+    as_of: '2026-11-26'
+    checked_at: '2026-11-26T23:09:15.481828+00:00'
     streak: 0
     prev_value: 0.0
   family: 货币政策
@@ -4260,9 +4294,9 @@ inputs:
     read: 市场总共给今年押了几次降息
     use: 前瞻宽松总量；转负=市场计价净加息，higher-for-longer 的硬证据
   observed:
-    value: -2.4
-    as_of: '2026-09-22'
-    checked_at: '2026-09-22T22:06:40.649288+00:00'
+    value: -2.1
+    as_of: '2026-11-26'
+    checked_at: '2026-11-26T23:09:15.589470+00:00'
     streak: 0
-    prev_value: -2.4
+    prev_value: -2.06
   family: 货币政策

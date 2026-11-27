@@ -3,7 +3,7 @@ display_name: 'PDD Holdings (拼多多, NASDAQ: PDD)'
 type: company
 created: '2026-06-05T09:28:35.809425+00:00'
 status: active
-stage: done
+stage: 05-critic-review
 canonical: true
 parent_topic: null
 monitoring_tier: dormant
@@ -52,60 +52,60 @@ outputs_state:
     last_error: null
     critic_passed: true
   c_investment_case:
-    version: 2
-    last_updated: '2026-06-05T14:47:05.573967+00:00'
+    version: 3
+    last_updated: '2026-11-20T01:21:05.124465+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
     - mat-0819c0
     - mat-24c21f
+    - mat-2e5150
     - mat-2efcec
     - mat-413cbf
-    - mat-45348a
+    - mat-4fcfa2
     - mat-5c28aa
     - mat-71d11f
     - mat-831b98
     - mat-89ceb2
-    - mat-8efd53
+    - mat-8f3191
     - mat-98af66
     - mat-e53070
     - mat-ec51dd
     - mat-f5c8be
     last_error: null
   07_decision_kit:
-    version: 2
-    last_updated: '2026-06-05T14:47:05.592892+00:00'
+    version: 3
+    last_updated: '2026-11-20T01:21:05.147682+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
     - mat-0819c0
     - mat-24c21f
+    - mat-2e5150
     - mat-2efcec
     - mat-413cbf
-    - mat-45348a
+    - mat-4fcfa2
     - mat-5c28aa
     - mat-71d11f
     - mat-831b98
     - mat-89ceb2
-    - mat-8efd53
+    - mat-8f3191
     - mat-98af66
     - mat-e53070
     - mat-ec51dd
     - mat-f5c8be
     last_error: null
   08_living_feed:
-    version: 5
-    last_updated: '2026-07-15T13:22:45.169930+00:00'
+    version: 6
+    last_updated: '2026-11-20T01:21:05.158358+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids: null
     last_error: null
 parent_materials: []
 next_actions:
-- EU de-minimis 取消(2026-07-01 €3/件生效)经核查=thesis_v2 已price-in(mat-413cbf),决策环不改;已记
-  living_feed v5
-- 活命门转向 K2:Temu 减亏式 vs 失血式收缩。验证窗口=2026-08 Q2季报(集团营业利润是否维持两位数+毛利率企稳)
-- 若需正式重评 thesis,在对话发起「评审 pinduoduo」跑交互式 05-critic-review
+- case v3 已完成(chain-critic 两轮)；可说「评审 pinduoduo」跑 05 对抗式重审(重点盯留存FCF半折这一方法改动)
+- 下一验证窗:Temu 11-12月MAU(约2027-01)+Q4季报(约2027-03,K1/K1b与补仓开关)
 user_todos:
 - task: PDD 历次财报收入/利润国内 vs Temu 归因拆解 + take-rate 走势（命门1：利润下行性质）
   priority: P0
@@ -297,8 +297,8 @@ critic:
   thesis_version: 2
   next_stage: done
 decomposition:
-  current_version: 2
-  last_updated: '2026-06-05T14:47:05.645176+00:00'
+  current_version: 3
+  last_updated: '2026-11-20T01:21:05.194640+00:00'
   history:
   - version: 0
     stage_set_at: 00-research-pending
@@ -320,9 +320,15 @@ decomposition:
     convergence_status: capped
     changelog: '命门1 中高→高(致命一击逐行证伪+毛利率/份额残核耦合K5); 命门2 语义重判 免费期权→后de-minimis模糊拖累; 命门3
       维持收敛+新增可分配折价用途; primer #2/#3 背景一手度补强; 整体仍capped(命门2一手不可证)。'
+  - version: 3
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-11-20T01:21:05.194652+00:00'
+    summary: 命门1=利润性质(高,三季证实;新残核=费用节奏); 命门2=Temu(收缩腿中/失血腿低,capped); 命门3=资本配置(已解偏空,加深:重资产化)
+    convergence_status: capped
+    changelog: 命门1残核由毛利率/份额换为费用节奏;命门2收缩坐实失血未现;命门3加深(PPE 1.3→6.4bn);整体仍capped
 thesis:
-  current_version: 2
-  last_updated: '2026-06-05T14:47:05.604794+00:00'
+  current_version: 3
+  last_updated: '2026-11-20T01:21:05.166897+00:00'
   history:
   - version: 0
     stage_set_at: 01-roadmap-pending
@@ -337,4 +343,31 @@ thesis:
     stage_set_at: 04-post-synthesis
     set_at: '2026-06-05T14:47:05.604810+00:00'
     summary: 温和偏多深度价值仓(强度5.5,EV+12%)：driver A 经Q1'26逐行证实(营业利润+22%是营销零增长的真实经营杠杆,反方"会计腾挪"致命一击被证伪);但Temu从免费期权降级为后de-minimis模糊拖累、扣现金4x→可分配口径5-6x、EV尾部按Wish/阿里先例上调→标准偏下档非重仓。
-suggested_drilldowns: []
+  - version: 3
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-11-20T01:21:05.166901+00:00'
+    summary: 温和偏多深度价值仓(强度6.0,EV+10.8%/年化+5.0%刚过现金门槛)：营业利润三季连增+毛利率连升+广告+12%解除v2残核;但Q3利润增量82%靠砍销售费用、收入零增长、Temu收缩坐实、零回报+资本强度抬头→标准偏下档分两步建(现价1.5%,Q4验证后2.5%),≤$75加仓。
+suggested_drilldowns:
+- question: Temu单位经济:EU本地仓化后交易服务能否止跌、Temu是否亏损扩大
+  rationale: ''
+  source: critic_weak_k
+  related: []
+  priority: P1
+  status: open
+  suggested_at: '2026-11-20T01:21:05.200033+00:00'
+- question: Q1/Q2其他损失(-9.4bn)构成与是否经常性
+  rationale: ''
+  source: critic_weak_k
+  related: []
+  priority: P1
+  status: open
+  suggested_at: '2026-11-20T01:21:05.200033+00:00'
+stage_history:
+- stage: 05-critic-review
+  entered_at: '2026-11-20T01:21:05.235797+00:00'
+  exited_at: null
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 1
+    empty_pending_decision: 0

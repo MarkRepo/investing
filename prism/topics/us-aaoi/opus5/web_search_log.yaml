@@ -320,3 +320,27 @@ entries:
   n_mid: 1
   n_low: 0
   disposition: registered
+- searched_at: '2026-11-20T00:57:21.361648+00:00'
+  query: critic 缺口 K12：同业前瞻PE横截面 + 11/18-11/19 收盘价核实
+  triggered_by: 05-critic
+  n_results: 5
+  n_high: 0
+  n_mid: 0
+  n_low: 5
+  disposition: registered
+- searched_at: '2026-11-20T00:57:40.540614+00:00'
+  query: AAOI 11-18 / 11-19 收盘价核实（critic 重锚）
+  triggered_by: 05-critic
+  n_results: 2
+  n_high: 2
+  n_mid: 0
+  n_low: 0
+  disposition: registered
+- searched_at: '2026-11-20T05:14:34.387082+00:00'
+  query: 05-critic 兜底：AAOI Q3 电话会 —— opex 指引/口径、LTA 定价、Q4 指引
+  triggered_by: 05-critic
+  n_results: 3
+  n_high: 3
+  n_mid: 0
+  n_low: 0
+  disposition: registered

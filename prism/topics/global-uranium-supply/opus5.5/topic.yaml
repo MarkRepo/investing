@@ -1,0 +1,255 @@
+slug: global-uranium-supply
+display_name: 全球铀与核燃料链 (Uranium & Nuclear Fuel, GLOBAL)
+type: industry
+created: '2026-11-01T13:05:22.696629+00:00'
+status: active
+stage: 01-roadmap-pending
+canonical: true
+parent_topic: null
+monitoring_tier: dormant
+concepts: []
+scope:
+  geo: GLOBAL
+  question: 全球铀与核燃料链（天然铀矿/转化浓缩/SMR/核电运营），deep，可交易口径限美股+A股（港股不可买）。赌注：利润池先落在「有产能的美股小中市值铀矿开发商/生产商」与「西方转化浓缩瓶颈」，而非无收入的SMR；当前长协价18年高位而铀股一年-38%的背离，是流动性/加息驱动的错杀而非基本面转差——共识分歧在于：市场担心签约量连续低于替代水平说明需求是假的，我押公用事业库存覆盖下降迟早逼出补库。雷达
+    2026-11-01 月扫立项（radar slug us-nuclear-uranium，总分19/30）。
+  depth: deep
+  terminal: 把资本/注意力分配给哪几个细分 arena（深挖/观察/淘汰三档分流）
+  short_name: 铀
+  search_terms:
+  - 铀长协价
+  - 铀矿股
+  - 铀转化浓缩
+  - nuclear fuel
+outputs_state: {}
+parent_materials: []
+next_actions:
+- 00 产即收完成：P0 全抓、P1 补抓；剩 empty 待 01 续抓
+- 运行 workflow 01-gather：制定路线图 + 自动收料
+user_todos:
+- task: Cameco/UxC/TradeTech 月末长协价与现货价序列（2024-2026 逐月）+ 2026Q4 最新读数
+  priority: P0
+  info_tier: public
+  addresses:
+  - K1
+  - K2
+  source_hint: cameco.com/invest/markets/uranium-price；uxc.com；TradeTech
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-2156b2
+  - mat-5492fc
+  - mat-83b19f
+  - mat-d749f4
+  last_fetch_note: Cameco 价格表 + UxC/TradeTech 指标 + Crux 96.50 报道
+- task: 全球铀长协签约量：2025 全年、2026 H1、2026 Q3/Q4 季度值，及替代率口径对比
+  priority: P0
+  info_tier: half_public
+  addresses:
+  - K1
+  source_hint: Cameco 季度电话会、UxC、Sprott/TD Cowen 转引、Yellow Cake RNS
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-1a7749
+  - mat-3e9c41
+  - mat-85408e
+  - mat-fe884d
+  last_fetch_note: Oregon Group 31亿磅缺口 / Sprott 新签约周期 / Cameco Q3 / 三位数长协价
+- task: 美股四家在产/近产矿商（UEC/UUUU/DNN/URG）2026Q3 财报：产量、C1 成本、长协覆盖率、2027 指引、现金与摊薄
+  priority: P0
+  info_tier: public
+  addresses:
+  - K3
+  - K6
+  source_hint: SEC EDGAR 10-Q（fetch_report_prism）
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-5db179
+  - mat-661abe
+  - mat-8a111f
+  - mat-b79df7
+  - mat-f99a5f
+  - mat-ff800a
+  last_fetch_note: 6份10-Q/6-K：UEC/UUUU/DNN/URG/LEU/CCJ
+- task: Sprott Physical Uranium Trust 2026 年月度持仓与 ATM 发行记录
+  priority: P0
+  info_tier: public
+  addresses:
+  - K4
+  source_hint: sprott.com 官网月报、TSX 公告
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-169579
+  - mat-69b669
+  - mat-c9aec4
+  - mat-f02240
+  last_fetch_note: SPUT 官网/FAQ/ATM 公告/9月 fact sheet
+- task: 西方转化/浓缩产能：Converdyn、Urenco、Orano、Centrus 的扩产进度与 FID/DOE 合同
+  priority: P0
+  info_tier: half_public
+  addresses:
+  - K5
+  source_hint: DOE 公告、公司 IR、WNA 燃料循环报告
+  status: done
+  fetch_status: empty
+  fetch_attempts: 2
+  disposition: undecided
+  covered_by:
+  - mat-d11efd
+  - mat-fb2195
+  last_fetch_note: adapter 本轮仅 1 条命中（US fuel cycle 综述），Converdyn/Urenco/Orano 扩产 FID
+    无公开细项；01 续抓
+- task: 卖方一致预期与目标价：UEC/UUUU/DNN/URG/LEU/CCJ 的 2027E 收入与 EPS、目标价分布
+  priority: P0
+  info_tier: half_public
+  addresses:
+  - K6
+  source_hint: 一致预期走 serper/tavily 取真实 URL（同花顺F10/dfcfw/雅虎分析页），不用 WebSearch 散文
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-adf521
+  - mat-d11efd
+  last_fetch_note: UUUU vs LEU 对比 + Centrus 均值目标价；覆盖面不足，保留 pending
+- task: 历史镜鉴：2007-2011 铀泡沫与 2014-2016 崩塌的完整剧本（价格、签约、股价、融资摊薄）
+  priority: P1
+  info_tier: public
+  addresses:
+  - K2
+  source_hint: 历史研报、WNA 历史数据、矿业媒体回顾
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-7ec0a0
+  - mat-90c76a
+  last_fetch_note: deep-fetch 检索入库
+- task: A 股/港股铀资产：中国铀业 001280 招股书与上市后财报、中广核矿业 01164 包销结构
+  priority: P1
+  info_tier: half_public
+  addresses:
+  - K6
+  source_hint: cninfo 公告、港交所披露易
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-c10c54
+  - mat-ef885f
+  last_fetch_note: deep-fetch 检索入库
+- task: 行业价值链与利润池：采矿/转化/浓缩/燃料制造的毛利分布与定价机制
+  priority: P1
+  info_tier: half_public
+  addresses: []
+  source_hint: WNA、行业深度研报
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-320788
+  - mat-780eac
+  - mat-9ab781
+  - mat-f67ba7
+  last_fetch_note: Cameco supply&demand、WNA supply、uranium markets、全球核燃料库存
+- task: 核电需求侧：全球在建机组、延寿、SMR 订单与 AI 数据中心 PPA 清单（2026 年内）
+  priority: P1
+  info_tier: public
+  addresses:
+  - K1
+  source_hint: WNA Reactor Database、IAEA PRIS、公司公告
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-486448
+  - mat-4cd817
+  - mat-780eac
+  - mat-7d563a
+  - mat-c94d9d
+  - mat-ec08a4
+  last_fetch_note: 中国铀业上市/中广核矿业 2026 中报/Kazatomprom 2Q26/AI PPA
+- task: 管理层与资本配置史：各家矿商过去 5 年融资摊薄、并购与回购记录
+  priority: P1
+  info_tier: hard
+  addresses:
+  - K6
+  source_hint: SEC 10-K 与 proxy、历史增发公告
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-c8e84b
+  last_fetch_note: deep-fetch 检索入库
+- task: 公开无源确认：Kazatomprom 与 Cameco 的长协签约明细（非公开合同，只能拿聚合数据）
+  priority: P2
+  info_tier: hard
+  addresses:
+  - K1
+  source_hint: 公司 MD&A 聚合披露
+  status: pending
+  fetch_status: empty
+  fetch_attempts: 1
+  disposition: undecided
+  last_fetch_note: 本轮检索无有效独立源，01 续抓
+suggested_drilldowns: []
+monitoring:
+  enabled: false
+  cadence: daily
+critic: null
+decomposition:
+  current_version: 0
+  last_updated: '2026-11-01T13:21:26.594772+00:00'
+  history:
+  - version: 0
+    stage_set_at: 00-research-pending
+    set_at: '2026-11-01T13:21:26.594780+00:00'
+    summary: 命门1=长协价在极薄成交量上形成的卖方挂价(中低); 命门2=铀股背离是流动性错杀还是叙事转向SMR(中); 命门3=A股/港股定价机制抽掉弹性(中高)
+    convergence_status: open
+thesis:
+  current_version: 0
+  last_updated: '2026-11-01T13:21:26.587711+00:00'
+  history:
+  - version: 0
+    stage_set_at: 01-roadmap-pending
+    set_at: '2026-11-01T13:21:26.587878+00:00'
+    summary: 利润池先落到有产能的美股小中市值铀矿(2027前交付)与西方转化浓缩瓶颈，而非无收入SMR；长协96.5美元创新高而铀股-38%是加息+流动性错杀，非需求证伪。强度6/10
+    prescan_status: partial
+    prescan_failure_reason: prescan 校准率 94%（16/17，含 0 条已覆盖跳过），低于满分但高于失败阈值 50%
+stage_history:
+- stage: 01-roadmap-pending
+  entered_at: '2026-11-01T13:21:26.597911+00:00'
+  exited_at: null
+  gap_snapshot:
+    uncovered_ks:
+    - K1
+    - K2
+    - K3
+    - K4
+    - K5
+    - K6
+    uncovered_ring_inputs:
+    - value-chain-profit-pool
+    - industry-financial-arc
+    - leader-valuation-anchor
+    - migration-path-evidence
+    - arena-scoring-inputs
+    - industry-mirror
+    autofetch_debt: 0
+    empty_pending_decision: 0

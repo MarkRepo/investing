@@ -3,120 +3,193 @@ variant: opus4.8
 topic_type: company
 display_name: AppLovin (APP, NASDAQ)
 ticker: US_APP
-generated: 2026-07-27T00:00:00Z
-last_resynth: 2026-08-12T00:00:00Z
-data_freshness: "2026-08-12 (窄重合成:SEC结案+BofA降级+价$314;基线为Q2 2026财报盘后)"
-
+generated: '2026-11-25T17:09:00+08:00'
+last_resynth: '2026-11-25T00:00:00Z'
+data_freshness: 2026-11-24 (v8 Q3重合成+chain-critic口径修正:价$381.11(11/24 收盘,自10/30低点$228.5 +67%);Q3 2026 营收$2.185B(+55.5%,共识$2.07B)/净利$1.439B(+72%)/Adj EBITDA$1.842B(84.3%)/营业利润率78.2%/Q4指引$2.365-2.395B(+43~44%,共识$2.25B)+EBITDA$1.995-2.025B/回购410万股$1.4B+授权加$3.2B至$3.6B;10-Q每安装净收入+55%+安装量+2%(9M +68%/-7%);2027E EPS共识$19.66→$20.70/2028E $25.32;PT均值$458-460(range$345-625,0卖出);WACC 11.25→11.5(macro regime v5 美重启加息);【关键修正】12个月目标价从2027E EPS滚到2028E,EV -6.7%→+3.7%)
 buy_box:
-  strong_buy_max: 330
-  accumulate_min: 330
-  accumulate_max: 440
-  hold_min: 440
-  hold_max: 510
-  current_price: 314
-  price_as_of: "2026-08-12 (创新低$311,再-4%)"
-  current_zone: strong_buy
-  note: "<$280且无新kill=最强买入;$300为分岔判据(非机械止损):跌破时若伴新kill/基本面恶化→减仓,若单纯de-rate超调→加码;任何价位+新硬kill触发→减仓优先于价格;现价$314距$300仅~4.5%重点盯。【05-critic第3轮补·软触发】Q3温和miss+电商续零量化+增速掉向<35%三者同现(即使不触硬kill)=命门1软证伪→封首仓停加码,不接慢刀(堵'温和证伪却继续接刀'漏洞)"
-
+  strong_buy_max: 329
+  accumulate_min: 329
+  accumulate_max: 380
+  hold_min: 380
+  hold_max: 481
+  current_price: 381.11
+  price_as_of: 2026-11-24 收盘
+  current_zone: hold
+  note: 【v8+critic】框线锚EV加总$395.1与2028E EPS$25.32:$329=395.1/1.20(EV≥+20%)或13.0x×2028E,$380=395.1/1.04(年化≥4%跑赢现金,现金3.75-4.00%)或15.0x 2028E,$481=19x×25.32(base上沿),$557=22x×25.32(bull下沿)。⚠️现价$381.11恰在4%框$380上方0.3pp——门槛边缘,不是明显偏贵。无仓可建≤1%观察仓或等$380以下;有仓≤1.5%,$380以下加到2%;$329以下强买;$481以上减,$557+逢高减。框线比初稿上移15-40%,原因是初稿错把12个月目标乘在2027E上,已滚到2028E。下一个裁决点Q4财报2027-02-10
 position_framework:
-  position_tier: 标准
-  sizing_rationale: "【8/12窄重合成+05-critic第3轮】强度维持5.5不动:SEC结案(赔率轴+,监管尾部5%→3%)被BofA'gaming self-learning有机增长见顶'疑点(信心轴-)对冲,不因SEC上调强度;EV从首版+34%诚实下修至~+30%(中性,区间+20~+36%)——反方致命一击:EV最大杠杆'base倍数温和回归+29%CAGR'两乐观数此前未单独压测,现补敏感度:倍数永停20x则EV+26%,再叠增速掉向24%则+20%(仍正);好处落仓位(首仓2-2.5%)非托强度;命门1过度归因(强空11%)仍是主尾+BofA gaming引擎见顶+EV对base双假设敏感+beta2.53+macro再通胀熊陡→维持标准档非重仓"
-  initial_max_pct: 2.5
-  full_max_pct: 5.0
-  add_ladder_prices: [290]
+  position_tier: 试探
+  sizing_rationale: 【v8】两轴分开:信心轴4.0→5.0三命门同向改善(A3归因/A5监管/A6份额,Q3硬数据),赔率轴+22%→+3.7%(价$228.5→$381.11 +67%,2027E EPS仅上修5.3%)。EV+3.7%差0.3pp不够4%门槛,但也不是明显偏贵——现价15.1x 2028E,低于所有持有派目标价(除Wells $347)。P(亏损)43%(温空30%+归因10%+监管3%),P(腰斩)13%。bull右尾+59.5%
+  initial_max_pct: 1.0
+  full_max_pct: 3.0
+  add_ladder_prices:
+  - 380
+  - 350
+  - 329
   max_cluster_pct: 10
-
 valuation_models:
-  - name: reverse_dcf
-    label: "隐含反推/DCF (WACC 11%, 实际利率2.43)"
-    bull_fair_value: [640, 700]
-    base_fair_value: [470, 520]
-    bear_fair_value: [200, 240]
-  - name: forward_pe
-    label: "forward P/E × 前瞻EPS"
-    bull_fair_value: [630, 690]
-    base_fair_value: [460, 510]
-    bear_fair_value: [200, 230]
-  - name: ev_fcf
-    label: "EV / 前瞻FCF"
-    bull_fair_value: [520, 580]
-    base_fair_value: [370, 430]
-    bear_fair_value: [200, 230]
-
+- name: dcf
+  label: DCF (WACC 11.5%, 终值g 3.5%) — 今日值,非12个月目标
+  bull_fair_value:
+  - 470
+  - 510
+  base_fair_value:
+  - 403
+  - 417
+  bear_fair_value:
+  - 180
+  - 220
+- name: forward_pe
+  label: forward P/E × 2028E EPS $25.32 (12个月锚; base 18-19x)
+  bull_fair_value:
+  - 582
+  - 633
+  base_fair_value:
+  - 456
+  - 481
+  bear_fair_value:
+  - 150
+  - 195
+- name: ev_fcf
+  label: EV / 2028E FCF $8.4B (base 17-19x)
+  bull_fair_value:
+  - 515
+  - 591
+  base_fair_value:
+  - 431
+  - 478
+  bear_fair_value:
+  - 170
+  - 230
 kill_criteria:
-  - id: rev_growth_below_25
-    description: "广告平台营收同比增速跌破25%且下季指引下修 → 命门3破,目标价下修$300以下"
-    status: not_triggered
-    check_note: "Q2 +52.8%、Q3指引+47%——远高于25%,减速轨迹坐实但未破位"
-    check_at: "2026-Q3(~11月)"
-  - id: ecommerce_stall
-    description: "电商/consumer收入环比连续两季<10%增长 + 管理层弱化电商叙事 → 命门1证伪多头。【05-critic第2轮补】持续零量化披露本身按TTD/Criteo塌方前『叙事先变模糊』先例定为命门1领先负面信号:Q3(~11月)若仍零量化,视同本kill软触发→把强空-归因档从11%上调、首仓封顶不加"
-    status: unmeasurable
-    check_note: "Q2电商仍不单列无法测;管理层维持早期定性——已连续6季拒披露,零披露本身是命门1领先负面信号(非中性),权重逐季累积;Q3为硬裁决点。【05-critic第3轮·软触发】Q3'温和miss+电商续零量化+增速掉向<35%'三者同现(即使不触本kill的连续两季<10%硬线)=命门1软证伪→封首仓停加码(见buy_box.note)"
-    check_at: "2026-Q3"
-  - id: net_rev_per_install_negative
-    description: "每安装净收入增速转负 → 单价驱动逻辑破,量端萎缩(-18%)无对冲"
-    status: unmeasurable
-    check_note: "Q2未拆量价"
-    check_at: "2026-Q3"
-  - id: sec_enforcement_or_delisting
-    description: "SEC正式指控/和解金>营收5% 或 Apple/Google下架SDK → 命门2触发熊市"
-    status: not_triggered
-    check_note: "【2026-08-12 复核】SEC 自愿性问询已于 2026-08-05 电话会确认结案、无处罚(no recommended action, transcript 原文)→ 本 kill 最凶的 SEC/去平台化腿已清;残留仅私人证券集诉(5:25-cv-03438)+ Apple/Google SDK 政策。8/6 thesis_v2 漏记此利好,监管尾部权重应下修"
-    check_at: "2026"
-  - id: op_margin_below_65
-    description: "营业利润率跌破65% → 估值假设A4重置"
-    status: not_triggered
-    check_note: "Q2营业利润率77.7%(强);唯Adj EBITDA margin 83.9%低于指引84-85%低端=margin见顶"
-    check_at: "2026-Q3"
-  - id: price_stop_300
-    description: "跌破$300(熊市情景确认线)且无重大利好 → 减仓/重估"
-    status: near_trigger
-    check_note: "Q2盘后~$328,-22%后距确认线仅一步,重点盯"
-    check_at: "ongoing"
-
+- id: rev_growth_below_25
+  description: 广告平台营收同比增速跌破25%且下季指引下修 → 命门3破,目标价下修$300以下
+  status: pending
+  check_note: Q3 +55.5%(加速);Q4指引+43~44%;2027E共识+25.1%——2027年已无余量,贴线
+  check_at: '2027-02-10'
+- id: ecommerce_stall
+  description: 电商/consumer收入环比连续两季<10%增长 + 管理层弱化电商叙事 → 命门1证伪多头
+  status: partial_resolved
+  check_note: 【v8】consumer triple-digit同比+double-digit环比,Q3首次给出增速但绝对额仍不披露(连续7季)→转由kill#9跟踪单价动能
+  check_at: '2027-02-10'
+- id: net_rev_per_install_negative
+  description: 每安装净收入增速转负 → 单价驱动逻辑破
+  status: pending
+  check_note: Q3 10-Q:+55%,安装量+2%——远离阈值
+  check_at: '2027-02-10'
+- id: sec_enforcement_or_delisting
+  description: SEC正式指控/和解金>营收5% 或 Apple/Google下架SDK → 命门2触发熊市
+  status: pending
+  check_note: SEC 8/5结案;新增9/16证券集诉(模型改进节奏+ad-gen工具时间线,class period 2/12-8/5)+10/7派生诉讼+AI video工具诉讼,均民事且未计提损失;Q3数据削弱原告主张
+  check_at: '2027'
+- id: op_margin_below_65
+  description: 营业利润率跌破65% → 估值假设A4重置
+  status: pending
+  check_note: Q3营业利润率78.2%(历史新高),Adj EBITDA margin 84.3%
+  check_at: '2027-02-10'
+- id: price_stop_300
+  description: 【已执行·条款作废】v6/v7的$300分岔判据
+  status: executed
+  check_note: 9/30触发并执行减仓到≤1.5%;现价$381已在$300上方。v8不再设价格类kill——价格下跌本身不是证伪(见case环⑤)
+  check_at: '2026-09-30'
+- id: q3_soft_trigger
+  description: 【已关闭】v7的kill#7:Q4营收指引中点≤$2.24B+电商零量化
+  status: closed_not_triggered
+  check_note: Q4指引中点$2.38B,超阈值6.3%;电商给了增速(triple-digit YoY)
+  check_at: '2026-11-04'
+- id: q3_gaming_unit_price
+  description: 【已关闭】v7的kill#8:每安装净收入同比<+38%
+  status: closed_not_triggered
+  check_note: 实际+55%,且安装量+2%(9M -7%转正)——强正面而非触发
+  check_at: '2026-11-04'
+- id: unit_price_exhaustion
+  description: 【v8新增·kill#9】连续两季每安装净收入同比<+25%且安装量同比仍≤+2% → A7单价可持续性证伪
+  status: pending
+  check_note: 阈值推导:守+20%营收增长、量≤+2%,单价至少需+18%,取+25%作缓冲。合取条件已显式含"量的补偿";Q3读数+55%,远离
+  check_at: '2027-02-10'
+- id: capital_allocation_drift
+  description: 【v8新增·kill#10】完成对价>$3B并购,或任何并购致Adj EBITDA margin指引下修>3pp → 资本配置梁破
+  status: pending
+  check_note: Criteo洽谈(Reuters 11/17)在$1B量级不触发;>$3B=约半年FCF,且背离回购优先
+  check_at: '2026-12-31'
+- id: narrative_collapse_evidence
+  description: 【v8新增·kill#11】集诉discovery出现管理层内部沟通显示明知模型未达宣传的公开报道 → A3从真增量翻成欺诈
+  status: pending
+  check_note: 唯一能一票清仓的路径,不等财报
+  check_at: '2027'
 signposts:
-  - date: "2026-08-05"
-    event: "Q2 2026 财报(盘后)——近端最重催化"
-    bull_signal: "增速兑现≥指引+52-55% + 电商给量化放量读数 + 每安装净收入增速延续 + 利润率守"
-    bear_signal: "增速掉档/指引下修 + 电商仍零数字 + 每安装净收入见顶 + 利润率滑向65%"
-    triggered: bear
-    outcome: "营收$1.924B miss共识、Q3指引rev+EBITDA双低于共识、电商仍零量化、回购腰斩→beat-and-raise叙事击穿,盘后-22%。bear信号占优但均为叙事/估值负面、无硬kill"
-  - date: "2026-Q3(~2026-11)"
-    event: "Q3 2026财报——命门1(电商量化)真正裁决点被Q2推后至此"
-    bull_signal: "电商终给量化放量 + 增速守≥40% + margin稳"
-    bear_signal: "电商仍零量化 + 增速继续掉向<30% + margin续滑"
-    triggered: null
-  - date: "2026"
-    event: "SEC调查是否被申报文件确认 / 证券集诉(5:25-cv-03438)进展"
-    bull_signal: "收敛为披露/投放实践整改,无罚没/重述"
-    bear_signal: "SEC正式立案/传票被确认 或 和解金显著"
-    triggered: bull
-    outcome: "【2026-08-12 复核】SEC 于 2026-08-05 电话会确认结案、无 recommended action、无罚没/重述——bull_signal 兑现;仅私人证券集诉仍未决(独立于 SEC 监管腿)"
-
-cluster_tags: [adtech, ai-advertising, us-growth, high-beta-ai]
-
+- date: '2026-11-04'
+  event: Q3 2026财报
+  bull_signal: Q3≥$2.09B + Q4指引中点≥$2.30B + 电商首次量化
+  bear_signal: kill#7(Q4中点≤$2.24B+电商零量化)或kill#8(单价<+38%)
+  triggered: bull
+  outcome: 营收$2.185B(+55.5%)≥线;Q4中点$2.38B超$2.30B线;电商给增速未给绝对额(2.5/3)→中性偏强;kill#7/#8双双未触发;11/5单日+31.04%
+- date: '2027-02-10'
+  event: Q4 2026财报——A7(单价可持续)与电商绝对额的双裁决点
+  bull_signal: 营收≥$2.395B(指引上沿) + 2027营收展望≥+25% + consumer仍triple-digit + 单价增速守>+40%
+  bear_signal: 营收落指引下沿以下 / 2027展望<+20% / consumer掉到double-digit / 单价<+30%
+  triggered: null
+- date: '2026-12-31'
+  event: Criteo收购是否宣布
+  bull_signal: 不成交,或成交<$1.2B且明确不摊薄margin
+  bear_signal: 溢价成交>$2B,或宣布后管理层开始谈"转型"
+  triggered: null
+- date: '2027-Q1'
+  event: 新模型全量上线后的首次完整季度
+  bull_signal: QoQ环比再+8%以上,管理层开始给模型节奏
+  bear_signal: QoQ<+5%,再次用"won't promise a cadence"解释
+  triggered: null
+- date: '2026-12~2027'
+  event: APP v.Unity JAMS仲裁(5100004903)
+  bull_signal: 仲裁支持APP,Unity停止采集MAX竞价数据
+  bear_signal: 驳回,MAX数据护城河被同业SDK持续侵蚀
+  triggered: null
+  outcome: 10/2旧金山高院驳回TRO(CPF-26-520212),实体转仲裁
+- date: '2027'
+  event: 证券集诉(2026-09-16新案+26-cv-10584)与AI video工具诉讼
+  bull_signal: 驳回动议获准
+  bear_signal: discovery挖出内部沟通(→kill#11)
+  triggered: null
+cluster_tags:
+- adtech
+- ai-advertising
+- us-growth
+- high-beta-ai
 chain_links:
-  rings_present: [1, 2, 3, 4, 5, 6]
+  rings_present:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
   r4_anchors_r2: true
   r6_takes_r4_ev: true
   r5_has_kill_signpost: true
-
 honest_gaps:
-  - ring: 3
-    kind: data-missing
-    note: "命门1 AXON电商效果真实性缺第三方增量测试硬证据;电商财报零收入数字,ex-ante不可完全消除→仓位化+signpost兜"
-  - ring: 5
-    kind: training-estimate
-    note: "Criteo/Meta2022历史镜鉴的峰谷幅度与机制为训练知识估算,非findings;TTD镜鉴为实时现采"
-
+- ring: 3
+  kind: data-missing
+  note: A7(单价可持续)是本轮唯一新出现且未验证的关键假设,无第三方数据;UBS当面问ROI压缩,CEO仅定性回答无ROAS数据。这是v8强度停在5.0而非6.0的首要原因
+- ring: 3
+  kind: data-missing
+  note: 命门1仍缺第三方incrementality/holdout测试;电商绝对额连续7季不披露,无法独立核算consumer利润率与留存
+- ring: 4
+  kind: judgment
+  note: EV+3.7%对base倍数极敏感:16x 2028E→-3.3%,19x→+5.1%;2028E共识下修10%即跌破0。温空30%的隐含路径要求安装量重回≤0%(Q3刚转正+2%),比情景描述更苛刻
+- ring: 4
+  kind: data-missing
+  note: Criteo为Reuters单一信源(两名匿名人士),公司拒评,不排除中介放风抬价
+- ring: 5
+  kind: training-estimate
+  note: 历史镜鉴(Criteo/Meta2022)的峰谷幅度为训练知识估算
+- ring: 2
+  kind: data-missing
+  note: 2026E EPS口径分歧(S&P $17.35 vs Zacks $16.18,差7%);"5Y forward EPS growth 32%"为口径混合,不用
 market_implied:
   metric: implied_eps_cagr_5y
-  value: 22
-
+  value: 12
 my_vs_market_delta:
   metric: implied_eps_cagr_5y
-  my_value: 29
-  delta: "+7pct"
+  my_value: 15
+  delta: 3
   direction: long
-  note: "8/12:价$328→$314使market隐含CAGR 23→22;my维持29(BofA self-learning见顶疑点未改中性判断,但为下行风险,待Q3裁决);delta +6→+7pct"
+  note: v8+critic:$381.11在两阶段模型(r11.5%/终值3.5%/payout≈100%)下隐含5年EPS CAGR≈12%;共识本身2027 +19.3%/2028 +22.3%(2026-28两年复合20.8%);my=15.0%是我在共识之上自行加2029-31 fade(14/11/9%)后的值,与模型A隐含14.4%、模型C DCF路径15.0%一致(初稿写16%无模型支撑,已改)。delta +3pct

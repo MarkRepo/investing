@@ -52,66 +52,32 @@ outputs_state:
     last_error: null
     critic_passed: true
   c_investment_case:
-    version: 5
-    last_updated: '2026-08-12T14:57:25.543116+00:00'
+    version: 8
+    last_updated: '2026-11-25T08:51:25.490969+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
-    - mat-040afb
-    - mat-0888c8
-    - mat-240119
-    - mat-308a46
-    - mat-3f4ca4
-    - mat-421634
-    - mat-4ad89d
-    - mat-4c7272
-    - mat-7e8b95
-    - mat-81005d
-    - mat-8ac9db
-    - mat-8c0843
-    - mat-8cf41e
-    - mat-90531d
-    - mat-963a64
-    - mat-a251a5
-    - mat-c18c67
-    - mat-c4bdcb
-    - mat-ce5674
-    - mat-dd8ac8
-    - mat-e26d9d
-    - mat-ebb7e3
+    - mat-752aeb
+    - mat-b0169c
+    - mat-cacb25
+    - mat-dee11a
+    - mat-f158b5
     last_error: null
   07_decision_kit:
-    version: 4
-    last_updated: '2026-08-12T14:37:54.045722+00:00'
+    version: 7
+    last_updated: '2026-11-25T08:51:25.508830+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
-    - mat-040afb
-    - mat-0888c8
-    - mat-240119
-    - mat-308a46
-    - mat-3f4ca4
-    - mat-421634
-    - mat-4ad89d
-    - mat-4c7272
-    - mat-7e8b95
-    - mat-81005d
-    - mat-8ac9db
-    - mat-8c0843
-    - mat-8cf41e
-    - mat-90531d
-    - mat-963a64
-    - mat-a251a5
-    - mat-c18c67
-    - mat-c4bdcb
-    - mat-ce5674
-    - mat-dd8ac8
-    - mat-e26d9d
-    - mat-ebb7e3
+    - mat-752aeb
+    - mat-b0169c
+    - mat-cacb25
+    - mat-dee11a
+    - mat-f158b5
     last_error: null
   08_living_feed:
-    version: 3
-    last_updated: '2026-08-13T03:16:18.621782+00:00'
+    version: 6
+    last_updated: '2026-11-25T08:49:23.872954+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids: null
@@ -125,9 +91,11 @@ outputs_state:
     last_error: null
 parent_materials: []
 next_actions:
-- Q3 财报 2026-11-04：盯①每安装净收入减速斜率(守不守+58→若快掉向+30=self-learning见顶证据)、②电商是否首次量化、③增长靠self-learning还是engineer-directed
-- 可选：用户 greenlight 一次窄重合成，把 Q2 量价(-2%/+58%)+安装量≠流失 烘进 c_investment_case(环①收入拆解补Q2行、环⑤
-  kill#3 改未触·可测·+58%强正)
+- 无仓可建≤1%观察仓(现价恰在4%框$380上方0.3pp),或严格等$380以下;$329以下强买;$481以上减仓,$557+逢高减。有仓≤1.5%,$380以下加到2%
+- Q4 2026财报 2027-02-10 双裁决:①A7单价动能(每安装净收入同比守>+40%?连续两季跌破+25%且安装量≤+2%=kill#9)②consumer是否首次给绝对额;营收≥$2.395B(指引上沿)+2027展望≥+25%=bull
+- Criteo收购跟踪:12月底前是否宣布、对价(<$1.2B且不摊薄margin为多;>$3B触发kill#10);Reuters单一信源,非公司口径
+- 2028E 共识方向:若2028E EPS $25.32被下修10%,base掉到约$420、EV跌破0——这是当前EV最脆的一环
+- 新模型全量上线后的2027Q1:QoQ环比是否再+8%,管理层是否开始给节奏——v7/v8都标记的'拒承诺cadence'风险
 user_todos:
 - task: AppLovin 10-K 2025 + 10-Q Q1 2026（+ Q2 2026 若已出）财报原文
   priority: P0
@@ -263,6 +231,38 @@ user_todos:
   fetch_status: unattempted
   fetch_attempts: 0
   disposition: undecided
+- task: Q4 2026 财报 + 电话会原文（2027-02-10）——A7 单价动能与 consumer 绝对额的双裁决
+  priority: P0
+  info_tier: public
+  addresses:
+  - K1
+  - K4
+  source_hint: IR / SEC 8-K / 10-K 2026
+  status: pending
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+- task: 第三方 incrementality / holdout 增量测试，或 MMP 对 AXON 上报 ROAS 的独立复核（P0 悬而未决 4 轮）
+  priority: P0
+  info_tier: hard
+  addresses:
+  - K1
+  - K3
+  source_hint: 广告主案例 / 独立 MMM / adtech 媒体
+  status: pending
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+- task: Criteo 交易细节：是否宣布、对价、战略意图（零售媒体/开放网络）
+  priority: P1
+  info_tier: half_public
+  addresses:
+  - K4
+  source_hint: Reuters / SEC 8-K / CRTO 公告
+  status: pending
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
 suggested_drilldowns:
 - question: AXON 电商增量的第三方增量测试/独立 MMM 复算 + 广告主留存/复投硬数据——证真/证伪命门1(过度归因 vs 真增量)
   rationale: ''
@@ -317,18 +317,29 @@ suggested_drilldowns:
   priority: P0
   status: open
   suggested_at: '2026-08-12T14:50:02.637822+00:00'
+- question: gaming 份额天花板:Edgewater/BofA/专家电话会口径的 APP vs Unity 预算份额与 take-rate 变化能否找到可复核的一手/面板数据(Sensor
+    Tower/AppsFlyer Performance Index)?
+  rationale: v6 强度下调主要依据三方二手转述,缺可复核数据
+  source: critic_weak_k
+  related:
+  - K4
+  - K6
+  priority: P1
+  status: open
+  suggested_at: '2026-10-01T14:13:43.721690+00:00'
 monitoring:
   enabled: false
   cadence: daily
 critic:
-  verdict: request-rewrite
-  summary: 第3轮复评:反方致命一击=EV+34%最大杠杆(base倍数温和回归+29%CAGR)从未单独压测,且$300分岔有温和证伪接刀漏洞;看多5.5不翻案,窄重写环④(base敏感度)+环⑤⑥(软触发封仓)+环④⑤(SEC对命门1零信息量/私人集诉双刃)
-  at: '2026-08-12T14:50:02.628839+00:00'
-  thesis_version: 3
-  next_stage: 04-synthesizing
+  verdict: request-rewrite(narrow)+已采纳
+  summary: chain-critic独立反方v8复评:致命一击=12个月目标价全部乘2027E EPS,而2027-11市场看2028E→未声明的倍数压缩(18.4x→16.35x),把EV从+3.7%写成-6.7%。另抓出4处:①"my
+    base 16%"无任何模型支撑(A隐含14.4%/C 15.0%)已统一15.0;②"共识路径15%"实为自加fade,已拆开;③敏感度表5行4行算不出,已重算;④$290实为14.0x非13.5x。均已采纳。反方未要求砍温空30%(认可单价斜率Q1+93→Q2+58→Q3+55→Q4隐含~+38),但要求温空加限定"安装量重回≤0%"。评分:逻辑4/证据5/反面4/透明4/整体4。看多方向不成立、看空方向也不成立——结论是"恰在4%门槛上"。
+  at: '2026-11-25T09:07:40.804384+00:00'
+  thesis_version: 5
+  next_stage: 04-post-synthesis
 decomposition:
-  current_version: 2
-  last_updated: '2026-08-05T21:15:03.162462+00:00'
+  current_version: 4
+  last_updated: '2026-11-25T08:50:02.350583+00:00'
   history:
   - version: 0
     stage_set_at: 00-research-pending
@@ -347,9 +358,24 @@ decomposition:
     summary: 命门1=AXON电商真增量/归因(中偏低,略偏负:Q2电商零量化+营收miss,裁决点移至Q3);命门2=监管二元(uncertain,无变化);命门3=单价驱动增速vs估值(中,减速坐实+59→53→指引47%但de-rate同步反映,剩余下行收窄)
     convergence_status: open
     changelog: 命门无增删(3保3);命门1新增Q2负面(营收miss+电商持续零披露mat-963a64)裁决点移Q3;命门3减速由指引变已兑现坐实+margin见顶,但-22%de-rate使估值风险部分兑现;置信度微调均Q2硬数据驱动
+  - version: 3
+    stage_set_at: 04-resynthesis-oct
+    set_at: '2026-10-01T14:12:58.006250+00:00'
+    summary: 命门1=电商真增量/归因(低-中偏负:Wells像素无流量+GTM重建拐点2027);命门2=监管/法律(🟢 SEC已结,新增集诉和解金量级);命门3=增速可持续vs估值(中偏低,扩展为gaming份额天花板,三方印证)
+    convergence_status: open
+    changelog: 3保3;命门1/3各下调一档(Wells/Edgewater/Unity分流/EPS-5.5%);命门3吸收份额天花板子问题;裁决点Q3
+      2026-11-04
+  - version: 4
+    stage_set_at: 04-resynth-q3
+    set_at: '2026-11-25T08:50:02.350583+00:00'
+    summary: 命门1从"电商真增量/归因"锐化为"单价动能可持续"(A7):Q3 10-Q证明每安装净收入+55%在安装量+2%下实现,假归因论被实质削弱,但一年提55%不可持续且公司拒给ROAS数据;命门2监管→民事(新集诉9/16指控模型改进节奏,Q3数据削弱原告);命门3份额天花板→被证伪(APP
+      gaming+50%与Unity Vector+126%同时发生=市场扩容非零和)
+    convergence_status: open
+    changelog: 3保3;命门1锐化(A3真伪→A7可持续)置信度低-中偏负→中;命门2 uncertain→低(SEC结案+民事定性);命门3中偏低→中(Q3证伪零和论);新增A7单价可持续/A8资本配置纪律(Criteo);裁决点Q4
+      2027-02-10
 thesis:
-  current_version: 3
-  last_updated: '2026-08-12T14:37:53.985298+00:00'
+  current_version: 5
+  last_updated: '2026-11-25T08:50:02.350583+00:00'
   history:
   - version: 0
     stage_set_at: 01-roadmap-pending
@@ -376,6 +402,18 @@ thesis:
     stage_set_at: 04-post-synthesis
     set_at: '2026-08-12T14:37:53.985492+00:00'
     summary: 窄重合成:SEC结案(赔率+,监管尾部5%→3%)被BofA gaming self-learning见顶疑点(信心-)对冲→强度5.5不动;EV+30%→~+34%;价$314;看多不翻案,Q3(2026-11-04)裁决点
+  - version: 4
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-10-01T14:12:26.601590+00:00'
+    summary: 弱看多/近中性(5.5→4.5)·试探档:$290跌破$300伴随基本面下修(base中枢$450→$405,EPS-5.5%/实际利率+48bp),Edgewater/Wells/Unity三方印证份额天花板+电商拐点推到2027;kill#6执行减仓≤1.5%,EV
+      +20%,Q3(11/4)二元裁决
+  - version: 5
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-11-25T08:50:02.350583+00:00'
+    summary: 中性/门槛边缘(强度4.0→5.0):Q3把三命门全部推向有利方向(A3归因被单价+55%在量+2%下实现所实质改善/A5监管降级为民事/A6份额非零和),kill#7#8双落空;但价$228.5→$381.11(+67%)而2027E
+      EPS共识仅上修5.3%。【chain-critic口径修正】初稿把12个月目标乘在2027E EPS上(等于未声明倍数压缩),滚到2028E后:base中枢$350→$468(+34%),框$329/$380/$481/$557,EV
+      +22%→+3.7%,P(亏损)43%。现价$381.11恰在4%框$380上方0.3pp——门槛边缘,不是明显偏贵。现价隐含5年EPS CAGR≈12%(<共识2026-28复合20.8%/my
+      15.0%)。新命门=A7单价动能可持续(未验证)。无仓可建≤1%观察仓或等$380以下;有仓守≤1.5%,$380以下加到2%。裁决点Q4财报2027-02-10。另修正v7规则漏洞:事件定强度、价格定仓位
 stage_history:
 - stage: 01-roadmap-pending
   entered_at: '2026-07-27T12:52:21.247321+00:00'
@@ -451,9 +489,4 @@ stage_history:
     uncovered_ring_inputs: []
     autofetch_debt: 0
     empty_pending_decision: 0
-pending_thesis_review:
-  since: '2026-08-05T21:04:34.072570+00:00'
-  reason: 依赖的『高位企稳/官方+市场双双转鹰但长端牛平(10Y4.38)』已变『高位·官方/市场/长端同向再上·再通胀式熊陡(2s10s+34bp)·10Y实际利率2.43创周期新高』(regime
-    v3→v4)
-  proposal_id: 7c8888506e59
-  locator: rates_us
+pending_thesis_review: null

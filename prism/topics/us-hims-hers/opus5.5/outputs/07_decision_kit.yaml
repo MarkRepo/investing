@@ -1,0 +1,154 @@
+slug: us-hims-hers
+variant: opus5.5
+topic_type: company
+display_name: Hims & Hers (HIMS, NYSE)
+ticker: US_HIMS
+generated: '2026-11-25T22:45:00+08:00'
+data_freshness: '2026-11-24'
+data_freshness_basis: 2026Q3 财报（2026-11-09）+ 10-Q（2026-09-30）+ 本地行情 2026-11-24 收盘
+buy_box:
+  strong_buy_max: 8.5
+  accumulate_min: 8.5
+  accumulate_max: 11.1
+  hold_min: 11.1
+  hold_max: 14.0
+  current_price: 14.74
+  price_as_of: '2026-11-24'
+  current_zone: above_hold
+  basis: >-
+    EV 桥：市值 $3,455M + 可转债 $1,367M + Eucalyptus 剩余 $734M − 现金短投 $712M = $4,844M；
+    EV/EBITDA 17.9x、EV/S 1.69x、P/S 1.20x。
+    公允价 $11.8（EV/EBITDA 模型 $11.76 + P/S 法 $10.3 收口），区间 $9.6-13.1。
+    base 用 2027 EBITDA $323M(margin 8.5%) × 14x —— 8.5% 贴近 Q3 实际 9.25% 与 Q4 指引 9.0%；
+    14x 由同业前瞻 EV/EBITDA 锚定（TDOC 18.2x 但收入 -3.4%、AMZN 15.9x、GDRX 11.6x）。
+    买入上沿 $11.1 对应 12-18 个月期望回报 +6%、年化≈4%。
+    v2 的 $9.0/≤$8.5 已废弃：其 7.5% margin 低于当期实际、12x 无外部依据，被 05-critic 独立反方推翻。
+  rule: 标准档=年化>=4%（跑赢现金），2026-11-01 用户确认采纳
+  rejected_alt_box_ev_ge_0:
+    note: 未采纳。EV>=0 即买口径对应 $11.8（=公允价），与标准档差 $0.7；两者在"现价不买"上一致
+    strong_buy_max: 9.5
+    accumulate_max: 11.8
+position_framework:
+  position_tier: 试探
+  sizing_rationale: >-
+    五项关键输入公开不可得（分品类收入/毛利、churn、capped call 上限价、Eucalyptus 结算方式、FTC 结局），
+    且核心看空押在"倍数 17.9x→14x"这一低信心假设上——若市场维持 16x+，EBITDA 判断全对也不构成高估。
+    "现价不便宜"信心高，"贵多少"低信心；杠杆股权使 bear 接近清零，故落试探档、不裸空。
+  initial_max_pct: 1.5
+  full_max_pct: 5
+  add_ladder_prices:
+  - 11.1
+  - 9.5
+  - 8.5
+  max_cluster_pct: 12
+valuation_models:
+- name: ev_ebitda_exit_multiple_cash
+  label: FY2027 EBITDA × 退出倍数（Eucalyptus 现金结算）
+  bull_fair_value:
+  - 18.0
+  - 26.0
+  base_fair_value:
+  - 11.5
+  - 15.0
+  bear_fair_value:
+  - 0.0
+  - 3.0
+  probability_weighted: 11.76
+  note: >-
+    Bear $210M×9x(25%)、Base $323M×14x(45%)、中性 $351M×14x(22%)、Bull $431M×16x(8%)，
+    减净义务 $1,389M 后除 2.34 亿股。加权 $11.76（−20%）。
+    倍数敏感性（EBITDA 固定 $323M）：10x→$8.41、12x→$10.63、14x→$13.39、16x→$16.15、18x→$18.91。
+- name: ev_ebitda_exit_multiple_stock
+  label: 同模型（Eucalyptus 按 $15 股权结算）
+  bull_fair_value:
+  - 15.0
+  - 20.0
+  base_fair_value:
+  - 8.5
+  - 11.0
+  bear_fair_value:
+  - 2.5
+  - 4.0
+  probability_weighted: 12.9
+  note: >-
+    净义务仅 $655M、股本 2.83 亿。按 $15 增发（高于公允价）对老股东相对付现是增值——
+    稀释是价值转移不是消灭。加权约 $12.9（−12%）。
+- name: ps_relative
+  label: 2027 收入 × DTC 同业 P/S（0.8-1.2x）
+  bull_fair_value:
+  - 13.0
+  - 16.0
+  base_fair_value:
+  - 8.0
+  - 13.5
+  bear_fair_value:
+  - 0.0
+  - 3.0
+  probability_weighted: 10.3
+  note: $3.8B × 0.8-1.2x − $1,389M，除 2.34 亿股；中值 $10.3。与模型 A 区间互证。
+- name: implied_expectation_reverse
+  label: 现价反推（隐含 2027 EBITDA）
+  bull_fair_value:
+  - null
+  - null
+  base_fair_value:
+  - null
+  - null
+  bear_fair_value:
+  - null
+  - null
+  probability_weighted: 404
+  note: >-
+    EV $4,844M：12x 隐含 $404M(10.6% margin)、14x 隐含 $346M、10x 隐含 $484M。
+    街口共识约 $400M → 市场按共识定价；我判 $285M，低于共识 29%。
+kill_criteria:
+- id: gross_margin_below_52
+  description: 连续两季 GAAP 毛利率 <52% → 切 bear，每股 $0-3，任何价格不买
+  status: pending
+  check_at: '2027-05'
+- id: subscribers_third_decline
+  description: 订阅数连续三季环比下滑 → base 下修至 $7 以下
+  status: pending
+  check_at: '2027-02'
+- id: ftc_forced_cancel_redesign
+  description: FTC/州案以同意令强制修改取消流程或禁止健康数据用于广告定向 → 公允价 -$1.5
+  status: pending
+  check_at: '2027-12'
+- id: receivable_sale_unwinds
+  description: 应收出售停摆或 AR 减值，Q3 $26M FCF 不可持续 → 现金支付能力受威胁，切 bear
+  status: pending
+  check_at: '2027-02'
+- id: eucalyptus_stock_settlement_cheap
+  description: Eucalyptus 对价以显著低于公允价的股价增发结算 → 老股东价值受损
+  status: pending
+  check_at: '2027-12'
+- id: multiple_stays_above_16x
+  description: 退出倍数维持 >=16x 两个季度 → 认错，承认估值假设过严，公允价上修至 $16
+  status: pending
+  check_at: '2027-06'
+signposts:
+- date: '2027-01-14'
+  event: FTC/州案驳回动议（MTD）听证
+  bull_signal: 法院驳回 FTC 关于 negative option 的核心诉请，整改风险下降
+  bear_signal: 驳回动议被否决，案件进入证据开示，和解价码抬升
+  triggered: null
+- date: '2027-02'
+  event: 2026Q4 财报（毛利率、订阅、2027 指引）
+  bull_signal: 毛利率 ≥55% 且订阅环比转正，2027 EBITDA 指引 ≥$330M
+  bear_signal: 毛利率 <52% 或订阅第三次环比下滑，2027 指引 <$280M
+  triggered: null
+- date: '2027-05'
+  event: 2027Q1 财报（管理层承诺的订阅恢复验证点）
+  bull_signal: 订阅 ≥2.85M、毛利率连续第二季 ≥55%
+  bear_signal: 订阅仍低于 2.79M、毛利率继续下滑
+  triggered: null
+- date: '2027-12'
+  event: FTC 案和解或判决；Eucalyptus 对价支付方式披露
+  bull_signal: 民事罚款结案、不强制改取消流程；对价以现金为主
+  bear_signal: 强制整改计费流程；低价大额股权支付
+  triggered: null
+cluster_tags:
+- dtc-telehealth
+- glp1-obesity
+- us-consumer-health
+- regulatory-overhang

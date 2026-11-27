@@ -25,100 +25,266 @@ scope:
   - amylin
 outputs_state:
   00_primer:
-    version: 1
-    last_updated: '2026-07-22T08:39:13.063896+00:00'
+    version: 2
+    last_updated: '2026-11-16T03:12:44.627610+00:00'
     status: draft
     data_freshness: null
     referenced_mat_ids:
-    - mat-0b4c14
-    - mat-0b5bd0
-    - mat-1c55fe
-    - mat-1c7235
-    - mat-6a9953
-    - mat-77bdfd
-    - mat-77fabb
-    - mat-785b73
-    - mat-875aa5
-    - mat-87d0af
-    - mat-938919
-    - mat-9df89f
-    - mat-a53028
-    - mat-a58944
-    - mat-e0d600
-    - mat-e21327
-    - mat-f5d5a3
-    - mat-f8c8d4
-    last_error: null
-    primer_gate:
-      downgraded_from: fresh
-      checked_at: '2026-07-22T08:39:13.056428+00:00'
-      warnings:
-      - 缺自检清单节
-      - 未过 critic（set_output_critic_passed 未置位）
-  c_investment_case:
-    version: 2
-    last_updated: '2026-07-22T10:20:42.247783+00:00'
-    status: fresh
-    data_freshness: null
-    referenced_mat_ids:
+    - mat-00783f
+    - mat-03844d
     - mat-078952
-    - mat-0b4c14
+    - mat-0a4c4d
+    - mat-0b3947
     - mat-0b5bd0
+    - mat-105091
     - mat-1097e3
     - mat-11e96d
     - mat-141bfa
     - mat-1c55fe
     - mat-1c7235
     - mat-29f6ea
-    - mat-403da9
+    - mat-2e126a
+    - mat-2fd3d3
     - mat-42c155
     - mat-4a960e
+    - mat-4ad5ef
+    - mat-4b4fb2
+    - mat-4e95d4
+    - mat-4f2e74
     - mat-5197e9
-    - mat-56ee94
-    - mat-5b4888
+    - mat-54ffeb
+    - mat-59bba1
+    - mat-616f80
     - mat-6a9953
+    - mat-6e9cfe
+    - mat-770a5a
+    - mat-77bb75
     - mat-77bdfd
     - mat-77fabb
     - mat-785b73
     - mat-7ce583
+    - mat-7cfd86
     - mat-824874
-    - mat-875aa5
-    - mat-87d0af
     - mat-938919
     - mat-9df89f
+    - mat-a00e81
+    - mat-a106e5
     - mat-a53028
     - mat-a58944
-    - mat-a6e783
-    - mat-da05cc
-    - mat-daac55
-    - mat-e0d600
+    - mat-a91cda
+    - mat-b187a0
+    - mat-c2427e
+    - mat-d02cbe
+    - mat-d1f9cf
+    - mat-d51ff4
+    - mat-d54b48
+    - mat-de1d77
     - mat-e21327
-    - mat-f39c3c
-    - mat-f5d5a3
-    - mat-ff23c8
+    - mat-e38e2b
+    - mat-eab854
+    - mat-edbf8e
+    - mat-f3a1e4
+    - mat-f56aa4
+    - mat-f64997
+    - mat-f7cc18
     last_error: null
-  07_decision_kit:
-    version: 2
-    last_updated: '2026-07-22T10:20:42.257458+00:00'
+    primer_gate:
+      downgraded_from: fresh
+      checked_at: '2026-11-16T03:09:59.062650+00:00'
+      warnings:
+      - 缺自检清单节
+      - 未过 critic（set_output_critic_passed 未置位）
+  c_investment_case:
+    version: 5
+    last_updated: '2026-11-16T03:12:44.583179+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
-    - mat-0b4c14
+    - mat-00783f
+    - mat-03844d
+    - mat-078952
+    - mat-0a4c4d
+    - mat-0b3947
+    - mat-0b5bd0
+    - mat-105091
+    - mat-1097e3
     - mat-11e96d
+    - mat-141bfa
     - mat-1c55fe
+    - mat-1c7235
+    - mat-29f6ea
+    - mat-2e126a
+    - mat-2fd3d3
+    - mat-42c155
     - mat-4a960e
+    - mat-4ad5ef
+    - mat-4b4fb2
+    - mat-4e95d4
+    - mat-4f2e74
+    - mat-5197e9
+    - mat-54ffeb
+    - mat-59bba1
+    - mat-616f80
+    - mat-6a9953
+    - mat-6e9cfe
+    - mat-770a5a
+    - mat-77bb75
     - mat-77bdfd
+    - mat-77fabb
+    - mat-785b73
+    - mat-7ce583
+    - mat-7cfd86
     - mat-824874
+    - mat-938919
+    - mat-9df89f
+    - mat-a00e81
+    - mat-a106e5
     - mat-a53028
     - mat-a58944
-    - mat-f5d5a3
+    - mat-a91cda
+    - mat-b187a0
+    - mat-c2427e
+    - mat-d02cbe
+    - mat-d1f9cf
+    - mat-d51ff4
+    - mat-d54b48
+    - mat-de1d77
+    - mat-e21327
+    - mat-e38e2b
+    - mat-eab854
+    - mat-edbf8e
+    - mat-f3a1e4
+    - mat-f56aa4
+    - mat-f64997
+    - mat-f7cc18
     last_error: null
-  08_living_feed:
-    version: 4
-    last_updated: '2026-08-05T21:04:34.399021+00:00'
+  07_decision_kit:
+    version: 5
+    last_updated: '2026-11-16T03:12:44.607882+00:00'
     status: fresh
     data_freshness: null
-    referenced_mat_ids: null
+    referenced_mat_ids:
+    - mat-00783f
+    - mat-03844d
+    - mat-078952
+    - mat-0a4c4d
+    - mat-0b3947
+    - mat-0b5bd0
+    - mat-105091
+    - mat-1097e3
+    - mat-11e96d
+    - mat-141bfa
+    - mat-1c55fe
+    - mat-1c7235
+    - mat-29f6ea
+    - mat-2e126a
+    - mat-2fd3d3
+    - mat-42c155
+    - mat-4a960e
+    - mat-4ad5ef
+    - mat-4b4fb2
+    - mat-4e95d4
+    - mat-4f2e74
+    - mat-5197e9
+    - mat-54ffeb
+    - mat-59bba1
+    - mat-616f80
+    - mat-6a9953
+    - mat-6e9cfe
+    - mat-770a5a
+    - mat-77bb75
+    - mat-77bdfd
+    - mat-77fabb
+    - mat-785b73
+    - mat-7ce583
+    - mat-7cfd86
+    - mat-824874
+    - mat-938919
+    - mat-9df89f
+    - mat-a00e81
+    - mat-a106e5
+    - mat-a53028
+    - mat-a58944
+    - mat-a91cda
+    - mat-b187a0
+    - mat-c2427e
+    - mat-d02cbe
+    - mat-d1f9cf
+    - mat-d51ff4
+    - mat-d54b48
+    - mat-de1d77
+    - mat-e21327
+    - mat-e38e2b
+    - mat-eab854
+    - mat-edbf8e
+    - mat-f3a1e4
+    - mat-f56aa4
+    - mat-f64997
+    - mat-f7cc18
+    last_error: null
+  08_living_feed:
+    version: 7
+    last_updated: '2026-11-16T03:12:44.647269+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-00783f
+    - mat-03844d
+    - mat-078952
+    - mat-0a4c4d
+    - mat-0b3947
+    - mat-0b5bd0
+    - mat-105091
+    - mat-1097e3
+    - mat-11e96d
+    - mat-141bfa
+    - mat-1c55fe
+    - mat-1c7235
+    - mat-29f6ea
+    - mat-2e126a
+    - mat-2fd3d3
+    - mat-42c155
+    - mat-4a960e
+    - mat-4ad5ef
+    - mat-4b4fb2
+    - mat-4e95d4
+    - mat-4f2e74
+    - mat-5197e9
+    - mat-54ffeb
+    - mat-59bba1
+    - mat-616f80
+    - mat-6a9953
+    - mat-6e9cfe
+    - mat-770a5a
+    - mat-77bb75
+    - mat-77bdfd
+    - mat-77fabb
+    - mat-785b73
+    - mat-7ce583
+    - mat-7cfd86
+    - mat-824874
+    - mat-938919
+    - mat-9df89f
+    - mat-a00e81
+    - mat-a106e5
+    - mat-a53028
+    - mat-a58944
+    - mat-a91cda
+    - mat-b187a0
+    - mat-c2427e
+    - mat-d02cbe
+    - mat-d1f9cf
+    - mat-d51ff4
+    - mat-d54b48
+    - mat-de1d77
+    - mat-e21327
+    - mat-e38e2b
+    - mat-eab854
+    - mat-edbf8e
+    - mat-f3a1e4
+    - mat-f56aa4
+    - mat-f64997
+    - mat-f7cc18
     last_error: null
 parent_materials:
 - parent_slug: global-glp1-oral-small-molecule
@@ -234,56 +400,100 @@ parent_materials:
   - K4
   note: orforglipron 专利到期/仿制背景
 next_actions:
-- 可再跑 05 复评翻案后的 v2（这次独立反方将押多头，检验观望结论是否过度看空高剂量差异化潜力）
-- 监控近端信号：orforglipron/口服司美上市首年 TRx 斜率+支付覆盖（验装机碾压）；2026Q3 三期设计
+- case v5 已重写（小仓建仓0.5%，E顶线$24.4，年化+11.1%）→ 可再跑「评审 us-structure-gpcr」复评，或直接进 06 监控
+- Q4'26三项读数（未来6周）是K-kill-3双向触发点：负面清仓/三面均干净则机械加仓至1%
+- 11/17 Jefferies 伦敦会——近期唯一管理层窗口
 user_todos:
-- task: aleniglipron Phase 3 完整试验协议（主终点/剂量臂/样本量/头对头 orforglipron 与否）——待 ClinicalTrials.gov
-    注册后补
+- task: Q4 2026 三项读数跟踪：身体成分44周（瘦体重丢失>25%为负）、T2D 30周（首用180mg）、SWITCH 12周（反弹>3%为负）
   priority: P0
   info_tier: hard
   addresses:
   - K1
-  source_hint: ''
+  - K6
+  source_hint: 公司新闻稿/8-K
   status: pending
   fetch_status: empty
   fetch_attempts: 0
   disposition: undecided
-- task: Roche 授权协议全文条款（是否含优先并购权/里程碑/独家性）——8-K 摘要之外的完整合同
-  priority: P1
+- task: 口服 GLP-1 已实现每张处方收入季度追踪——v5 已把 K-kill-5 改为相对指标：连续两季同比降幅 >10% 触发（原『跌破 $150 绝对价位』作废，离促销价仅
+    16% 会假触发）
+  priority: P0
   info_tier: hard
   addresses:
-  - K4
   - K2
-  source_hint: ''
+  - K3
+  source_hint: Novo/Lilly 季报÷TRx；Fierce tracker
   status: pending
   fetch_status: empty
   fetch_attempts: 0
   disposition: undecided
-- task: 专家访谈：内分泌医生对 aleniglipron 停药率 10.4% 与高剂量落地可行性的临床判断
-  priority: P2
-  info_tier: hard
-  addresses:
-  - K1
-  source_hint: ''
-  status: pending
-  fetch_status: empty
-  fetch_attempts: 0
-  disposition: undecided
-- task: 资料提取完成：32 份全部处理完毕（24 findings + historical-mirror 镜鉴闭环）
+- task: Q3 10-Q 一手数核对（已完成 11/15：现金$1,240M、Q3 opex $156.3M、股本214.088M普通股、ATM上限已取消）
   priority: P1
   info_tier: public
-  addresses: []
+  addresses:
+  - K5
   source_hint: ''
   status: done
   fetch_status: unattempted
   fetch_attempts: 0
   disposition: undecided
-- task: 合成完成：00_primer + c_investment_case + 07_decision_kit + thesis_v1/decomposition_v1（chain-critic
-    放行，已修订口径/压测/疗效死区）
+- task: 三期协议确认（已完成 11/15：ACCOMPLISH-1 3,600人/-2 1,100人、45/90/180mg、2.5mg起始、76周终点、顶线2H2028、无头对头）
   priority: P1
   info_tier: public
-  addresses: []
+  addresses:
+  - K1
   source_hint: ''
+  status: done
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+- task: 期权/RSU/PSU 实际股数（10-Q 未披露合计行权数，现用 5.5M ADS 估算）
+  priority: P2
+  info_tier: hard
+  addresses:
+  - K5
+  source_hint: 10-Q 股权激励附注 / DEF 14A
+  status: pending
+  fetch_status: empty
+  fetch_attempts: 0
+  disposition: undecided
+- task: SWITCH 试验细节：换口服后体重维持的定义、样本量——决定'维持'定位能否成为不靠疗效的细分位置
+  priority: P1
+  info_tier: hard
+  addresses:
+  - K1
+  - K2
+  source_hint: ClinicalTrials.gov
+  status: pending
+  fetch_status: empty
+  fetch_attempts: 0
+  disposition: undecided
+- task: roadmap 需补 K6：thesis v4 升版后 K6 在 L4-hunting + tier-material 中未闭环
+  priority: P1
+  info_tier: public
+  addresses:
+  - K6
+  source_hint: auto-generated by set_thesis reverse-check (v4)
+  status: done
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+- task: roadmap 需补 K6：thesis v5 升版后 K6 在 L4-hunting 中未闭环
+  priority: P1
+  info_tier: public
+  addresses:
+  - K6
+  source_hint: auto-generated by set_thesis reverse-check (v5)
+  status: done
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+- task: roadmap 需补 K7：thesis v5 升版后 K7 在 L4-hunting + tier-material 中未闭环
+  priority: P1
+  info_tier: public
+  addresses:
+  - K7
+  source_hint: auto-generated by set_thesis reverse-check (v5)
   status: done
   fetch_status: unattempted
   fetch_attempts: 0
@@ -318,19 +528,79 @@ suggested_drilldowns:
   priority: P1
   status: open
   suggested_at: '2026-07-22T09:20:22.163191+00:00'
+- question: 疗效同口径对账表：aleniglipron vs orforglipron/口服司美/elecoglipron，全部按安慰剂调整+同时间点+二期vs三期缩水率重排
+  rationale: 05-v2 核实 v2"疗效打平"系跨口径比较；K1 主命门须重建
+  source: critic_weak_k
+  related:
+  - K1
+  priority: P0
+  status: open
+  suggested_at: '2026-10-12T10:08:20.342377+00:00'
+- question: 峰值销售对账：卖方 $5.8-6.3B(WB/Jefferies/MS) vs case $1.5-1.8B，在 TrumpRx/Medicare
+    $245-250 净价 + 第5-6个口服药身位下的合理区间
+  rationale: 峰值锚单线承重(训练知识)，与卖方差3-4倍未和解
+  source: critic_weak_k
+  related:
+  - K2
+  - K3
+  priority: P0
+  status: open
+  suggested_at: '2026-10-12T10:08:20.342377+00:00'
+- question: 现金时间轴+融资路径：9/30现金(11/5 Q3)、三期爬坡季烧、顶线(2H2028)时剩余现金、融资时点/价位/摊薄
+  rationale: 空方致命一击：现金地板时间错位
+  source: critic_weak_k
+  related:
+  - K5
+  priority: P1
+  status: open
+  suggested_at: '2026-10-12T10:08:20.342377+00:00'
+- question: 口服GLP-1并购先例核实(Roche-Carmot、Pfizer-Metsera等)及无口服小分子的大厂名单——接管作独立上行情景的概率与估值
+  rationale: 多方攻击"接管非伪地板"，交易额为领域记忆未入库
+  source: critic_weak_k
+  related:
+  - K2
+  priority: P1
+  status: open
+  suggested_at: '2026-10-12T10:08:20.342377+00:00'
+- question: 峰值锚可追溯化：base 份额 8% 与 2034 口服净价 ~$2,000-2,500/年的依据（拆卖方模型 + 迟到口服药份额先例 +
+    司美仿制压价时点）
+  rationale: chain-critic v3：E 的 83% 压在训练估算的份额/倍数上，base 峰值 ~$1.15B 即翻转
+  source: critic_weak_k
+  related:
+  - K3
+  - K2
+  priority: P0
+  status: open
+  suggested_at: '2026-11-05T16:01:38.543358+00:00'
+- question: Q3 10-Q 落地后复核：9/30 现金、Q3 烧钱、ATM 动用、期权/RSU 实际股数 → 更新顶线前融资假设
+  rationale: 现金与股本为估算；每多 10M 股 E 约 −$2.3
+  source: critic_weak_k
+  related:
+  - K5
+  priority: P0
+  status: open
+  suggested_at: '2026-11-05T16:01:38.543358+00:00'
+- question: bull 拆分：口服 GLP-1 并购先例交易额核实 + 无口服小分子的大厂名单，定 bull-并购支的概率与价
+  rationale: bull 两支各半为假设，并购交易额为领域记忆
+  source: critic_weak_k
+  related:
+  - K2
+  priority: P1
+  status: open
+  suggested_at: '2026-11-05T16:01:38.543358+00:00'
 monitoring:
   enabled: false
   cadence: daily
 critic:
   verdict: request-rewrite
-  summary: 独立反方落 4 个强攻击：EV→隐含峰值$1.2B 的 rNPV 反推循环、11.3%疗效实为中游偏下、减重药胜负手是装机非疗效(晚入场者峰值$0.5-1B/$1.2B未必悲观)、接管地板伪地板。承重充分性=单线承重(核心delta单线靠软rNPV)。方向与试探档不变，但环④核心分歧方向性过度自信+下限压测不够狠+Roche/接管地板高估→重写
-    c_investment_case。
-  at: '2026-07-22T09:20:00.690866+00:00'
-  thesis_version: 1
+  summary: v4复评(独立多方反方)：三条攻击成立——①并购退出分支权重仅5%属框架缺陷(EV $1.9亿/PB 0.93/净现金覆盖87%的资产必然指向资产出售)②$179是促销价非稳态，K-kill-5挂$150会假触发③v3→v4五个改动全朝坏、bull
+    14%即翻正。反方"TAM与17%份额互斥"不成立(混淆处方17.7% vs 收入10.1%)→base峰值不回$1.5B以上。承重充分性=不足。
+  at: '2026-11-15T12:50:08.365240+00:00'
+  thesis_version: 4
   next_stage: 04-synthesizing
 decomposition:
-  current_version: 2
-  last_updated: '2026-07-22T10:20:42.298322+00:00'
+  current_version: 3
+  last_updated: '2026-11-15T11:53:05.984697+00:00'
   history:
   - version: 1
     stage_set_at: 04-synthesize
@@ -346,9 +616,25 @@ decomposition:
     convergence_status: converged
     changelog: 加"竞争差异化"并入K1主命门(凭mat-824874 orforglipron获批/mat-11e96d 口服司美上市，证Structure疗效仅打平)；放量K3从中偏弱升为第二杠杆(装机碾压成硬约束)；砍"疗效领先"假设(被两竞品数据证伪)；IP
       K4降级(保护寿命非胜负手)；对照全历史无震荡。
+  - version: 3
+    stage_set_at: 04-synthesizing
+    set_at: '2026-11-15T11:52:46.010242+00:00'
+    summary: v3命门：K1三期疗效+差异化(主)>K5烧钱摊薄(升至并列承重)>K2峰值(下修$1.2B)>K6 amylin拥挤(新)>K4 IP>K3放量；Q3一手数把K5从背景升为承重。
+    convergence_status: converged
+    changelog: Q3 10-Q(11-09)落地：K5(烧钱/摊薄)从第三升至并列第二——季opex $1.56亿环比+34%、ATM上限已取消、商业化成本未含跑道；新增K6
+      amylin赛道拥挤度(Lilly eloralintide 20%/EloraTZP 23.3%打掉稀缺性)；K2峰值base $1.5B→$1.2B(口服净价实测$179/张)；K1加'无头对头→顶线前差异化不可证'；K4
+      Roche确认非独家专利许可。
+  - version: 3
+    stage_set_at: 04-synthesizing
+    set_at: '2026-11-15T11:53:05.984857+00:00'
+    summary: v3命门：K1三期疗效+差异化(主)>K5烧钱摊薄(升至并列承重)>K2峰值(下修$1.2B)>K6 amylin拥挤(新)>K4 IP>K3放量；Q3一手数把K5从背景升为承重。
+    convergence_status: converged
+    changelog: Q3 10-Q(11-09)落地：K5(烧钱/摊薄)从第三升至并列第二——季opex $1.56亿环比+34%、ATM上限已取消、商业化成本未含跑道；新增K6
+      amylin赛道拥挤度(Lilly eloralintide 20%/EloraTZP 23.3%打掉稀缺性)；K2峰值base $1.5B→$1.2B(口服净价实测$179/张)；K1加'无头对头→顶线前差异化不可证'；K4
+      Roche确认非独家专利许可。
 thesis:
-  current_version: 2
-  last_updated: '2026-07-22T10:20:42.267889+00:00'
+  current_version: 5
+  last_updated: '2026-11-16T03:08:38.010352+00:00'
   history:
   - version: 0
     stage_set_at: 00-init-from-parent
@@ -363,6 +649,18 @@ thesis:
     set_at: '2026-07-22T10:20:42.267894+00:00'
     summary: v2方向翻案：web揭示orforglipron(2026-04批)+口服司美(2026-01上市)已获批上市，Structure核心11.3%仅打平非领先、晚3-4身位；EV反推是循环论证、市场$1.2B隐含对me-too迟到者合理甚至偏慷慨；rNPV
       base下修$45-52现价坐中枢、接管是伪地板、EV≈−9%。中性/观望，数据点前不建仓，仅≤$35或三期显真差异化后试探。强度4/10。
+  - version: 3
+    stage_set_at: 04-synthesizing
+    set_at: '2026-11-05T16:01:20.618364+00:00'
+    summary: 两年期三期期权(顶线2H28)，现金是权利金；顶线概率加权$24.3/ADS，现价$20.36按11%风险成本≈公允、按跑赢现金规则年化~+9%刚过线→小仓试探0.5%，>$24清仓。强度4/10。
+  - version: 4
+    stage_set_at: 04-synthesizing
+    set_at: '2026-11-15T11:54:09.502624+00:00'
+    summary: Q3一手数据改写定价：烧钱$1.56亿/季(环比+34%)、融资升至$6亿、ATM上限已取消、口服净价实测$179/张、三期无头对头→顶线前差异化不可证。E顶线$18.3，现价$20.00年化-4.7%，不建仓(v3的0.5%试探仓减到0)；亦不做空。强度3/10。
+  - version: 5
+    stage_set_at: 04-synthesizing
+    set_at: '2026-11-16T03:08:38.010561+00:00'
+    summary: 05-critic v2后重写：补上被折叠的并购退出分支(独立8%/$5.0B/不摊薄)+概率对称化+build $179促销价非稳态。E顶线$24.4、现价$20.00年化+11.1%、在标准买入区→小仓建仓0.5%。翻转需并购归0且base回$1.2B两条件同时成立。强度4/10。
 stage_history:
 - stage: 02-gather-materials
   entered_at: '2026-07-22T07:14:40.302189+00:00'
@@ -391,12 +689,46 @@ stage_history:
     empty_pending_decision: 3
 - stage: 04-post-synthesis
   entered_at: '2026-07-22T10:21:10.679690+00:00'
-  exited_at: null
+  exited_at: '2026-11-05T16:01:38.576283+00:00'
   gap_snapshot:
     uncovered_ks: []
     uncovered_ring_inputs: []
     autofetch_debt: 0
     empty_pending_decision: 3
+- stage: 05-critic-review
+  entered_at: '2026-11-05T16:01:38.576283+00:00'
+  exited_at: '2026-11-15T11:54:09.555615+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 3
+- stage: 01-roadmap-reopen
+  entered_at: '2026-11-15T11:54:09.555615+00:00'
+  exited_at: '2026-11-16T03:08:38.074020+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 4
+- stage: 01-roadmap-reopen
+  entered_at: '2026-11-16T03:08:38.074020+00:00'
+  exited_at: '2026-11-16T03:11:59.642065+00:00'
+  gap_snapshot:
+    uncovered_ks:
+    - K7
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 4
+- stage: 04-post-synthesis
+  entered_at: '2026-11-16T03:11:59.642065+00:00'
+  exited_at: null
+  gap_snapshot:
+    uncovered_ks:
+    - K7
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 4
 pending_thesis_review:
   since: '2026-08-05T21:04:34.412637+00:00'
   reason: 依赖的『关注实际利率方向（下行利好长久期biotech）』已变『高位·官方/市场/长端同向再上·再通胀式熊陡(2s10s+34bp)·10Y实际利率2.43创周期新高』(regime

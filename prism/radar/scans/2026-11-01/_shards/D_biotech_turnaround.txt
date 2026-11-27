@@ -1,0 +1,8 @@
+- cn-innovative-drug | 创新药（A股） | market CN | archetypes ['catalyst'] | ETF {'code': 'sh512010', 'market': 'CN'} | ETF250d ret250=-10.0% pos=55.3 n=250 | prism_topics ['cn-innovative-drug', 'cn-hengrui-600276', 'cn-baili-688506', 'cn-rongchang-bio-688331']
+- cn-adc | ADC 抗体偶联药物 | market CN | archetypes ['catalyst'] | ETF None | ETF250d n/a | prism_topics ['cn-adc', 'cn-wuxixdc-02268']
+- cn-bispecific | PD-1/VEGF 双抗 | market CN | archetypes ['catalyst'] | ETF None | ETF250d n/a | prism_topics ['cn-pd1-vegf-bispecific', 'cn-akeso-09926', 'cn-3sbio-01530']
+- us-biotech-smallcap | 美股小盘生物科技 | market US | archetypes ['catalyst'] | ETF {'code': 'XBI', 'market': 'US'} | ETF250d ret250=42.0% pos=77.9 n=250 | prism_topics ['us-viking-vktx', 'us-structure-gpcr', 'us-moderna-mrna']
+- us-glp1 | GLP-1 减重药 | market US | archetypes ['s_curve', 'catalyst'] | ETF None | ETF250d n/a | prism_topics ['global-glp1-obesity', 'global-glp1-oral-small-molecule', 'global-glp1-highend-efficacy', 'us-eli-lilly', 'us-novo-nvo', 'us-viking-vktx']
+- us-gene-editing | 基因编辑/基因治疗 | market US | archetypes ['catalyst'] | ETF {'code': 'ARKG', 'market': 'US'} | ETF250d ret250=67.6% pos=83.2 n=250 | prism_topics ['global-ai-drug-gene-edit', 'global-in-vivo-gene-edit-rare-disease']
+- cn-pv-anti-involution | 光伏（反内卷/供给侧） | market CN | archetypes ['turnaround', 'policy_geo'] | ETF {'code': 'sh515790', 'market': 'CN'} | ETF250d ret250=-27.7% pos=0.0 n=250 | prism_topics []
+- cn-chemicals | 化工（涨价品种） | market CN | archetypes ['supply_demand'] | ETF {'code': 'sh516020', 'market': 'CN'} | ETF250d ret250=-2.5% pos=0.0 n=250 | prism_topics []

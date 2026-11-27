@@ -237,3 +237,45 @@ def test_fetch_daily_hkex_queries_dot_hk_and_keeps_bare_code(monkeypatch):
     # point-in-time fields land on the latest row
     assert rows[-1].pe_ttm == 154.35
     assert rows[-1].ps == 11.08
+
+
+# ---------- NaN 日线修复（GPCR 2026-11-24：日线 OHLC=NaN 只剩 Volume）----------
+
+
+class _NanBarTicker:
+    def __init__(self, hourly_empty=False):
+        self.hourly_empty = hourly_empty
+        self.info = {}
+
+    def history(self, start=None, end=None, interval="1d", auto_adjust=False):
+        tz = "America/New_York"
+        if interval == "1h":
+            if self.hourly_empty:
+                return pd.DataFrame()
+            idx = pd.DatetimeIndex(["2026-11-24 09:30", "2026-11-24 12:30", "2026-11-24 15:30"]).tz_localize(tz)
+            return pd.DataFrame({"Open": [16.5, 17.2, 17.2], "High": [17.0, 17.54, 17.3],
+                                 "Low": [16.37, 17.0, 17.1], "Close": [16.7, 17.18, 17.19],
+                                 "Volume": [600_000, 300_000, 100_000]}, index=idx)
+        idx = pd.DatetimeIndex(["2026-11-23", "2026-11-24"]).tz_localize(tz)
+        nan = float("nan")
+        return pd.DataFrame({"Open": [16.99, nan], "High": [17.18, nan], "Low": [16.51, nan],
+                             "Close": [16.60, nan], "Volume": [747_200, 1_963_663]}, index=idx)
+
+
+def test_fetch_daily_repairs_nan_bar_from_hourly(monkeypatch):
+    monkeypatch.setattr(yfad.yf, "Ticker", lambda _s: _NanBarTicker())
+    rows = yfad.fetch_daily("GPCR", "US", date(2026, 11, 23), date(2026, 11, 24))
+    last = rows[-1]
+    assert last.date == "2026-11-24"
+    assert last.close == pytest.approx(17.19)
+    assert last.open == pytest.approx(16.5)
+    assert last.high == pytest.approx(17.54)
+    assert last.low == pytest.approx(16.37)
+    assert last.volume == 1_963_663
+
+
+def test_fetch_daily_drops_unrepairable_nan_bar_instead_of_zero_close(monkeypatch):
+    monkeypatch.setattr(yfad.yf, "Ticker", lambda _s: _NanBarTicker(hourly_empty=True))
+    rows = yfad.fetch_daily("GPCR", "US", date(2026, 11, 23), date(2026, 11, 24))
+    assert [r.date for r in rows] == ["2026-11-23"]
+    assert all(r.close > 0 for r in rows)

@@ -1,16 +1,20 @@
-as_of_regime_version: 3
-regime_composite: v3 过热转降温+长端牛平+fx企稳偏弱：实际利率下行与弱美元对银锡量价双击总体友好，但隐含利率路径边际偏鹰+象限降温是尾部逆风
+as_of_regime_version: 4
+regime_composite: 兴业银锡为白银/锡价格β主导的A股资源股;美债实际利率创周期新高对白银估值逆风(承重),人民币偏强压低人民币计价售价(背景);估值以现货价2027E
+  EPS×周期股持平PE为主
 depends_on_states:
-- conclusion: fx_cny
-  state: 企稳偏弱（弱美元利好美元计价银锡）
-  role: confirming
 - conclusion: rates_us
-  state: 长端牛平/实际利率下行（利好白银金融属性）
+  state: 高位·官方/市场/长端同向再上·再通胀式熊陡(2s10s+34bp)·10Y实际利率2.43创周期新高
   role: load_bearing
+- conclusion: fx_cny
+  state: 企稳偏强·逆周期因子越带·套利链失灵(利差走阔而人民币升)·外资参与度收缩(北向塌/南向负)
+  role: background
+- conclusion: quadrant
+  state: 过热（再通胀风险回升）
+  role: background
 discount_rate: null
 slug: cn-xingye-silver-tin
 variant: opus4.8
-stamped_at: '2026-07-19T02:32:12.411346+00:00'
+stamped_at: '2026-10-31T15:55:28.468278+00:00'
 stale: true
-stale_reason: 依赖的『企稳偏弱（弱美元利好美元计价银锡）』已变『企稳偏强·逆周期因子越带·套利链失灵(利差走阔而人民币升)·外资参与度收缩(北向塌/南向负)』(regime
-  v3→v4)
+stale_reason: 依赖的『高位·官方/市场/长端同向再上·再通胀式熊陡(2s10s+34bp)·10Y实际利率2.43创周期新高』已变『重启加息(3.75-4.00%)·官方市场双鹰加码·长端10月尖峰(5.31)后高位震荡·5y5y锚定=Fed信誉完好』(regime
+  v4→v5)

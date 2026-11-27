@@ -1,0 +1,127 @@
+# roadmap.yaml — Circle Internet Group（CRCL, NYSE）
+slug: us-circle
+created: '2026-11-25'
+primer_scope: |
+  primer 该覆盖：稳定币发行方的商业模式（浮存金/息差）、USDC vs USDT 定位、分发渠道分成机制、
+  GENIUS Act 监管框架、Circle 的 OCC 信托/Arc/CPN 布局、这类公司的估值方法（EV/EBITDA、SBC 扭曲）。
+learning_track:
+  l3_debates:
+    - question: 多空核心分歧——CRCL 应按「利率敏感的浮存金/息差分销商」还是「稳定币支付网络」估值？卖方共识 $90-105 隐含的是哪一端，我押哪一端、差在哪个变量？
+      source_hint: 卖方模型假设 vs 10-Q 收入拆解；环②价格隐含预期
+    - question: USDC 份额从 2025Q3 约 29% 掉到 2026-11 的 24.2%、流通量自 $79.2B 峰值回落——这是加密去杠杆的周期性收缩，还是被 USDT/收益型稳定币/银行系结构性分流？两种解释下 2027 年收入基数差多少？
+      source_hint: DefiLlama 分链供给、竞争币增量、交易所余额、Circle 官方透明度数据
+    - question: GENIUS Act（2027-01-18 生效）+ 21 家银行联盟（2027H1 发币）对 USDC 是「合规护城河」还是「引狼入室」？银行第一次合法进场后，Circle 的机构客户关系还值多少？
+      source_hint: OCC 最终规则原文、联盟公告与成员行、USDC 机构存款流向
+    - question: Arc 主网（2026-09-16）+ ARC 代币预售（Q3 一次性 $181.8M）+ CPN，是否代表真实、可持续的网络收入？还是又一次资本化叙事？「其他收入」剔除一次性项目后到底多大、增速多少？
+      source_hint: 10-Q 其他收入拆分、Q3 电话会、Arc/CPN 披露
+    - question: 渠道分成刚性（Coinbase 三年自动续约、Q1'26 分成占收入 58.4%）之下，净息差还有没有向上空间？Circle 能否用 Arc/CPN/DBS 等自建分发绕开交易所、把留存率从 42% 抬起来？
+      source_hint: 10-K 合作协议条款、distribution costs 趋势、新渠道让利
+  l4_hunting:
+    - question: USDC 流通量到 2027-06-30 能否回到 $75B 以上、份额能否守住 25%？关键看 2026 下半年到 2027 上半年的分链供给与竞争币增量。
+      addresses: [K1]
+      search_keywords: [USDC 流通量, 稳定币市场份额, DefiLlama USDC]
+      source_hint: DefiLlama stablecoins、Circle 透明度页、Allium 月报
+    - question: 储备收入同比在 2026Q4 / 2027Q1 是否转负？拆成「平均收益率（SOFR/短债）」与「平均流通量」两条线，各自的边际变化是多少？
+      addresses: [K2]
+      search_keywords: [Circle 储备收入, 平均收益率, 短端利率 SOFR]
+      source_hint: 10-Q MD&A 敏感性段、Fed/FOMC、Circle Reserve Fund 披露
+    - question: 剔除 ARC 代币预售等一次性项目后，「其他收入」占比到 2027 年中能否过 15%？Arc/CPN/订阅的收费模式与体量分别是多少？
+      addresses: [K3]
+      search_keywords: [Circle 其他收入, Arc 主网 收入, CPN 交易量]
+      source_hint: 10-Q/10-K 分项、Q3'26 电话会、Arc 生态披露
+    - question: 渠道分成率是否恶化到 >62%？Coinbase 条款（三年自动续约、近乎不可终止）在什么情形下会让 Circle 让出更多，或新增渠道（Binance/DBS 等）的分成条款如何？
+      addresses: [K4]
+      search_keywords: [Coinbase 分成协议, Circle 分发成本, 10-K collaboration agreement]
+      source_hint: 10-K exhibit 10.x、关联交易披露、Coinbase 电话会
+    - question: 21 家银行联盟稳定币能否在 2027H1 如期落地、上线后首季流通量能否 >$10B？成员行、出资、技术方与合规路径是什么？
+      addresses: [K5]
+      search_keywords: [银行稳定币联盟, 21 家银行 稳定币, 2027 美元代币]
+      source_hint: 联盟公告、Reuters/FT、OCC 牌照进度
+material_priority:
+  tier1:
+    - title: Circle FY2025 Form 10-K（业务、合作协议、风险因素、分部与股本）
+      type: annual-report
+      ticker: CRCL
+      addresses: [K1, K2, K4]
+      source: SEC EDGAR
+      why: 收入结构、Coinbase 合作协议、储备资产与风险披露的唯一权威原文；已入库并切分
+    - title: Circle 2026 Q3 Form 10-Q（MD&A、储备收入敏感性、其他收入拆分）
+      type: quarterly-report
+      ticker: CRCL
+      addresses: [K1, K2, K3]
+      source: SEC EDGAR
+      why: 最新一手财务；已证实 Q3 储备收入同比 −7.5%、其他收入含 $181.8M ARC 代币预售一次性收入
+    - title: Circle Q3 2026 业绩电话会纪要（管理层指引、Arc/CPN 口径、2027 展望）
+      type: industry-research
+      addresses: [K2, K3]
+      source: Circle IR / Seeking Alpha / Motley Fool transcript
+      why: 一次性项目是否可重复、其他收入指引，只有电话会 Q&A 会说清
+    - title: USDC 流通量、分链供给与市场份额时间序列（2025-2026，含竞争币增量）
+      type: data
+      addresses: [K1]
+      source: DefiLlama stablecoins / Allium / Circle 官方透明度页
+      why: 判「周期 vs 结构」的核心证据，决定收入基数
+    - title: 卖方共识与目标价明细（均值 $89-105、区间 $34-235、核心假设）
+      type: sell-side-note
+      addresses: [K1, K2, K3]
+      source: Benzinga / MarketBeat / Chartmill / 券商深度
+      why: 环②价格隐含预期与「我 vs 市场」delta 的锚
+  tier2:
+    - title: OCC GENIUS Act 最终规则（Bulletin 2026-50 / Federal Register 2026-21706）
+      type: policy
+      addresses: [K5]
+      source: occ.gov / federalregister.gov
+      why: 2027-01-18 生效细则决定银行与外国发行方的进场方式
+    - title: Coinbase–Circle 合作协议与关联交易披露（10-K exhibit / 8-K）
+      type: policy
+      addresses: [K4]
+      source: SEC EDGAR exhibit 10.x
+      why: 分成比例、续约机制、终止条件的合同原文
+    - title: Arc 主网与 CPN 的产品、收费与生态数据（验证器、x402 agent 支付）
+      type: industry-research
+      addresses: [K3]
+      source: circle.com / arc.io / 生态公告
+      why: 判断第二曲线是真收入还是叙事
+    - title: 21 家银行联盟稳定币材料（成员、出资 $270M、技术方、2027H1 时间表）
+      type: industry-research
+      addresses: [K5]
+      source: 联盟公告 / Reuters / Finextra
+      why: 竞争冲击的时点与力度
+    - title: Circle Reserve Fund 持仓、久期与收益率（USDXX）
+      type: data
+      addresses: [K2]
+      source: BlackRock 基金披露 / Circle 月度储备报告
+      why: 储备收益率与久期决定了利率传导的斜率
+  tier3:
+    - title: 历史镜鉴：Terra/Libra/Basis 等稳定币失败复盘 + 利率敏感浮存金生意的估值压缩史
+      type: industry-research
+      addresses: [K1, K2]
+      source: 学术/卖方复盘/监管报告
+      why: 环⑤历史失败镜鉴
+    - title: 内部人交易与股本稀释（Form 4、SBC、锁定期解禁、增发/回购）
+      type: data
+      addresses: [K2]
+      source: SEC Form 4 / 10-Q 股本表
+      why: 管理层资本配置与股东回报
+    - title: MiCA / 香港稳定币条例等海外监管与 USDC 海外扩张（DBS 合作）
+      type: policy
+      addresses: [K1]
+      source: 各地监管公告 / 合作新闻
+      why: 海外是 USDC 增量来源，也是监管变量
+key_risks_to_monitor:
+  - USDC 流通量连续两季下滑（已发生：$79.2B 峰值 → $63-75B）
+  - 储备收益率下行（Q3'26 −61bp 已吃掉 −$106.5M）
+  - ARC 代币预售等一次性收入掩盖核心负增长
+  - 21 家银行联盟 2027H1 发币
+  - Coinbase 分成条款恶化 / 新渠道让利
+  - 内部人减持与锁定期解禁后股本稀释
+analogies_to_study:
+  - 案例: Terra/UST（2022，算法稳定币崩盘）
+    类比逻辑: 稳定币的「规模—信心」反身性；储备不足时赎回螺旋
+    类比局限: USDC 是 1:1 短债储备、受 OCC 监管，机制上不是同一类风险；只借「份额与信心」的教训
+  - 案例: 货币市场基金行业（2008 与 2023 两次破净）
+    类比逻辑: 浮存金生意在利率急变与信任冲击下的赎回压力
+    类比局限: 货基有明确政府兜底路径，Circle 没有
+  - 案例: 交易所返佣/支付通道类公司（利率敏感的「过路费」生意）
+    类比逻辑: 分成刚性 + 大客户议价权导致的估值压缩
+    类比局限: 稳定币发行有网络效应与监管牌照，不完全可比

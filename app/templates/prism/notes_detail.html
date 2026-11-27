@@ -1,5 +1,6 @@
 {% extends "base.html" %}
 {% block title %}{{ title }} · 学习笔记{% endblock %}
+{% block main_class %}wide{% endblock %}
 {% block content %}
 <nav class="breadcrumb">
   <a href="/prism">研究主题</a> /
@@ -17,10 +18,6 @@
       </li>
     {% endfor %}
     </ul>
-    <nav id="page-toc" class="page-toc" hidden>
-      <h3>本页目录</h3>
-      <ul id="page-toc-list"></ul>
-    </nav>
     <p class="hint nav-back"><a href="/prism/notes">← 笔记列表</a></p>
   </aside>
 
@@ -29,17 +26,75 @@
     <div class="output-meta hint">
       <span class="model-tag">学习笔记</span>{% if updated %} · 更新于 {{ updated }}{% endif %}
     </div>
-    <div class="markdown-body">{{ html_body | safe }}</div>
+    {% if '产业地图' in title %}
+    <div class="map-tabs" role="tablist">
+      <button type="button" class="map-tab active" data-view="read">原文阅读</button>
+      <button type="button" class="map-tab" data-view="filter">筛选查询</button>
+      <span class="hint map-tabs-note">筛选视图直接读取本页表格，不另存数据；改 Markdown 即同步</span>
+    </div>
+    <section id="map-filter" class="map-filter" hidden>
+      <div class="mf-row">
+        <input id="mf-q" type="search" placeholder="搜公司 / 代码 / 理由关键词，如 液冷、出海、688">
+        <select id="mf-ind"><option value="">全部一级行业</option></select>
+        <select id="mf-sub"><option value="">全部二级细分</option></select>
+        <select id="mf-sort">
+          <option value="order">按原文顺序</option>
+          <option value="top">Top 排名优先</option>
+          <option value="code">按代码</option>
+        </select>
+      </div>
+      <div class="mf-row"><span class="mf-label">层级</span><span id="mf-tier" class="mf-chips"></span></div>
+      <div class="mf-row"><span class="mf-label">状态</span><span id="mf-status" class="mf-chips"></span></div>
+      <div class="mf-row"><span class="mf-label" title="第十七章的主题赛道，含各主题「已列」行点名的前文公司">主题赛道</span><span id="mf-theme" class="mf-chips"></span></div>
+      <div class="mf-row"><span class="mf-label" title="按细分与理由文字中的关键词自动打标，可能有漏标或误标">关键词</span><span id="mf-kw" class="mf-chips"></span></div>
+      <div class="mf-row mf-foot">
+        <label><input id="mf-dedup" type="checkbox" checked> 同一公司只显示一次</label>
+        <button type="button" id="mf-reset" class="mf-link">清空条件</button>
+        <span id="mf-count" class="hint"></span>
+      </div>
+      <div id="mf-dist" class="mf-dist"></div>
+      <div class="mf-table-wrap">
+        <table class="mf-table">
+          <thead><tr><th>Top</th><th>一级行业</th><th>细分</th><th>公司</th><th>代码</th><th>理由</th><th>标签</th></tr></thead>
+          <tbody id="mf-body"></tbody>
+        </table>
+      </div>
+    </section>
+    {% endif %}
+    <div class="markdown-body{% if '产业地图' in title %} map-tables{% endif %}">{{ html_body | safe }}</div>
   </article>
+
+  <aside class="toc-col">
+    <nav id="page-toc" class="page-toc" hidden>
+      <h3>本页目录</h3>
+      <ul id="page-toc-list"></ul>
+    </nav>
+  </aside>
 </div>
 
 <style>
   main { margin-top: 0; }
   .breadcrumb { font-size: 0.85em; color: #888; margin-bottom: 0; position: sticky; top: 41px; background: #fafafa; z-index: 9; padding: 0.5em 0; border-bottom: 1px solid #eee; }
   .breadcrumb a { color: #555; }
-  .output-layout { display: grid; grid-template-columns: 210px 1fr; gap: 2em; align-items: start; margin-top: 1.2em; }
-  @media (max-width: 800px) { .output-layout { grid-template-columns: 1fr; } }
-  .output-nav { position: sticky; top: 78px; align-self: start; }
+  /* 三栏：左=笔记列表，中=正文，右=本页目录；左右两栏各自 sticky 且独立滚动 */
+  .output-layout { display: grid; grid-template-columns: 190px minmax(0, 1fr) 260px; gap: 2em; align-items: start; margin-top: 1.2em; }
+  .output-body { min-width: 0; }
+  .markdown-body { overflow-x: auto; }
+  .output-nav, .toc-col { position: sticky; top: 78px; align-self: start; max-height: calc(100vh - 92px); overflow-y: auto; overscroll-behavior: contain; }
+  .toc-col:has(> .page-toc[hidden]) { display: none; }
+  .output-layout:has(.page-toc[hidden]) { grid-template-columns: 190px minmax(0, 1fr); }
+  /* 中屏：目录挪到正文上方，限高可滚 */
+  @media (max-width: 1100px) {
+    .output-layout { grid-template-columns: 190px minmax(0, 1fr); }
+    .toc-col { grid-column: 2; grid-row: 1; position: static; max-height: none; }
+    .output-body { grid-column: 2; grid-row: 2; }
+    .page-toc ul { max-height: 40vh; overflow-y: auto; }
+  }
+  @media (max-width: 800px) {
+    .output-layout { grid-template-columns: 1fr; }
+    .output-nav, .toc-col, .output-body { grid-column: 1; position: static; max-height: none; }
+    .output-nav { grid-row: 1; } .toc-col { grid-row: 2; } .output-body { grid-row: 3; }
+  }
   .output-nav h3 { font-size: 0.85em; color: #888; margin: 0 0 0.5em; text-transform: uppercase; letter-spacing: 0.05em; }
   .output-nav ul { list-style: none; padding: 0; margin: 0; }
   .output-nav li { margin: 0.3em 0; font-size: 0.9em; padding: 0.25em 0.4em; border-radius: 3px; }
@@ -57,6 +112,9 @@
   .markdown-body h3 { font-size: 1em; margin-top: 1.3em; }
   .markdown-body table { border-collapse: collapse; width: 100%; margin: 1em 0; font-size: 0.9em; }
   .markdown-body th, .markdown-body td { border: 1px solid #ddd; padding: 0.4em 0.7em; text-align: left; vertical-align: top; }
+  /* 产业地图：公司/细分/代码列不折行，避免"宁德时/代"这种断字 */
+  .markdown-body.map-tables th:nth-child(2), .markdown-body.map-tables td:nth-child(2) { white-space: nowrap; }
+  .markdown-body th:nth-child(3), .markdown-body td:nth-child(3) { white-space: nowrap; }
   .markdown-body th { background: #f8f8f8; font-weight: 600; }
   .markdown-body code { background: #f4f4f4; padding: 0.1em 0.3em; border-radius: 3px; font-size: 0.9em; }
   .markdown-body pre { background: #f4f4f4; padding: 1em; border-radius: 4px; overflow-x: auto; }
@@ -69,15 +127,51 @@
 
   html { scroll-behavior: smooth; }
   .markdown-body :is(h2, h3) { scroll-margin-top: 90px; }
-  .page-toc { margin-top: 1.4em; border-top: 1px solid #eee; padding-top: 0.8em; }
+  .page-toc { border-left: 1px solid #eee; padding-left: 0.8em; }
+  @media (max-width: 1100px) { .page-toc { border-left: none; padding-left: 0; border: 1px solid #eee; border-radius: 4px; padding: 0.6em 0.8em; margin-bottom: 1em; } }
   .page-toc h3 { font-size: 0.85em; color: #888; margin: 0 0 0.5em; text-transform: uppercase; letter-spacing: 0.05em; }
-  .page-toc ul { list-style: none; padding: 0; margin: 0; max-height: calc(100vh - 200px); overflow: auto; }
+  .page-toc ul { list-style: none; padding: 0; margin: 0; }
   .page-toc li { margin: 0.1em 0; }
   .page-toc li.lvl-3 { padding-left: 0.9em; }
-  .page-toc a { display: block; padding: 0.18em 0.4em; border-radius: 3px; font-size: 0.85em; color: #555; text-decoration: none; border-left: 2px solid transparent; line-height: 1.35; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .page-toc a { display: block; padding: 0.22em 0.4em; border-radius: 3px; font-size: 0.85em; color: #555; text-decoration: none; border-left: 2px solid transparent; line-height: 1.4; }
   .page-toc li.lvl-3 a { font-size: 0.8em; color: #777; }
   .page-toc a:hover { background: #f2f5fb; color: #2a5db0; }
   .page-toc a.toc-active { background: #eef3ff; color: #1e4a96; border-left-color: #2a5db0; font-weight: 600; }
+
+  /* 产业地图：筛选视图 */
+  .map-tabs { display: flex; align-items: center; gap: 0.4em; border-bottom: 1px solid #e5e5e5; margin-bottom: 1em; flex-wrap: wrap; }
+  .map-tab { border: 1px solid transparent; border-bottom: none; background: none; padding: 0.45em 1em; font-size: 0.92em; color: #555; cursor: pointer; border-radius: 4px 4px 0 0; margin-bottom: -1px; }
+  .map-tab.active { border-color: #e5e5e5; background: #fff; color: #111; font-weight: 600; }
+  .map-tabs-note { margin-left: auto; font-size: 0.78em; }
+  .map-filter { font-size: 0.92em; }
+  .mf-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4em 0.5em; margin: 0.45em 0; }
+  .mf-row input[type=search] { flex: 1 1 260px; padding: 0.4em 0.6em; border: 1px solid #ccc; border-radius: 4px; font-size: 0.95em; }
+  .mf-row select { padding: 0.35em 0.4em; border: 1px solid #ccc; border-radius: 4px; font-size: 0.92em; background: #fff; max-width: 15em; }
+  .mf-label { width: 4.5em; flex: none; color: #888; font-size: 0.85em; cursor: default; }
+  .mf-chips { display: flex; flex-wrap: wrap; gap: 0.3em; flex: 1; }
+  .mf-chip { border: 1px solid #d6d6d6; background: #fff; border-radius: 999px; padding: 0.15em 0.7em; font-size: 0.85em; color: #444; cursor: pointer; }
+  .mf-chip:hover { border-color: #2a5db0; }
+  .mf-chip.on { background: #2a5db0; border-color: #2a5db0; color: #fff; }
+  .mf-chip .n { opacity: 0.6; margin-left: 0.25em; font-size: 0.9em; }
+  .mf-foot { font-size: 0.88em; gap: 1em; }
+  .mf-link { background: none; border: none; color: #2a5db0; cursor: pointer; padding: 0; font-size: 1em; }
+  .mf-dist { font-size: 0.8em; color: #777; margin: 0.3em 0 0.6em; line-height: 1.7; }
+  .mf-dist b { color: #444; font-weight: 600; }
+  .mf-table-wrap { overflow-x: auto; }
+  .mf-table { border-collapse: collapse; width: 100%; font-size: 0.88em; }
+  .mf-table th, .mf-table td { border: 1px solid #ddd; padding: 0.35em 0.6em; text-align: left; vertical-align: top; }
+  .mf-table th { background: #f8f8f8; font-weight: 600; position: sticky; top: 0; }
+  .mf-table td:nth-child(-n+5) { white-space: nowrap; }
+  .mf-table td.mf-top { color: #b05a00; font-weight: 600; text-align: right; }
+  .mf-table a.mf-go { color: #2a5db0; text-decoration: none; cursor: pointer; }
+  .mf-table a.mf-go:hover { text-decoration: underline; }
+  .mf-tag { display: inline-block; font-size: 0.8em; padding: 0 0.4em; margin: 0 0.2em 0.2em 0; border-radius: 3px; background: #f0f0f0; color: #555; white-space: nowrap; }
+  .mf-tag.st { background: #fdecea; color: #b3261e; }
+  .mf-tag.new { background: #e8f5e9; color: #2e7d32; }
+  .mf-tag.th { background: #eef3ff; color: #1e4a96; }
+  .mf-empty { color: #999; text-align: center; padding: 2em; }
+  .markdown-body tr.mf-flash td { animation: mfFlash 2.4s ease-out; }
+  @keyframes mfFlash { 0%, 40% { background: #fff3c4; } 100% { background: transparent; } }
 </style>
 
 <script>
@@ -122,7 +216,15 @@
     if (a === activeA) return;
     if (activeA) activeA.classList.remove("toc-active");
     activeA = a;
-    if (activeA) activeA.classList.add("toc-active");
+    if (activeA) {
+      activeA.classList.add("toc-active");
+      // 目录较长时，让高亮项保持在目录栏可视区内（只滚目录栏，不动页面）
+      var box = activeA.closest(".toc-col, .page-toc ul");
+      if (box && box.scrollHeight > box.clientHeight) {
+        var r = activeA.getBoundingClientRect(), b = box.getBoundingClientRect();
+        if (r.top < b.top + 20 || r.bottom > b.bottom - 20) box.scrollTop += (r.top - b.top) - box.clientHeight / 3;
+      }
+    }
   }
   var visible = {};
   var io = new IntersectionObserver(function (entries) {
@@ -137,4 +239,314 @@
   links.forEach(function (l) { l.a.addEventListener("click", function () { setActive(l.a); }); });
 })();
 </script>
+{% if '产业地图' in title %}
+<script>
+// 产业地图筛选视图：直接解析本页渲染出的表格（Markdown 是唯一数据源）
+(function () {
+  var body = document.querySelector(".markdown-body");
+  var panel = document.getElementById("map-filter");
+  if (!body || !panel) return;
+  var $ = function (id) { return document.getElementById(id); };
+  var txt = function (el) { return (el ? el.textContent : "").replace(/\s+/g, " ").trim(); };
+
+  // ---------- 1. 解析 ----------
+  var recs = [], topRank = {}, alsoListed = [];   // alsoListed: [{theme, text}]
+  var chap = "", order = 0;
+  body.querySelectorAll("h2, table").forEach(function (el) {
+    if (el.tagName === "H2") { chap = txt(el); return; }
+    var heads = Array.prototype.map.call(el.querySelectorAll("thead th"), txt);
+    var col = function (n) { return heads.indexOf(n); };
+    var rows = el.querySelectorAll("tbody tr");
+    if (heads[0] === "#" && chap.indexOf("Top 100") >= 0) {
+      rows.forEach(function (tr) {
+        var c = tr.children, r = parseInt(txt(c[0]), 10), code = txt(c[2]);
+        if (r && /^\d{6}$/.test(code)) topRank[code] = r;
+      });
+      return;
+    }
+    if (!/^[一二三四五六七八九十]+、/.test(chap) || col("公司") < 0 || col("代码") < 0) return;
+    var ind = chap.replace(/^[一二三四五六七八九十]+、/, "").replace(/（跨行业）$/, "");
+    var iTheme = col("主题"), iSub = col("细分"), iName = col("公司"), iCode = col("代码"), iWhy = col("理由");
+    var curTheme = "", curSub = "";
+    rows.forEach(function (tr) {
+      var c = tr.children;
+      if (iTheme >= 0) { var t = txt(c[iTheme]); if (t) { curTheme = t; curSub = ""; } }
+      var s = txt(c[iSub]);
+      var code = txt(c[iCode]), why = txt(c[iWhy]);
+      if (s === "已列") { if (curTheme) alsoListed.push({ theme: curTheme, text: why }); return; }
+      if (s) curSub = s;
+      var m = code.match(/\d{6}/);
+      if (!m) return;
+      var rawName = txt(c[iName]);
+      recs.push({
+        order: order++, ind: ind, theme: iTheme >= 0 ? curTheme : "", sub: curSub,
+        name: rawName.replace(/^★/, ""), star: /^★/.test(rawName), code: m[0], why: why, tr: tr
+      });
+    });
+  });
+  if (!recs.length) { document.querySelector(".map-tabs").hidden = true; return; }
+
+  // ---------- 2. 打标 ----------
+  var themesByCode = {}, themeList = [];
+  function addTheme(code, th) {
+    (themesByCode[code] = themesByCode[code] || {})[th] = true;
+    if (themeList.indexOf(th) < 0) themeList.push(th);
+  }
+  recs.forEach(function (r) { if (r.theme) addTheme(r.code, r.theme); });
+  // 「已列」行里点名的简称（宁德、三花…）→ 唯一前缀匹配到前文公司
+  alsoListed.forEach(function (a) {
+    a.text.split(/[、，,；;（）()]/).forEach(function (tok) {
+      tok = tok.trim();
+      if (tok.length < 2) return;
+      var hit = {};
+      recs.forEach(function (r) { if (r.name === tok || r.name.indexOf(tok) === 0) hit[r.code] = true; });
+      var codes = Object.keys(hit);
+      if (codes.length === 1) addTheme(codes[0], a.theme);
+    });
+  });
+
+  var KW = [
+    ["AI 算力", /AI|算力|GPU|服务器|光模块|液冷|HBM|ASIC|数据中心|AIDC|昇腾|CPO|智算|1\.6T|800G/],
+    ["存储", /存储|DRAM|NAND|SSD|HBM|NOR/],
+    ["国产替代", /国产替代|国产化|卡脖子|垄断|进口替代|唯一.*国产|国产.*唯一|自主/],
+    ["出海", /出海|海外|全球|欧美|东南亚|一带一路|关税/],
+    ["机器人", /机器人|丝杠|减速器|灵巧手|执行器/],
+    ["商业航天", /卫星|火箭|航天|星座/],
+    ["低空", /低空|eVTOL|无人机|通航/],
+    ["核能", /核电|聚变|铀|核级|核燃料|核工程/],
+    ["储能", /储能/],
+    ["高股息", /分红|股息|红利|类债券/],
+    ["信创", /信创/],
+    ["周期", /周期/]
+  ];
+  var ST_RE = /^\*?ST/, NEW_RE = /20(25|26)[-年.]\d{1,2}(?:[-月.]\d{1,2}日?)?[^，；。）)]{0,6}上市|借壳/;
+  recs.forEach(function (r) {
+    var hay = r.sub + " " + r.name + " " + r.why;
+    r.kw = KW.filter(function (k) { return k[1].test(hay); }).map(function (k) { return k[0]; });
+    r.st = ST_RE.test(r.name) || /⚠️/.test(r.why);
+    r.isNew = NEW_RE.test(r.why);
+    r.renamed = /更名/.test(r.why);
+    r.top = topRank[r.code] || 0;
+  });
+  // 同一代码跨章节出现时，★ 与关键词取并集
+  var byCode = {};
+  recs.forEach(function (r) {
+    var b = byCode[r.code] = byCode[r.code] || { star: false, kw: {}, isNew: false, st: false, renamed: false };
+    b.star = b.star || r.star; b.isNew = b.isNew || r.isNew; b.st = b.st || r.st; b.renamed = b.renamed || r.renamed;
+    r.kw.forEach(function (k) { b.kw[k] = true; });
+  });
+  recs.forEach(function (r) {
+    var b = byCode[r.code];
+    r.anyStar = b.star; r.anyNew = b.isNew; r.anySt = b.st; r.anyRenamed = b.renamed;
+    r.allKw = Object.keys(b.kw);
+    r.themes = Object.keys(themesByCode[r.code] || {});
+  });
+
+  // ---------- 3. 控件 ----------
+  var TIERS = [["", "全部"], ["star", "★ 细分首读"], ["top100", "Top 100"], ["top20", "Top 20"], ["either", "★ 或 Top 100"]];
+  var STATUS = [["new", "2025–26 新股"], ["st", "ST / 风险提示"], ["renamed", "近期更名"]];
+  var state = { q: "", ind: "", sub: "", sort: "order", tier: "", status: [], theme: [], kw: [], dedup: true };
+
+  function chips(boxId, items, key, multi) {
+    var box = $(boxId); box.innerHTML = "";
+    items.forEach(function (it) {
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "mf-chip"; b.dataset.v = it[0];
+      b.appendChild(document.createTextNode(it[1]));
+      var n = document.createElement("span"); n.className = "n"; b.appendChild(n);
+      b.addEventListener("click", function () {
+        if (multi) {
+          var arr = state[key], i = arr.indexOf(it[0]);
+          if (i >= 0) arr.splice(i, 1); else arr.push(it[0]);
+        } else state[key] = state[key] === it[0] ? "" : it[0];
+        render();
+      });
+      box.appendChild(b);
+    });
+  }
+  chips("mf-tier", TIERS, "tier", false);
+  chips("mf-status", STATUS, "status", true);
+  chips("mf-theme", themeList.map(function (t) { return [t, t.replace(/\*/g, "")]; }), "theme", true);
+  chips("mf-kw", KW.map(function (k) { return [k[0], k[0]]; }), "kw", true);
+
+  var inds = [];
+  recs.forEach(function (r) { if (inds.indexOf(r.ind) < 0) inds.push(r.ind); });
+  inds.forEach(function (i) { var o = document.createElement("option"); o.value = i; o.textContent = i; $("mf-ind").appendChild(o); });
+  function fillSubs() {
+    var sel = $("mf-sub"), seen = {}, list = [];
+    recs.forEach(function (r) {
+      if (state.ind && r.ind !== state.ind) return;
+      var k = r.theme ? r.theme.replace(/\*/g, "") + " · " + r.sub : r.sub;
+      if (!seen[k]) { seen[k] = 0; list.push(k); }
+      seen[k]++;
+    });
+    sel.innerHTML = '<option value="">全部二级细分（' + list.length + '）</option>';
+    list.forEach(function (k) { var o = document.createElement("option"); o.value = k; o.textContent = k + "（" + seen[k] + "）"; sel.appendChild(o); });
+    if (list.indexOf(state.sub) < 0) state.sub = "";
+    sel.value = state.sub;
+  }
+  var subKey = function (r) { return r.theme ? r.theme.replace(/\*/g, "") + " · " + r.sub : r.sub; };
+
+  // ---------- 4. 过滤 ----------
+  function passTier(r, tier) {
+    if (tier === "star") return r.star || (state.dedup && r.anyStar);
+    if (tier === "top100") return r.top > 0;
+    if (tier === "top20") return r.top > 0 && r.top <= 20;
+    if (tier === "either") return r.star || r.top > 0 || (state.dedup && r.anyStar);
+    return true;
+  }
+  function passStatus(r, list) {
+    return list.every(function (s) {
+      return s === "new" ? r.anyNew : s === "st" ? r.anySt : r.anyRenamed;
+    });
+  }
+  function match(r, skip) {
+    if (state.ind && r.ind !== state.ind) return false;
+    if (state.sub && subKey(r) !== state.sub) return false;
+    if (skip !== "tier" && !passTier(r, state.tier)) return false;
+    if (skip !== "status" && !passStatus(r, state.status)) return false;
+    if (skip !== "theme" && state.theme.length && !state.theme.some(function (t) { return r.themes.indexOf(t) >= 0; })) return false;
+    if (skip !== "kw" && state.kw.length && !state.kw.every(function (k) { return r.allKw.indexOf(k) >= 0; })) return false;
+    if (state.q) {
+      var hay = (r.name + " " + r.code + " " + r.sub + " " + r.theme + " " + r.why).toLowerCase();
+      if (!state.q.toLowerCase().split(/\s+/).every(function (w) { return hay.indexOf(w) >= 0; })) return false;
+    }
+    return true;
+  }
+  function dedupe(list) {
+    if (!state.dedup) return list;
+    var best = {};
+    list.forEach(function (r) {
+      var b = best[r.code];
+      // 优先保留带 ★ 的那一行（代表细分），其次保留非主题章的原始归属
+      if (!b || (r.star && !b.star) || (r.star === b.star && b.theme && !r.theme)) best[r.code] = r;
+    });
+    return list.filter(function (r) { return best[r.code] === r; });
+  }
+  function countFor(skip, pred) {
+    var seen = {};
+    recs.forEach(function (r) { if (match(r, skip) && pred(r)) seen[state.dedup ? r.code : r.order] = 1; });
+    return Object.keys(seen).length;
+  }
+
+  // ---------- 5. 渲染 ----------
+  function tag(text, cls) { var s = document.createElement("span"); s.className = "mf-tag" + (cls ? " " + cls : ""); s.textContent = text; return s; }
+  function cell(tr, content, cls) {
+    var td = document.createElement("td"); if (cls) td.className = cls;
+    if (content instanceof Node) td.appendChild(content); else td.textContent = content == null ? "" : content;
+    tr.appendChild(td); return td;
+  }
+  function render() {
+    fillSubs();
+    $("mf-ind").value = state.ind; $("mf-sort").value = state.sort; $("mf-q").value = state.q; $("mf-dedup").checked = state.dedup;
+    [["mf-tier", "tier"], ["mf-status", "status"], ["mf-theme", "theme"], ["mf-kw", "kw"]].forEach(function (p) {
+      $(p[0]).querySelectorAll(".mf-chip").forEach(function (b) {
+        var v = b.dataset.v, on = Array.isArray(state[p[1]]) ? state[p[1]].indexOf(v) >= 0 : state[p[1]] === v;
+        b.classList.toggle("on", on);
+        var n;
+        if (p[1] === "tier") n = countFor("tier", function (r) { return passTier(r, v); });
+        else if (p[1] === "status") n = countFor("status", function (r) { return passStatus(r, state.status.concat(on ? [] : [v])); });
+        else if (p[1] === "theme") n = countFor("theme", function (r) { return r.themes.indexOf(v) >= 0; });
+        else n = countFor("kw", function (r) { return r.allKw.indexOf(v) >= 0 && state.kw.every(function (k) { return r.allKw.indexOf(k) >= 0; }); });
+        b.querySelector(".n").textContent = n;
+        b.disabled = false; b.style.opacity = n || on ? "" : "0.45";
+      });
+    });
+
+    var list = dedupe(recs.filter(function (r) { return match(r); }));
+    if (state.sort === "top") list.sort(function (a, b) { return (a.top || 999) - (b.top || 999) || (b.anyStar - a.anyStar) || a.order - b.order; });
+    else if (state.sort === "code") list.sort(function (a, b) { return a.code < b.code ? -1 : a.code > b.code ? 1 : a.order - b.order; });
+
+    var uniq = {}; list.forEach(function (r) { uniq[r.code] = 1; });
+    var nU = Object.keys(uniq).length;
+    $("mf-count").textContent = "命中 " + list.length + " 行" + (state.dedup ? "" : "（" + nU + " 家）") + " · 全图共 " + Object.keys(byCode).length + " 家";
+
+    var dist = {}, distOrder = [];
+    list.forEach(function (r) { if (!(r.ind in dist)) { dist[r.ind] = 0; distOrder.push(r.ind); } dist[r.ind]++; });
+    var dv = $("mf-dist"); dv.innerHTML = "";
+    if (!state.ind && distOrder.length > 1) {
+      dv.appendChild(document.createTextNode("按一级行业分布："));
+      distOrder.forEach(function (k, i) {
+        var a = document.createElement("a"); a.href = "javascript:void(0)"; a.className = "mf-link";
+        a.textContent = k; a.addEventListener("click", function () { state.ind = k; state.sub = ""; render(); });
+        dv.appendChild(a); var b = document.createElement("b"); b.textContent = " " + dist[k]; dv.appendChild(b);
+        if (i < distOrder.length - 1) dv.appendChild(document.createTextNode(" · "));
+      });
+    }
+
+    var tb = $("mf-body"); tb.innerHTML = "";
+    if (!list.length) {
+      var tr0 = document.createElement("tr"), td0 = cell(tr0, "没有符合条件的公司"); td0.colSpan = 7; td0.className = "mf-empty"; tb.appendChild(tr0);
+    }
+    var frag = document.createDocumentFragment();
+    list.forEach(function (r) {
+      var tr = document.createElement("tr");
+      cell(tr, r.top ? r.top : "", "mf-top");
+      cell(tr, r.ind);
+      cell(tr, r.theme ? r.theme.replace(/\*/g, "") + " · " + r.sub : r.sub);
+      var a = document.createElement("a"); a.className = "mf-go"; a.title = "跳到原文所在行";
+      a.textContent = (r.star ? "★" : (r.anyStar && state.dedup ? "☆" : "")) + r.name;
+      a.addEventListener("click", function () { goto(r); });
+      cell(tr, a);
+      cell(tr, r.code);
+      cell(tr, r.why);
+      var tags = document.createElement("span");
+      if (r.anySt) tags.appendChild(tag("ST/风险", "st"));
+      if (r.anyNew) tags.appendChild(tag("新股", "new"));
+      if (r.anyRenamed) tags.appendChild(tag("更名"));
+      r.themes.forEach(function (t) { tags.appendChild(tag(t.replace(/\*/g, ""), "th")); });
+      r.allKw.forEach(function (k) { tags.appendChild(tag(k)); });
+      cell(tr, tags);
+      frag.appendChild(tr);
+    });
+    tb.appendChild(frag);
+    saveHash();
+  }
+
+  // ---------- 6. 视图切换 / 跳转 / URL 状态 ----------
+  var toc = document.getElementById("page-toc"), tocWasShown = toc && !toc.hidden;
+  function setView(v) {
+    var f = v === "filter";
+    panel.hidden = !f; body.hidden = f;
+    if (toc) { if (f) { tocWasShown = !toc.hidden || tocWasShown; toc.hidden = true; } else if (tocWasShown) toc.hidden = false; }
+    document.querySelectorAll(".map-tab").forEach(function (b) { b.classList.toggle("active", b.dataset.view === v); });
+    if (f) render(); else if (location.hash.indexOf("#filter?") === 0) history.replaceState(null, "", location.pathname + location.search);
+  }
+  function goto(r) {
+    setView("read");
+    r.tr.scrollIntoView({ block: "center" });
+    r.tr.classList.remove("mf-flash"); void r.tr.offsetWidth; r.tr.classList.add("mf-flash");
+  }
+  function saveHash() {
+    var p = new URLSearchParams();
+    ["q", "ind", "sub", "tier"].forEach(function (k) { if (state[k]) p.set(k, state[k]); });
+    if (state.sort !== "order") p.set("sort", state.sort);
+    ["status", "theme", "kw"].forEach(function (k) { if (state[k].length) p.set(k, state[k].join("|")); });
+    if (!state.dedup) p.set("all", "1");
+    history.replaceState(null, "", location.pathname + location.search + "#filter?" + p.toString());
+  }
+  function loadHash() {
+    if (location.hash.indexOf("#filter") !== 0) return false;
+    var p = new URLSearchParams(location.hash.replace(/^#filter\??/, ""));
+    ["q", "ind", "sub", "tier", "sort"].forEach(function (k) { if (p.get(k)) state[k] = p.get(k); });
+    ["status", "theme", "kw"].forEach(function (k) { if (p.get(k)) state[k] = p.get(k).split("|"); });
+    state.dedup = p.get("all") !== "1";
+    return true;
+  }
+
+  document.querySelectorAll(".map-tab").forEach(function (b) { b.addEventListener("click", function () { setView(b.dataset.view); }); });
+  var qTimer;
+  $("mf-q").addEventListener("input", function (e) { clearTimeout(qTimer); qTimer = setTimeout(function () { state.q = e.target.value.trim(); render(); }, 150); });
+  $("mf-ind").addEventListener("change", function (e) { state.ind = e.target.value; state.sub = ""; render(); });
+  $("mf-sub").addEventListener("change", function (e) { state.sub = e.target.value; render(); });
+  $("mf-sort").addEventListener("change", function (e) { state.sort = e.target.value; render(); });
+  $("mf-dedup").addEventListener("change", function (e) { state.dedup = e.target.checked; render(); });
+  $("mf-reset").addEventListener("click", function () {
+    state = { q: "", ind: "", sub: "", sort: "order", tier: "", status: [], theme: [], kw: [], dedup: true }; render();
+  });
+  if (loadHash()) setView("filter");
+  window.__mapFilter = { recs: recs, topRank: topRank, themes: themeList };   // 便于排查
+})();
+</script>
+{% endif %}
 {% endblock %}

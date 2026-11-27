@@ -57,68 +57,73 @@ outputs_state:
     last_error: null
     critic_passed: true
   c_investment_case:
-    version: 3
-    last_updated: '2026-09-03T02:16:15.537471+00:00'
+    version: 4
+    last_updated: '2026-11-01T12:21:54.310741+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
     - mat-072c62
-    - mat-0f22a5
     - mat-12eadb
-    - mat-1f931d
-    - mat-21332f
-    - mat-264896
-    - mat-48a1d3
+    - mat-255a2c
+    - mat-3ce2aa
+    - mat-496c94
+    - mat-5353d6
     - mat-585ab9
-    - mat-62846c
     - mat-657deb
     - mat-690006
-    - mat-6a19bb
-    - mat-7563bb
+    - mat-6e9df8
     - mat-986f3c
+    - mat-9a84c1
+    - mat-a25839
     - mat-a45beb
     - mat-aa82d8
-    - mat-c425f8
-    - mat-ff3063
+    - mat-c2fc02
+    - mat-c3faa0
+    - mat-d59370
+    - mat-d71125
+    - mat-dd9ab9
+    - mat-ffca01
     last_error: null
   07_decision_kit:
-    version: 3
-    last_updated: '2026-09-03T02:16:15.566229+00:00'
+    version: 4
+    last_updated: '2026-11-01T12:21:54.344432+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
     - mat-072c62
-    - mat-0f22a5
     - mat-12eadb
-    - mat-1f931d
-    - mat-21332f
-    - mat-264896
-    - mat-48a1d3
+    - mat-255a2c
+    - mat-3ce2aa
+    - mat-496c94
+    - mat-5353d6
     - mat-585ab9
-    - mat-62846c
     - mat-657deb
     - mat-690006
-    - mat-6a19bb
-    - mat-7563bb
+    - mat-6e9df8
     - mat-986f3c
+    - mat-9a84c1
+    - mat-a25839
     - mat-a45beb
     - mat-aa82d8
-    - mat-c425f8
-    - mat-ff3063
+    - mat-c2fc02
+    - mat-c3faa0
+    - mat-d59370
+    - mat-d71125
+    - mat-dd9ab9
+    - mat-ffca01
     last_error: null
   08_living_feed:
-    version: 6
-    last_updated: '2026-09-03T02:17:17.697146+00:00'
+    version: 7
+    last_updated: '2026-11-01T12:21:54.360392+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids: null
     last_error: null
 parent_materials: []
 next_actions:
-- 'v3 定向重写完成(case/decision_kit v3 + thesis_v3): 锚价盘中212.6→收盘200, EV -1%→+5.3%(保守口径),
-  现价200可小额试探≤2%。命门/方向不变、decomposition保持v2'
-- 说「评审 cn-momenta」进05第3轮复评(独立反方对v3), 或接受v3、说「监控 cn-momenta」进06
-- '头号监控信号: 2027中报许可占比是否回45%+/隐含ASP是否止跌(K-mix/K-ASP); 每季用.venv market_data刷收盘价重算EV(v2锚失真教训)+peer倍数'
+- v4重估完成(2026-11-01):现价129.2,E[目标]128,EV≈-1%,hold区不建仓;框88/119/142
+- 下一检查点:2027-01-07解禁→01-21后若价≤119可试探≤1.5%;2027-03年报(H2许可增速vs装机、客户A、许可占比)是最关键验证
+- 说「评审 cn-momenta」可对v4跑05第3轮复评(建议独立反方押多,检验营收45亿是否过度悲观)
 user_todos:
 - task: 精读招股书财务章节：毛利率按客户/产品拆分、前五大客户收入与占比、单车ASP、许可收入占比、累计亏损构成（经营vs优先股公允价值/SBC）
   priority: P0
@@ -315,8 +320,8 @@ critic:
   thesis_version: 2
   next_stage: 04-synthesizing
 decomposition:
-  current_version: 2
-  last_updated: '2026-09-02T11:05:19.446651+00:00'
+  current_version: 3
+  last_updated: '2026-11-01T12:21:54.409508+00:00'
   history:
   - version: 0
     stage_set_at: 00-research-pending
@@ -337,9 +342,16 @@ decomposition:
     summary: 命门5(升头号)=退出倍数软件vs工程服务分类(uncertain,0证据但决定成败);命门1=ASP/高毛利可持续(中,证伪闸门从失效的毛利率<60%换成K-ASP/K-mix/K-cash);命门2=客户自研均衡(uncertain,比亚迪低价带已自研);命门3=份额口径校正(独立上险量口径方案商第二但H1内份额在升)。
     convergence_status: converged
     changelog: 无砍命门;命门5从「K5破发」升级换轴为「退出倍数=软件or工程服务分类」提到最前(凭mat-585ab9许可占比退步+mat-c425f8地平线软件化反领先);命门1换证伪闸门(毛利率<60%失效→K-ASP/K-mix/K-cash,凭05-critic复算);命门3口径校正(凭mat-a45beb独立上险量)。对照全历史无震荡。
+  - version: 3
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-11-01T12:21:54.409520+00:00'
+    summary: 命门1(升头号)=ASP/定价权(比亚迪压价事件化);命门2(新)=车市总量收缩传导;命门5降为约束(市场已按EV/S 2.5x答复、MBLY
+      1.75x地板);客户自研纹理更密(客户A 19%);份额第三方L2+第三。
+    convergence_status: converged
+    changelog: 命门5头号→约束(凭现价EV/S 2.5x<服务档+MBLY 1.75x);新增车市总量命门(凭mat-255a2c/d71125);命门1事件化(凭mat-3ce2aa);客户自研补一手数据(凭mat-dd9ab9)。对照全历史无震荡。
 thesis:
-  current_version: 3
-  last_updated: '2026-09-03T02:16:15.580008+00:00'
+  current_version: 4
+  last_updated: '2026-11-01T12:21:54.373737+00:00'
   history:
   - version: 0
     stage_set_at: 01-roadmap-pending
@@ -360,6 +372,10 @@ thesis:
     stage_set_at: 04-post-synthesis
     set_at: '2026-09-03T02:16:15.580016+00:00'
     summary: 质地已验证中性偏多、强度6/10;05-critic第2轮把锚价从盘中212.6校正到收盘200→EV -1%翻正+5.3%(保守口径,去下行权重不对称~+8%)、并修"缺证据单向读空"。现价200(hold下沿贴accumulate上沿195)可立小额试探≤2%,正式加仓待accumulate≤195或结构改善;软硬拆分仍0证据故不重仓。命门/方向不变。
+  - version: 4
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-11-01T12:21:54.373745+00:00'
+    summary: 中性(4.5/10):质地仍好但现价129.2≈公允价。同业去估值(MBLY EV/S 1.75x)+车市零售-22%+比亚迪据报压授权费,E[目标]210→128,EV≈-1%(反方口径-12%,仅街口营收+12%)。现价hold区不建仓;框88/119/142(规则不变、模型下移);可建仓须价≤119且≥2027-01-21解禁后,或2026年报证实许可增速≥装机增速且客户A未流失;满仓上限3%。
 stage_history:
 - stage: 01-roadmap-pending
   entered_at: '2026-06-30T08:16:57.652769+00:00'

@@ -165,13 +165,37 @@ def prism_index(request: Request):
     return templates.TemplateResponse(request, "prism/index.html", forest)
 
 
+@router.post("/dashboard/refresh")
+def prism_dashboard_refresh_start():
+    """后台启动仪表盘刷新（拉行情 + 重建 dashboard.md），立即返回任务快照。
+
+    已有任务在跑时不重复启动，返回那个任务（started=false）。
+    """
+    from prism.scripts import dashboard_refresh
+    job, started = dashboard_refresh.start()
+    return JSONResponse({"started": started, "job": job})
+
+
+@router.get("/dashboard/refresh/status")
+def prism_dashboard_refresh_status():
+    """当前或上一次刷新任务的进度快照（无任何记录时 job=null）。"""
+    from prism.scripts import dashboard_refresh
+    return JSONResponse({"job": dashboard_refresh.status()})
+
+
 @router.get("/dashboard")
 def prism_dashboard(request: Request, refresh: bool = False):
     """Investment decision dashboard — /prism/dashboard."""
     from pathlib import Path
     dashboard_path = Path(__file__).resolve().parent.parent.parent / "prism" / "dashboard.md"
 
-    if refresh or not dashboard_path.exists():
+    if refresh:
+        # 兼容旧链接：不再同步阻塞，改为后台起任务后回到页面看进度
+        from prism.scripts import dashboard_refresh
+        dashboard_refresh.start()
+        return RedirectResponse(url="/prism/dashboard", status_code=303)
+
+    if not dashboard_path.exists():
         try:
             from prism.scripts.dashboard import build
             build()
@@ -198,6 +222,49 @@ def prism_dashboard(request: Request, refresh: bool = False):
             "body_html": body_html,
             "pending_proposals": pending,
             "watchlist": _enrich_watchlist(monitor.load_watchlist()),
+        },
+    )
+
+
+# ── 行业雷达（只读）：/prism/radar ────────────────────────────────────────
+# 数据在 prism/radar/（prism/scripts/radar.py），工作流 prism/workflows/08-radar.md。
+# 必须定义在 /{slug} catch-all 之前，否则 radar 会被当成 slug。
+@router.get("/radar")
+def prism_radar(request: Request, scan: str | None = None):
+    """行业雷达 — /prism/radar[?scan=YYYY-MM-DD]：状态机看板 + Top5 + 打分 + 报告。"""
+    from prism.scripts import radar
+    try:
+        vm = radar.view_model(scan)
+    except KeyError:
+        raise HTTPException(status_code=404, detail=f"radar scan {scan} not found")
+
+    def _md(raw: str) -> str:
+        lines = raw.splitlines()
+        if lines and lines[0].startswith("# "):  # 模板自带标题
+            raw = "\n".join(lines[1:]).lstrip("\n")
+        return outputs_io.render_markdown(raw) if raw.strip() else ""
+
+    surf = None
+    if vm["scan_date"] and vm["sealed"]:
+        try:
+            surf = radar.latest_surf_scan(vm["scan_date"])
+        except radar.SealError:
+            surf = None
+    return templates.TemplateResponse(
+        request,
+        "prism/radar.html",
+        {
+            **vm,
+            "report_html": _md(vm["report_md"]),
+            "drivers_html": _md(vm["drivers_md"]),
+            "log_html": _md(vm["log_md"]),
+            "macro": radar.macro_freshness(),
+            "surf": surf,
+            "status_labels": {"watch": "观察", "heating": "升温", "promoted": "已立项", "dropped": "淘汰"},
+            "item_labels": {"change_intensity": "变化", "elasticity": "弹性", "unpriced": "未定价",
+                            "macro": "宏观", "catalyst": "催化", "falsifiability": "可证伪"},
+            "archetype_labels": {"supply_demand": "供需反转", "s_curve": "S曲线", "policy_geo": "政策地缘",
+                                 "catalyst": "单一催化", "turnaround": "困境反转"},
         },
     )
 

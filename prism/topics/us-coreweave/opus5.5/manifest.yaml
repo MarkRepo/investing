@@ -1,0 +1,1680 @@
+slug: us-coreweave
+variant: opus5.5
+updated: '2026-11-20T01:02:11.248680+00:00'
+materials:
+- id: mat-06dca3
+  filename: 2026-11-18_coreweave-crwv-q3-earnings-report-2026.md
+  source_type: web-search
+  added: '2026-11-18T15:19:01.371192+00:00'
+  processed: false
+  notes: query='CoreWeave CRWV Q3 2026 earnings results revenue backlog'
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K2
+  confidence: 0.9
+  search_meta:
+    query: CoreWeave CRWV Q3 2026 earnings results revenue backlog
+    url: https://www.cnbc.com/2026/11/10/coreweave-crwv-q3-earnings-report-2026.html
+    domain: cnbc.com
+    domain_tier: whitelist
+    searched_at: '2026-11-18T15:19:01.370082+00:00'
+    stale_at: '2026-12-18T15:19:01.370082+00:00'
+    expire_at: '2027-02-16T15:19:01.370082+00:00'
+    triggered_by: 00-prescan
+- id: mat-d9bce5
+  filename: 2026-11-18_coreweave---financials---quarterly-results.md
+  source_type: web-search
+  added: '2026-11-18T15:19:01.373569+00:00'
+  processed: false
+  notes: query='CoreWeave CRWV Q3 2026 earnings results revenue backlog'
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K2
+  - K3
+  confidence: 0.9
+  search_meta:
+    query: CoreWeave interest expense total debt balance sheet Q3 2026
+    url: https://investors.coreweave.com/financials/quarterly-results/default.aspx
+    domain: investors.coreweave.com
+    domain_tier: whitelist
+    searched_at: '2026-11-18T15:19:01.460386+00:00'
+    stale_at: '2026-12-18T15:19:01.460386+00:00'
+    expire_at: '2027-02-16T15:19:01.460386+00:00'
+    triggered_by: 00-prescan
+    prev_queries:
+    - CoreWeave CRWV Q3 2026 earnings results revenue backlog
+- id: mat-5cc30b
+  filename: 2026-11-18_coreweave-reports-strong-third-quarter-2026-result.md
+  source_type: web-search
+  added: '2026-11-18T15:19:01.376417+00:00'
+  processed: false
+  notes: query='CoreWeave CRWV Q3 2026 earnings results revenue backlog'
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K2
+  confidence: 0.9
+  search_meta:
+    query: CoreWeave Q3 2026 earnings call transcript customer mix Microsoft OpenAI
+      Meta percentage
+    url: https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Third-Quarter-2026-Results/default.aspx
+    domain: investors.coreweave.com
+    domain_tier: whitelist
+    searched_at: '2026-11-18T15:20:22.824795+00:00'
+    stale_at: '2026-12-18T15:20:22.824795+00:00'
+    expire_at: '2027-02-16T15:20:22.824795+00:00'
+    triggered_by: 00-prescan
+    prev_queries:
+    - CoreWeave CRWV Q3 2026 earnings results revenue backlog
+- id: mat-adc27a
+  filename: 2026-11-18_coreweave-earnings-debt-and-ai-spending-in-focus.md
+  source_type: web-search
+  added: '2026-11-18T15:19:01.380372+00:00'
+  processed: false
+  notes: query='CoreWeave 2027 revenue guidance capex guidance'
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K4
+  confidence: 0.9
+  search_meta:
+    query: CoreWeave 2027 revenue guidance capex guidance
+    url: https://www.cnbc.com/2026/11/10/coreweave-earnings-preview-debt-capex.html
+    domain: cnbc.com
+    domain_tier: whitelist
+    searched_at: '2026-11-18T15:19:01.378828+00:00'
+    stale_at: '2026-12-18T15:19:01.378828+00:00'
+    expire_at: '2027-02-16T15:19:01.378828+00:00'
+    triggered_by: 00-prescan
+- id: mat-7479f3
+  filename: 2026-11-18_stock-market-today-feb-27-coreweave-falls-after-q4.md
+  source_type: web-search
+  added: '2026-11-18T15:19:01.389648+00:00'
+  processed: false
+  notes: query='CoreWeave 2027 revenue guidance capex guidance' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K4
+  confidence: 0.7
+  search_meta:
+    query: CoreWeave 2027 revenue guidance capex guidance
+    url: https://finance.yahoo.com/news/stock-market-today-feb-27-223409255.html
+    domain: finance.yahoo.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-18T15:19:01.387640+00:00'
+    stale_at: '2026-12-18T15:19:01.387640+00:00'
+    expire_at: '2027-02-16T15:19:01.387640+00:00'
+    triggered_by: 00-prescan
+- id: mat-8f8a26
+  filename: 2026-11-18_analysts-raise-price-targets-on-coreweave-after-bl.md
+  source_type: web-search
+  added: '2026-11-18T15:19:01.400066+00:00'
+  processed: false
+  notes: query='CoreWeave 2027 revenue guidance capex guidance' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K4
+  confidence: 0.7
+  search_meta:
+    query: CoreWeave 2027 revenue guidance capex guidance
+    url: https://finance.yahoo.com/news/analysts-raise-price-targets-coreweave-145927388.html
+    domain: finance.yahoo.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-18T15:19:01.397749+00:00'
+    stale_at: '2026-12-18T15:19:01.397749+00:00'
+    expire_at: '2027-02-16T15:19:01.397749+00:00'
+    triggered_by: 00-prescan
+- id: mat-1fd03e
+  filename: 2026-11-18_wall-street-expects-coreweave-s-revenue-to-double-.md
+  source_type: web-search
+  added: '2026-11-18T15:19:01.411204+00:00'
+  processed: false
+  notes: query='CoreWeave 2027 revenue guidance capex guidance' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K4
+  confidence: 0.7
+  search_meta:
+    query: CoreWeave 2027 revenue guidance capex guidance
+    url: https://finance.yahoo.com/markets/stocks/articles/wall-street-expects-coreweaves-revenue-081000852.html
+    domain: finance.yahoo.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-18T15:19:01.408434+00:00'
+    stale_at: '2026-12-18T15:19:01.408434+00:00'
+    expire_at: '2027-02-16T15:19:01.408434+00:00'
+    triggered_by: 00-prescan
+- id: mat-03f555
+  filename: 2026-11-18_coreweave-inc-crwv-stock-price-news-quote-history.md
+  source_type: web-search
+  added: '2026-11-18T15:19:01.423651+00:00'
+  processed: false
+  notes: query='CRWV CoreWeave stock price market cap analyst price target November
+    2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.7
+  search_meta:
+    query: CRWV CoreWeave stock price market cap analyst price target November 2026
+    url: https://finance.yahoo.com/quote/CRWV/
+    domain: finance.yahoo.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-18T15:19:01.420466+00:00'
+    stale_at: '2026-12-18T15:19:01.420466+00:00'
+    expire_at: '2027-02-16T15:19:01.420466+00:00'
+    triggered_by: 00-prescan
+- id: mat-ef0ee2
+  filename: 2026-11-18_what-is-the-current-price-target-and-forecast-for-.md
+  source_type: web-search
+  added: '2026-11-18T15:19:01.436414+00:00'
+  processed: false
+  notes: query='CRWV CoreWeave stock price market cap analyst price target November
+    2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.7
+  search_meta:
+    query: CRWV CoreWeave stock price market cap analyst price target November 2026
+    url: https://www.zacks.com/stock/research/CRWV/price-target-stock-forecast
+    domain: zacks.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-18T15:19:01.433063+00:00'
+    stale_at: '2026-12-18T15:19:01.433063+00:00'
+    expire_at: '2027-02-16T15:19:01.433063+00:00'
+    triggered_by: 00-prescan
+  rings:
+  - consensus
+- id: mat-67a456
+  filename: 2026-11-18_coreweave-crwv-stock-forecast-and-price-target-202.md
+  source_type: web-search
+  added: '2026-11-18T15:19:01.449914+00:00'
+  processed: false
+  notes: query='CRWV CoreWeave stock price market cap analyst price target November
+    2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.7
+  search_meta:
+    query: CRWV CoreWeave stock price market cap analyst price target November 2026
+    url: https://www.marketbeat.com/stocks/NASDAQ/CRWV/forecast/
+    domain: marketbeat.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-18T15:19:01.446250+00:00'
+    stale_at: '2026-12-18T15:19:01.446250+00:00'
+    expire_at: '2027-02-16T15:19:01.446250+00:00'
+    triggered_by: 00-prescan
+  rings:
+  - consensus
+- id: mat-92d591
+  filename: 2026-11-18_coreweave-q3-revenue-hits-3-66b-loss-widens-to-709.md
+  source_type: web-search
+  added: '2026-11-18T15:19:01.474712+00:00'
+  processed: false
+  notes: query='CoreWeave interest expense total debt balance sheet Q3 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K3
+  confidence: 0.7
+  search_meta:
+    query: CoreWeave interest expense total debt balance sheet Q3 2026
+    url: https://www.stocktitan.net/sec-filings/CRWV/10-q-core-weave-inc-quarterly-earnings-report-f12417e8443a.html
+    domain: stocktitan.net
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-18T15:19:01.470617+00:00'
+    stale_at: '2026-12-18T15:19:01.470617+00:00'
+    expire_at: '2027-02-16T15:19:01.470617+00:00'
+    triggered_by: 00-prescan
+- id: mat-3e5599
+  filename: 2026-11-18_coreweave-inc-crwv-financials-fy2025-revenue-5-1b-.md
+  source_type: web-search
+  added: '2026-11-18T15:19:01.490492+00:00'
+  processed: false
+  notes: query='CoreWeave interest expense total debt balance sheet Q3 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K3
+  confidence: 0.7
+  search_meta:
+    query: CoreWeave interest expense total debt balance sheet Q3 2026
+    url: https://stocktitan.net/financials/CRWV
+    domain: stocktitan.net
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-18T15:19:01.485954+00:00'
+    stale_at: '2026-12-18T15:19:01.485954+00:00'
+    expire_at: '2027-02-16T15:19:01.485954+00:00'
+    triggered_by: 00-prescan
+- id: mat-6293f6
+  filename: 2026-11-18_coreweave-stock-soars-200-since-ipo-can-it-defy-th.md
+  source_type: web-search
+  added: '2026-11-18T15:19:01.508492+00:00'
+  processed: false
+  notes: query='CoreWeave customer concentration Microsoft OpenAI revenue percentage
+    2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: CoreWeave customer concentration Microsoft OpenAI revenue percentage 2026
+    url: https://io-fund.com/ai-stocks/coreweave-stock-up-200-percent-since-ipo
+    domain: io-fund.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-18T15:19:01.503458+00:00'
+    stale_at: '2026-12-18T15:19:01.503458+00:00'
+    expire_at: '2027-02-16T15:19:01.503458+00:00'
+    triggered_by: 00-prescan
+- id: mat-ce8dbe
+  filename: 2026-11-18_in-another-chess-move-with-microsoft-openai-is-pou.md
+  source_type: web-search
+  added: '2026-11-18T15:19:01.521929+00:00'
+  processed: false
+  notes: query='CoreWeave customer concentration Microsoft OpenAI revenue percentage
+    2026'
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.9
+  search_meta:
+    query: CoreWeave customer concentration Microsoft OpenAI revenue percentage 2026
+    url: https://techcrunch.com/2025/03/10/in-another-chess-move-with-microsoft-openai-is-pouring-12b-into-coreweave
+    domain: techcrunch.com
+    domain_tier: whitelist
+    searched_at: '2026-11-18T15:19:01.516504+00:00'
+    stale_at: '2026-12-18T15:19:01.516504+00:00'
+    expire_at: '2027-02-16T15:19:01.516504+00:00'
+    triggered_by: 00-prescan
+- id: mat-eba788
+  filename: 2026-11-18_why-customer-concentration-is-a-long-term-test-for.md
+  source_type: web-search
+  added: '2026-11-18T15:19:01.541042+00:00'
+  processed: false
+  notes: query='CoreWeave customer concentration Microsoft OpenAI revenue percentage
+    2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: CoreWeave customer concentration Microsoft OpenAI revenue percentage 2026
+    url: https://finance.yahoo.com/news/why-customer-concentration-long-term-153100788.html
+    domain: finance.yahoo.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-18T15:19:01.535166+00:00'
+    stale_at: '2026-12-18T15:19:01.535166+00:00'
+    expire_at: '2027-02-16T15:19:01.535166+00:00'
+    triggered_by: 00-prescan
+- id: mat-d1dd3a
+  filename: 2026-11-18_gpu-depreciation-schedules-vs-resale-data-american.md
+  source_type: web-search
+  added: '2026-11-18T15:19:01.562259+00:00'
+  processed: false
+  notes: query='CoreWeave GPU depreciation useful life accounting change 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K3
+  confidence: 0.7
+  search_meta:
+    query: CoreWeave GPU depreciation useful life accounting change 2026
+    url: https://www.amcompute.com/blog/gpu-useful-life-depreciation-schedules
+    domain: amcompute.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-18T15:19:01.556122+00:00'
+    stale_at: '2026-12-18T15:19:01.556122+00:00'
+    expire_at: '2027-02-16T15:19:01.556122+00:00'
+    triggered_by: 00-prescan
+- id: mat-bb64c1
+  filename: 2026-11-18_coreweave-and-the-never-ending-gpu-depreciation-a-.md
+  source_type: web-search
+  added: '2026-11-18T15:19:01.583198+00:00'
+  processed: false
+  notes: query='CoreWeave GPU depreciation useful life accounting change 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K3
+  confidence: 0.7
+  search_meta:
+    query: CoreWeave GPU depreciation useful life accounting change 2026
+    url: https://kakashiii111.substack.com/p/coreweave-and-the-never-ending-gpu
+    domain: kakashiii111.substack.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-18T15:19:01.576631+00:00'
+    stale_at: '2026-12-18T15:19:01.576631+00:00'
+    expire_at: '2027-02-16T15:19:01.576631+00:00'
+    triggered_by: 00-prescan
+- id: mat-530048
+  filename: 2026-11-18_298-breaking-analysis-resetting-gpu-depreciation-w.md
+  source_type: web-search
+  added: '2026-11-18T15:19:01.605015+00:00'
+  processed: false
+  notes: query='CoreWeave GPU depreciation useful life accounting change 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K3
+  confidence: 0.7
+  search_meta:
+    query: CoreWeave GPU depreciation useful life accounting change 2026
+    url: https://thecuberesearch.com/298-breaking-analysis-resetting-gpu-depreciation-why-ai-factories-bend-but-dont-break-useful-life-assumptions
+    domain: thecuberesearch.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-18T15:19:01.598032+00:00'
+    stale_at: '2026-12-18T15:19:01.598032+00:00'
+    expire_at: '2027-02-16T15:19:01.598032+00:00'
+    triggered_by: 00-prescan
+- id: mat-177053
+  filename: 2026-11-18_does-six-year-gpu-depreciation-mean-six-years-of-p.md
+  source_type: web-search
+  added: '2026-11-18T15:19:01.627640+00:00'
+  processed: false
+  notes: query='CoreWeave GPU depreciation useful life accounting change 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K3
+  confidence: 0.7
+  search_meta:
+    query: CoreWeave GPU depreciation useful life accounting change 2026
+    url: https://www.stateof.ai/compute-explore/answers/gpu-depreciation-profitability
+    domain: stateof.ai
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-18T15:19:01.620427+00:00'
+    stale_at: '2026-12-18T15:19:01.620427+00:00'
+    expire_at: '2027-02-16T15:19:01.620427+00:00'
+    triggered_by: 00-prescan
+- id: mat-db9be0
+  filename: 2026-11-18_the-question-everyone-in-ai-asking-how-long-before.md
+  source_type: web-search
+  added: '2026-11-18T15:19:01.646877+00:00'
+  processed: false
+  notes: query='CoreWeave GPU depreciation useful life accounting change 2026'
+  mineru_state: not_needed
+  addresses:
+  - K3
+  confidence: 0.9
+  search_meta:
+    query: CoreWeave GPU depreciation useful life accounting change 2026
+    url: https://www.cnbc.com/2025/11/14/ai-gpu-depreciation-coreweave-nvidia-michael-burry.html
+    domain: cnbc.com
+    domain_tier: whitelist
+    searched_at: '2026-11-18T15:19:01.639244+00:00'
+    stale_at: '2026-12-18T15:19:01.639244+00:00'
+    expire_at: '2027-02-16T15:19:01.639244+00:00'
+    triggered_by: 00-prescan
+- id: mat-b95b5e
+  filename: 2026-11-18_coreweave-s-6-3-billion-backstop-deal-with-nvidia-.md
+  source_type: web-search
+  added: '2026-11-18T15:19:01.672777+00:00'
+  processed: false
+  notes: query='CoreWeave NVIDIA backstop agreement terms 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: CoreWeave NVIDIA backstop agreement terms 2026
+    url: https://finance.yahoo.com/news/coreweaves-6-3-billion-backstop-103000258.html?fr=sycsrp_catchall
+    domain: finance.yahoo.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-18T15:19:01.664816+00:00'
+    stale_at: '2026-12-18T15:19:01.664816+00:00'
+    expire_at: '2027-02-16T15:19:01.664816+00:00'
+    triggered_by: 00-prescan
+- id: mat-4342fb
+  filename: 2026-11-18_coreweave-nvidia-sign-6-3-billion-cloud-computing-.md
+  source_type: web-search
+  added: '2026-11-18T15:19:01.697945+00:00'
+  processed: false
+  notes: query='CoreWeave NVIDIA backstop agreement terms 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: CoreWeave NVIDIA backstop agreement terms 2026
+    url: https://ca.finance.yahoo.com/news/coreweave-nvidia-sign-6-3-132804276.html
+    domain: ca.finance.yahoo.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-18T15:19:01.689783+00:00'
+    stale_at: '2026-12-18T15:19:01.689783+00:00'
+    expire_at: '2027-02-16T15:19:01.689783+00:00'
+    triggered_by: 00-prescan
+- id: mat-602a74
+  filename: 2026-11-18_moody-s-investors-service-affirms-coreweave-at-ba3.md
+  source_type: web-search
+  added: '2026-11-18T15:19:01.725819+00:00'
+  processed: false
+  notes: query="CoreWeave credit rating bonds refinancing 2026 Moody's S&P" | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K3
+  confidence: 0.7
+  search_meta:
+    query: CoreWeave credit rating bonds refinancing 2026 Moody's S&P
+    url: https://cbonds.com/news/3865521
+    domain: cbonds.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-18T15:19:01.717111+00:00'
+    stale_at: '2026-12-18T15:19:01.717111+00:00'
+    expire_at: '2027-02-16T15:19:01.717111+00:00'
+    triggered_by: 00-prescan
+- id: mat-72cecb
+  filename: 2026-11-18_coreweave-inc-assigned-b-issuer-credit-rating.md
+  source_type: web-search
+  added: '2026-11-18T15:19:01.748187+00:00'
+  processed: false
+  notes: query="CoreWeave credit rating bonds refinancing 2026 Moody's S&P"
+  mineru_state: not_needed
+  addresses:
+  - K3
+  confidence: 0.9
+  search_meta:
+    query: CoreWeave credit rating bonds refinancing 2026 Moody's S&P
+    url: https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3372088
+    domain: spglobal.com
+    domain_tier: whitelist
+    searched_at: '2026-11-18T15:19:01.739464+00:00'
+    stale_at: '2026-12-18T15:19:01.739464+00:00'
+    expire_at: '2027-02-16T15:19:01.739464+00:00'
+    triggered_by: 00-prescan
+- id: mat-c22760
+  filename: 2026-11-18_who-holds-coreweave-s-secured-debt-and-who-holds-t.md
+  source_type: web-search
+  added: '2026-11-18T15:19:01.777106+00:00'
+  processed: false
+  notes: query="CoreWeave credit rating bonds refinancing 2026 Moody's S&P" | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K3
+  confidence: 0.7
+  search_meta:
+    query: CoreWeave credit rating bonds refinancing 2026 Moody's S&P
+    url: https://www.disruptionbanking.com/2026/10/21/who-holds-coreweaves-secured-debt-and-who-holds-the-notes
+    domain: disruptionbanking.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-18T15:19:01.766677+00:00'
+    stale_at: '2026-12-18T15:19:01.766677+00:00'
+    expire_at: '2027-02-16T15:19:01.766677+00:00'
+    triggered_by: 00-prescan
+- id: mat-69f3ec
+  filename: 2026-11-18_neocloud-boom-comparing-nebius-coreweave-iren---se.md
+  source_type: web-search
+  added: '2026-11-18T15:19:01.809196+00:00'
+  processed: false
+  notes: query='neocloud GPU cloud competition Nebius IREN market share 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: neocloud GPU cloud competition Nebius IREN market share 2026
+    url: https://www.zacks.com/commentary/2992440/neocloud-boom-comparing-nebius-coreweave-iren
+    domain: zacks.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-18T15:19:01.799407+00:00'
+    stale_at: '2026-12-18T15:19:01.799407+00:00'
+    expire_at: '2027-02-16T15:19:01.799407+00:00'
+    triggered_by: 00-prescan
+- id: mat-4c2f64
+  filename: 2026-11-18_iren-nbis-crwv-neoclouds-ai.md
+  source_type: web-search
+  added: '2026-11-18T15:19:01.839124+00:00'
+  processed: false
+  notes: query='neocloud GPU cloud competition Nebius IREN market share 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: neocloud GPU cloud competition Nebius IREN market share 2026
+    url: https://www.tradingkey.com/th/analysis/stocks/us-stocks/261736117-the-rice-of-neoclouds-in-ai
+    domain: tradingkey.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-18T15:19:01.828740+00:00'
+    stale_at: '2026-12-18T15:19:01.828740+00:00'
+    expire_at: '2027-02-16T15:19:01.828740+00:00'
+    triggered_by: 00-prescan
+- id: mat-3580ae
+  filename: 2026-11-18_coreweave-contracted-power-capacity-in-fiscal-2026.md
+  source_type: web-search
+  added: '2026-11-18T15:19:01.872569+00:00'
+  processed: false
+  notes: query='CoreWeave active power gigawatts datacenter capacity 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: CoreWeave active power gigawatts datacenter capacity 2026
+    url: https://www.octagonai.co/markets/financials/kpis/coreweave-contracted-power-capacity-in-fiscal-2026
+    domain: octagonai.co
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-18T15:19:01.862068+00:00'
+    stale_at: '2026-12-18T15:19:01.862068+00:00'
+    expire_at: '2027-02-16T15:19:01.862068+00:00'
+    triggered_by: 00-prescan
+- id: mat-8a5817
+  filename: 2026-11-18_coreweave-crwv-q4-earnings-report-2025.md
+  source_type: web-search
+  added: '2026-11-18T15:19:01.900457+00:00'
+  processed: false
+  notes: query='CoreWeave active power gigawatts datacenter capacity 2026'
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.9
+  search_meta:
+    query: CoreWeave active power gigawatts datacenter capacity 2026
+    url: https://www.cnbc.com/2026/02/26/coreweave-crwv-q4-earnings-report-2025.html?utm=
+    domain: cnbc.com
+    domain_tier: whitelist
+    searched_at: '2026-11-18T15:19:01.889540+00:00'
+    stale_at: '2026-12-18T15:19:01.889540+00:00'
+    expire_at: '2027-02-16T15:19:01.889540+00:00'
+    triggered_by: 00-prescan
+- id: mat-5c1d3a
+  filename: 2026-11-18_is-contracted-power-the-same-as-operating-ai-capac.md
+  source_type: web-search
+  added: '2026-11-18T15:19:01.933558+00:00'
+  processed: false
+  notes: query='CoreWeave active power gigawatts datacenter capacity 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: CoreWeave active power gigawatts datacenter capacity 2026
+    url: https://www.stateof.ai/2026-explore/answers/contracted-power-vs-active-ai-capacity
+    domain: stateof.ai
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-18T15:19:01.922238+00:00'
+    stale_at: '2026-12-18T15:19:01.922238+00:00'
+    expire_at: '2027-02-16T15:19:01.922238+00:00'
+    triggered_by: 00-prescan
+- id: mat-a012aa
+  filename: 2026-11-18_coreweave-stock-forecast-predictions-1y-price-targ.md
+  source_type: web-search
+  added: '2026-11-18T15:20:00.318227+00:00'
+  processed: false
+  notes: query='CoreWeave CRWV analyst consensus 2027 revenue EPS estimates buy hold
+    rating' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.7
+  search_meta:
+    query: CoreWeave CRWV analyst consensus 2027 revenue EPS estimates buy hold rating
+    url: https://www.wallstreetzen.com/stocks/us/nasdaq/crwv/stock-forecast
+    domain: wallstreetzen.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-18T15:20:00.306247+00:00'
+    stale_at: '2026-12-18T15:20:00.306247+00:00'
+    expire_at: '2027-02-16T15:20:00.306247+00:00'
+    triggered_by: 00-prescan
+  rings:
+  - consensus
+- id: mat-a4bd8a
+  filename: 2026-11-18_price-prediction-coreweave-will-trade-at-this-pric.md
+  source_type: web-search
+  added: '2026-11-18T15:20:00.353307+00:00'
+  processed: false
+  notes: query='CoreWeave CRWV analyst consensus 2027 revenue EPS estimates buy hold
+    rating' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.7
+  search_meta:
+    query: CoreWeave CRWV analyst consensus 2027 revenue EPS estimates buy hold rating
+    url: https://finance.yahoo.com/markets/stocks/articles/price-prediction-coreweave-trade-price-130058963.html
+    domain: finance.yahoo.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-18T15:20:00.341370+00:00'
+    stale_at: '2026-12-18T15:20:00.341370+00:00'
+    expire_at: '2027-02-16T15:20:00.341370+00:00'
+    triggered_by: 00-prescan
+  rings:
+  - consensus
+- id: mat-d387ae
+  filename: 2026-11-18_coreweave-inc-consensus-estimates-crwv---investing.md
+  source_type: web-search
+  added: '2026-11-18T15:20:00.388902+00:00'
+  processed: false
+  notes: query='CoreWeave CRWV analyst consensus 2027 revenue EPS estimates buy hold
+    rating' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.7
+  search_meta:
+    query: CoreWeave CRWV analyst consensus 2027 revenue EPS estimates buy hold rating
+    url: https://ng.investing.com/equities/coreweave-consensus-estimates
+    domain: ng.investing.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-18T15:20:00.376630+00:00'
+    stale_at: '2026-12-18T15:20:00.376630+00:00'
+    expire_at: '2027-02-16T15:20:00.376630+00:00'
+    triggered_by: 00-prescan
+  rings:
+  - consensus
+- id: mat-d83417
+  filename: 2026-11-18_coreweave-crwv-q3-earnings-report-2025.md
+  source_type: web-search
+  added: '2026-11-18T15:20:22.858553+00:00'
+  processed: false
+  notes: query='CoreWeave Q3 2026 earnings call transcript customer mix Microsoft
+    OpenAI Meta percentage'
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.9
+  search_meta:
+    query: CoreWeave Q3 2026 earnings call transcript customer mix Microsoft OpenAI
+      Meta percentage
+    url: https://www.cnbc.com/2025/11/10/coreweave-crwv-q3-earnings-report-2025.html?msockid=0a5aea4b376f683b3b31fcee36bd6936
+    domain: cnbc.com
+    domain_tier: whitelist
+    searched_at: '2026-11-18T15:20:22.879123+00:00'
+    stale_at: '2026-12-18T15:20:22.879123+00:00'
+    expire_at: '2027-02-16T15:20:22.879123+00:00'
+    triggered_by: 00-prescan
+- id: mat-99628f
+  filename: 2026-11-18_nvidia-ceo-jensen-huang-resigns-over-scandal-repla.md
+  source_type: web-search
+  added: '2026-11-18T15:23:55.882082+00:00'
+  processed: false
+  notes: ⚠ snippet 来自 WebSearch 合成叙述，非 Guardian 原文 | query='CoreWeave 2026-11 NVIDIA
+    CEO resignation + Q3 2026 financing structure'
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K2
+  confidence: 0.9
+  search_meta:
+    query: CoreWeave 2026-11 NVIDIA CEO resignation + Q3 2026 financing structure
+    url: https://www.theguardian.com/technology/live/2026/nov/12/nvidia-ceo-jensen-huang-affairs-share-price-plunges-live-latest
+    domain: theguardian.com
+    domain_tier: whitelist
+    searched_at: '2026-11-18T15:23:55.868452+00:00'
+    stale_at: '2026-12-18T15:23:55.868452+00:00'
+    expire_at: '2027-02-16T15:23:55.868452+00:00'
+    triggered_by: 00-prescan
+  quality: snippet-synthesized-unverified
+- id: mat-7311d9
+  filename: 2026-11-18_nvidia-board-says-it-does-not-intend-to-reinstate-.md
+  source_type: web-search
+  added: '2026-11-18T15:23:55.922223+00:00'
+  processed: false
+  notes: ⚠ snippet 来自 WebSearch 合成叙述，未核 NPR 原文 | query='CoreWeave 2026-11 NVIDIA CEO
+    resignation + Q3 2026 financing structure' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: CoreWeave 2026-11 NVIDIA CEO resignation + Q3 2026 financing structure
+    url: https://www.stlpr.org/npr/2026-11-17/nvidia-board-says-it-does-not-intend-to-reinstate-jensen-huang-as-ceo
+    domain: stlpr.org
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-18T15:23:55.908247+00:00'
+    stale_at: '2026-12-18T15:23:55.908247+00:00'
+    expire_at: '2027-02-16T15:23:55.908247+00:00'
+    triggered_by: 00-prescan
+  quality: snippet-synthesized-unverified
+- id: mat-d142b0
+  filename: 2026-11-18_neoclouds-ai-stocks-slide-again-as-nvidia-turmoil-.md
+  source_type: web-search
+  added: '2026-11-18T15:23:55.962860+00:00'
+  processed: false
+  notes: ⚠ snippet 来自 WebSearch 合成叙述；"CRWV 跌10.8%"无原文佐证（Fortune 原文为约9%） | query='CoreWeave
+    2026-11 NVIDIA CEO resignation + Q3 2026 financing structure' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: CoreWeave 2026-11 NVIDIA CEO resignation + Q3 2026 financing structure
+    url: https://sa.marketscreener.com/news/neoclouds-ai-stocks-slide-again-as-nvidia-turmoil-rattles-sector-ce785ed9d08af72d
+    domain: sa.marketscreener.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-18T15:23:55.948624+00:00'
+    stale_at: '2026-12-18T15:23:55.948624+00:00'
+    expire_at: '2027-02-16T15:23:55.948624+00:00'
+    triggered_by: 00-prescan
+  quality: snippet-synthesized-unverified
+- id: mat-024c3d
+  filename: 2026-11-18_why-coreweave-fell-five-times-harder-than-the-nasd.md
+  source_type: web-search
+  added: '2026-11-18T15:23:56.003942+00:00'
+  processed: false
+  notes: ⚠ URL 抓取失败(CRAWL_NOT_FOUND)；CDS 1240bp/UBS 30% 均未核原文 | query='CoreWeave 2026-11
+    NVIDIA CEO resignation + Q3 2026 financing structure' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: CoreWeave 2026-11 NVIDIA CEO resignation + Q3 2026 financing structure
+    url: https://www.ainvest.com/news/coreweave-fell-times-harder-nasdaq-2611/
+    domain: ainvest.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-18T15:23:55.989600+00:00'
+    stale_at: '2026-12-18T15:23:55.989600+00:00'
+    expire_at: '2027-02-16T15:23:55.989600+00:00'
+    triggered_by: 00-prescan
+  quality: snippet-synthesized-unverified
+- id: mat-8df279
+  filename: 2026-11-18_coreweave-q3-2026-earnings-call-highlights-prepaym.md
+  source_type: web-search
+  added: '2026-11-18T15:23:56.046119+00:00'
+  processed: false
+  notes: ⚠ snippet 来自 WebSearch 合成叙述；以逐字稿全文为准 | query='CoreWeave 2026-11 NVIDIA CEO
+    resignation + Q3 2026 financing structure' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: CoreWeave 2026-11 NVIDIA CEO resignation + Q3 2026 financing structure
+    url: https://ca.investing.com/news/company-news/coreweave-inc-crwv-q3-2026-earnings-call-highlights-revenue-surges-168-to-3--4948816
+    domain: ca.investing.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-18T15:23:56.031280+00:00'
+    stale_at: '2026-12-18T15:23:56.031280+00:00'
+    expire_at: '2027-02-16T15:23:56.031280+00:00'
+    triggered_by: 00-prescan
+  quality: snippet-synthesized-unverified
+- id: mat-aab822
+  filename: 2026-11-18_that-nvidia-guarantee-is-not-worth-what-it-was-wor.md
+  source_type: web-search
+  added: '2026-11-18T15:26:11.095115+00:00'
+  processed: false
+  notes: ⚠ snippet 错挂：$6.3B 期限/Bernstein/Newman 不在 Fortune 原文；以 Fortune 全文条目为准 | query='CoreWeave
+    NVIDIA backstop status after Huang resignation vendor financing'
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K2
+  - K5
+  confidence: 0.9
+  search_meta:
+    query: CoreWeave NVIDIA backstop status after Huang resignation vendor financing
+    url: https://fortune.com/2026/11/12/nvidia-neoclouds-jensen-huang-resignation/
+    domain: fortune.com
+    domain_tier: whitelist
+    searched_at: '2026-11-18T15:26:11.079602+00:00'
+    stale_at: '2026-12-18T15:26:11.079602+00:00'
+    expire_at: '2027-02-16T15:26:11.079602+00:00'
+    triggered_by: 00-prescan
+  quality: snippet-synthesized-unverified
+- id: mat-d3a2c6
+  filename: 2026-11-18_coreweave-says-nvidia-remains-a-key-partner-follow.md
+  source_type: web-search
+  added: '2026-11-18T15:26:11.139309+00:00'
+  processed: false
+  notes: ⚠ snippet 含"盘后反弹5-11%"等原文未见内容；以 Edge 全文条目为准 | query='CoreWeave NVIDIA backstop
+    status after Huang resignation vendor financing' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K2
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: CoreWeave NVIDIA backstop status after Huang resignation vendor financing
+    url: https://www.theedgesingapore.com/news/tech/coreweave-says-nvidia-remains-key-partner-following-huangs-exit
+    domain: theedgesingapore.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-18T15:26:11.123858+00:00'
+    stale_at: '2026-12-18T15:26:11.123858+00:00'
+    expire_at: '2027-02-16T15:26:11.123858+00:00'
+    triggered_by: 00-prescan
+  quality: snippet-synthesized-unverified
+- id: mat-0a61d3
+  filename: 2026-11-18_nvidia-s-105-billion-backstop-is-signed-but-the-ne.md
+  source_type: web-search
+  added: '2026-11-18T15:26:11.184001+00:00'
+  processed: false
+  notes: ⚠ snippet 来自 WebSearch 合成叙述；以 AInvest 全文条目为准 | query='CoreWeave NVIDIA backstop
+    status after Huang resignation vendor financing' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K2
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: CoreWeave NVIDIA backstop status after Huang resignation vendor financing
+    url: https://www.ainvest.com/news/nvidia-105-billion-backstop-signed-data-center-dealmaker-jensen-huang-exit-repriced-2611/
+    domain: ainvest.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-18T15:26:11.168059+00:00'
+    stale_at: '2026-12-18T15:26:11.168059+00:00'
+    expire_at: '2027-02-16T15:26:11.168059+00:00'
+    triggered_by: 00-prescan
+  quality: snippet-synthesized-unverified
+- id: mat-ccea82
+  filename: 2026-11-18_jensen-huang-s-resignation-who-will-fund-the-new-c.md
+  source_type: web-search
+  added: '2026-11-18T15:26:11.230087+00:00'
+  processed: false
+  notes: ⚠ snippet 来自 WebSearch 合成叙述，36kr 原文未核 | query='CoreWeave NVIDIA backstop
+    status after Huang resignation vendor financing' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K2
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: CoreWeave NVIDIA backstop status after Huang resignation vendor financing
+    url: https://eu.36kr.com/en/p/4073338647353220
+    domain: eu.36kr.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-18T15:26:11.213644+00:00'
+    stale_at: '2026-12-18T15:26:11.213644+00:00'
+    expire_at: '2027-02-16T15:26:11.213644+00:00'
+    triggered_by: 00-prescan
+  quality: snippet-synthesized-unverified
+- id: mat-4f47df
+  filename: 2026_CRWV_10-Q_2026-11-12.htm
+  source_type: quarterly-report
+  added: '2026-11-18T15:29:24.543246+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — CoreWeave, Inc.
+  mineru_state: not_needed
+  rings:
+  - financial-arc
+- id: mat-271d68
+  filename: sec/2026_CRWV_10-Q_2026-11-12/item_1_financial.md
+  source_type: sec-section
+  added: '2026-11-18T15:29:24.768044+00:00'
+  processed: true
+  notes: split from 2026_CRWV_10-Q_2026-11-12.htm (PartI_1)
+  mineru_state: not_needed
+  addresses:
+  - Q1
+  - valuation
+  parent_mat: mat-4f47df
+  sec_section: item_1_financial
+- id: mat-f362ae
+  filename: sec/2026_CRWV_10-Q_2026-11-12/item_2_mda.md
+  source_type: sec-section
+  added: '2026-11-18T15:29:24.794772+00:00'
+  processed: true
+  notes: split from 2026_CRWV_10-Q_2026-11-12.htm (PartI_2)
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K5
+  - Q1
+  parent_mat: mat-4f47df
+  sec_section: item_2_mda
+- id: mat-1da566
+  filename: sec/2026_CRWV_10-Q_2026-11-12/item_3_quant_risk.md
+  source_type: sec-section
+  added: '2026-11-18T15:29:24.821731+00:00'
+  processed: true
+  notes: split from 2026_CRWV_10-Q_2026-11-12.htm (PartI_3)
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - risk
+  parent_mat: mat-4f47df
+  sec_section: item_3_quant_risk
+- id: mat-5896b6
+  filename: sec/2026_CRWV_10-Q_2026-11-12/item_1a_risk.md
+  source_type: sec-section
+  added: '2026-11-18T15:29:24.849513+00:00'
+  processed: true
+  notes: split from 2026_CRWV_10-Q_2026-11-12.htm (PartII_1A)
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K6
+  - risk
+  parent_mat: mat-4f47df
+  sec_section: item_1a_risk
+- id: mat-1726df
+  filename: 2025_CRWV_10-K_2026-03-02.htm
+  source_type: annual-report
+  added: '2026-11-18T15:29:51.156676+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — CoreWeave, Inc.
+  mineru_state: not_needed
+  rings:
+  - biz-moat-unit-econ
+  - financial-arc
+  - mgmt-capital-alloc
+- id: mat-8ce6a4
+  filename: sec/2025_CRWV_10-K_2026-03-02/item_1_business.md
+  source_type: sec-section
+  added: '2026-11-18T15:29:51.372150+00:00'
+  processed: true
+  notes: split from 2025_CRWV_10-K_2026-03-02.htm (1)
+  mineru_state: not_needed
+  addresses:
+  - K3
+  - K5
+  - Q1
+  - scope
+  parent_mat: mat-1726df
+  sec_section: item_1_business
+- id: mat-338df3
+  filename: sec/2025_CRWV_10-K_2026-03-02/item_1a_risk.md
+  source_type: sec-section
+  added: '2026-11-18T15:29:51.416925+00:00'
+  processed: true
+  notes: split from 2025_CRWV_10-K_2026-03-02.htm (1A)
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K6
+  - risk
+  parent_mat: mat-1726df
+  sec_section: item_1a_risk
+- id: mat-56ccff
+  filename: sec/2025_CRWV_10-K_2026-03-02/item_7_mda.md
+  source_type: sec-section
+  added: '2026-11-18T15:29:51.445856+00:00'
+  processed: true
+  notes: split from 2025_CRWV_10-K_2026-03-02.htm (7)
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K4
+  - K5
+  - Q1
+  parent_mat: mat-1726df
+  sec_section: item_7_mda
+- id: mat-9cc9d8
+  filename: sec/2025_CRWV_10-K_2026-03-02/item_7a_quant_risk.md
+  source_type: sec-section
+  added: '2026-11-18T15:29:51.474931+00:00'
+  processed: true
+  notes: split from 2025_CRWV_10-K_2026-03-02.htm (7A)
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - risk
+  parent_mat: mat-1726df
+  sec_section: item_7a_quant_risk
+- id: mat-5aa330
+  filename: sec/2025_CRWV_10-K_2026-03-02/item_8_financial.md
+  source_type: sec-section
+  added: '2026-11-18T15:29:51.504178+00:00'
+  processed: true
+  notes: split from 2025_CRWV_10-K_2026-03-02.htm (8)
+  mineru_state: not_needed
+  addresses:
+  - Q1
+  - valuation
+  parent_mat: mat-1726df
+  sec_section: item_8_financial
+- id: mat-cf633f
+  filename: 2026-11-18_the-total-debt-obligations-are-as-follows-dollars-.md
+  source_type: web-search
+  added: '2026-11-18T15:32:09.569473+00:00'
+  processed: true
+  notes: query='CoreWeave debt structure recourse non-recourse maturity schedule covenants
+    CDS spread'
+  mineru_state: not_needed
+  addresses:
+  - K1
+  confidence: 0.9
+  search_meta:
+    query: CoreWeave debt structure recourse non-recourse maturity schedule covenants
+      CDS spread
+    url: https://www.sec.gov/Archives/edgar/data/1769628/000176962826000366/R16.htm
+    domain: sec.gov
+    domain_tier: whitelist
+    searched_at: '2026-11-18T15:32:09.550090+00:00'
+    stale_at: '2026-12-18T15:32:09.550090+00:00'
+    expire_at: '2027-02-16T15:32:09.550090+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-6bd4f6
+  filename: 2026-11-18_coreweave-closes-landmark-8-5-billion-financing-fa.md
+  source_type: web-search
+  added: '2026-11-18T15:32:09.618741+00:00'
+  processed: true
+  notes: query='CoreWeave debt structure recourse non-recourse maturity schedule covenants
+    CDS spread'
+  mineru_state: not_needed
+  addresses:
+  - K1
+  confidence: 0.9
+  search_meta:
+    query: CoreWeave debt structure recourse non-recourse maturity schedule covenants
+      CDS spread
+    url: https://investors.coreweave.com/news/news-details/2026/CoreWeave-Closes-Landmark-8-5-Billion-Financing-Facility-Achieving-First-Investment-Grade-Rated-GPU-backed-Financing/default.aspx
+    domain: investors.coreweave.com
+    domain_tier: whitelist
+    searched_at: '2026-11-18T15:32:09.599552+00:00'
+    stale_at: '2026-12-18T15:32:09.599552+00:00'
+    expire_at: '2027-02-16T15:32:09.599552+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-cc5ca9
+  filename: 2026-11-18_coreweave-insiders-have-sold-2-3-billion-the-stock.md
+  source_type: web-search
+  added: '2026-11-18T15:32:09.680480+00:00'
+  processed: true
+  notes: query='CoreWeave management capital allocation history Intrator insider selling
+    financing since IPO' | 待用户确认
+  mineru_state: not_needed
+  confidence: 0.7
+  search_meta:
+    query: CoreWeave management capital allocation history Intrator insider selling
+      financing since IPO
+    url: https://finance.yahoo.com/markets/stocks/articles/coreweave-insiders-sold-2-3-185228491.html
+    domain: finance.yahoo.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-18T15:32:09.661044+00:00'
+    stale_at: '2026-12-18T15:32:09.661044+00:00'
+    expire_at: '2027-02-16T15:32:09.661044+00:00'
+    triggered_by: 00-deep-fetch
+  rings:
+  - mgmt-capital-alloc
+- id: mat-13f9f3
+  filename: 2026-11-18_coreweave-crwv-q3-2026-earnings-call-transcript-th.md
+  source_type: web-search
+  added: '2026-11-18T15:32:09.744006+00:00'
+  processed: true
+  notes: query='CoreWeave Q3 2026 earnings call transcript Intrator prepared remarks
+    Q&A' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K4
+  confidence: 0.7
+  search_meta:
+    query: CoreWeave Q3 2026 earnings call transcript Intrator prepared remarks Q&A
+    url: https://www.fool.com/earnings/call-transcripts/2026/11/10/coreweave-crwv-q3-2026-earnings-call-transcript
+    domain: fool.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-18T15:32:09.723710+00:00'
+    stale_at: '2026-12-18T15:32:09.723710+00:00'
+    expire_at: '2027-02-16T15:32:09.723710+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-6d7df9
+  filename: 2026-11-18_coreweave-inc-class-a-common-stock-crwv-q3-2026-ea.md
+  source_type: web-search
+  added: '2026-11-18T15:32:09.803523+00:00'
+  processed: true
+  notes: query='CoreWeave Q3 2026 earnings call transcript Intrator prepared remarks
+    Q&A' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K4
+  confidence: 0.7
+  search_meta:
+    query: CoreWeave Q3 2026 earnings call transcript Intrator prepared remarks Q&A
+    url: https://tickertrends.io/transcripts/CRWV/Q3-earnings-transcript-2026
+    domain: tickertrends.io
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-18T15:32:09.783302+00:00'
+    stale_at: '2026-12-18T15:32:09.783302+00:00'
+    expire_at: '2027-02-16T15:32:09.783302+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-e2bd36
+  filename: 2026-11-18_microsoft-msft-is-pulling-back-from-key-neocloud-d.md
+  source_type: web-search
+  added: '2026-11-18T15:33:13.835241+00:00'
+  processed: true
+  notes: query='Microsoft pulling back from CoreWeave data center leases 2026 hyperscaler
+    insourcing neocloud' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: Microsoft pulling back from CoreWeave data center leases 2026 hyperscaler
+      insourcing neocloud
+    url: https://finance.yahoo.com/technology/articles/microsoft-msft-pulling-back-key-031936381.html
+    domain: finance.yahoo.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-18T15:33:13.814352+00:00'
+    stale_at: '2026-12-18T15:33:13.814352+00:00'
+    expire_at: '2027-02-16T15:33:13.814352+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-ec4780
+  filename: 2026-11-18_microsoft-pulls-back-from-more-data-center-leases-.md
+  source_type: web-search
+  added: '2026-11-18T15:33:13.897711+00:00'
+  processed: true
+  notes: ⚠ 2025-02 旧闻(TD Cowen/DeepSeek 时期)，非 2026 事件 | query='Microsoft pulling back
+    from CoreWeave data center leases 2026 hyperscaler insourcing neocloud' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: Microsoft pulling back from CoreWeave data center leases 2026 hyperscaler
+      insourcing neocloud
+    url: https://ca.finance.yahoo.com/news/microsoft-pulls-back-more-data-164442522.html
+    domain: ca.finance.yahoo.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-18T15:33:13.876560+00:00'
+    stale_at: '2026-12-18T15:33:13.876560+00:00'
+    expire_at: '2027-02-16T15:33:13.876560+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-468689
+  filename: 2026-11-18_will-the-14-2b-meta-deal-give-coreweave-an-edge-ov.md
+  source_type: web-search
+  added: '2026-11-18T15:33:13.965160+00:00'
+  processed: true
+  notes: ⚠ Meta $14.2B 合同为 2025-09 签署 | query='CoreWeave OpenAI 22.4 billion contract
+    Meta 14.2 billion terms duration 2031' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K4
+  confidence: 0.7
+  search_meta:
+    query: CoreWeave OpenAI 22.4 billion contract Meta 14.2 billion terms duration
+      2031
+    url: https://finance.yahoo.com/news/14-2b-meta-deal-coreweave-132000678.html
+    domain: finance.yahoo.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-18T15:33:13.943725+00:00'
+    stale_at: '2026-12-18T15:33:13.943725+00:00'
+    expire_at: '2027-02-16T15:33:13.943725+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-e5b9c3
+  filename: 2026-11-18_lessons-from-history-the-rise-and-fall-of-the-tele.md
+  source_type: web-search
+  added: '2026-11-18T15:33:14.032316+00:00'
+  processed: true
+  notes: query='telecom capex bubble 2000 Global Crossing Williams Communications
+    bankruptcy overbuild fiber' | 待用户确认
+  mineru_state: not_needed
+  confidence: 0.7
+  search_meta:
+    query: telecom capex bubble 2000 Global Crossing Williams Communications bankruptcy
+      overbuild fiber
+    url: https://www.fabricatedknowledge.com/p/lessons-from-history-the-rise-and
+    domain: fabricatedknowledge.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-18T15:33:14.010984+00:00'
+    stale_at: '2026-12-18T15:33:14.010984+00:00'
+    expire_at: '2027-02-16T15:33:14.010984+00:00'
+    triggered_by: 00-deep-fetch
+  rings:
+  - historical-mirror
+- id: mat-ae829a
+  filename: 2026-11-18_what-ai-can-learn-from-the-great-telco-bubble-of-t.md
+  source_type: web-search
+  added: '2026-11-18T15:33:14.095222+00:00'
+  processed: true
+  notes: query='telecom capex bubble 2000 Global Crossing Williams Communications
+    bankruptcy overbuild fiber' | 待用户确认
+  mineru_state: not_needed
+  confidence: 0.7
+  search_meta:
+    query: telecom capex bubble 2000 Global Crossing Williams Communications bankruptcy
+      overbuild fiber
+    url: https://sebastianbarros.substack.com/p/what-ai-can-learn-from-the-great
+    domain: sebastianbarros.substack.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-18T15:33:14.073054+00:00'
+    stale_at: '2026-12-18T15:33:14.073054+00:00'
+    expire_at: '2027-02-16T15:33:14.073054+00:00'
+    triggered_by: 00-deep-fetch
+  rings:
+  - historical-mirror
+- id: mat-c6b319
+  filename: 2026-11-18_financial-analysis-of-nebius-august-2026-earnings.md
+  source_type: web-search
+  added: '2026-11-18T15:34:21.707443+00:00'
+  processed: true
+  notes: query='Nebius IREN Lambda Applied Digital neocloud comparison revenue debt
+    EV/EBITDA 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: Nebius IREN Lambda Applied Digital neocloud comparison revenue debt EV/EBITDA
+      2026
+    url: https://sec-api.io/insights/nebius-financial-analysis
+    domain: sec-api.io
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-18T15:34:21.685748+00:00'
+    stale_at: '2026-12-18T15:34:21.685748+00:00'
+    expire_at: '2027-02-16T15:34:21.685748+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-f86d0e
+  filename: 2026-11-18_the-2-billion-debt-bomb-that-torched-iren-nebius-a.md
+  source_type: web-search
+  added: '2026-11-18T15:34:21.770161+00:00'
+  processed: true
+  notes: query='Nebius IREN Lambda Applied Digital neocloud comparison revenue debt
+    EV/EBITDA 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: Nebius IREN Lambda Applied Digital neocloud comparison revenue debt EV/EBITDA
+      2026
+    url: https://finance.yahoo.com/news/2-billion-debt-bomb-torched-193722485.html?fr=sycsrp_catchall
+    domain: finance.yahoo.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-18T15:34:21.748614+00:00'
+    stale_at: '2026-12-18T15:34:21.748614+00:00'
+    expire_at: '2027-02-16T15:34:21.748614+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-47d7c0
+  filename: 2026-11-18_voters-rejected-data-centers-in-dozens-of-communit.md
+  source_type: web-search
+  added: '2026-11-18T15:34:21.839468+00:00'
+  processed: true
+  notes: query='datacenter local opposition ballot measures November 2026 election
+    AI data center permits' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: datacenter local opposition ballot measures November 2026 election AI data
+      center permits
+    url: https://theconversation.com/voters-rejected-data-centers-in-dozens-of-communities-fueling-the-narrative-that-opposition-to-the-ai-infrastructure-contributed-to-the-2026-blue-wave-295950
+    domain: theconversation.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-18T15:34:21.817312+00:00'
+    stale_at: '2026-12-18T15:34:21.817312+00:00'
+    expire_at: '2027-02-16T15:34:21.817312+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-af3843
+  filename: 2026-11-18_data-center-votes-add-local-approval-risk-to-the-a.md
+  source_type: web-search
+  added: '2026-11-18T15:34:21.904039+00:00'
+  processed: true
+  notes: query='datacenter local opposition ballot measures November 2026 election
+    AI data center permits' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: datacenter local opposition ballot measures November 2026 election AI data
+      center permits
+    url: https://www.trepp.com/trepptalk/data-center-votes-add-local-approval-risk-to-the-ai-buildout
+    domain: trepp.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-18T15:34:21.881600+00:00'
+    stale_at: '2026-12-18T15:34:21.881600+00:00'
+    expire_at: '2027-02-16T15:34:21.881600+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-b1d444
+  filename: 2026-11-18_data-centers-on-the-ballot-what-the-november-3-loc.md
+  source_type: web-search
+  added: '2026-11-18T15:34:21.970214+00:00'
+  processed: true
+  notes: query='datacenter local opposition ballot measures November 2026 election
+    AI data center permits' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: datacenter local opposition ballot measures November 2026 election AI data
+      center permits
+    url: https://www.ballardspahr.com/insights/alerts-and-articles/2026/11/data-centers-on-the-ballot-what-the-november-3-local-measures-mean
+    domain: ballardspahr.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-18T15:34:21.947248+00:00'
+    stale_at: '2026-12-18T15:34:21.947248+00:00'
+    expire_at: '2027-02-16T15:34:21.947248+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-0ab2c5
+  filename: crwv_q3_2026_call_transcript_fool.md
+  source_type: transcript
+  added: '2026-11-19T16:10:20.656335+00:00'
+  processed: true
+  notes: Q3 2026 电话会全文(Motley Fool 转录)：融资路径/预付款/DDTL 7-7.5%/退出ARR $20-21B/2027 13万GPU溢价续约/不发无担保债
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K3
+  - K4
+  rings:
+  - bull-bear
+  - consensus
+  - mgmt-capital-alloc
+  confidence: 0.85
+- id: mat-9523be
+  filename: nvidia_huang_exit_fortune_20261112.md
+  source_type: web-article
+  added: '2026-11-19T16:11:28.562295+00:00'
+  processed: true
+  notes: Fortune 原文：NVIDIA 兜底降低 neocloud 融资成本；CRWV 11-12 跌约 9%；Kaiser 观点
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K2
+  rings:
+  - bull-bear
+  confidence: 0.8
+- id: mat-8d546d
+  filename: coreweave_nvidia_partner_edge_20261118.md
+  source_type: web-article
+  added: '2026-11-19T16:11:28.599275+00:00'
+  processed: true
+  notes: Bloomberg/Edge 原文：CoreWeave Richardson 回应；Kress "rigorously evaluating" 引语
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K2
+  rings:
+  - bull-bear
+  confidence: 0.8
+- id: mat-41d110
+  filename: nvidia_backstop_repriced_ainvest_20261116.md
+  source_type: web-article
+  added: '2026-11-19T16:11:28.636399+00:00'
+  processed: true
+  notes: AInvest(AI生成+审核)：$164.5B 担保簿(Reuters)、Ohio $250B→$105B、改需有约束力合同
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K2
+  rings:
+  - bull-bear
+  confidence: 0.8
+- id: mat-b26b2a
+  filename: stateofai_gpu_depreciation_profitability.md
+  source_type: industry-research
+  added: '2026-11-19T16:11:28.673487+00:00'
+  processed: true
+  notes: stateof.ai 原文：CoreWeave 技术设备 6 年；Amazon 部分服务器 6→5 年；无残值序列
+  mineru_state: not_needed
+  addresses:
+  - K3
+  rings:
+  - bull-bear
+  confidence: 0.8
+- id: mat-b48f14
+  filename: crwv_insiders_sold_2_3b_gurufocus_20260622.md
+  source_type: web-article
+  added: '2026-11-19T16:12:08.760379+00:00'
+  processed: true
+  notes: 创始人解禁后套现>$2.3B(Venturo>$1.1B)；Intrator 10b5-1
+  mineru_state: not_needed
+  rings:
+  - mgmt-capital-alloc
+  confidence: 0.75
+- id: mat-90b804
+  filename: dc_ballot_measures_trepp_20261104.md
+  source_type: policy
+  added: '2026-11-19T16:12:08.799423+00:00'
+  processed: true
+  notes: Trepp：41 项公投 24 限制获批/11 支持被否；CMBS 敞口分布
+  mineru_state: not_needed
+  addresses:
+  - K5
+  rings:
+  - bull-bear
+  confidence: 0.75
+- id: mat-fac6fa
+  filename: msft_pulling_back_neocloud_sws_20261106.md
+  source_type: web-article
+  added: '2026-11-19T16:12:08.838247+00:00'
+  processed: true
+  notes: Microsoft 退出 Oracle/Nscale/IREN 租赁(未点名 CRWV；AI 辅助稿)
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K5
+  rings:
+  - bull-bear
+  confidence: 0.75
+- id: mat-91b3bc
+  filename: crwv_8k_openai_msa_20250925.md
+  source_type: announcement
+  added: '2026-11-19T16:13:47.634404+00:00'
+  processed: true
+  notes: 8-K 一手：OpenAI MSA 仅 for cause 终止；$6.5B order 至 2031-05-31；义务以交付/可用性为前提
+  mineru_state: not_needed
+  addresses:
+  - K2
+  rings:
+  - biz-moat-unit-econ
+  confidence: 0.95
+- id: mat-0a8506
+  filename: silicondata_h100_index_20261118.md
+  source_type: data
+  added: '2026-11-19T16:13:47.673960+00:00'
+  processed: true
+  notes: H100 neocloud 租价指数：11-18 $3.01，10-20 起回升；长期自 >$7(2024初)腰斩
+  mineru_state: not_needed
+  addresses:
+  - K3
+  - K5
+  rings:
+  - bull-bear
+  confidence: 0.8
+- id: mat-a86a4f
+  filename: crwv_ownership_votes_secapi_20260908.md
+  source_type: industry-research
+  added: '2026-11-19T16:15:15.274044+00:00'
+  processed: true
+  notes: 治理：双层股权内部人72%投票权/Intrator 38.7%；NVIDIA 11.5%；2026-01/04 定增 NVIDIA/Jane Street；Magnetar
+    30%→14.9%
+  mineru_state: not_needed
+  rings:
+  - mgmt-capital-alloc
+  confidence: 0.85
+- id: mat-998107
+  filename: nebius_financial_analysis_secapi_20260826.md
+  source_type: industry-research
+  added: '2026-11-19T16:15:15.318325+00:00'
+  processed: true
+  notes: 同业 Nebius：EV/合同承诺 1.56x vs CRWV 0.75x；CRWV 定期贷款 SOFR+550/CDS ~855bp(2026-08)
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K5
+  rings:
+  - valuation-percentile
+  confidence: 0.85
+- id: mat-c39514
+  filename: 2026-11-19_chesapeake-energy-a-pioneer-in-the-u-s-shale-revol.md
+  source_type: web-search
+  added: '2026-11-19T16:15:15.388524+00:00'
+  processed: true
+  notes: query='Chesapeake Energy bankruptcy 2020 shale debt lessons overleveraged
+    growth'
+  mineru_state: not_needed
+  confidence: 0.9
+  search_meta:
+    query: Chesapeake Energy bankruptcy 2020 shale debt lessons overleveraged growth
+    url: https://www.cnbc.com/2020/06/28/chesapeake-energy-a-pioneer-in-the-us-shale-revolution-files-for-bankruptcy-protection.html
+    domain: cnbc.com
+    domain_tier: whitelist
+    searched_at: '2026-11-19T16:15:15.360425+00:00'
+    stale_at: '2026-12-19T16:15:15.360425+00:00'
+    expire_at: '2027-02-17T16:15:15.360425+00:00'
+    triggered_by: 01-deep-fetch
+  rings:
+  - historical-mirror
+- id: mat-ff1985
+  filename: 2026-11-19_chesapeake-energy-a-shale-pioneer-files-for-bankru.md
+  source_type: web-search
+  added: '2026-11-19T16:15:15.467320+00:00'
+  processed: true
+  notes: query='Chesapeake Energy bankruptcy 2020 shale debt lessons overleveraged
+    growth' | 待用户确认
+  mineru_state: not_needed
+  confidence: 0.7
+  search_meta:
+    query: Chesapeake Energy bankruptcy 2020 shale debt lessons overleveraged growth
+    url: https://www.nytimes.com/2020/06/28/business/economy/chesapeake-energy-bankruptcy.html
+    domain: nytimes.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-19T16:15:15.440222+00:00'
+    stale_at: '2026-12-19T16:15:15.440222+00:00'
+    expire_at: '2027-02-17T16:15:15.440222+00:00'
+    triggered_by: 01-deep-fetch
+  rings:
+  - historical-mirror
+- id: mat-1fc965
+  filename: 2026-11-19_h100-rental-prices-halve-to-3-43-hr-in-2026.md
+  source_type: web-search
+  added: '2026-11-19T16:15:15.552193+00:00'
+  processed: true
+  notes: query='H100 GPU rental price per hour decline 2026 index' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K3
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: H100 GPU rental price per hour decline 2026 index
+    url: https://shattered.io/h100-h200-b200-cloud-gpu-pricing-2026
+    domain: shattered.io
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-19T16:15:15.523893+00:00'
+    stale_at: '2026-12-19T16:15:15.523893+00:00'
+    expire_at: '2027-02-17T16:15:15.523893+00:00'
+    triggered_by: 01-deep-fetch
+- id: mat-d9e614
+  filename: 2026-11-19_gpu-price-index-2026-nvidia-h100-h200-b200-and-amd.md
+  source_type: web-search
+  added: '2026-11-19T16:15:15.631780+00:00'
+  processed: true
+  notes: query='H100 GPU rental price per hour decline 2026 index' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K3
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: H100 GPU rental price per hour decline 2026 index
+    url: https://uvik.net/blog/gpu-price-index
+    domain: uvik.net
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-19T16:15:15.604983+00:00'
+    stale_at: '2026-12-19T16:15:15.604983+00:00'
+    expire_at: '2027-02-17T16:15:15.604983+00:00'
+    triggered_by: 01-deep-fetch
+- id: mat-9d9f85
+  filename: 2026-11-19_nebius-group-nbis-q3-2026-earnings-980-8m-revenue-.md
+  source_type: web-search
+  added: '2026-11-19T16:15:15.717963+00:00'
+  processed: true
+  notes: query='Nebius Q3 2026 results revenue debt depreciation four years guidance'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: Nebius Q3 2026 results revenue debt depreciation four years guidance
+    url: https://sec-api.io/insights/nebius-group-nbis-q3-2026-earnings-980-8m-revenue-38-7bn-rpo-and-a-12bn-to-13bn-2027-outlook-sec-filing-analysis
+    domain: sec-api.io
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-19T16:15:15.690522+00:00'
+    stale_at: '2026-12-19T16:15:15.690522+00:00'
+    expire_at: '2027-02-17T16:15:15.690522+00:00'
+    triggered_by: 01-deep-fetch
+  rings:
+  - valuation-percentile
+- id: mat-df3bf0
+  filename: 2026-11-19_nebius-reports-third-quarter-2026-financial-result.md
+  source_type: web-search
+  added: '2026-11-19T16:15:15.797562+00:00'
+  processed: true
+  notes: query='Nebius Q3 2026 results revenue debt depreciation four years guidance'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: Nebius Q3 2026 results revenue debt depreciation four years guidance
+    url: https://finance.yahoo.com/markets/stocks/articles/nebius-reports-third-quarter-2026-121100964.html
+    domain: finance.yahoo.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-19T16:15:15.770138+00:00'
+    stale_at: '2026-12-19T16:15:15.770138+00:00'
+    expire_at: '2027-02-17T16:15:15.770138+00:00'
+    triggered_by: 01-deep-fetch
+  rings:
+  - valuation-percentile
+- id: mat-83b468
+  filename: 2026-11-19_crwv-20250925.md
+  source_type: web-search
+  added: '2026-11-19T16:16:26.621144+00:00'
+  processed: true
+  notes: query='CoreWeave 8-K Meta Platforms order form 14.2 billion September 2025
+    sec.gov'
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.9
+  search_meta:
+    query: CoreWeave 8-K Meta Platforms order form 14.2 billion September 2025 sec.gov
+    url: https://www.sec.gov/Archives/edgar/data/1769628/000176962825000050/crwv-20250925.htm
+    domain: sec.gov
+    domain_tier: whitelist
+    searched_at: '2026-11-19T16:16:26.593237+00:00'
+    stale_at: '2026-12-19T16:16:26.593237+00:00'
+    expire_at: '2027-02-17T16:16:26.593237+00:00'
+    triggered_by: 01-deep-fetch
+- id: mat-66a6dd
+  filename: 2026-11-19_coreweave-q3-earnings-preview-revenue-expected-to-.md
+  source_type: web-search
+  added: '2026-11-19T16:16:26.707547+00:00'
+  processed: true
+  notes: query='CoreWeave analyst raises 2027 revenue estimate after Q3 2026 price
+    target November 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.7
+  search_meta:
+    query: CoreWeave analyst raises 2027 revenue estimate after Q3 2026 price target
+      November 2026
+    url: https://www.tradingkey.com/analysis/stocks/us-stocks/262295565-coreweave-q3-earnings-preview-revenue-growth-159-debt-financing-costs-wall-street-price-tradingkey
+    domain: tradingkey.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-19T16:16:26.679648+00:00'
+    stale_at: '2026-12-19T16:16:26.679648+00:00'
+    expire_at: '2027-02-17T16:16:26.679648+00:00'
+    triggered_by: 01-deep-fetch
+  rings:
+  - consensus
+- id: mat-bb8622
+  filename: 2026-11-19_coreweave-q3-2026-earnings-share-price-jumps-25-wh.md
+  source_type: web-search
+  added: '2026-11-19T16:16:26.787612+00:00'
+  processed: true
+  notes: query='CoreWeave analyst raises 2027 revenue estimate after Q3 2026 price
+    target November 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.7
+  search_meta:
+    query: CoreWeave analyst raises 2027 revenue estimate after Q3 2026 price target
+      November 2026
+    url: https://vestedfinance.com/blog/us-stocks/coreweave-q3-earnings-2026
+    domain: vestedfinance.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-19T16:16:26.759183+00:00'
+    stale_at: '2026-12-19T16:16:26.759183+00:00'
+    expire_at: '2027-02-17T16:16:26.759183+00:00'
+    triggered_by: 01-deep-fetch
+  rings:
+  - consensus

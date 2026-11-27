@@ -47,7 +47,10 @@ _INLINE_WS = re.compile(r"[ \t]+")
 _MULTI_NL = re.compile(r"\n{3,}")
 
 # 锚：<a href="/news/press-releases/sbXXXX">Policy Statement: 2026 - 2nd Quarter</a>
-_ANCHOR = re.compile(r'<a\b[^>]*href="([^"]+)"[^>]*>(.*?)</a>', re.IGNORECASE | re.DOTALL)
+# 引号可选：Treasury 站点模板常输出裸 href（<a href=/news/press-releases/sb0590>），
+# 旧的 href="..." 强制引号在 2026-11 改版后 0 命中 → 「索引页未找到 Policy Statement」。
+_ANCHOR = re.compile(r"""<a\b[^>]*href=["']?([^"'\s>]+)["']?[^>]*>(.*?)</a>""",
+                     re.IGNORECASE | re.DOTALL)
 # 正文起始：Treasury 新闻稿统一以 "WASHINGTON" 地名行开篇；其前一行通常是日期
 _BODY_START = "WASHINGTON"
 # 正文结束：新闻稿正文以 "###" 收尾，其后为站点导航

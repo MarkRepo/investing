@@ -3,82 +3,115 @@ variant: opus4.8
 topic_type: company
 display_name: Tempus AI (TEM, NASDAQ)
 ticker: US_TEM
-generated: 2026-08-03T00:00:00Z
-data_freshness: 2026-Q2
-data_freshness_basis: 10-Q Q2 2026 (filed 2026-07-30, mat-a63418/mat-3b9cb8) + market_data 实时 2026-08-03
+generated: 2026-11-25T00:00:00Z
+data_freshness: 2026-Q3
+data_freshness_basis: 10-Q Q3 2026（filed 2026-11-02）+ 8-K 2026-11-16（AZ 第五修正案）+ market_data 实时 2026-11-24 收盘 + macro regime v5
 
 buy_box:
-  strong_buy_max: 32
-  accumulate_min: 32
-  accumulate_max: 40
-  hold_min: 40
-  hold_max: 50
-  current_price: 47.0
-  price_as_of: 2026-08-03
+  strong_buy_max: 42
+  accumulate_min: 42
+  accumulate_max: 50
+  hold_min: 50
+  hold_max: 62
+  trim_min: 62
+  trim_max: 70
+  short_above: 70
+  current_price: 54.83
+  price_as_of: 2026-11-24
   current_zone: hold
+  rule: 用户规则「标准买入=年化≥4% 跑赢现金」，现金 3.75-4.00%；赢率加权价 $52.42（15 个月），按年化倒推。更稳门槛（年化≥10%）对应 $46.5。
+  rule_split_note: v1 的 $28-32 框作废，上移到 $42-50 的位移来自两件事：① 模型基准 FY26E→FY27E 前滚（机械 +23%）；② 基本面真实改善（Data 剔相关方 +71%、Q3 OCF 转正、2027 ASP +$80M）。规则本身未变。
 
 position_framework:
   position_tier: 试探
-  sizing_rationale: EV约-5%(负)+信心中+黑箱多(Data剔Pathos有机拆不出/Spruce未决/治理双层股权)——不够标准档;现价首仓0(回避),仅-32强力买入区启试探
+  sizing_rationale: 现价 EV 约 -4%（年化 -3.5%），负值；信心中；治理折价与 PSNL 亏损并表未解——不够标准档。现价首仓 0，仅 ≤$50 启试探、≤$42 可上标准档。
   initial_max_pct: null
   full_max_pct: 5
-  add_ladder_prices: [26, 29, 32]
+  add_ladder_prices: [46.5, 44, 42]
   max_cluster_pct: 10
 
 valuation_models:
   - name: segment_sotp
-    label: 分部SOTP(诊断倍数+Data平台倍数,主锚)
-    bull_fair_value: [50, 54]
-    base_fair_value: [37, 42]
-    bear_fair_value: [24, 28]
+    label: 分部SOTP（Oncology/Hereditary/其他Dx/Data/PSNL 分开给倍数，主锚）
+    basis: FY27E 营收 $1,975M；摊薄股数 bear/base 217M、bull 226M；净债 $356M
+    bull_fair_value: [84, 84]
+    base_fair_value: [55, 55]
+    bear_fair_value: [32, 32]
   - name: peer_relative_ps
-    label: 同业横截面相对P/S(现采2026-08-03)
-    bull_fair_value: [65, 68]
-    base_fair_value: [45, 49]
-    bear_fair_value: [32, 36]
+    label: EV/Sales 同业横截面（现采 2026-11-24，GH 16.7x / NTRA 14.9x / ILMN 6.8x）
+    basis: FY27E 营收 $1,810M / $1,975M / $2,200M
+    bull_fair_value: [81, 81]
+    base_fair_value: [53, 53]
+    bear_fair_value: [28, 28]
   - name: reverse_dcf_implied
-    label: 反推DCF/隐含预期(定性,宏观贴现率逆风)
-    bull_fair_value: [60, 68]
-    base_fair_value: [43, 47]
-    bear_fair_value: [28, 32]
+    label: 反解 DCF/隐含预期（WACC 9.5%、永续 3%、终局 FCF 率 15%）
+    basis: 现价隐含 FY33 营收约 $7.5B，即 FY27 起再连续 6 年 25% CAGR；纯倍数定价，DCF 值约 $10 不作目标价
+    bull_fair_value: [74, 74]
+    base_fair_value: [10, 10]
+    bear_fair_value: [18, 18]
+
+scenarios:
+  - name: bear
+    probability: 0.30
+    target: 30
+    return_pct: -45
+    trigger: ASP 落空 + Hereditary 衰退 + PSNL 亏损扩大 + 倍数杀到 4x
+  - name: base
+    probability: 0.50
+    target: 54
+    return_pct: -1.5
+    trigger: ASP 兑现 25%、Data +24%、有机 17%、估值维持 5-6x
+  - name: bull
+    probability: 0.20
+    target: 82
+    return_pct: 50
+    trigger: ASP 全兑现 + 量增 30% + Data 给 11x、肿瘤给 10.5x
+probability_weighted_price: 52.42
+ev_pct_15m: -4.4
+ev_pct_annualized: -3.4
 
 kill_criteria:
   - id: data_organic_ex_pathos_weak
-    description: 连续2季剔除关联方Pathos后Data有机增速<20% 或 关联方占Data分部>30% → 命门①折价=陷阱坐实,Data向诊断倍数回归
+    description: Q4'26 Data <$125M 或 相关方占 Data 回升 >25% → Q3 拐点证伪，Data 向诊断倍数回归
     status: pending
-    check_at: 2026-Q4
+    check_at: 2027-02
   - id: fcf_not_turning
-    description: 到2027中季度FCF仍未转正且经营亏损未收窄 → 盈利地板叙事破,命门③证伪
+    description: 到 2027 中季度 FCF 仍未转正（含 PSNL 并表）且经营亏损未收窄 → 命门③证伪
     status: pending
     check_at: 2027-Q2
   - id: sec_or_restatement
-    description: 出现SEC问询/财报重述/Spruce Point指控实质坐实 → 治理折价扩大,估值杀(转深空)
+    description: 出现 SEC 问询/财报重述/Ambry 隐私诉讼实质坐实 → 治理折价扩大，估值杀
     status: pending
     check_at: 2027-Q2
   - id: bull_flip_organic_fcf
-    description: 连续2季剔Pathos有机Data≥25% 且 季度FCF转正 且 无SEC动作 → thesis上修,EV转正,升试探/标准建仓
+    description: 连续 2 季 Data 剔相关方 ≥25% 且 季度 FCF 为正 且 2027 指引 adj EBITDA ≥$150M → thesis 上修，赢率加权价升到 $60+，升试探/标准建仓
     status: pending
     check_at: 2027-Q1
-  - id: debt_covenant_squeeze
-    description: TTM营收逼近债务契约下限.1B 或 启动大额ATM/股权再融资 → 稀释/流动性风险升
+  - id: personalis_loss_drag
+    description: PSNL 并表后 2027 adj EBITDA 指引 <$110M → ASP 毛利增量被亏损吃掉，base 下调
     status: pending
-    check_at: 2026-Q4
+    check_at: 2027-02
 
 signposts:
-  - date: 2026-Q3
-    event: Q3 2026财报(下季)
-    bull_signal: 剔Pathos有机Data≥25% + 季度FCF转正 + Hereditary量能止跌
-    bear_signal: Data增量继续绑Pathos + FCF仍负 + SBC占营收升
+  - date: 2026-11-30
+    event: Personalis 股东投票
+    bull_signal: 顺利通过且 Tempus 选择现金+股票混合降低摊薄
+    bear_signal: 否决/延期 或 全股票全摊薄
     triggered: null
-  - date: 2027-Q1
-    event: Personalis收购交割(2026末/2027初)
-    bull_signal: 摊薄可控 + MRD对垒Signatera份额/报销进展
-    bear_signal: 全股票摊薄>预期 + 商誉大增 + MRD烧钱红海
+  - date: 2027-01-01
+    event: xT 转 ADLT 定价生效
+    bull_signal: 实际 ASP 提升接近 $80M 年化
+    bear_signal: MolDx/付款方削价对冲，实际提升 <50%
     triggered: null
-  - date: 2026-Q4
-    event: Spruce Point/SEC任何后续动作
-    bull_signal: 疑云澄清/无监管动作 → 治理折价收敛
-    bear_signal: SEC问询/重述 → 折价扩大
+  - date: 2027-02
+    event: Q4'26 财报（PSNL 并表后首份 2027 指引）
+    bull_signal: Q4 Data ≥$125M + OCF 连续为正 + 2027 adj EBITDA ≥$150M
+    bear_signal: Data 回落 + 2027 adj EBITDA <$110M
+    triggered: null
+  - date: 2027-Mid
+    event: MRD 商业解锁（NeXT 报销放量）
+    bull_signal: 检测量从 12,000/季向 Natera 量级靠近
+    bear_signal: 继续被 Signatera 拉开
     triggered: null
 
 cluster_tags: [precision-oncology-diagnostics, healthcare-ai-data, mrd-liquid-biopsy, dilution-heavy-growth]
@@ -88,21 +121,24 @@ chain_links:
   r4_anchors_r2: true
   r6_takes_r4_ev: true
   r5_has_kill_signpost: true
+
 honest_gaps:
+  - ring: 1
+    kind: data-missing
+    note: PSNL 季度 $33.8M 净亏的构成（SBC/一次性/临床投入）未拆，无法判断可削减幅度
   - ring: 3
     kind: data-missing
-    note: Data分部剔除关联方Pathos后的第三方有机增速findings未覆盖(命门①核心,建议07-drilldown)
+    note: xF 的 FDA 批准时点未定，$750/例 多年 ASP 口径无法折成年份
   - ring: 4
-    kind: data-missing
-    note: Personalis全股票并购的精确摊薄EPS影响未量化(10-Q仅战略定性)
-  - ring: 2
-    kind: data-missing
-    note: EXAS实时倍数取数失败;变量对价历史true-up准确度未披露
+    kind: judgment
+    note: Pathos 是结构性退坡还是单季噪音，需 Q4 实际口径才能判定
+
 market_implied:
-  metric: implied_ev_sales_fy26
-  value: 5.6
+  metric: implied_years_of_25pct_cagr
+  value: 6
 my_vs_market_delta:
-  metric: implied_ev_sales_fy26
-  my_value: 4.8
-  delta: "-0.8x(市场对稀释与Data关联方含金量折损定价不足)"
-  direction: short
+  metric: probability_weighted_price
+  my_value: 52.42
+  market_value: 54.83
+  delta: "-4.4%（现价已预支 Data 与肿瘤分部同时拿到高于合理值的倍数）"
+  direction: avoid

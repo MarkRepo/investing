@@ -114,7 +114,9 @@ def _extract_value_from_text(text, cfg, *, date_text=None) -> tuple[float | None
         dm = re.search(dr, date_text if date_text is not None else text, re.DOTALL)
         as_of = dm.group(1) if dm else None
     try:
-        val = float(raw.replace(",", "")) if raw not in (None, "") else None
+        # 去千分位逗号 + 去数字内部空白：中文站点表格经 _clean_text 后常把「1.40%」拆成
+        # 「1. 40 %」（逐字符 <span>/单元格标签各成一段），float 会直接失败 → 整条诚实 None。
+        val = float(re.sub(r"[\s,]", "", raw)) if raw not in (None, "") else None
     except (ValueError, TypeError, AttributeError):
         return None, as_of
     neg = cfg.get("sign_negative_regex")

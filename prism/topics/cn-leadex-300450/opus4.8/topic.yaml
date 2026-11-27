@@ -41,8 +41,8 @@ outputs_state:
     last_error: null
     critic_passed: true
   c_investment_case:
-    version: 1
-    last_updated: '2026-07-28T09:53:49.722619+00:00'
+    version: 2
+    last_updated: '2026-11-24T14:53:24.271276+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
@@ -59,8 +59,8 @@ outputs_state:
     - mat-e4d40d
     last_error: null
   07_decision_kit:
-    version: 1
-    last_updated: '2026-07-28T09:53:49.745779+00:00'
+    version: 2
+    last_updated: '2026-11-24T14:53:24.279479+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
@@ -71,10 +71,9 @@ outputs_state:
     last_error: null
 parent_materials: []
 next_actions:
-- '04合成完成: 00_primer(critic1轮收敛) + c_investment_case(6环,EV+4%) + 07_decision_kit +
-  thesis_v1/decomposition_v1'
-- chain-critic已过(终局证据可接受),断点一(EV时间轴)已修:现价33观望,首仓≤31
-- 说「评审 cn-leadex-300450」进 05 对抗式重审
+- '2026-11-24 case v2: 加权价值28.83,现价27.09落标准档(24-27.9),≤2%试探;chain-critic已过(修正毛利倒挂/历史订单数)'
+- 待核实:2026订单基数(JPM 9M 280亿/+56% vs 招股书9M2025 142亿),若~355亿则框降~2元
+- 决定性窗口2027-04年报+Q1(订单/合同负债/毛利三件套);可说「评审 cn-leadex-300450」进05
 user_todos:
 - task: 下载先导智能 2025年报 + 2026Q1一季报（cninfo 直下）
   priority: P0

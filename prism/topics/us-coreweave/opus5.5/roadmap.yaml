@@ -1,0 +1,158 @@
+# roadmap.yaml — 研究路线图 (由 workflow 01 生成)
+slug: us-coreweave
+variant: opus5.5
+created: 2026-11-20
+thesis_version: 0
+decomposition_version: 0
+
+# L1/L2 已坍缩为 primer scope 备注（背景理解交给 00_primer，primer-first）
+primer_scope: >
+  primer 该覆盖：neocloud 与 hyperscaler 自建云的本质区别(裸金属/上线速度 vs 规模经济) /
+  GPU 云是「用债务做的租赁生意」——资产端折旧、负债端利息、收入端 take-or-pay 的久期错配 /
+  RPO 与 revenue backlog 的定义差异及两个陷阱(交付条件、对手方信用) / GPU 折旧年限为何是最关键会计假设 /
+  NVIDIA 四重身份(供应商·股东·客户·兜底方)与循环融资争议 / delayed-draw term loan 与 SPV 非追索结构 /
+  CDS·评级(B+/Ba3)对重资产公司的含义 / EBITDA 为正与 FCF 为负为何同时成立 /
+  卖方用 EV/EBITDA 而非 P/E 的原因 / 训练·推理·企业算力需求的粘性差异 /
+  hyperscaler 自建挤压机理 / 高杠杆成长股左尾归零的仓位含义。
+
+learning_track:
+  # ── L3 争议层：thesis 反方 + 命门展开 ──
+  l3_debates:
+    - question: 「拒绝无担保债、靠 DDTL + 客户预付闭环」是可信的资本结构转型，还是好光景下的口号？2026-04/06 仍发 9.75%/9.625% 高息票据与 $66 亿可转债，2027 又有 $109.7 亿本金到期——融资窗口一旦关闭，母公司层面的缺口有多大？
+      maps_to: [命门1, K1]
+      source_hint: 10-Q 债务附注 [mat-4f47df] + DDTL 4.0 投资级 [mat-cf633f] + Q3 电话会融资表述 [mat-8df279 待核原文] + CDS [mat-024c3d 待核]
+    - question: 6 年折旧是合理的行业惯例（AWS/MSFT/GOOG 也 6 年），还是对「只靠外租变现」的 neocloud 不适用？Amazon 已把部分服务器缩到 5 年、Nebius 用 4 年——CoreWeave 的真实经济寿命证据在哪？
+      maps_to: [命门2, K3]
+      source_hint: 10-K 折旧政策原文 [mat-1726df] + 第三方对比 [mat-530048][mat-177053][mat-bb64c1] + 二手 GPU 价格（缺）
+    - question: backlog $1,323 亿是收入能见度，还是集中在少数弱信用对手方的风险敞口？前二客户占 Q3 收入 54%，Customer B(30%) 是谁、信用如何？
+      maps_to: [命门3, K2]
+      source_hint: 10-Q 客户集中度 [mat-4f47df] + 合同新闻 [mat-468689][mat-ce8dbe] + OpenAI 财务状况（缺）
+    - question: 黄仁勋辞职是 neocloud 资金成本的结构性拐点，还是被市场过度反应的一次性事件？已签兜底有效 vs 新增担保收紧，哪个对 CoreWeave 2027-28 扩张更重要？
+      maps_to: [命门1, K1, K2]
+      source_hint: Fortune/Bernstein [mat-aab822 待核] + Kress 电话会 [mat-d3a2c6 待核] + NVIDIA 10-Q 担保附注（缺）
+    - question: Microsoft 退出 neocloud 租赁、地方公投否决数据中心——需求侧是否开始出现第一道裂缝？还是 Google/Meta 接盘证明需求只是换手？
+      maps_to: [K5]
+      source_hint: Microsoft pullback [mat-e2bd36][mat-ec4780] + 公投 [mat-af3843][mat-b1d444] + hyperscaler capex 指引（缺）
+
+  # ── L4 狩猎层：逐条对齐 K# ──
+  l4_hunting:
+    - question: 2026Q4/2027 各季母公司层面新增融资是否 ≤$50 亿、加权债务成本是否守住 ≤8%、2027 年 $109.7 亿到期如何滚动？DDTL 提款条件是否绑定客户验收？
+      addresses: [K1]
+      search_keywords: [CoreWeave refinancing 2027, CoreWeave DDTL draw, CoreWeave bond yield]
+      source_hint: 10-Q/8-K 融资公告 + Q3/Q4 电话会 + 评级报告
+    - question: Customer A/B 身份与信用：OpenAI 合同是否出现重谈/延期付款？Meta $142 亿扩容是否落地？Microsoft 是否续约？
+      addresses: [K2]
+      search_keywords: [CoreWeave OpenAI contract, CoreWeave Meta expansion, CoreWeave Microsoft renewal]
+      source_hint: 8-K 合同披露 + OpenAI 融资/现金流报道
+    - question: CoreWeave 是否在 FY2026 10-K 缩短 GPU 折旧年限？H100/A100 二手租赁价格与转售价是否支持 6 年残值？
+      addresses: [K3]
+      search_keywords: [H100 rental price 2026, used GPU resale value, GPU depreciation neocloud]
+      source_hint: FY2026 10-K（2027-02/03） + GPU 租赁价格指数 + SemiAnalysis
+    - question: 2027 营收一致预期真实中枢在哪——RPO 36%/24 个月折算年均 ~$240 亿 vs investing.com $148 亿 vs 卖方 ~$250 亿？Q4 电话会首次 2027 指引会落在哪？
+      addresses: [K4]
+      search_keywords: [CoreWeave 2027 revenue estimate, CRWV consensus 2027, CoreWeave 2027 guidance]
+      source_hint: 一致预期页 + 卖方报告摘要 + 10-Q RPO 披露 [mat-4f47df]
+    - question: GPU 租赁单价是否下行？hyperscaler 自建/Microsoft 退出是否导致 neocloud 新签放缓？2028 年美国数据中心容量是否因政策延后？
+      addresses: [K5]
+      search_keywords: [GPU cloud pricing decline, neocloud new contracts slowdown, data center ballot 2026]
+      source_hint: 行业价格数据 + hyperscaler 财报 + Data Center Watch
+
+material_priority:
+  tier1:
+    - title: CoreWeave FY2025 10-K
+      type: annual-report
+      ticker: CRWV
+      source: SEC EDGAR
+      why: 折旧政策原文/客户集中度/RPO 定义/风险因素
+      addresses: [K2, K3]
+      rings: [biz-moat-unit-econ, financial-arc]
+      status: done (mat-1726df)
+    - title: CoreWeave Q3 2026 10-Q
+      type: quarterly-report
+      ticker: CRWV
+      source: SEC EDGAR
+      why: 债务到期阶梯/客户集中度/RPO 时间分布/PP&E 原值
+      addresses: [K1, K2, K3]
+      rings: [financial-arc]
+      status: done (mat-4f47df)
+    - title: CoreWeave Q3 2026 电话会逐字稿全文
+      type: transcript
+      source: fool.com / tickertrends
+      why: 2027 融资路径、预付款、DDTL 条款、2027 营收口径的管理层原话
+      addresses: [K1, K4]
+      rings: [mgmt-capital-alloc, consensus]
+    - title: 一致预期 / 卖方目标价模型口径
+      type: data
+      source: investing.com / Zacks / MarketBeat / 卖方报告转载
+      why: A 合同 hard：环② 反推基准
+      addresses: [K4]
+      rings: [consensus, valuation-anchor]
+    - title: OpenAI / Meta / Microsoft 合同条款原文与报道
+      type: industry-research
+      source: 8-K + 新闻
+      why: backlog 质量与对手方信用
+      addresses: [K2]
+      rings: [biz-moat-unit-econ, bull-bear]
+  tier2:
+    - title: 管理层与资本配置史（DEF 14A + Form 4 + 融资动作表）
+      type: data
+      source: SEC DEF 14A / Form 4 / 8-K
+      why: A 合同 hard：mgmt-capital-alloc
+      addresses: []
+      rings: [mgmt-capital-alloc]
+    - title: GPU 折旧/残值第三方证据全文
+      type: industry-research
+      source: stateof.ai / theCUBE / SemiAnalysis
+      why: 命门2 唯一外部证据源
+      addresses: [K3]
+      rings: [bull-bear]
+    - title: NVIDIA 黄仁勋辞职后担保/兜底政策全文（Fortune / Kress 电话会）
+      type: industry-research
+      source: Fortune / NVIDIA IR
+      why: 命门1 资金成本外生变量；需替换从 WebSearch 合成叙述摘录的 snippet
+      addresses: [K1, K2]
+      rings: [bull-bear]
+    - title: 同业横比（Nebius / IREN / Applied Digital）
+      type: data
+      source: 各家 10-Q + 聚合
+      why: 环② peer 估值水位
+      addresses: [K5]
+      rings: [valuation-percentile]
+  tier3:
+    - title: 历史失败镜鉴（电信泡沫 / 页岩油高杠杆 / 航运）
+      type: industry-research
+      source: 复盘文章
+      why: A 合同 hard：historical-mirror
+      addresses: []
+      rings: [historical-mirror]
+    - title: hyperscaler 自建与 Microsoft 退出 neocloud
+      type: industry-research
+      source: TD Cowen 摘要 / 财报
+      why: K5 需求挤压
+      addresses: [K5]
+      rings: [bull-bear]
+    - title: 数据中心政策与公投
+      type: policy
+      source: Ballotpedia / Trepp / Ballard Spahr
+      why: K5 物理/政策约束
+      addresses: [K5]
+      rings: [bull-bear]
+
+key_risks_to_monitor:
+  - 2027 年 $109.7 亿到期本金的滚动与新增融资成本
+  - CDS 利差（2026-11 上旬曾达 1,240-1,268bp，原文待核）
+  - 前二客户 54% 集中度与 Customer B 身份
+  - FY2026 10-K 折旧年限是否变更
+  - NVIDIA 新增担保政策（Kress 临时 CEO 期间）
+  - 可转债 $66 亿（1.75%，2031/2032）转股稀释
+
+analogies_to_study:
+  - name: 美国电信 capex 泡沫（2000-2002，Global Crossing / WorldCom / Williams）
+    like: 需求叙事真实（互联网流量确实爆发），但高杠杆超前建设 + 技术代际让资产提前贬值，股东归零而资产被低价接盘
+    unlike: CoreWeave 有 take-or-pay 合同与预付款，电信公司多为投机性 dark fiber 无锁定客户
+  - name: 页岩油高杠杆（2014-2020，Chesapeake / Whiting）
+    like: 增长靠债务驱动、资本开支吞噬经营现金流、融资窗口关闭即破产
+    unlike: 页岩油售价跟随商品，CoreWeave 有长约锁价；但 GPU 残值类似储量减值
+  - name: 航运/飞机租赁（GATX、航空租赁 2008-09）
+    like: 重资产租赁 + 资产残值风险 + 对手方信用
+    unlike: 飞机经济寿命 25 年、有成熟二手市场；GPU 无

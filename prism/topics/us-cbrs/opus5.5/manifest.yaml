@@ -1,0 +1,1591 @@
+slug: us-cbrs
+variant: opus5.5
+updated: '2026-11-13T14:08:43.113914+00:00'
+materials:
+- id: mat-804d12
+  filename: 2026-11-13_cerebras-systems-delivers-record-revenue-in-third-.md
+  source_type: web-search
+  added: '2026-11-13T13:05:44.563937+00:00'
+  processed: false
+  notes: query='Cerebras Q3 2026 earnings results revenue RPO guidance' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Cerebras Q3 2026 hardware revenue decline segment breakdown net loss
+    url: https://investors.cerebras.ai/news-releases/news-release-details/cerebras-systems-delivers-record-revenue-third-quarter-2026
+    domain: investors.cerebras.ai
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T13:06:53.250421+00:00'
+    stale_at: '2026-12-13T13:06:53.250421+00:00'
+    expire_at: '2027-02-11T13:06:53.250421+00:00'
+    triggered_by: 00-prescan
+    prev_queries:
+    - Cerebras Q3 2026 earnings results revenue RPO guidance
+  rings:
+  - biz-moat-unit-econ
+- id: mat-9d8ac4
+  filename: 2026-11-13_2026-q3-earnings-cbrs-cerebras.md
+  source_type: web-search
+  added: '2026-11-13T13:05:44.566421+00:00'
+  processed: false
+  notes: query='Cerebras Q3 2026 earnings results revenue RPO guidance'
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: Cerebras Q3 2026 earnings results revenue RPO guidance
+    url: https://www.linkedin.com/posts/cerebras-systems_2026-q3-earnings-cbrs-activity-7526753116600389632-6tiq
+    domain: linkedin.com
+    domain_tier: whitelist
+    searched_at: '2026-11-13T13:05:44.565428+00:00'
+    stale_at: '2026-12-13T13:05:44.565428+00:00'
+    expire_at: '2027-02-11T13:05:44.565428+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - biz-moat-unit-econ
+- id: mat-1c860d
+  filename: 2026-11-13_cerebras-systems-cbrs-q3-earnings-report-2026.md
+  source_type: web-search
+  added: '2026-11-13T13:05:44.570194+00:00'
+  processed: false
+  notes: query='Cerebras Q3 2026 earnings results revenue RPO guidance'
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: Cerebras Q3 2026 earnings results revenue RPO guidance
+    url: https://www.cnbc.com/2026/11/12/cerebras-systems-cbrs-q3-earnings-report-2026.html
+    domain: cnbc.com
+    domain_tier: whitelist
+    searched_at: '2026-11-13T13:05:44.569046+00:00'
+    stale_at: '2026-12-13T13:05:44.569046+00:00'
+    expire_at: '2027-02-11T13:05:44.569046+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - biz-moat-unit-econ
+- id: mat-5a3064
+  filename: 2026-11-13_check-out-cerebras-systems-s-stock-price-cbrs-in-r.md
+  source_type: web-search
+  added: '2026-11-13T13:05:44.577527+00:00'
+  processed: false
+  notes: query='Cerebras CBRS stock price November 2026 market cap'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: Cerebras CBRS stock price November 2026 market cap
+    url: https://www.cnbc.com/quotes/CBRS
+    domain: cnbc.com
+    domain_tier: whitelist
+    searched_at: '2026-11-13T13:05:44.575665+00:00'
+    stale_at: '2026-12-13T13:05:44.575665+00:00'
+    expire_at: '2027-02-11T13:05:44.575665+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - consensus
+  - valuation-anchor
+  - valuation-percentile
+- id: mat-33f5d9
+  filename: 2026-11-13_cerebras-systems-fast-inference-cloud-business-nea.md
+  source_type: web-search
+  added: '2026-11-13T13:05:44.586090+00:00'
+  processed: true
+  notes: query='Cerebras Q2 2026 earnings results revenue hardware cloud segment'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K3
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Cerebras Q3 2026 earnings call transcript Feldman Komin self-owned datacenter
+    url: https://investors.cerebras.ai/news-releases/news-release-details/cerebras-systems-fast-inference-cloud-business-nearly-quadruples
+    domain: investors.cerebras.ai
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T13:25:34.497812+00:00'
+    stale_at: '2026-12-13T13:25:34.497812+00:00'
+    expire_at: '2027-02-11T13:25:34.497812+00:00'
+    triggered_by: 01-deep-fetch
+    prev_queries:
+    - Cerebras Q2 2026 earnings results revenue hardware cloud segment
+  rings:
+  - biz-moat-unit-econ
+- id: mat-8a8eba
+  filename: 2026-11-13_cerebras-q2-2026-financial-results-281-cloud-reven.md
+  source_type: web-search
+  added: '2026-11-13T13:05:44.592784+00:00'
+  processed: false
+  notes: query='Cerebras Q2 2026 earnings results revenue hardware cloud segment'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: Cerebras Q2 2026 earnings results revenue hardware cloud segment
+    url: https://www.linkedin.com/posts/cerebras-systems_q2-earnings-social-activity-7493415718546403328-VB2v
+    domain: linkedin.com
+    domain_tier: whitelist
+    searched_at: '2026-11-13T13:05:44.590406+00:00'
+    stale_at: '2026-12-13T13:05:44.590406+00:00'
+    expire_at: '2027-02-11T13:05:44.590406+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-52327a
+  filename: 2026-11-13_document.md
+  source_type: web-search
+  added: '2026-11-13T13:05:44.603141+00:00'
+  processed: true
+  notes: query='Cerebras Q2 2026 earnings results revenue hardware cloud segment'
+    | 待用户确认 | query='Andrew Feldman Cerebras CEO capital allocation stock based compensation
+    insider sales'
+  mineru_state: not_needed
+  addresses:
+  - K4
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: Andrew Feldman Cerebras CEO capital allocation stock based compensation
+      insider sales
+    url: https://www.sec.gov/Archives/edgar/data/2021728/000162828024041596/cerebras-sx1.htm
+    domain: sec.gov
+    domain_tier: whitelist
+    searched_at: '2026-11-13T13:13:09.263296+00:00'
+    stale_at: '2026-12-13T13:13:09.263296+00:00'
+    expire_at: '2027-02-11T13:13:09.263296+00:00'
+    triggered_by: 00-deep-fetch
+  rings:
+  - mgmt-capital-alloc
+- id: mat-e8f592
+  filename: 2026-11-13_cerebras-ipo-lockup-comes-fast.md
+  source_type: web-search
+  added: '2026-11-13T13:05:44.614028+00:00'
+  processed: false
+  notes: query='Cerebras lock-up expiration date 2026 insider selling'
+  mineru_state: not_needed
+  addresses:
+  - K4
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: Cerebras lock-up expiration date 2026 insider selling
+    url: https://seekingalpha.com/article/4905797-cerebras-ipo-lockup-comes-fast
+    domain: seekingalpha.com
+    domain_tier: whitelist
+    searched_at: '2026-11-13T13:05:44.611168+00:00'
+    stale_at: '2026-12-13T13:05:44.611168+00:00'
+    expire_at: '2027-02-11T13:05:44.611168+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - bull-bear
+  - consensus
+  - mgmt-capital-alloc
+  - valuation-anchor
+  - valuation-percentile
+- id: mat-097b70
+  filename: 2026-11-13_cerebras-stock-hits-post-ipo-low-on-nvidia-pressur.md
+  source_type: web-search
+  added: '2026-11-13T13:05:44.622605+00:00'
+  processed: false
+  notes: query='Cerebras lock-up expiration date 2026 insider selling'
+  mineru_state: not_needed
+  addresses:
+  - K4
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: Cerebras lock-up expiration date 2026 insider selling
+    url: https://www.cnbc.com/2026/10/02/cerebras-stock-hits-post-ipo-low-on-nvidia-pressure-lockup-expiration.html
+    domain: cnbc.com
+    domain_tier: whitelist
+    searched_at: '2026-11-13T13:05:44.619312+00:00'
+    stale_at: '2026-12-13T13:05:44.619312+00:00'
+    expire_at: '2027-02-11T13:05:44.619312+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - bull-bear
+  - consensus
+  - valuation-anchor
+  - valuation-percentile
+- id: mat-74a3ed
+  filename: 2026-11-13_cerebras-systems-announces-strong-first-quarter-20.md
+  source_type: web-search
+  added: '2026-11-13T13:05:44.639341+00:00'
+  processed: false
+  notes: query='Cerebras G42 contract revenue concentration 2026 customer breakdown'
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: Cerebras G42 contract revenue concentration 2026 customer breakdown
+    url: https://www.linkedin.com/posts/tokenandoai_cerebras-systems-announces-strong-first-quarter-activity-7475493967338434560-Iykp
+    domain: linkedin.com
+    domain_tier: whitelist
+    searched_at: '2026-11-13T13:05:44.635482+00:00'
+    stale_at: '2026-12-13T13:05:44.635482+00:00'
+    expire_at: '2027-02-11T13:05:44.635482+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - biz-moat-unit-econ
+- id: mat-21924e
+  filename: 2026-11-13_openai-and-cerebras-partner-on-high-speed-ai-infer.md
+  source_type: web-search
+  added: '2026-11-13T13:05:44.658035+00:00'
+  processed: false
+  notes: query='Cerebras customers 2026 new deals Meta OpenAI Mistral' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: OpenAI Cerebras $10 billion inference deal terms 2026
+    url: https://www.cerebras.ai/blog/openai-partners-with-cerebras-to-bring-high-speed-inference-to-the-mainstream
+    domain: cerebras.ai
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T13:05:44.765918+00:00'
+    stale_at: '2026-12-13T13:05:44.765918+00:00'
+    expire_at: '2027-02-11T13:05:44.765918+00:00'
+    triggered_by: 00-prescan-baseline
+    prev_queries:
+    - Cerebras customers 2026 new deals Meta OpenAI Mistral
+  rings:
+  - bull-bear
+- id: mat-7bfa4c
+  filename: 2026-11-13_openai-partners-with-cerebras.md
+  source_type: web-search
+  added: '2026-11-13T13:05:44.671413+00:00'
+  processed: false
+  notes: query='Cerebras customers 2026 new deals Meta OpenAI Mistral' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Cerebras customers 2026 new deals Meta OpenAI Mistral
+    url: https://openai.com/index/cerebras-partnership
+    domain: openai.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T13:05:44.666875+00:00'
+    stale_at: '2026-12-13T13:05:44.666875+00:00'
+    expire_at: '2027-02-11T13:05:44.666875+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - biz-moat-unit-econ
+  - bull-bear
+- id: mat-b2334b
+  filename: 2026-11-13_openai-agrees-10bn-ai-infrastructure-deal-with-sta.md
+  source_type: web-search
+  added: '2026-11-13T13:05:44.686477+00:00'
+  processed: false
+  notes: query='Cerebras customers 2026 new deals Meta OpenAI Mistral' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Cerebras customers 2026 new deals Meta OpenAI Mistral
+    url: https://www.ft.com/content/2f7e17fb-5892-4a41-b612-8e384f3dc131?syn-25a6b1a6=1
+    domain: ft.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T13:05:44.681579+00:00'
+    stale_at: '2026-12-13T13:05:44.681579+00:00'
+    expire_at: '2027-02-11T13:05:44.681579+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - bull-bear
+- id: mat-ce9460
+  filename: 2026-11-13_cerebras.md
+  source_type: web-search
+  added: '2026-11-13T13:05:44.702450+00:00'
+  processed: false
+  notes: query='Cerebras customers 2026 new deals Meta OpenAI Mistral' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Cerebras customers 2026 new deals Meta OpenAI Mistral
+    url: https://www.cerebras.ai
+    domain: cerebras.ai
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T13:05:44.697273+00:00'
+    stale_at: '2026-12-13T13:05:44.697273+00:00'
+    expire_at: '2027-02-11T13:05:44.697273+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - biz-moat-unit-econ
+- id: mat-b4dabb
+  filename: 2026-11-13_openai-signs-10-billion-deal-with-cerebras-for-ai-.md
+  source_type: web-search
+  added: '2026-11-13T13:05:44.732754+00:00'
+  processed: false
+  notes: query='OpenAI Cerebras $10 billion inference deal terms 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: OpenAI Cerebras $10 billion inference deal terms 2026
+    url: https://www.bloomberg.com/news/articles/2026-01-14/openai-forges-10-billion-deal-with-cerebras-for-ai-computing
+    domain: bloomberg.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T13:05:44.727192+00:00'
+    stale_at: '2026-12-13T13:05:44.727192+00:00'
+    expire_at: '2027-02-11T13:05:44.727192+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - bull-bear
+- id: mat-29678f
+  filename: 2026-11-13_cerebras-scores-openai-deal-worth-over-10-billion.md
+  source_type: web-search
+  added: '2026-11-13T13:05:44.748931+00:00'
+  processed: false
+  notes: query='OpenAI Cerebras $10 billion inference deal terms 2026'
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: OpenAI Cerebras $10 billion inference deal terms 2026
+    url: https://www.cnbc.com/2026/01/14/cerebras-scores-openai-deal-worth-over-10-billion.html
+    domain: cnbc.com
+    domain_tier: whitelist
+    searched_at: '2026-11-13T13:05:44.743229+00:00'
+    stale_at: '2026-12-13T13:05:44.743229+00:00'
+    expire_at: '2027-02-11T13:05:44.743229+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - bull-bear
+- id: mat-53f847
+  filename: 2026-11-13_cerebras-unveils-cs-4-up-to-30-times-faster-than-g.md
+  source_type: web-search
+  added: '2026-11-13T13:05:44.790092+00:00'
+  processed: false
+  notes: query='Cerebras CS-4 shipments datacenter power capacity 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K5
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Cerebras CS-4 shipments datacenter power capacity 2026
+    url: https://investors.cerebras.ai/news-releases/news-release-details/cerebras-unveils-cs-4-30-times-faster-gpu-based-solutions
+    domain: investors.cerebras.ai
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T13:05:44.784009+00:00'
+    stale_at: '2026-12-13T13:05:44.784009+00:00'
+    expire_at: '2027-02-11T13:05:44.784009+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - biz-moat-unit-econ
+- id: mat-1f5fe7
+  filename: 2026-11-13_ultrafast-frontier-inference-cerebras-hot-chips-20.md
+  source_type: web-search
+  added: '2026-11-13T13:05:44.808772+00:00'
+  processed: false
+  notes: query='Cerebras CS-4 shipments datacenter power capacity 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K5
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Cerebras CS-4 shipments datacenter power capacity 2026
+    url: https://www.cerebras.ai/blog/ultrafast-frontier-inference-cerebras-deep-dive-at-hot-chips-2026
+    domain: cerebras.ai
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T13:05:44.802146+00:00'
+    stale_at: '2026-12-13T13:05:44.802146+00:00'
+    expire_at: '2027-02-11T13:05:44.802146+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - biz-moat-unit-econ
+- id: mat-08b425
+  filename: 2026-11-13_cerebras-cs-4-fastest-ai-inference-system.md
+  source_type: web-search
+  added: '2026-11-13T13:05:44.831214+00:00'
+  processed: false
+  notes: query='Cerebras CS-4 shipments datacenter power capacity 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K5
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Cerebras CS-4 shipments datacenter power capacity 2026
+    url: https://www.cerebras.ai/cs4
+    domain: cerebras.ai
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T13:05:44.822739+00:00'
+    stale_at: '2026-12-13T13:05:44.822739+00:00'
+    expire_at: '2027-02-11T13:05:44.822739+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - biz-moat-unit-econ
+- id: mat-04a78a
+  filename: 2026-11-13_ai-agents-forecast-to-boost-tech-cash-flow-as-usag.md
+  source_type: web-search
+  added: '2026-11-13T13:05:44.857252+00:00'
+  processed: false
+  notes: query='AI inference token price decline 2026 market size forecast' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: AI inference token price decline 2026 market size forecast
+    url: https://www.goldmansachs.com/insights/articles/ai-agents-forecast-to-boost-tech-cash-flow-as-usage-soars
+    domain: goldmansachs.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T13:05:44.849950+00:00'
+    stale_at: '2026-12-13T13:05:44.849950+00:00'
+    expire_at: '2027-02-11T13:05:44.849950+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - bull-bear
+- id: mat-197127
+  filename: 2026-11-13_gartner-predicts-that-by-2030-performing-inference.md
+  source_type: web-search
+  added: '2026-11-13T13:05:44.879032+00:00'
+  processed: false
+  notes: query='AI inference token price decline 2026 market size forecast' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K3
+  - K5
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: AI inference token price decline 2026 market size forecast
+    url: https://www.gartner.com/en/newsroom/press-releases/2026-03-25-gartner-predicts-that-by-2030-performing-inference-on-an-llm-with-1-trillion-parameters-will-cost-genai-providers-over-90-percent-less-than-in-2025
+    domain: gartner.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T13:05:44.871248+00:00'
+    stale_at: '2026-12-13T13:05:44.871248+00:00'
+    expire_at: '2027-02-11T13:05:44.871248+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - bull-bear
+- id: mat-9a1b16
+  filename: 2026-11-13_100x-defect-tolerance-how-cerebras-solved-the-yiel.md
+  source_type: web-search
+  added: '2026-11-13T13:05:44.907952+00:00'
+  processed: false
+  notes: query='Cerebras wafer-scale engine yield TSMC 5nm capacity allocation 2026'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K5
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Cerebras wafer-scale engine yield TSMC 5nm capacity allocation 2026
+    url: https://www.cerebras.ai/blog/100x-defect-tolerance-how-cerebras-solved-the-yield-problem
+    domain: cerebras.ai
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T13:05:44.899736+00:00'
+    stale_at: '2026-12-13T13:05:44.899736+00:00'
+    expire_at: '2027-02-11T13:05:44.899736+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - biz-moat-unit-econ
+- id: mat-c41df6
+  filename: 2026-11-13_a-comparison-of-the-cerebras-wafer-scale-integrati.md
+  source_type: web-search
+  added: '2026-11-13T13:05:44.932015+00:00'
+  processed: false
+  notes: query='Cerebras wafer-scale engine yield TSMC 5nm capacity allocation 2026'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K5
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Cerebras wafer-scale engine yield TSMC 5nm capacity allocation 2026
+    url: https://arxiv.org/html/2503.11698v1
+    domain: arxiv.org
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T13:05:44.923201+00:00'
+    stale_at: '2026-12-13T13:05:44.923201+00:00'
+    expire_at: '2027-02-11T13:05:44.923201+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - biz-moat-unit-econ
+- id: mat-0bbe16
+  filename: 2026-11-13_cerebras-systems-unveils-world-s-fastest-ai-chip-w.md
+  source_type: web-search
+  added: '2026-11-13T13:05:44.958397+00:00'
+  processed: false
+  notes: query='Cerebras wafer-scale engine yield TSMC 5nm capacity allocation 2026'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Cerebras wafer-scale engine yield TSMC 5nm capacity allocation 2026
+    url: https://www.cerebras.ai/press-release/cerebras-announces-third-generation-wafer-scale-engine
+    domain: cerebras.ai
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T13:05:44.949561+00:00'
+    stale_at: '2026-12-13T13:05:44.949561+00:00'
+    expire_at: '2027-02-11T13:05:44.949561+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - biz-moat-unit-econ
+- id: mat-00af17
+  filename: 2026-11-13_cerebras-systems-cbrs-stock-forecast-and-price-tar.md
+  source_type: web-search
+  added: '2026-11-13T13:05:59.188698+00:00'
+  processed: false
+  notes: query='Cerebras 2026 analyst price target consensus revenue estimate [H2救回]'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Cerebras 2026 analyst price target consensus revenue estimate [H2救回]
+    url: https://www.marketbeat.com/stocks/NASDAQ/CBRS/forecast
+    domain: marketbeat.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T13:05:59.178062+00:00'
+    stale_at: '2026-12-13T13:05:59.178062+00:00'
+    expire_at: '2027-02-11T13:05:59.178062+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - bull-bear
+  - consensus
+  - valuation-anchor
+  - valuation-percentile
+- id: mat-f3820f
+  filename: 2026-11-13_cerebras-systems-tough-2026-continues-it-ll-double.md
+  source_type: web-search
+  added: '2026-11-13T13:05:59.214794+00:00'
+  processed: true
+  notes: query='Cerebras 2026 analyst price target consensus revenue estimate [H2救回]'
+    | 待用户确认 | query='Cerebras analyst model 2027 revenue hardware cloud segment estimate
+    price target [H2救回]' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K4
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Cerebras analyst model 2027 revenue hardware cloud segment estimate price
+      target [H2救回]
+    url: https://finance.yahoo.com/markets/stocks/articles/cerebras-systems-tough-2026-continues-111528091.html
+    domain: finance.yahoo.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T13:25:47.665999+00:00'
+    stale_at: '2026-12-13T13:25:47.665999+00:00'
+    expire_at: '2027-02-11T13:25:47.665999+00:00'
+    triggered_by: 01-deep-fetch
+  rings:
+  - bull-bear
+  - consensus
+  - valuation-anchor
+  - valuation-percentile
+- id: mat-7a34a2
+  filename: 2026-11-13_cerebras-systems-inc-target-price-consensus-and-an.md
+  source_type: web-search
+  added: '2026-11-13T13:05:59.241674+00:00'
+  processed: false
+  notes: query='Cerebras 2026 analyst price target consensus revenue estimate [H2救回]'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Cerebras 2026 analyst price target consensus revenue estimate [H2救回]
+    url: https://www.marketscreener.com/quote/stock/CEREBRAS-SYSTEMS-INC-212191339/consensus
+    domain: marketscreener.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T13:05:59.231998+00:00'
+    stale_at: '2026-12-13T13:05:59.231998+00:00'
+    expire_at: '2027-02-11T13:05:59.231998+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - bull-bear
+  - consensus
+  - valuation-anchor
+  - valuation-percentile
+- id: mat-05cc69
+  filename: 2026-11-13_cerebras-pricing-2026-actual-rate-limits-mtok-ente.md
+  source_type: web-search
+  added: '2026-11-13T13:05:59.273583+00:00'
+  processed: false
+  notes: query='Cerebras Cloud inference pricing per million tokens 2026 [H2救回]' |
+    待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K3
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Cerebras Cloud inference pricing per million tokens 2026 [H2救回]
+    url: https://www.morphllm.com/cerebras-pricing
+    domain: morphllm.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T13:05:59.263698+00:00'
+    stale_at: '2026-12-13T13:05:59.263698+00:00'
+    expire_at: '2027-02-11T13:05:59.263698+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - biz-moat-unit-econ
+- id: mat-7ea5da
+  filename: 2026-11-13_cerebras-api-pricing-2026-all-models-and-plan-limi.md
+  source_type: web-search
+  added: '2026-11-13T13:05:59.303379+00:00'
+  processed: false
+  notes: query='Cerebras Cloud inference pricing per million tokens 2026 [H2救回]' |
+    待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K3
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Cerebras Cloud inference pricing per million tokens 2026 [H2救回]
+    url: https://www.activepieces.com/blog/cerebras-api-pricing-2026-all-models-and-plan-limits
+    domain: activepieces.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T13:05:59.291938+00:00'
+    stale_at: '2026-12-13T13:05:59.291938+00:00'
+    expire_at: '2027-02-11T13:05:59.291938+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - biz-moat-unit-econ
+- id: mat-121098
+  filename: 2026-11-13_cerebras-inference-speed-vs-groq-models-benchmarks.md
+  source_type: web-search
+  added: '2026-11-13T13:05:59.332787+00:00'
+  processed: false
+  notes: query='Cerebras Cloud inference pricing per million tokens 2026 [H2救回]' |
+    待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K5
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Cerebras Cloud inference pricing per million tokens 2026 [H2救回]
+    url: https://benchlm.ai/blog/posts/cerebras-won-speed-not-the-shortlist
+    domain: benchlm.ai
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T13:05:59.322068+00:00'
+    stale_at: '2026-12-13T13:05:59.322068+00:00'
+    expire_at: '2027-02-11T13:05:59.322068+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - biz-moat-unit-econ
+  - bull-bear
+  - historical-mirror
+- id: mat-2e5bba
+  filename: 2026-11-13_groq-revenue-valuation-funding-sacra.md
+  source_type: web-search
+  added: '2026-11-13T13:05:59.367868+00:00'
+  processed: false
+  notes: query='Groq 2026 funding valuation inference market share [H2救回]' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K4
+  - K5
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Groq 2026 funding valuation inference market share [H2救回]
+    url: https://sacra.com/c/groq
+    domain: sacra.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T13:05:59.356884+00:00'
+    stale_at: '2026-12-13T13:05:59.356884+00:00'
+    expire_at: '2027-02-11T13:05:59.356884+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - bull-bear
+  - historical-mirror
+- id: mat-ec9218
+  filename: 2026-11-13_groq-closes-350-million-series-a-building-the-worl.md
+  source_type: web-search
+  added: '2026-11-13T13:05:59.399794+00:00'
+  processed: false
+  notes: query='Groq 2026 funding valuation inference market share [H2救回]' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K5
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Groq 2026 funding valuation inference market share [H2救回]
+    url: https://groq.com/newsroom/groq-closes-usd350-million-series-a-building-the-world-s-leading-ai-inference-cloud
+    domain: groq.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T13:05:59.387884+00:00'
+    stale_at: '2026-12-13T13:05:59.387884+00:00'
+    expire_at: '2027-02-11T13:05:59.387884+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - bull-bear
+  - historical-mirror
+- id: mat-2516db
+  filename: 2026-11-13_groq-raises-350-million-to-expand-ai-inference-clo.md
+  source_type: web-search
+  added: '2026-11-13T13:05:59.432201+00:00'
+  processed: false
+  notes: query='Groq 2026 funding valuation inference market share [H2救回]' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K5
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Groq 2026 funding valuation inference market share [H2救回]
+    url: https://www.edtechinnovationhub.com/news/groq-raises-350-million-at-35-billion-valuation-to-scale-ai-inference-cloud
+    domain: edtechinnovationhub.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T13:05:59.420541+00:00'
+    stale_at: '2026-12-13T13:05:59.420541+00:00'
+    expire_at: '2027-02-11T13:05:59.420541+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - bull-bear
+  - historical-mirror
+- id: mat-379bf9
+  filename: 2026-11-13_cerebras-systems-q3-operating-loss-widens-to-224m-.md
+  source_type: web-search
+  added: '2026-11-13T13:06:53.216245+00:00'
+  processed: false
+  notes: query='Cerebras Q3 2026 hardware revenue decline segment breakdown net loss'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K3
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: Cerebras Q3 2026 hardware revenue decline segment breakdown net loss
+    url: https://www.stocktitan.net/sec-filings/CBRS/10-q-cerebras-systems-inc-quarterly-earnings-report-fc2a4a8af8a3.html
+    domain: stocktitan.net
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T13:06:53.203745+00:00'
+    stale_at: '2026-12-13T13:06:53.203745+00:00'
+    expire_at: '2027-02-11T13:06:53.203745+00:00'
+    triggered_by: 00-prescan
+  rings:
+  - biz-moat-unit-econ
+- id: mat-de11a4
+  filename: 2026_CBRS_10-Q_2026-11-12.htm
+  source_type: quarterly-report
+  added: '2026-11-13T13:10:40.277387+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — Cerebras Systems Inc.
+  mineru_state: not_needed
+  rings:
+  - biz-moat-unit-econ
+  - financial-arc
+  - mgmt-capital-alloc
+  addresses:
+  - K1
+  - K3
+  - background
+- id: mat-c9d31c
+  filename: sec/2026_CBRS_10-Q_2026-11-12/item_1_financial.md
+  source_type: sec-section
+  added: '2026-11-13T13:10:40.467039+00:00'
+  processed: true
+  notes: split from 2026_CBRS_10-Q_2026-11-12.htm (PartI_1)
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K3
+  - Q1
+  - valuation
+  parent_mat: mat-de11a4
+  sec_section: item_1_financial
+  rings:
+  - biz-moat-unit-econ
+  - mgmt-capital-alloc
+- id: mat-523683
+  filename: sec/2026_CBRS_10-Q_2026-11-12/item_2_mda.md
+  source_type: sec-section
+  added: '2026-11-13T13:10:40.490282+00:00'
+  processed: true
+  notes: split from 2026_CBRS_10-Q_2026-11-12.htm (PartI_2)
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K5
+  - Q1
+  parent_mat: mat-de11a4
+  sec_section: item_2_mda
+  rings:
+  - biz-moat-unit-econ
+  - mgmt-capital-alloc
+- id: mat-72b603
+  filename: sec/2026_CBRS_10-Q_2026-11-12/item_3_quant_risk.md
+  source_type: sec-section
+  added: '2026-11-13T13:10:40.511695+00:00'
+  processed: true
+  notes: split from 2026_CBRS_10-Q_2026-11-12.htm (PartI_3)
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - risk
+  parent_mat: mat-de11a4
+  sec_section: item_3_quant_risk
+  rings:
+  - biz-moat-unit-econ
+  - mgmt-capital-alloc
+- id: mat-21b26e
+  filename: sec/2026_CBRS_10-Q_2026-11-12/item_1a_risk.md
+  source_type: sec-section
+  added: '2026-11-13T13:10:40.545316+00:00'
+  processed: true
+  notes: split from 2026_CBRS_10-Q_2026-11-12.htm (PartII_1A)
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K6
+  - risk
+  parent_mat: mat-de11a4
+  sec_section: item_1a_risk
+  rings:
+  - biz-moat-unit-econ
+  - mgmt-capital-alloc
+- id: mat-e8e1a3
+  filename: 2026-11-12_CBRS_announce_8K.htm
+  source_type: announcement
+  added: '2026-11-13T13:10:43.760039+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — Cerebras Systems Inc.
+  mineru_state: not_needed
+  rings:
+  - biz-moat-unit-econ
+  - financial-arc
+  - mgmt-capital-alloc
+  addresses:
+  - K1
+  - K4
+  - background
+- id: mat-0bd26a
+  filename: 2026-08-12_CBRS_announce_8K.htm
+  source_type: announcement
+  added: '2026-11-13T13:10:46.047553+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — Cerebras Systems Inc.
+  mineru_state: not_needed
+  rings:
+  - biz-moat-unit-econ
+  - financial-arc
+  - mgmt-capital-alloc
+  addresses:
+  - K1
+  - K4
+  - background
+- id: mat-4b6a23
+  filename: 2026-06-23_CBRS_announce_8K.htm
+  source_type: announcement
+  added: '2026-11-13T13:10:49.442746+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — Cerebras Systems Inc.
+  mineru_state: not_needed
+  rings:
+  - biz-moat-unit-econ
+  - financial-arc
+  - mgmt-capital-alloc
+  addresses:
+  - K1
+  - K4
+  - background
+- id: mat-50bcba
+  filename: 2026-05-15_CBRS_announce_8K.htm
+  source_type: announcement
+  added: '2026-11-13T13:10:51.434937+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — Cerebras Systems Inc.
+  mineru_state: not_needed
+  rings:
+  - biz-moat-unit-econ
+  - financial-arc
+  - mgmt-capital-alloc
+  addresses:
+  - K1
+  - K4
+  - background
+- id: mat-722df8
+  filename: 2026-11-13_breaking-tsmc-just-told-its-customers-of-a-price-h.md
+  source_type: web-search
+  added: '2026-11-13T13:13:09.357468+00:00'
+  processed: true
+  notes: query='TSMC 5nm wafer price 2026 capacity allocation AI chip startup'
+  mineru_state: not_needed
+  addresses:
+  - K3
+  confidence: 0.9
+  search_meta:
+    query: TSMC 5nm wafer price 2026 capacity allocation AI chip startup
+    url: https://www.linkedin.com/posts/josepozophotonics_breaking-tsmc-just-told-its-customers-of-activity-7485259805809561600-Ornz
+    domain: linkedin.com
+    domain_tier: whitelist
+    searched_at: '2026-11-13T13:13:09.343554+00:00'
+    stale_at: '2026-12-13T13:13:09.343554+00:00'
+    expire_at: '2027-02-11T13:13:09.343554+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-d7895c
+  filename: 2026-11-13_tsmc-s-2026-price-hikes-to-a-5-10-increase-anny-yu.md
+  source_type: web-search
+  added: '2026-11-13T13:13:09.397831+00:00'
+  processed: true
+  notes: query='TSMC 5nm wafer price 2026 capacity allocation AI chip startup'
+  mineru_state: not_needed
+  addresses:
+  - K3
+  confidence: 0.9
+  search_meta:
+    query: TSMC 5nm wafer price 2026 capacity allocation AI chip startup
+    url: https://www.linkedin.com/posts/anny-yu-5a40a8175_tsmcs-2026-price-hikes-to-a-510-increase-activity-7368172684108627968-kNkn
+    domain: linkedin.com
+    domain_tier: whitelist
+    searched_at: '2026-11-13T13:13:09.383286+00:00'
+    stale_at: '2026-12-13T13:13:09.383286+00:00'
+    expire_at: '2027-02-11T13:13:09.383286+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-050a14
+  filename: 2026-11-13_the-next-trillion-dollar-chip-company---by-austin-.md
+  source_type: web-search
+  added: '2026-11-13T13:13:17.503871+00:00'
+  processed: true
+  notes: query='Graphcore SambaNova Tenstorrent AI chip startup outcome acquisition
+    failure 2025 2026 [H2救回]' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: Graphcore SambaNova Tenstorrent AI chip startup outcome acquisition failure
+      2025 2026 [H2救回]
+    url: https://newsletter.chipstrat.com/p/the-next-trillion-dollar-chip-company
+    domain: newsletter.chipstrat.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T13:13:17.488484+00:00'
+    stale_at: '2026-12-13T13:13:17.488484+00:00'
+    expire_at: '2027-02-11T13:13:17.488484+00:00'
+    triggered_by: 00-deep-fetch
+  rings:
+  - bull-bear
+  - historical-mirror
+- id: mat-cf0769
+  filename: 2026-11-13_the-first-round-of-ai-chip-startups-is-hitting-a-s.md
+  source_type: web-search
+  added: '2026-11-13T13:13:17.548011+00:00'
+  processed: true
+  notes: query='Graphcore SambaNova Tenstorrent AI chip startup outcome acquisition
+    failure 2025 2026 [H2救回]' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: Graphcore SambaNova Tenstorrent AI chip startup outcome acquisition failure
+      2025 2026 [H2救回]
+    url: https://www.supervised.news/p/the-first-round-of-ai-chip-startups
+    domain: supervised.news
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T13:13:17.533005+00:00'
+    stale_at: '2026-12-13T13:13:17.533005+00:00'
+    expire_at: '2027-02-11T13:13:17.533005+00:00'
+    triggered_by: 00-deep-fetch
+  rings:
+  - bull-bear
+  - historical-mirror
+- id: mat-c0894c
+  filename: 2026-11-13_cerebras-systems-insider-sold-shares-worth-6-947-1.md
+  source_type: web-search
+  added: '2026-11-13T13:13:17.598642+00:00'
+  processed: true
+  notes: query='Cerebras Form 144 insider selling November 2026 shares sold [H2救回]'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.7
+  search_meta:
+    query: Cerebras Form 144 insider selling November 2026 shares sold [H2救回]
+    url: https://www.marketscreener.com/news/cerebras-systems-insider-sold-shares-worth-6-947-166-according-to-a-recent-sec-filing-ce785cd3dc8ef625
+    domain: marketscreener.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T13:13:17.583036+00:00'
+    stale_at: '2026-12-13T13:13:17.583036+00:00'
+    expire_at: '2027-02-11T13:13:17.583036+00:00'
+    triggered_by: 00-deep-fetch
+  rings:
+  - bull-bear
+  - mgmt-capital-alloc
+- id: mat-3bbb41
+  filename: 2026-11-13_cerebras-cbrs-first-public-quarters.md
+  source_type: web-search
+  added: '2026-11-13T13:13:17.645552+00:00'
+  processed: true
+  notes: query='Cerebras Form 144 insider selling November 2026 shares sold [H2救回]'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.7
+  search_meta:
+    query: Cerebras Form 144 insider selling November 2026 shares sold [H2救回]
+    url: https://sec-api.io/insights/cerebras-cbrs-first-public-quarters
+    domain: sec-api.io
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T13:13:17.629838+00:00'
+    stale_at: '2026-12-13T13:13:17.629838+00:00'
+    expire_at: '2027-02-11T13:13:17.629838+00:00'
+    triggered_by: 00-deep-fetch
+  rings:
+  - bull-bear
+  - mgmt-capital-alloc
+- id: mat-0f9b05
+  filename: 2026-11-13_bis-revises-export-review-policy-for-advanced-ai-c.md
+  source_type: web-search
+  added: '2026-11-13T13:13:17.697908+00:00'
+  processed: true
+  notes: query='wafer scale chip export controls China BIS 2026 AI chip restrictions
+    [H2救回]' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  confidence: 0.7
+  search_meta:
+    query: wafer scale chip export controls China BIS 2026 AI chip restrictions [H2救回]
+    url: https://www.morganlewis.com/pubs/2026/01/bis-revises-export-review-policy-for-advanced-ai-chips-destined-for-china-and-macau
+    domain: morganlewis.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T13:13:17.681795+00:00'
+    stale_at: '2026-12-13T13:13:17.681795+00:00'
+    expire_at: '2027-02-11T13:13:17.681795+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-e88ea7
+  filename: 2026-11-13_reported-draft-rules-signal-new-semiconductor-expo.md
+  source_type: web-search
+  added: '2026-11-13T13:13:17.747412+00:00'
+  processed: true
+  notes: query='wafer scale chip export controls China BIS 2026 AI chip restrictions
+    [H2救回]' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  confidence: 0.7
+  search_meta:
+    query: wafer scale chip export controls China BIS 2026 AI chip restrictions [H2救回]
+    url: https://www.globaltradeandsanctionslaw.com/reported-draft-rules-signal-new-semiconductor-export-controls-framework
+    domain: globaltradeandsanctionslaw.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T13:13:17.730302+00:00'
+    stale_at: '2026-12-13T13:13:17.730302+00:00'
+    expire_at: '2027-02-11T13:13:17.730302+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-614605
+  filename: 2026-11-13_cerebras-3x-2027-revenue-guidance-changes-the-valu.md
+  source_type: web-search
+  added: '2026-11-13T13:25:34.294109+00:00'
+  processed: true
+  notes: query='Cerebras analyst model 2027 revenue hardware cloud segment estimate
+    price target' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K4
+  confidence: 0.7
+  search_meta:
+    query: Cerebras analyst model 2027 revenue hardware cloud segment estimate price
+      target
+    url: https://seekingalpha.com/article/4937021-cerebras-3x-2027-revenue-guidance-changes-the-valuation-debate
+    domain: seekingalpha.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T13:25:34.275418+00:00'
+    stale_at: '2026-12-13T13:25:34.275418+00:00'
+    expire_at: '2027-02-11T13:25:34.275418+00:00'
+    triggered_by: 01-deep-fetch
+  rings:
+  - bull-bear
+  - consensus
+  - valuation-anchor
+  - valuation-percentile
+- id: mat-88c7ee
+  filename: 2026-11-13_cerebras-systems-cbrs-stock-forecast-analyst-price.md
+  source_type: web-search
+  added: '2026-11-13T13:25:34.358801+00:00'
+  processed: true
+  notes: query='Cerebras analyst model 2027 revenue hardware cloud segment estimate
+    price target' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K4
+  confidence: 0.7
+  search_meta:
+    query: Cerebras analyst model 2027 revenue hardware cloud segment estimate price
+      target
+    url: https://stockanalysis.com/stocks/cbrs/forecast
+    domain: stockanalysis.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T13:25:34.336712+00:00'
+    stale_at: '2026-12-13T13:25:34.336712+00:00'
+    expire_at: '2027-02-11T13:25:34.336712+00:00'
+    triggered_by: 01-deep-fetch
+  rings:
+  - bull-bear
+  - consensus
+  - valuation-anchor
+  - valuation-percentile
+- id: mat-ca8d13
+  filename: 2026-11-13_earnings-call-transcript-cerebras-systems-posts-re.md
+  source_type: web-search
+  added: '2026-11-13T13:25:34.436960+00:00'
+  processed: true
+  notes: query='Cerebras Q3 2026 earnings call transcript Feldman Komin self-owned
+    datacenter' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K3
+  confidence: 0.7
+  search_meta:
+    query: Cerebras Q3 2026 earnings call transcript Feldman Komin self-owned datacenter
+    url: https://www.investing.com/news/transcripts/earnings-call-transcript-cerebras-systems-posts-record-q2-2026-revenue-shares-sink-after-hours-93CH-4856359
+    domain: investing.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T13:25:34.415693+00:00'
+    stale_at: '2026-12-13T13:25:34.415693+00:00'
+    expire_at: '2027-02-11T13:25:34.415693+00:00'
+    triggered_by: 01-deep-fetch
+- id: mat-63b430
+  filename: 2026-11-13_feldman.md
+  source_type: web-search
+  added: '2026-11-13T13:25:34.554979+00:00'
+  processed: true
+  notes: query='Cerebras Q3 2026 earnings call transcript Feldman Komin self-owned
+    datacenter'
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K3
+  confidence: 0.9
+  search_meta:
+    query: Cerebras Q3 2026 earnings call transcript Feldman Komin self-owned datacenter
+    url: https://linkedin.com/in/andrewdfeldman
+    domain: linkedin.com
+    domain_tier: whitelist
+    searched_at: '2026-11-13T13:25:34.535272+00:00'
+    stale_at: '2026-12-13T13:25:34.535272+00:00'
+    expire_at: '2027-02-11T13:25:34.535272+00:00'
+    triggered_by: 01-deep-fetch
+  rings:
+  - mgmt-capital-alloc
+- id: mat-a50ca9
+  filename: 2026-11-13_openai-revenue-losses-and-profitability-in-2026-fu.md
+  source_type: web-search
+  added: '2026-11-13T13:25:34.630476+00:00'
+  processed: true
+  notes: query='OpenAI compute commitments annual revenue 2026 financial sustainability'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  confidence: 0.7
+  search_meta:
+    query: OpenAI compute commitments annual revenue 2026 financial sustainability
+    url: https://futuresearch.ai/openai-revenue-forecast
+    domain: futuresearch.ai
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T13:25:34.609271+00:00'
+    stale_at: '2026-12-13T13:25:34.609271+00:00'
+    expire_at: '2027-02-11T13:25:34.609271+00:00'
+    triggered_by: 01-deep-fetch
+- id: mat-de8c6b
+  filename: 2026-11-13_openai-s-1-4-trillion-compute-spend-a-bet-on-growt.md
+  source_type: web-search
+  added: '2026-11-13T13:25:34.690605+00:00'
+  processed: true
+  notes: query='OpenAI compute commitments annual revenue 2026 financial sustainability'
+  mineru_state: not_needed
+  addresses:
+  - K1
+  confidence: 0.9
+  search_meta:
+    query: OpenAI compute commitments annual revenue 2026 financial sustainability
+    url: https://www.linkedin.com/posts/guillermoflor_how-can-a-company-with-13b-in-revenue-commit-activity-7390809757294428160-Jjav
+    domain: linkedin.com
+    domain_tier: whitelist
+    searched_at: '2026-11-13T13:25:34.669505+00:00'
+    stale_at: '2026-12-13T13:25:34.669505+00:00'
+    expire_at: '2027-02-11T13:25:34.669505+00:00'
+    triggered_by: 01-deep-fetch
+- id: mat-3c773c
+  filename: 2026-11-13_spacex-10gw-in-2027-why-it-s-real-will-drive-500b-.md
+  source_type: web-search
+  added: '2026-11-13T13:25:34.777474+00:00'
+  processed: true
+  notes: query='AI inference market size forecast 2027 token pricing SemiAnalysis'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K3
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: AI inference market size forecast 2027 token pricing SemiAnalysis
+    url: https://newsletter.semianalysis.com/p/spacex-10gw-in-2027-why-its-real
+    domain: newsletter.semianalysis.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T13:25:34.756238+00:00'
+    stale_at: '2026-12-13T13:25:34.756238+00:00'
+    expire_at: '2027-02-11T13:25:34.756238+00:00'
+    triggered_by: 01-deep-fetch
+  rings:
+  - bull-bear
+- id: mat-8238b4
+  filename: 2026-11-13_agentic-inference-costs-inferencex.md
+  source_type: web-search
+  added: '2026-11-13T13:25:34.846990+00:00'
+  processed: true
+  notes: query='AI inference market size forecast 2027 token pricing SemiAnalysis'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K3
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: AI inference market size forecast 2027 token pricing SemiAnalysis
+    url: https://inferencex.semianalysis.com/overview
+    domain: inferencex.semianalysis.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T13:25:34.824747+00:00'
+    stale_at: '2026-12-13T13:25:34.824747+00:00'
+    expire_at: '2027-02-11T13:25:34.824747+00:00'
+    triggered_by: 01-deep-fetch
+  rings:
+  - bull-bear
+- id: mat-878964
+  filename: 2026-11-13_nvidia-s-aqui-hire-of-groq-eliminates-a-potential-.md
+  source_type: web-search
+  added: '2026-11-13T13:25:34.930184+00:00'
+  processed: true
+  notes: query='Groq Nvidia acquihire terms inference competition 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: Groq Nvidia acquihire terms inference competition 2026
+    url: https://www.fool.com/investing/2025/12/28/nvidia-groq-deal-acquisition-ai-inference-lpu
+    domain: fool.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T13:25:34.906785+00:00'
+    stale_at: '2026-12-13T13:25:34.906785+00:00'
+    expire_at: '2027-02-11T13:25:34.906785+00:00'
+    triggered_by: 01-deep-fetch
+  rings:
+  - bull-bear
+  - historical-mirror
+- id: mat-b33103
+  filename: 2026-11-13_nvidia-groq-why-the-inference-war-forced-a-20b-dec.md
+  source_type: web-search
+  added: '2026-11-13T13:25:34.999586+00:00'
+  processed: true
+  notes: query='Groq Nvidia acquihire terms inference competition 2026'
+  mineru_state: not_needed
+  addresses:
+  - K5
+  confidence: 0.9
+  search_meta:
+    query: Groq Nvidia acquihire terms inference competition 2026
+    url: https://www.linkedin.com/pulse/nvidia-groq-why-inference-war-forced-20b-decision-darwin-ling-0rvbc
+    domain: linkedin.com
+    domain_tier: whitelist
+    searched_at: '2026-11-13T13:25:34.976531+00:00'
+    stale_at: '2026-12-13T13:25:34.976531+00:00'
+    expire_at: '2027-02-11T13:25:34.976531+00:00'
+    triggered_by: 01-deep-fetch
+  rings:
+  - bull-bear
+  - historical-mirror
+- id: mat-475898
+  filename: 2026-11-13_cerebras-cbrs-stock-down-47-ipo-crash-or-buy-oppor.md
+  source_type: web-search
+  added: '2026-11-13T13:25:47.624642+00:00'
+  processed: true
+  notes: query='Cerebras analyst model 2027 revenue hardware cloud segment estimate
+    price target [H2救回]' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K4
+  confidence: 0.7
+  search_meta:
+    query: Cerebras analyst model 2027 revenue hardware cloud segment estimate price
+      target [H2救回]
+    url: https://www.indmoney.com/blog/us-stocks/cerebras-stock-cbrs-earnings-valuation-analysis
+    domain: indmoney.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T13:25:47.603200+00:00'
+    stale_at: '2026-12-13T13:25:47.603200+00:00'
+    expire_at: '2027-02-11T13:25:47.603200+00:00'
+    triggered_by: 01-deep-fetch
+  rings:
+  - bull-bear
+  - consensus
+  - valuation-anchor
+  - valuation-percentile
+- id: mat-e7693e
+  filename: 2026-11-13_openai-revenue-valuation-funding-sacra.md
+  source_type: web-search
+  added: '2026-11-13T13:25:47.759388+00:00'
+  processed: true
+  notes: query='OpenAI compute commitments annual revenue 2026 financial sustainability
+    [H2救回]' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  confidence: 0.7
+  search_meta:
+    query: OpenAI compute commitments annual revenue 2026 financial sustainability
+      [H2救回]
+    url: https://sacra.com/c/openai
+    domain: sacra.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T13:25:47.737887+00:00'
+    stale_at: '2026-12-13T13:25:47.737887+00:00'
+    expire_at: '2027-02-11T13:25:47.737887+00:00'
+    triggered_by: 01-deep-fetch
+- id: mat-ef6a48
+  filename: 2026-11-13_watts-in-store-for-2027-the-ai-ceiling-tomasz-tung.md
+  source_type: web-search
+  added: '2026-11-13T13:25:47.831896+00:00'
+  processed: true
+  notes: query='AI inference market size forecast 2027 token pricing SemiAnalysis
+    [H2救回]' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K3
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: AI inference market size forecast 2027 token pricing SemiAnalysis [H2救回]
+    url: https://tomtunguz.com/watts-in-store-for-2027-inference
+    domain: tomtunguz.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T13:25:47.808439+00:00'
+    stale_at: '2026-12-13T13:25:47.808439+00:00'
+    expire_at: '2027-02-11T13:25:47.808439+00:00'
+    triggered_by: 01-deep-fetch
+  rings:
+  - bull-bear
+- id: mat-dfea14
+  filename: 2026-11-13_the-global-ai-inference-chip-market-2027-2037---ad.md
+  source_type: web-search
+  added: '2026-11-13T13:25:47.898354+00:00'
+  processed: true
+  notes: query='AI inference market size forecast 2027 token pricing SemiAnalysis
+    [H2救回]' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K3
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: AI inference market size forecast 2027 token pricing SemiAnalysis [H2救回]
+    url: https://www.futuremarketsinc.com/the-global-ai-inference-chip-market-2027-2037
+    domain: futuremarketsinc.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T13:25:47.875013+00:00'
+    stale_at: '2026-12-13T13:25:47.875013+00:00'
+    expire_at: '2027-02-11T13:25:47.875013+00:00'
+    triggered_by: 01-deep-fetch
+  rings:
+  - bull-bear
+- id: mat-63ff55
+  filename: 2026-11-13_softbank-buys-ai-chip-startup-graphcore.md
+  source_type: web-search
+  added: '2026-11-13T13:36:47.621029+00:00'
+  processed: true
+  notes: query='Graphcore acquisition SoftBank price valuation collapse SambaNova
+    outcome' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: Graphcore acquisition SoftBank price valuation collapse SambaNova outcome
+    url: https://www.wsj.com/livecoverage/stock-market-today-bank-earnings-07-12-2024/card/softbank-buys-ai-chip-startup-graphcore-7adugX39GrL7QS4cbUUr
+    domain: wsj.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T13:36:47.596203+00:00'
+    stale_at: '2026-12-13T13:36:47.596203+00:00'
+    expire_at: '2027-02-11T13:36:47.596203+00:00'
+    triggered_by: 03-extract
+- id: mat-104731
+  filename: 2026-11-13_graphcore-joins-softbank-group-to-build-next-gener.md
+  source_type: web-search
+  added: '2026-11-13T13:36:47.706112+00:00'
+  processed: true
+  notes: query='Graphcore acquisition SoftBank price valuation collapse SambaNova
+    outcome' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: Graphcore acquisition SoftBank price valuation collapse SambaNova outcome
+    url: https://www.graphcore.ai/posts/graphcore-joins-softbank-group-to-build-next-generation-of-ai-compute
+    domain: graphcore.ai
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T13:36:47.680824+00:00'
+    stale_at: '2026-12-13T13:36:47.680824+00:00'
+    expire_at: '2027-02-11T13:36:47.680824+00:00'
+    triggered_by: 03-extract
+- id: mat-e22667
+  filename: 2026-11-13_graphcore-acquired-by-softbank-after-months-of-spe.md
+  source_type: web-search
+  added: '2026-11-13T13:36:47.786169+00:00'
+  processed: true
+  notes: query='Graphcore acquisition SoftBank price valuation collapse SambaNova
+    outcome' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: Graphcore acquisition SoftBank price valuation collapse SambaNova outcome
+    url: https://sifted.eu/articles/graphcore-acquired-softbank-news
+    domain: sifted.eu
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T13:36:47.759312+00:00'
+    stale_at: '2026-12-13T13:36:47.759312+00:00'
+    expire_at: '2027-02-11T13:36:47.759312+00:00'
+    triggered_by: 03-extract
+- id: mat-bc2c88
+  filename: 2026-11-13_cbrs-shareholder-investigation-suewallst-notifies-.md
+  source_type: web-search
+  added: '2026-11-13T14:08:21.962560+00:00'
+  processed: true
+  notes: query='Culper Research Cerebras short report allegations response'
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K5
+  confidence: 0.9
+  search_meta:
+    query: Culper Research Cerebras short report allegations response
+    url: https://www.prnewswire.com/news-releases/cbrs-shareholder-investigation-suewallst-notifies-investors-of-potential-securities-claims-involving-cerebras-systems-302924330.html
+    domain: prnewswire.com
+    domain_tier: whitelist
+    searched_at: '2026-11-13T14:08:21.936630+00:00'
+    stale_at: '2026-12-13T14:08:21.936630+00:00'
+    expire_at: '2027-02-11T14:08:21.936630+00:00'
+    triggered_by: 04-synth
+- id: mat-763199
+  filename: 2026-11-13_cerebras---s-1-april-2026.md
+  source_type: web-search
+  added: '2026-11-13T14:08:22.134164+00:00'
+  processed: true
+  notes: query='Cerebras short interest bear case thesis 2026'
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K5
+  confidence: 0.9
+  search_meta:
+    query: Cerebras short interest bear case thesis 2026
+    url: https://www.sec.gov/Archives/edgar/data/2021728/000162828026025762/cerebras-sx1april2026.htm
+    domain: sec.gov
+    domain_tier: whitelist
+    searched_at: '2026-11-13T14:08:22.105874+00:00'
+    stale_at: '2026-12-13T14:08:22.105874+00:00'
+    expire_at: '2027-02-11T14:08:22.105874+00:00'
+    triggered_by: 04-synth
+- id: mat-7bbad8
+  filename: 2026-11-13_cerebras-systems-inc-class-a-common-stock-cbrs-sho.md
+  source_type: web-search
+  added: '2026-11-13T14:08:22.212504+00:00'
+  processed: true
+  notes: query='Cerebras short interest bear case thesis 2026'
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K5
+  confidence: 0.9
+  search_meta:
+    query: Cerebras short interest bear case thesis 2026
+    url: https://www.nasdaq.com/market-activity/stocks/cbrs/short-interest
+    domain: nasdaq.com
+    domain_tier: whitelist
+    searched_at: '2026-11-13T14:08:22.185217+00:00'
+    stale_at: '2026-12-13T14:08:22.185217+00:00'
+    expire_at: '2027-02-11T14:08:22.185217+00:00'
+    triggered_by: 04-synth
+- id: mat-be0d3e
+  filename: 2026-11-13_cerebras-systems-drops-4-following-culper-research.md
+  source_type: web-search
+  added: '2026-11-13T14:08:42.940124+00:00'
+  processed: true
+  notes: query='Culper Research Cerebras short report allegations response [H2救回-Culper]'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K3
+  confidence: 0.7
+  search_meta:
+    query: Culper Research Cerebras short report allegations response [H2救回-Culper]
+    url: https://finance.yahoo.com/markets/stocks/articles/cerebras-systems-drops-4-following-164118781.html
+    domain: finance.yahoo.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T14:08:42.912926+00:00'
+    stale_at: '2026-12-13T14:08:42.912926+00:00'
+    expire_at: '2027-02-11T14:08:42.912926+00:00'
+    triggered_by: 04-synth
+- id: mat-abdc76
+  filename: 2026-11-13_culper-research-short-on-cerebras-systems-cbrs-spa.md
+  source_type: web-search
+  added: '2026-11-13T14:08:43.020649+00:00'
+  processed: true
+  notes: query='Culper Research Cerebras short report allegations response [H2救回-Culper]'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K3
+  confidence: 0.7
+  search_meta:
+    query: Culper Research Cerebras short report allegations response [H2救回-Culper]
+    url: https://www.gurufocus.com/news/9147960/culper-research-short-on-cerebras-systems-cbrs-sparks-3-stock-drop
+    domain: gurufocus.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-13T14:08:42.992976+00:00'
+    stale_at: '2026-12-13T14:08:42.992976+00:00'
+    expire_at: '2027-02-11T14:08:42.992976+00:00'
+    triggered_by: 04-synth

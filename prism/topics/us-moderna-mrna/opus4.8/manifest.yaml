@@ -1,6 +1,6 @@
 slug: us-moderna-mrna
 variant: opus4.8
-updated: '2026-08-26T04:06:01.919339+00:00'
+updated: '2026-11-09T15:40:28.976743+00:00'
 materials:
 - id: mat-f6808b
   filename: 2026-08-25_merck-and-moderna-announce-phase-3-interpath-001.md
@@ -30,22 +30,26 @@ materials:
   filename: 2026-08-25_interpath-001-trial-of-mrna-based-individualized.md
   source_type: web-search
   added: '2026-08-25T15:18:56.994211+00:00'
-  processed: false
+  processed: true
   notes: query='Moderna INTerpath-001 Phase 3 melanoma readout hazard ratio results
     2026' | 待用户确认
   mineru_state: not_needed
   addresses:
+  - K1
+  - K2
   - scope
   confidence: 0.7
   search_meta:
-    query: Moderna INTerpath-001 Phase 3 melanoma readout hazard ratio results 2026
+    query: MRNA 2026-10-09 +11% driver check + INTerpath-001 interim analysis
     url: https://ascopost.com/news/august-2026/interpath-001-trial-of-mrna-based-individualized-neoantigen-therapy-meets-primary-and-key-secondary-endpoints-in-patients-with-high-risk-resected-melanoma
     domain: ascopost.com
     domain_tier: llm-judged-official
-    searched_at: '2026-08-25T15:18:56.993256+00:00'
-    stale_at: '2026-09-24T15:18:56.993256+00:00'
-    expire_at: '2026-11-23T15:18:56.993256+00:00'
-    triggered_by: 00-prescan-baseline
+    searched_at: '2026-10-09T17:18:47.458329+00:00'
+    stale_at: '2026-11-08T17:18:47.458329+00:00'
+    expire_at: '2027-01-07T17:18:47.458329+00:00'
+    triggered_by: 05-critic
+    prev_queries:
+    - Moderna INTerpath-001 Phase 3 melanoma readout hazard ratio results 2026
   rings:
   - bull-bear
 - id: mat-c35f09
@@ -94,21 +98,24 @@ materials:
   filename: 2026-08-25_moderna-mrna-stock-forecast-and-price-target-2026.md
   source_type: web-search
   added: '2026-08-25T15:18:57.018948+00:00'
-  processed: false
+  processed: true
   notes: query='Moderna MRNA stock analyst consensus price target August 2026' | 待用户确认
   mineru_state: not_needed
   addresses:
+  - K4
   - scope
   confidence: 0.7
   search_meta:
-    query: Moderna MRNA stock analyst consensus price target August 2026
+    query: Moderna analyst price target November 2026 upgrade downgrade
     url: https://www.marketbeat.com/stocks/NASDAQ/MRNA/forecast
     domain: marketbeat.com
     domain_tier: llm-judged-official
-    searched_at: '2026-08-25T15:18:57.016794+00:00'
-    stale_at: '2026-09-24T15:18:57.016794+00:00'
-    expire_at: '2026-11-23T15:18:57.016794+00:00'
-    triggered_by: 00-prescan-baseline
+    searched_at: '2026-11-09T15:40:25.193712+00:00'
+    stale_at: '2026-12-09T15:40:25.193712+00:00'
+    expire_at: '2027-02-07T15:40:25.193712+00:00'
+    triggered_by: 05-critic
+    prev_queries:
+    - Moderna MRNA stock analyst consensus price target August 2026
   rings:
   - bull-bear
   - consensus
@@ -1804,3 +1811,1432 @@ materials:
     stale_at: '2026-09-25T04:04:24.752111+00:00'
     expire_at: '2026-11-24T04:04:24.752111+00:00'
     triggered_by: 04-synthesize
+- id: mat-694b3b
+  filename: 2026-10-09_ex-99-2.md
+  source_type: web-search
+  added: '2026-10-09T14:37:02.131924+00:00'
+  processed: true
+  notes: query='Moderna $3.0B 0% convertible notes due 2032 + capped call (2026-08/09)'
+  mineru_state: not_needed
+  addresses:
+  - K4
+  - K5
+  confidence: 0.9
+  search_meta:
+    query: Moderna $3.0B 0% convertible notes due 2032 + capped call (2026-08/09)
+    url: https://www.sec.gov/Archives/edgar/data/1682852/000119312526378505/d108896dex992.htm
+    domain: sec.gov
+    domain_tier: whitelist
+    searched_at: '2026-10-09T14:37:21.175612+00:00'
+    stale_at: '2026-11-08T14:37:21.175612+00:00'
+    expire_at: '2027-01-07T14:37:21.175612+00:00'
+    triggered_by: 05-critic
+- id: mat-97eaac
+  filename: 2026-10-09_moderna-down-in-premarket-after-citi-calls-valuati.md
+  source_type: web-search
+  added: '2026-10-09T14:37:02.348071+00:00'
+  processed: true
+  notes: query='MRNA sell-side PT/rating changes after INTerpath-001 (2026-08~10)'
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.9
+  search_meta:
+    query: MRNA sell-side PT/rating changes after INTerpath-001 (2026-08~10)
+    url: https://www.forbes.com/sites/maryroeloffs/2026/09/30/moderna-shares-slump-as-citi-downgrades-to-sell-after-cancer-vaccine-rally
+    domain: forbes.com
+    domain_tier: whitelist
+    searched_at: '2026-10-09T14:37:22.529826+00:00'
+    stale_at: '2026-11-08T14:37:22.529826+00:00'
+    expire_at: '2027-01-07T14:37:22.529826+00:00'
+    triggered_by: 05-critic
+- id: mat-592c83
+  filename: 2026-10-09_moderna-inc-to-join-the-nasdaq-100-index-beginning.md
+  source_type: web-search
+  added: '2026-10-09T14:37:02.601414+00:00'
+  processed: true
+  notes: query='MRNA Nasdaq-100 inclusion 2026-10-09 + positioning (short interest
+    / IV)'
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.9
+  search_meta:
+    query: MRNA Nasdaq-100 inclusion 2026-10-09 + positioning (short interest / IV)
+    url: https://ir.nasdaq.com/news-releases/news-release-details/moderna-inc-join-nasdaq-100-indexr-beginning-october-9-2026
+    domain: ir.nasdaq.com
+    domain_tier: whitelist
+    searched_at: '2026-10-09T14:37:25.242826+00:00'
+    stale_at: '2026-11-08T14:37:25.242826+00:00'
+    expire_at: '2027-01-07T14:37:25.242826+00:00'
+    triggered_by: 05-critic
+- id: mat-c0bcbd
+  filename: 2026-10-09_document.md
+  source_type: web-search
+  added: '2026-10-09T14:37:02.829147+00:00'
+  processed: true
+  notes: 'query=''Individualized neoantigen competitor: BioNTech autogene cevumeran
+    CRC P2 terminated + INT NSCLC trials'''
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K3
+  confidence: 0.9
+  search_meta:
+    query: 'Individualized neoantigen competitor: BioNTech autogene cevumeran CRC
+      P2 terminated + INT NSCLC trials'
+    url: https://www.sec.gov/Archives/edgar/data/1776985/000177698526000061/a991260828_bntxxcrcxenxfin.htm
+    domain: sec.gov
+    domain_tier: whitelist
+    searched_at: '2026-10-09T14:37:27.177242+00:00'
+    stale_at: '2026-11-08T14:37:27.177242+00:00'
+    expire_at: '2027-01-07T14:37:27.177242+00:00'
+    triggered_by: 05-critic
+- id: mat-23f9cc
+  filename: 2026-10-09_moderna-raises-3-0bn-in-a-zero-coupon-convertible-.md
+  source_type: web-search
+  added: '2026-10-09T14:37:20.663086+00:00'
+  processed: true
+  notes: query='Moderna $3.0B 0% convertible notes due 2032 + capped call (2026-08/09)'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: Moderna $3.0B 0% convertible notes due 2032 + capped call (2026-08/09)
+    url: https://delmorganco.com/moderna-raises-3-0bn-in-a-zero-coupon-convertible-note-offering
+    domain: delmorganco.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-09T14:37:20.628776+00:00'
+    stale_at: '2026-11-08T14:37:20.628776+00:00'
+    expire_at: '2027-01-07T14:37:20.628776+00:00'
+    triggered_by: 05-critic
+- id: mat-ba9c62
+  filename: 2026-10-09_moderna-announces-pricing-of-upsized-2-6-billion-o.md
+  source_type: web-search
+  added: '2026-10-09T14:37:20.762355+00:00'
+  processed: true
+  notes: query='Moderna $3.0B 0% convertible notes due 2032 + capped call (2026-08/09)'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: Moderna $3.0B 0% convertible notes due 2032 + capped call (2026-08/09)
+    url: https://finance.yahoo.com/markets/stocks/articles/moderna-announces-pricing-upsized-2-110000466.html
+    domain: finance.yahoo.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-09T14:37:20.727872+00:00'
+    stale_at: '2026-11-08T14:37:20.727872+00:00'
+    expire_at: '2027-01-07T14:37:20.727872+00:00'
+    triggered_by: 05-critic
+- id: mat-64adde
+  filename: 2026-10-09_moderna-raises-3-billion-via-convertible-notes-off.md
+  source_type: web-search
+  added: '2026-10-09T14:37:20.864414+00:00'
+  processed: true
+  notes: query='Moderna $3.0B 0% convertible notes due 2032 + capped call (2026-08/09)'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: Moderna $3.0B 0% convertible notes due 2032 + capped call (2026-08/09)
+    url: https://www.theglobeandmail.com/investing/markets/stocks/MRNA/pressreleases/4410519/moderna-raises-3-billion-via-convertible-notes-offering
+    domain: theglobeandmail.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-09T14:37:20.828127+00:00'
+    stale_at: '2026-11-08T14:37:20.828127+00:00'
+    expire_at: '2027-01-07T14:37:20.828127+00:00'
+    triggered_by: 05-critic
+- id: mat-f03235
+  filename: 2026-10-09_moderna-raises-3b-in-0-convertible-notes-due-2032-.md
+  source_type: web-search
+  added: '2026-10-09T14:37:20.966563+00:00'
+  processed: true
+  notes: query='Moderna $3.0B 0% convertible notes due 2032 + capped call (2026-08/09)'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: Moderna $3.0B 0% convertible notes due 2032 + capped call (2026-08/09)
+    url: https://www.stocktitan.net/sec-filings/MRNA/8-k-moderna-inc-reports-material-event-99dc667e1123.html
+    domain: stocktitan.net
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-09T14:37:20.931356+00:00'
+    stale_at: '2026-11-08T14:37:20.931356+00:00'
+    expire_at: '2027-01-07T14:37:20.931356+00:00'
+    triggered_by: 05-critic
+- id: mat-e6df57
+  filename: 2026-10-09_moderna-raises-3-0-billion-via-2032-zero-coupon-co.md
+  source_type: web-search
+  added: '2026-10-09T14:37:21.069955+00:00'
+  processed: true
+  notes: query='Moderna $3.0B 0% convertible notes due 2032 + capped call (2026-08/09)'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: Moderna $3.0B 0% convertible notes due 2032 + capped call (2026-08/09)
+    url: https://www.tradingview.com/news/tradingview:4cc0d9f54a0d5:0-moderna-raises-3-0-billion-via-2032-zero-coupon-converts-adds-capped-calls-to-limit-dilution
+    domain: tradingview.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-09T14:37:21.033973+00:00'
+    stale_at: '2026-11-08T14:37:21.033973+00:00'
+    expire_at: '2027-01-07T14:37:21.033973+00:00'
+    triggered_by: 05-critic
+- id: mat-8ac0e7
+  filename: 2026-10-09_moderna-inc-mrna-recent-insider-transactions---yah.md
+  source_type: web-search
+  added: '2026-10-09T14:37:21.634682+00:00'
+  processed: true
+  notes: query='Moderna insider selling 2026-09 (Hoge/Mock/Bancel 10b5-1)' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.7
+  search_meta:
+    query: Moderna insider selling 2026-09 (Hoge/Mock/Bancel 10b5-1)
+    url: https://finance.yahoo.com/quote/MRNA/insider-transactions
+    domain: finance.yahoo.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-09T14:37:21.598969+00:00'
+    stale_at: '2026-11-08T14:37:21.598969+00:00'
+    expire_at: '2027-01-07T14:37:21.598969+00:00'
+    triggered_by: 05-critic
+- id: mat-47b561
+  filename: 2026-10-09_moderna-mrna-insider-trading-49-2m-sold-in-90-days.md
+  source_type: web-search
+  added: '2026-10-09T14:37:21.740806+00:00'
+  processed: true
+  notes: query='Moderna insider selling 2026-09 (Hoge/Mock/Bancel 10b5-1)' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.7
+  search_meta:
+    query: Moderna insider selling October November 2026 Form 4
+    url: https://tracefour.com/insider-trading/MRNA
+    domain: tracefour.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-09T15:40:25.611051+00:00'
+    stale_at: '2026-12-09T15:40:25.611051+00:00'
+    expire_at: '2027-02-07T15:40:25.611051+00:00'
+    triggered_by: 05-critic
+    prev_queries:
+    - Moderna insider selling 2026-09 (Hoge/Mock/Bancel 10b5-1)
+- id: mat-097870
+  filename: 2026-10-09_moderna-inc-mrna---insider-trading-form-4-filings.md
+  source_type: web-search
+  added: '2026-10-09T14:37:21.846818+00:00'
+  processed: true
+  notes: query='Moderna insider selling 2026-09 (Hoge/Mock/Bancel 10b5-1)' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.7
+  search_meta:
+    query: Moderna insider selling 2026-09 (Hoge/Mock/Bancel 10b5-1)
+    url: https://www.secform4.com/insider-trading/1682852.htm
+    domain: secform4.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-09T14:37:21.809973+00:00'
+    stale_at: '2026-11-08T14:37:21.809973+00:00'
+    expire_at: '2027-01-07T14:37:21.809973+00:00'
+    triggered_by: 05-critic
+- id: mat-553b49
+  filename: 2026-10-09_moderna-ceo-exercises-options-sells-499-246-shares.md
+  source_type: web-search
+  added: '2026-10-09T14:37:21.954172+00:00'
+  processed: true
+  notes: query='Moderna insider selling 2026-09 (Hoge/Mock/Bancel 10b5-1)' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.7
+  search_meta:
+    query: Moderna insider selling 2026-09 (Hoge/Mock/Bancel 10b5-1)
+    url: https://www.stocktitan.net/sec-filings/MRNA/form-4-moderna-inc-insider-trading-activity-b7bb8fc47932.html
+    domain: stocktitan.net
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-09T14:37:21.917173+00:00'
+    stale_at: '2026-11-08T14:37:21.917173+00:00'
+    expire_at: '2027-01-07T14:37:21.917173+00:00'
+    triggered_by: 05-critic
+- id: mat-2d55f1
+  filename: 2026-10-09_moderna-sinks-6-on-citi-downgrade-merck-and-pfizer.md
+  source_type: web-search
+  added: '2026-10-09T14:37:22.310337+00:00'
+  processed: true
+  notes: query='MRNA sell-side PT/rating changes after INTerpath-001 (2026-08~10)'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: MRNA sell-side PT/rating changes after INTerpath-001 (2026-08~10)
+    url: https://finance.yahoo.com/healthcare/articles/moderna-sinks-6-citi-downgrade-134217530.html
+    domain: finance.yahoo.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-09T14:37:22.272975+00:00'
+    stale_at: '2026-11-08T14:37:22.272975+00:00'
+    expire_at: '2027-01-07T14:37:22.272975+00:00'
+    triggered_by: 05-critic
+- id: mat-884707
+  filename: 2026-10-09_mrna-stock-falls-premarket-after-citi-downgrade-an.md
+  source_type: web-search
+  added: '2026-10-09T14:37:22.419874+00:00'
+  processed: true
+  notes: query='MRNA sell-side PT/rating changes after INTerpath-001 (2026-08~10)'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: MRNA sell-side PT/rating changes after INTerpath-001 (2026-08~10)
+    url: https://es.tradingview.com/news/stocktwits:7da15ad10094b:0-mrna-stock-falls-premarket-after-citi-downgrade-analyst-says-valuation-looks-stretched-despite-cancer-vaccine-momentum
+    domain: es.tradingview.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-09T14:37:22.381698+00:00'
+    stale_at: '2026-11-08T14:37:22.381698+00:00'
+    expire_at: '2027-01-07T14:37:22.381698+00:00'
+    triggered_by: 05-critic
+- id: mat-cb3b8d
+  filename: 2026-10-09_moderna-mrna-stock-forecast-price-targets-and-anal.md
+  source_type: web-search
+  added: '2026-10-09T14:37:22.640313+00:00'
+  processed: true
+  notes: query='MRNA sell-side PT/rating changes after INTerpath-001 (2026-08~10)'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: MRNA sell-side PT/rating changes after INTerpath-001 (2026-08~10)
+    url: https://www.tipranks.com/stocks/mrna/forecast
+    domain: tipranks.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-09T14:37:22.601580+00:00'
+    stale_at: '2026-11-08T14:37:22.601580+00:00'
+    expire_at: '2027-01-07T14:37:22.601580+00:00'
+    triggered_by: 05-critic
+- id: mat-68c1dd
+  filename: 2026-10-09_moderna-shares-rebound-after-pullback-following-ca.md
+  source_type: web-search
+  added: '2026-10-09T14:37:22.751622+00:00'
+  processed: true
+  notes: query='MRNA sell-side PT/rating changes after INTerpath-001 (2026-08~10)'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: MRNA sell-side PT/rating changes after INTerpath-001 (2026-08~10)
+    url: https://finance.yahoo.com/markets/stocks/articles/moderna-shares-rebound-pullback-following-111254657.html
+    domain: finance.yahoo.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-09T14:37:22.712572+00:00'
+    stale_at: '2026-11-08T14:37:22.712572+00:00'
+    expire_at: '2027-01-07T14:37:22.712572+00:00'
+    triggered_by: 05-critic
+- id: mat-0c8acc
+  filename: 2026-10-09_morgan-stanley-raises-moderna-stock-price-target-t.md
+  source_type: web-search
+  added: '2026-10-09T14:37:22.864152+00:00'
+  processed: true
+  notes: query='MRNA sell-side PT/rating changes after INTerpath-001 (2026-08~10)'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: MRNA sell-side PT/rating changes after INTerpath-001 (2026-08~10)
+    url: https://www.investing.com/news/analyst-ratings/morgan-stanley-raises-moderna-stock-price-target-to-89-on-platform-strength-93CH-4868306
+    domain: investing.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-09T14:37:22.824419+00:00'
+    stale_at: '2026-11-08T14:37:22.824419+00:00'
+    expire_at: '2027-01-07T14:37:22.824419+00:00'
+    triggered_by: 05-critic
+- id: mat-359a8d
+  filename: 2026-10-09_moderna-rallies-following-upgrade-from-wolfe-resea.md
+  source_type: web-search
+  added: '2026-10-09T14:37:22.976517+00:00'
+  processed: true
+  notes: query='MRNA sell-side PT/rating changes after INTerpath-001 (2026-08~10)'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: MRNA sell-side PT/rating changes after INTerpath-001 (2026-08~10)
+    url: https://www.tikr.com/blog/moderna-mrna-stock-wolfe-research-upgrade-positive-trial-data
+    domain: tikr.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-09T14:37:22.937173+00:00'
+    stale_at: '2026-11-08T14:37:22.937173+00:00'
+    expire_at: '2027-01-07T14:37:22.937173+00:00'
+    triggered_by: 05-critic
+- id: mat-8b3895
+  filename: 2026-10-09_moderna-stock-jumped-12-yesterday-an-esmo-presiden.md
+  source_type: web-search
+  added: '2026-10-09T14:37:23.089854+00:00'
+  processed: true
+  notes: query='MRNA sell-side PT/rating changes after INTerpath-001 (2026-08~10)'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: MRNA sell-side PT/rating changes after INTerpath-001 (2026-08~10)
+    url: https://www.tikr.com/blog/moderna-stock-jumped-12-yesterday-an-esmo-presidential-slot-explains-why
+    domain: tikr.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-09T14:37:23.050145+00:00'
+    stale_at: '2026-11-08T14:37:23.050145+00:00'
+    expire_at: '2027-01-07T14:37:23.050145+00:00'
+    triggered_by: 05-critic
+- id: mat-276866
+  filename: 2026-10-09_moderna-and-merck-intismeran-s-positive-phase-3-re.md
+  source_type: web-search
+  added: '2026-10-09T14:37:23.205024+00:00'
+  processed: true
+  notes: query='MRNA sell-side PT/rating changes after INTerpath-001 (2026-08~10)'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: MRNA sell-side PT/rating changes after INTerpath-001 (2026-08~10)
+    url: https://www.morningstar.com/stocks/moderna-merck-intismerans-positive-phase-3-readout-confirms-mrna-potential-oncology
+    domain: morningstar.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-09T14:37:23.164094+00:00'
+    stale_at: '2026-11-08T14:37:23.164094+00:00'
+    expire_at: '2027-01-07T14:37:23.164094+00:00'
+    triggered_by: 05-critic
+- id: mat-6f44cb
+  filename: 2026-10-09_moderna-announces-late-breaking-data-to-be-present.md
+  source_type: web-search
+  added: '2026-10-09T14:37:23.916359+00:00'
+  processed: true
+  notes: query='ESMO 2026 LBA1 INTerpath-001 presidential symposium Oct 24 + HR expectations'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  confidence: 0.7
+  search_meta:
+    query: ESMO 2026 LBA1 INTerpath-001 presidential symposium Oct 24 + HR expectations
+    url: https://www.biospace.com/press-releases/moderna-announces-late-breaking-data-to-be-presented-at-esmo-congress-2026
+    domain: biospace.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-09T14:37:23.991847+00:00'
+    stale_at: '2026-11-08T14:37:23.991847+00:00'
+    expire_at: '2027-01-07T14:37:23.991847+00:00'
+    triggered_by: 05-critic
+- id: mat-de733a
+  filename: 2026-10-09_moderna-3-cancer-abstracts-accepted-for-esmo-2026-.md
+  source_type: web-search
+  added: '2026-10-09T14:37:24.148711+00:00'
+  processed: true
+  notes: query='ESMO 2026 LBA1 INTerpath-001 presidential symposium Oct 24 + HR expectations'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  confidence: 0.7
+  search_meta:
+    query: ESMO 2026 LBA1 INTerpath-001 presidential symposium Oct 24 + HR expectations
+    url: https://www.stocktitan.net/news/MRNA/moderna-announces-late-breaking-data-to-be-presented-at-esmo-rn0ancy7qmrm.html
+    domain: stocktitan.net
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-09T14:37:24.107759+00:00'
+    stale_at: '2026-11-08T14:37:24.107759+00:00'
+    expire_at: '2027-01-07T14:37:24.107759+00:00'
+    triggered_by: 05-critic
+- id: mat-3f45cb
+  filename: 2026-10-09_esmo-congress-2026.md
+  source_type: web-search
+  added: '2026-10-09T14:37:24.267555+00:00'
+  processed: true
+  notes: query='ESMO 2026 LBA1 INTerpath-001 presidential symposium Oct 24 + HR expectations'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  confidence: 0.7
+  search_meta:
+    query: ESMO 2026 LBA1 INTerpath-001 presidential symposium Oct 24 + HR expectations
+    url: https://www.thepharmaletter.com/esmo-congress
+    domain: thepharmaletter.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-09T14:37:24.225860+00:00'
+    stale_at: '2026-11-08T14:37:24.225860+00:00'
+    expire_at: '2027-01-07T14:37:24.225860+00:00'
+    triggered_by: 05-critic
+- id: mat-20e2b4
+  filename: 2026-10-09_moderna-to-present-phase-3-intismeran-autogene-dat.md
+  source_type: web-search
+  added: '2026-10-09T14:37:24.386574+00:00'
+  processed: true
+  notes: query='ESMO 2026 LBA1 INTerpath-001 presidential symposium Oct 24 + HR expectations'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  confidence: 0.7
+  search_meta:
+    query: ESMO 2026 LBA1 INTerpath-001 presidential symposium Oct 24 + HR expectations
+    url: https://trial.medpath.com/news/moderna-to-present-phase-3-intismeran-autogene-data-in-adjuvant-melanoma-at-esmo-presidential-symposium
+    domain: trial.medpath.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-09T14:37:24.344882+00:00'
+    stale_at: '2026-11-08T14:37:24.344882+00:00'
+    expire_at: '2027-01-07T14:37:24.344882+00:00'
+    triggered_by: 05-critic
+- id: mat-422014
+  filename: 2026-10-09_interpath-001-trial-intismeran-pembrolizumab-in-re.md
+  source_type: web-search
+  added: '2026-10-09T14:37:24.507977+00:00'
+  processed: true
+  notes: query='ESMO 2026 LBA1 INTerpath-001 presidential symposium Oct 24 + HR expectations'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  confidence: 0.7
+  search_meta:
+    query: ESMO 2026 LBA1 INTerpath-001 presidential symposium Oct 24 + HR expectations
+    url: https://kolpulse.com/kol-pulse-trial-profile-interpath001
+    domain: kolpulse.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-09T14:37:24.464462+00:00'
+    stale_at: '2026-11-08T14:37:24.464462+00:00'
+    expire_at: '2027-01-07T14:37:24.464462+00:00'
+    triggered_by: 05-critic
+- id: mat-79f55c
+  filename: 2026-10-09_intismeran-autogene-plus-pembrolizumab-versus-pemb.md
+  source_type: web-search
+  added: '2026-10-09T14:37:24.629153+00:00'
+  processed: true
+  notes: query='ESMO 2026 LBA1 INTerpath-001 presidential symposium Oct 24 + HR expectations'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  confidence: 0.7
+  search_meta:
+    query: ESMO 2026 LBA1 INTerpath-001 presidential symposium Oct 24 + HR expectations
+    url: https://ascopubs.org/doi/10.1200/JCO-26-00835
+    domain: ascopubs.org
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-09T14:37:24.586603+00:00'
+    stale_at: '2026-11-08T14:37:24.586603+00:00'
+    expire_at: '2027-01-07T14:37:24.586603+00:00'
+    triggered_by: 05-critic
+- id: mat-86a729
+  filename: 2026-10-09_moderna-to-join-nasdaq-100-replacing-warner-bros-d.md
+  source_type: web-search
+  added: '2026-10-09T14:37:25.364886+00:00'
+  processed: true
+  notes: query='MRNA Nasdaq-100 inclusion 2026-10-09 + positioning (short interest
+    / IV)' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: MRNA Nasdaq-100 inclusion 2026-10-09 + positioning (short interest / IV)
+    url: https://www.rttnews.com/3696010/moderna-to-join-nasdaq-100-replacing-warner-bros-discovery.aspx
+    domain: rttnews.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-09T14:37:25.321885+00:00'
+    stale_at: '2026-11-08T14:37:25.321885+00:00'
+    expire_at: '2027-01-07T14:37:25.321885+00:00'
+    triggered_by: 05-critic
+- id: mat-cbad7d
+  filename: 2026-10-09_moderna-mrna-climbs-45-in-30-days-on-melanoma-data.md
+  source_type: web-search
+  added: '2026-10-09T14:37:25.488639+00:00'
+  processed: true
+  notes: query='MRNA Nasdaq-100 inclusion 2026-10-09 + positioning (short interest
+    / IV)' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: MRNA Nasdaq-100 inclusion 2026-10-09 + positioning (short interest / IV)
+    url: https://tickeron.com/blogs/moderna-mrna-climbs-45-in-30-days-on-melanoma-data-and-nasdaq-100-entry-18385
+    domain: tickeron.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-09T14:37:25.445110+00:00'
+    stale_at: '2026-11-08T14:37:25.445110+00:00'
+    expire_at: '2027-01-07T14:37:25.445110+00:00'
+    triggered_by: 05-critic
+- id: mat-d95328
+  filename: 2026-10-09_moderna盘中拉升-现涨近9-股价创下自2022年12月以来的新高.md
+  source_type: web-search
+  added: '2026-10-09T14:37:25.613876+00:00'
+  processed: true
+  notes: query='MRNA Nasdaq-100 inclusion 2026-10-09 + positioning (short interest
+    / IV)' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: MRNA Nasdaq-100 inclusion 2026-10-09 + positioning (short interest / IV)
+    url: https://finance.eastmoney.com/a/202610093891547026.html
+    domain: finance.eastmoney.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-09T14:37:25.570068+00:00'
+    stale_at: '2026-11-08T14:37:25.570068+00:00'
+    expire_at: '2027-01-07T14:37:25.570068+00:00'
+    triggered_by: 05-critic
+- id: mat-4d0284
+  filename: 2026-10-09_moderna-jumps-nearly-7-ahead-of-nasdaq-100-inclusi.md
+  source_type: web-search
+  added: '2026-10-09T14:37:25.739086+00:00'
+  processed: true
+  notes: query='MRNA Nasdaq-100 inclusion 2026-10-09 + positioning (short interest
+    / IV)' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: MRNA Nasdaq-100 inclusion 2026-10-09 + positioning (short interest / IV)
+    url: https://www.digitaltoday.co.kr/en/view/111438/moderna-surges-nearly-7-percent-ahead-of-nasdaq-100-inclusion-citi-warns-sell
+    domain: digitaltoday.co.kr
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-09T14:37:25.695044+00:00'
+    stale_at: '2026-11-08T14:37:25.695044+00:00'
+    expire_at: '2027-01-07T14:37:25.695044+00:00'
+    triggered_by: 05-critic
+- id: mat-c91c45
+  filename: 2026-10-09_moderna-mrna-short-interest-ratio-short-volume.md
+  source_type: web-search
+  added: '2026-10-09T14:37:25.865694+00:00'
+  processed: true
+  notes: query='MRNA Nasdaq-100 inclusion 2026-10-09 + positioning (short interest
+    / IV)' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: MRNA Nasdaq-100 inclusion 2026-10-09 + positioning (short interest / IV)
+    url: https://www.marketbeat.com/stocks/NASDAQ/MRNA/short-interest/
+    domain: marketbeat.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-09T14:37:25.820459+00:00'
+    stale_at: '2026-11-08T14:37:25.820459+00:00'
+    expire_at: '2027-01-07T14:37:25.820459+00:00'
+    triggered_by: 05-critic
+- id: mat-910c9b
+  filename: 2026-10-09_mrna-implied-volatility-chart-moderna.md
+  source_type: web-search
+  added: '2026-10-09T14:37:25.992257+00:00'
+  processed: true
+  notes: query='MRNA Nasdaq-100 inclusion 2026-10-09 + positioning (short interest
+    / IV)' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: MRNA Nasdaq-100 inclusion 2026-10-09 + positioning (short interest / IV)
+    url: https://marketchameleon.com/Overview/MRNA/IV/
+    domain: marketchameleon.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-09T14:37:25.946938+00:00'
+    stale_at: '2026-11-08T14:37:25.946938+00:00'
+    expire_at: '2027-01-07T14:37:25.946938+00:00'
+    triggered_by: 05-critic
+- id: mat-aeaaab
+  filename: 2026-10-09_moderna-rallies-8-on-2026-melt-up-momentum-even-wh.md
+  source_type: web-search
+  added: '2026-10-09T14:37:26.119095+00:00'
+  processed: true
+  notes: query='MRNA Nasdaq-100 inclusion 2026-10-09 + positioning (short interest
+    / IV)' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: MRNA Nasdaq-100 inclusion 2026-10-09 + positioning (short interest / IV)
+    url: https://247wallst.com/investing/2026/09/11/moderna-rallies-8-on-2026-melt-up-momentum-even-while-biontech-and-merck-stay-flat
+    domain: 247wallst.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-09T14:37:26.073796+00:00'
+    stale_at: '2026-11-08T14:37:26.073796+00:00'
+    expire_at: '2027-01-07T14:37:26.073796+00:00'
+    triggered_by: 05-critic
+- id: mat-132145
+  filename: 2026-10-09_moderna-nasdaq-mrna-sets-new-12-month-high.md
+  source_type: web-search
+  added: '2026-10-09T14:37:26.250049+00:00'
+  processed: true
+  notes: query='MRNA Nasdaq-100 inclusion 2026-10-09 + positioning (short interest
+    / IV)' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: MRNA Nasdaq-100 inclusion 2026-10-09 + positioning (short interest / IV)
+    url: https://www.marketbeat.com/instant-alerts/price-moderna-nasdaq-mrna-sets-new-12-month-high-heres-why-2026-09-21
+    domain: marketbeat.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-09T14:37:26.203906+00:00'
+    stale_at: '2026-11-08T14:37:26.203906+00:00'
+    expire_at: '2027-01-07T14:37:26.203906+00:00'
+    triggered_by: 05-critic
+- id: mat-5b3102
+  filename: 2026-10-09_biontech-provides-update-on-phase-2-clinical-trial.md
+  source_type: web-search
+  added: '2026-10-09T14:37:27.046811+00:00'
+  processed: true
+  notes: 'query=''Individualized neoantigen competitor: BioNTech autogene cevumeran
+    CRC P2 terminated + INT NSCLC trials'' | 待用户确认'
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K3
+  confidence: 0.7
+  search_meta:
+    query: 'Individualized neoantigen competitor: BioNTech autogene cevumeran CRC
+      P2 terminated + INT NSCLC trials'
+    url: https://www.biontech.com/us/en/home/mediaroom/news/statements/2026/08/BioNTech-Provides-Update-on-Phase-2-Clinical-Trial-of-Autogene-Cevumeran-in-Resected-Colorectal-Cancer.html
+    domain: biontech.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-09T14:37:27.001373+00:00'
+    stale_at: '2026-11-08T14:37:27.001373+00:00'
+    expire_at: '2027-01-07T14:37:27.001373+00:00'
+    triggered_by: 05-critic
+- id: mat-a7e506
+  filename: 2026-10-09_autogene-cevumeran-trial-terminated-in-resected-co.md
+  source_type: web-search
+  added: '2026-10-09T14:37:27.308573+00:00'
+  processed: true
+  notes: 'query=''Individualized neoantigen competitor: BioNTech autogene cevumeran
+    CRC P2 terminated + INT NSCLC trials'' | 待用户确认'
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K3
+  confidence: 0.7
+  search_meta:
+    query: 'Individualized neoantigen competitor: BioNTech autogene cevumeran CRC
+      P2 terminated + INT NSCLC trials'
+    url: https://www.cancernetwork.com/view/autogene-cevumeran-trial-terminated-in-resected-colorectal-cancer
+    domain: cancernetwork.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-09T14:37:27.262044+00:00'
+    stale_at: '2026-11-08T14:37:27.262044+00:00'
+    expire_at: '2027-01-07T14:37:27.262044+00:00'
+    triggered_by: 05-critic
+- id: mat-ae6086
+  filename: 2026-10-09_interpath-013-a-phase-2-randomized-double-blind-st.md
+  source_type: web-search
+  added: '2026-10-09T14:37:27.440441+00:00'
+  processed: true
+  notes: 'query=''Individualized neoantigen competitor: BioNTech autogene cevumeran
+    CRC P2 terminated + INT NSCLC trials'' | 待用户确认'
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K3
+  confidence: 0.7
+  search_meta:
+    query: 'Individualized neoantigen competitor: BioNTech autogene cevumeran CRC
+      P2 terminated + INT NSCLC trials'
+    url: https://www.asco.org/abstracts-presentations/266699
+    domain: asco.org
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-09T14:37:27.393587+00:00'
+    stale_at: '2026-11-08T14:37:27.393587+00:00'
+    expire_at: '2027-01-07T14:37:27.393587+00:00'
+    triggered_by: 05-critic
+- id: mat-6552bd
+  filename: 2026-10-09_mrna-medicines-we-are-currently-developing.md
+  source_type: web-search
+  added: '2026-10-09T14:37:27.574839+00:00'
+  processed: true
+  notes: 'query=''Individualized neoantigen competitor: BioNTech autogene cevumeran
+    CRC P2 terminated + INT NSCLC trials'' | 待用户确认'
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K3
+  confidence: 0.7
+  search_meta:
+    query: 'Individualized neoantigen competitor: BioNTech autogene cevumeran CRC
+      P2 terminated + INT NSCLC trials'
+    url: https://www.modernatx.com/research/product-pipeline
+    domain: modernatx.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-09T14:37:27.527331+00:00'
+    stale_at: '2026-11-08T14:37:27.527331+00:00'
+    expire_at: '2027-01-07T14:37:27.527331+00:00'
+    triggered_by: 05-critic
+- id: mat-b2c5ed
+  filename: 2026-10-09_immunization-updates-from-moderna-merck-contagion-.md
+  source_type: web-search
+  added: '2026-10-09T14:37:28.096642+00:00'
+  processed: true
+  notes: 'query=''Moderna respiratory 2026-27 season: mFLUSIVA launch + COVID ACIP/CDC
+    status'' | 待用户确认'
+  mineru_state: not_needed
+  addresses:
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: 'Moderna respiratory 2026-27 season: mFLUSIVA launch + COVID ACIP/CDC status'
+    url: https://www.contagionlive.com/view/immunization-updates-from-moderna-merck
+    domain: contagionlive.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-09T14:37:28.049275+00:00'
+    stale_at: '2026-11-08T14:37:28.049275+00:00'
+    expire_at: '2027-01-07T14:37:28.049275+00:00'
+    triggered_by: 05-critic
+- id: mat-609716
+  filename: 2026-10-09_interim-clinical-considerations-for-use-of-covid-1.md
+  source_type: web-search
+  added: '2026-10-09T14:37:28.231987+00:00'
+  processed: true
+  notes: 'query=''Moderna respiratory 2026-27 season: mFLUSIVA launch + COVID ACIP/CDC
+    status'' | 待用户确认'
+  mineru_state: not_needed
+  addresses:
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: 'Moderna respiratory 2026-27 season: mFLUSIVA launch + COVID ACIP/CDC status'
+    url: https://www.cdc.gov/covid/hcp/vaccine-considerations/index.html
+    domain: cdc.gov
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-09T14:37:28.184278+00:00'
+    stale_at: '2026-11-08T14:37:28.184278+00:00'
+    expire_at: '2027-01-07T14:37:28.184278+00:00'
+    triggered_by: 05-critic
+- id: mat-1ed709
+  filename: 2026-10-09_fda-approves-updated-covid-vaccines-for-2026-2027.md
+  source_type: web-search
+  added: '2026-10-09T14:37:28.368621+00:00'
+  processed: true
+  notes: 'query=''Moderna respiratory 2026-27 season: mFLUSIVA launch + COVID ACIP/CDC
+    status'' | 待用户确认'
+  mineru_state: not_needed
+  addresses:
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: 'Moderna respiratory 2026-27 season: mFLUSIVA launch + COVID ACIP/CDC status'
+    url: https://www.aarp.org/health/conditions-treatments/fda-approves-newest-covid-vaccines
+    domain: aarp.org
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-09T14:37:28.320239+00:00'
+    stale_at: '2026-11-08T14:37:28.320239+00:00'
+    expire_at: '2027-01-07T14:37:28.320239+00:00'
+    triggered_by: 05-critic
+- id: mat-5d29e4
+  filename: 2026-10-09_new-covid-vaccines-for-2026-2027-should-i-get-one-.md
+  source_type: web-search
+  added: '2026-10-09T14:37:28.507233+00:00'
+  processed: true
+  notes: 'query=''Moderna respiratory 2026-27 season: mFLUSIVA launch + COVID ACIP/CDC
+    status'' | 待用户确认'
+  mineru_state: not_needed
+  addresses:
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: 'Moderna respiratory 2026-27 season: mFLUSIVA launch + COVID ACIP/CDC status'
+    url: https://www.today.com/health/coronavirus/new-covid-vaccine-2026-2027-explained-rcna597211
+    domain: today.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-09T14:37:28.458242+00:00'
+    stale_at: '2026-11-08T14:37:28.458242+00:00'
+    expire_at: '2027-01-07T14:37:28.458242+00:00'
+    triggered_by: 05-critic
+- id: mat-542d65
+  filename: 2026-10-09_fda-approves-updated-2026-2027-covid-19-vaccines--.md
+  source_type: web-search
+  added: '2026-10-09T14:37:28.645696+00:00'
+  processed: true
+  notes: 'query=''Moderna respiratory 2026-27 season: mFLUSIVA launch + COVID ACIP/CDC
+    status'' | 待用户确认'
+  mineru_state: not_needed
+  addresses:
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: 'Moderna respiratory 2026-27 season: mFLUSIVA launch + COVID ACIP/CDC status'
+    url: https://www.vaccineadvisor.com/news/fda-approves-2026-2027-covid-19-vaccines-xf
+    domain: vaccineadvisor.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-09T14:37:28.596368+00:00'
+    stale_at: '2026-11-08T14:37:28.596368+00:00'
+    expire_at: '2027-01-07T14:37:28.596368+00:00'
+    triggered_by: 05-critic
+- id: mat-e1c3e5
+  filename: 2026-10-09_moderna-mrna-earnings-latest-report-earnings-call-.md
+  source_type: web-search
+  added: '2026-10-09T14:37:28.786317+00:00'
+  processed: true
+  notes: 'query=''Moderna respiratory 2026-27 season: mFLUSIVA launch + COVID ACIP/CDC
+    status'' | 待用户确认'
+  mineru_state: not_needed
+  addresses:
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: 'Moderna respiratory 2026-27 season: mFLUSIVA launch + COVID ACIP/CDC status'
+    url: https://public.com/stocks/mrna/earnings
+    domain: public.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-09T14:37:28.735043+00:00'
+    stale_at: '2026-11-08T14:37:28.735043+00:00'
+    expire_at: '2027-01-07T14:37:28.735043+00:00'
+    triggered_by: 05-critic
+- id: mat-535a36
+  filename: 2026-10-09_us-10-year-treasury-yield-soars-to-24-year-high-wi.md
+  source_type: web-search
+  added: '2026-10-09T14:37:29.412099+00:00'
+  processed: true
+  notes: 'query=''Macro: US 10Y yield 24-year high 2026-10'' | 待用户确认'
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: 'Macro: US 10Y yield 24-year high 2026-10'
+    url: https://stocktwits.com/news-articles/markets/equity/everpure-stock-is-september-s-surprise-s-and-p-500-winner-surging-more-than-40-as-retail-piles-in/cZDiDpjRBi2
+    domain: stocktwits.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-09T14:37:29.361670+00:00'
+    stale_at: '2026-11-08T14:37:29.361670+00:00'
+    expire_at: '2027-01-07T14:37:29.361670+00:00'
+    triggered_by: 05-critic
+- id: mat-00cc85
+  filename: 2026-10-09_why-did-moderna-nasdaq-mrna-novavax-nasdaq-nvax-an.md
+  source_type: web-search
+  added: '2026-10-09T17:18:47.000164+00:00'
+  processed: true
+  notes: query='MRNA 2026-10-09 +11% driver check + INTerpath-001 interim analysis'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: MRNA 2026-10-09 +11% driver check + INTerpath-001 interim analysis
+    url: https://www.kalkine.com/news/healthcare/why-did-moderna-nasdaqmrna-novavax-nasdaqnvax-and-teva-nyseteva-rise-on-oct-9
+    domain: kalkine.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-09T17:18:46.945009+00:00'
+    stale_at: '2026-11-08T17:18:46.945009+00:00'
+    expire_at: '2027-01-07T17:18:46.945009+00:00'
+    triggered_by: 05-critic
+- id: mat-248653
+  filename: 2026-10-09_moderna-stock-fires-past-52-week-high-what-s-behin.md
+  source_type: web-search
+  added: '2026-10-09T17:18:47.152614+00:00'
+  processed: true
+  notes: query='MRNA 2026-10-09 +11% driver check + INTerpath-001 interim analysis'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: MRNA 2026-10-09 +11% driver check + INTerpath-001 interim analysis
+    url: https://invezz.com/news/2026/10/09/moderna-stock-fires-past-52-week-high-whats-behind-fridays-rally/
+    domain: invezz.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-09T17:18:47.097211+00:00'
+    stale_at: '2026-11-08T17:18:47.097211+00:00'
+    expire_at: '2027-01-07T17:18:47.097211+00:00'
+    triggered_by: 05-critic
+- id: mat-61cd18
+  filename: 2026-10-09_moderna-climbs-5-on-nasdaq-100-entry-pfizer-inches.md
+  source_type: web-search
+  added: '2026-10-09T17:18:47.305294+00:00'
+  processed: true
+  notes: query='MRNA 2026-10-09 +11% driver check + INTerpath-001 interim analysis'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: MRNA 2026-10-09 +11% driver check + INTerpath-001 interim analysis
+    url: https://247wallst.com/investing/2026/10/09/moderna-climbs-5-on-nasdaq-100-entry-pfizer-inches-higher-biontech-ticks-up
+    domain: 247wallst.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-10-09T17:18:47.251739+00:00'
+    stale_at: '2026-11-08T17:18:47.251739+00:00'
+    expire_at: '2027-01-07T17:18:47.251739+00:00'
+    triggered_by: 05-critic
+- id: mat-6f12e3
+  filename: 2026-11-09_recapping-the-phase-3-interpath-001-results.md
+  source_type: web-search
+  added: '2026-11-09T15:40:22.952462+00:00'
+  processed: true
+  notes: query='INTerpath-001 ESMO 2026 LBA1 intismeran hazard ratio 0.58 subgroup
+    results' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1@ESMO-2026-LBA1
+  confidence: 0.7
+  search_meta:
+    query: INTerpath-001 ESMO 2026 LBA1 intismeran hazard ratio 0.58 subgroup results
+    url: https://www.modernatx.com/recapping-the-phase-three-interpath-results
+    domain: modernatx.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-09T15:40:22.898830+00:00'
+    stale_at: '2026-12-09T15:40:22.898830+00:00'
+    expire_at: '2027-02-07T15:40:22.898830+00:00'
+    triggered_by: 05-critic
+- id: mat-a55c21
+  filename: 2026-11-09_first-positive-phase-iii-trial-data-for-an-individ.md
+  source_type: web-search
+  added: '2026-11-09T15:40:23.103518+00:00'
+  processed: true
+  notes: query='INTerpath-001 ESMO 2026 LBA1 intismeran hazard ratio 0.58 subgroup
+    results' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1@ESMO-2026-LBA1
+  confidence: 0.7
+  search_meta:
+    query: INTerpath-001 ESMO 2026 LBA1 intismeran hazard ratio 0.58 subgroup results
+    url: https://www.esmo.org/insights-by-esmo/all-news/first-positive-phase-iii-trial-data-for-an-individualised-mrna-based-neoantigen-therapy
+    domain: esmo.org
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-09T15:40:23.049421+00:00'
+    stale_at: '2026-12-09T15:40:23.049421+00:00'
+    expire_at: '2027-02-07T15:40:23.049421+00:00'
+    triggered_by: 05-critic
+- id: mat-466056
+  filename: 2026-11-09_interpath-001-leak-esmo-embargo-break-rfs-hr-0-58-.md
+  source_type: web-search
+  added: '2026-11-09T15:40:23.435735+00:00'
+  processed: true
+  notes: query='Moderna stock falls after INTerpath-001 data leak October 22 2026'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1@ESMO-2026-LBA1
+  confidence: 0.7
+  search_meta:
+    query: Moderna stock falls after INTerpath-001 data leak October 22 2026
+    url: https://kolpulse.com/uptempo-blog/interpath-001-leak-embargo-break
+    domain: kolpulse.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-09T15:40:23.380563+00:00'
+    stale_at: '2026-12-09T15:40:23.380563+00:00'
+    expire_at: '2027-02-07T15:40:23.380563+00:00'
+    triggered_by: 05-critic
+- id: mat-198b84
+  filename: 2026-11-09_esmo-2026-merck-moderna-shares-fall-as-cancer-vacc.md
+  source_type: web-search
+  added: '2026-11-09T15:40:23.592011+00:00'
+  processed: true
+  notes: query='Moderna stock falls after INTerpath-001 data leak October 22 2026'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1@ESMO-2026-LBA1
+  confidence: 0.7
+  search_meta:
+    query: Moderna stock falls after INTerpath-001 data leak October 22 2026
+    url: https://www.biospace.com/drug-development/esmo-2026-merck-moderna-shares-fall-as-cancer-vaccine-disappoints-after-data-leak
+    domain: biospace.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-09T15:40:23.535466+00:00'
+    stale_at: '2026-12-09T15:40:23.535466+00:00'
+    expire_at: '2027-02-07T15:40:23.535466+00:00'
+    triggered_by: 05-critic
+- id: mat-5b971e
+  filename: 2026-11-09_interpath-001-data-leak-stock-drop-spirited-defens.md
+  source_type: web-search
+  added: '2026-11-09T15:40:23.749604+00:00'
+  processed: true
+  notes: query='Moderna stock falls after INTerpath-001 data leak October 22 2026'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1@ESMO-2026-LBA1
+  confidence: 0.7
+  search_meta:
+    query: Moderna stock falls after INTerpath-001 data leak October 22 2026
+    url: https://www.bioworld.com/articles/734850-interpath-001-data-leak-stock-drop-spirited-defense-by-esmo-president
+    domain: bioworld.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-09T15:40:23.695575+00:00'
+    stale_at: '2026-12-09T15:40:23.695575+00:00'
+    expire_at: '2027-02-07T15:40:23.695575+00:00'
+    triggered_by: 05-critic
+- id: mat-576ba8
+  filename: 2026-11-09_moderna-inc-mrna-q3-fy2026-earnings-call-transcrip.md
+  source_type: web-search
+  added: '2026-11-09T15:40:24.174876+00:00'
+  processed: true
+  notes: query='Moderna Q3 2026 earnings call intismeran launch BLA filing timing
+    manufacturing' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K5@2026Q3-earnings
+  confidence: 0.7
+  search_meta:
+    query: Moderna Q3 2026 earnings call intismeran launch BLA filing timing manufacturing
+    url: https://finance.yahoo.com/quote/MRNA/earnings/MRNA-Q3-2026-earnings_call-721307.html
+    domain: finance.yahoo.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-09T15:40:24.121091+00:00'
+    stale_at: '2026-12-09T15:40:24.121091+00:00'
+    expire_at: '2027-02-07T15:40:24.121091+00:00'
+    triggered_by: 05-critic
+- id: mat-805556
+  filename: 2026-11-09_interpath-001-data-detail-survival-subgroup-and-sa.md
+  source_type: web-search
+  added: '2026-11-09T15:40:24.435995+00:00'
+  processed: true
+  notes: query='INTerpath-001 ESMO subgroup BRAF stage IV tumor mutational burden
+    safety discussant' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1@ESMO-2026-LBA1
+  confidence: 0.7
+  search_meta:
+    query: INTerpath-001 ESMO subgroup BRAF stage IV tumor mutational burden safety
+      discussant
+    url: https://www.cancernetwork.com/view/interpath-001-data-detail-survival-subgroup-and-safety-findings-in-melanoma
+    domain: cancernetwork.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-09T15:40:24.375550+00:00'
+    stale_at: '2026-12-09T15:40:24.375550+00:00'
+    expire_at: '2027-02-07T15:40:24.375550+00:00'
+    triggered_by: 05-critic
+- id: mat-780e03
+  filename: 2026-11-09_moderna-reports-third-quarter-2026-financial-resul.md
+  source_type: web-search
+  added: '2026-11-09T15:40:24.699872+00:00'
+  processed: true
+  notes: query='Moderna third quarter 2026 financial results revenue guidance cash'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K5@2026Q3-earnings
+  confidence: 0.7
+  search_meta:
+    query: Moderna third quarter 2026 financial results revenue guidance cash
+    url: https://finance.yahoo.com/healthcare/articles/moderna-reports-third-quarter-2026-114500292.html
+    domain: finance.yahoo.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-09T15:40:24.643842+00:00'
+    stale_at: '2026-12-09T15:40:24.643842+00:00'
+    expire_at: '2027-02-07T15:40:24.643842+00:00'
+    triggered_by: 05-critic
+- id: mat-1cd6f9
+  filename: 2026-11-09_moderna-mrna-earnings-q3-2026.md
+  source_type: web-search
+  added: '2026-11-09T15:40:24.846934+00:00'
+  processed: true
+  notes: query='Moderna third quarter 2026 financial results revenue guidance cash'
+  mineru_state: not_needed
+  addresses:
+  - K5@2026Q3-earnings
+  confidence: 0.9
+  search_meta:
+    query: Moderna third quarter 2026 financial results revenue guidance cash
+    url: https://www.cnbc.com/2026/11/06/moderna-mrna-earnings-q3-2026.html
+    domain: cnbc.com
+    domain_tier: whitelist
+    searched_at: '2026-11-09T15:40:24.790408+00:00'
+    stale_at: '2026-12-09T15:40:24.790408+00:00'
+    expire_at: '2027-02-07T15:40:24.790408+00:00'
+    triggered_by: 05-critic
+- id: mat-8217cc
+  filename: 2026-11-09_moderna-s-stephen-hoge-sells-39-145-shares-on-oct-.md
+  source_type: web-search
+  added: '2026-11-09T15:40:25.452800+00:00'
+  processed: true
+  notes: query='Moderna insider selling October November 2026 Form 4' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.7
+  search_meta:
+    query: Moderna insider selling October November 2026 Form 4
+    url: https://www.stocktitan.net/sec-filings/MRNA/form-4-moderna-inc-insider-trading-activity-c6819074e29a.html
+    domain: stocktitan.net
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-09T15:40:25.396616+00:00'
+    stale_at: '2026-12-09T15:40:25.396616+00:00'
+    expire_at: '2027-02-07T15:40:25.396616+00:00'
+    triggered_by: 05-critic
+- id: mat-4e0b9f
+  filename: 2026-11-09_merck-and-moderna-initiate-interpath-002-a-phase-3.md
+  source_type: web-search
+  added: '2026-11-09T15:40:25.960316+00:00'
+  processed: true
+  notes: query='INTerpath-002 non-small cell lung cancer interim analysis timing 2027'
+    | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: INTerpath-002 non-small cell lung cancer interim analysis timing 2027
+    url: https://www.merck.com/news/merck-and-moderna-initiate-interpath-002-a-phase-3-study-evaluating-v940-mrna-4157-in-combination-with-keytruda-pembrolizumab-for-adjuvant-treatment-of-patients-with-certain-types-of-resect
+    domain: merck.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-09T15:40:25.904973+00:00'
+    stale_at: '2026-12-09T15:40:25.904973+00:00'
+    expire_at: '2027-02-07T15:40:25.904973+00:00'
+    triggered_by: 05-critic
+- id: mat-ce7958
+  filename: 2026-11-09_this-week-in-charts-moderna-s-massive-stock-run.md
+  source_type: web-search
+  added: '2026-11-09T15:40:26.211168+00:00'
+  processed: true
+  notes: query='Moderna stock November 9 2026'
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.9
+  search_meta:
+    query: Moderna stock November 9 2026
+    url: https://www.biopharmadive.com/news/biotech-charts-moderna-stock-xbi-roche-china/832886
+    domain: biopharmadive.com
+    domain_tier: whitelist
+    searched_at: '2026-11-09T15:40:26.154884+00:00'
+    stale_at: '2026-12-09T15:40:26.154884+00:00'
+    expire_at: '2027-02-07T15:40:26.154884+00:00'
+    triggered_by: 05-critic
+- id: mat-8f1f61
+  filename: 2026-11-09_moderna-s-mrna-2808-shows-36-response-rate-in-11-e.md
+  source_type: web-search
+  added: '2026-11-09T15:40:26.466423+00:00'
+  processed: true
+  notes: query='Moderna mRNA-2808 multiple myeloma data November 2026'
+  mineru_state: not_needed
+  addresses:
+  - K3
+  confidence: 0.9
+  search_meta:
+    query: Moderna mRNA-2808 multiple myeloma data November 2026
+    url: https://allsci.com/news/biotech/moderna-mrna-2808-modernas-yields-four-responses
+    domain: allsci.com
+    domain_tier: whitelist
+    searched_at: '2026-11-09T15:40:26.408440+00:00'
+    stale_at: '2026-12-09T15:40:26.408440+00:00'
+    expire_at: '2027-02-07T15:40:26.408440+00:00'
+    triggered_by: 05-critic
+- id: mat-7f4701
+  filename: 2026-11-09_moderna-announces-oral-presentation-of-mrna-2808-c.md
+  source_type: web-search
+  added: '2026-11-09T15:40:26.630253+00:00'
+  processed: true
+  notes: query='Moderna mRNA-2808 multiple myeloma data November 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K3
+  confidence: 0.7
+  search_meta:
+    query: Moderna mRNA-2808 multiple myeloma data November 2026
+    url: https://www.biospace.com/press-releases/moderna-announces-oral-presentation-of-mrna-2808-clinical-data-at-2026-american-society-of-hematology-annual-meeting
+    domain: biospace.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-09T15:40:26.571209+00:00'
+    stale_at: '2026-12-09T15:40:26.571209+00:00'
+    expire_at: '2027-02-07T15:40:26.571209+00:00'
+    triggered_by: 05-critic
+- id: mat-cc27c4
+  filename: 2026-11-09_gsk-and-moderna-settle-lnp-patent-dispute-over-cov.md
+  source_type: web-search
+  added: '2026-11-09T15:40:26.992621+00:00'
+  processed: true
+  notes: query='Moderna GSK patent settlement November 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: Moderna GSK patent settlement November 2026
+    url: https://trial.medpath.com/news/gsk-and-moderna-settle-lnp-patent-dispute-over-covid-19-and-rsv-vaccines-with-no-payments
+    domain: trial.medpath.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-09T15:40:26.935223+00:00'
+    stale_at: '2026-12-09T15:40:26.935223+00:00'
+    expire_at: '2027-02-07T15:40:26.935223+00:00'
+    triggered_by: 05-critic
+- id: mat-d3199e
+  filename: 2026-11-09_45-interpath-004-a-phase-2-randomized-double-blind.md
+  source_type: web-search
+  added: '2026-11-09T15:40:27.262588+00:00'
+  processed: true
+  notes: query='intismeran renal cell carcinoma phase 2 INTerpath-004 readout 2026
+    2027' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K3
+  confidence: 0.7
+  search_meta:
+    query: intismeran renal cell carcinoma phase 2 INTerpath-004 readout 2026 2027
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11301864
+    domain: pmc.ncbi.nlm.nih.gov
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-09T15:40:27.203837+00:00'
+    stale_at: '2026-12-09T15:40:27.203837+00:00'
+    expire_at: '2027-02-07T15:40:27.203837+00:00'
+    triggered_by: 05-critic
+- id: mat-a81c12
+  filename: 2026-11-09_study-details-nct06307431-a-study-of-adjuvant-inti.md
+  source_type: web-search
+  added: '2026-11-09T15:40:27.429008+00:00'
+  processed: true
+  notes: query='intismeran renal cell carcinoma phase 2 INTerpath-004 readout 2026
+    2027' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K3
+  confidence: 0.7
+  search_meta:
+    query: intismeran renal cell carcinoma phase 2 INTerpath-004 readout 2026 2027
+    url: https://clinicaltrials.gov/study/NCT06307431
+    domain: clinicaltrials.gov
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-09T15:40:27.370307+00:00'
+    stale_at: '2026-12-09T15:40:27.370307+00:00'
+    expire_at: '2027-02-07T15:40:27.370307+00:00'
+    triggered_by: 05-critic
+- id: mat-c02450
+  filename: 2026-11-09_esmo-2026-analysts-warm-to-merck-moderna-s-cancer-.md
+  source_type: web-search
+  added: '2026-11-09T15:40:27.803012+00:00'
+  processed: true
+  notes: query='Moderna intismeran pancreatic cancer early data ESMO 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K3
+  confidence: 0.7
+  search_meta:
+    query: Moderna intismeran pancreatic cancer early data ESMO 2026
+    url: https://www.biospace.com/drug-development/esmo-2026-analysts-warm-to-merck-modernas-cancer-vaccine-after-frustrating-data-leak
+    domain: biospace.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-09T15:40:27.743462+00:00'
+    stale_at: '2026-12-09T15:40:27.743462+00:00'
+    expire_at: '2027-02-07T15:40:27.743462+00:00'
+    triggered_by: 05-critic
+- id: mat-04541a
+  filename: 2026-11-09_esmo-2026-news-new-data-on-moderna-merck-cancer-va.md
+  source_type: web-search
+  added: '2026-11-09T15:40:27.969840+00:00'
+  processed: true
+  notes: query='Moderna intismeran pancreatic cancer early data ESMO 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K3
+  confidence: 0.7
+  search_meta:
+    query: Moderna intismeran pancreatic cancer early data ESMO 2026
+    url: https://www.statnews.com/2026/10/23/moderna-merck-melanoma-cancer-vaccine-data-arrived-early-esmo
+    domain: statnews.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-09T15:40:27.911176+00:00'
+    stale_at: '2026-12-09T15:40:27.911176+00:00'
+    expire_at: '2027-02-07T15:40:27.911176+00:00'
+    triggered_by: 05-critic
+- id: mat-dbcb34
+  filename: 2026-11-09_moderna-nasdaq-mrna-delivers-strong-q3-2026-number.md
+  source_type: web-search
+  added: '2026-11-09T15:40:28.341856+00:00'
+  processed: true
+  notes: query='Moderna analysts raise price target after Q3 2026 results November
+    6' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.7
+  search_meta:
+    query: Moderna analysts raise price target after Q3 2026 results November 6
+    url: https://stockstory.org/us/stocks/nasdaq/mrna/news/earnings/moderna-nasdaqmrna-delivers-strong-q3-2026-numbers-stock-soars
+    domain: stockstory.org
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-09T15:40:28.281413+00:00'
+    stale_at: '2026-12-09T15:40:28.281413+00:00'
+    expire_at: '2027-02-07T15:40:28.281413+00:00'
+    triggered_by: 05-critic
+- id: mat-b1e157
+  filename: 2026-11-09_moderna-mrna-q3-earnings-and-revenues-top-estimate.md
+  source_type: web-search
+  added: '2026-11-09T15:40:28.511907+00:00'
+  processed: true
+  notes: query='Moderna analysts raise price target after Q3 2026 results November
+    6' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.7
+  search_meta:
+    query: Moderna analysts raise price target after Q3 2026 results November 6
+    url: https://www.zacks.com/stock/news/3025255/moderna-mrna-q3-earnings-and-revenues-top-estimates
+    domain: zacks.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-09T15:40:28.450695+00:00'
+    stale_at: '2026-12-09T15:40:28.450695+00:00'
+    expire_at: '2027-02-07T15:40:28.450695+00:00'
+    triggered_by: 05-critic
+- id: mat-6595eb
+  filename: 2026-11-09_moderna-lifts-annual-revenue-forecast-on-strong-co.md
+  source_type: web-search
+  added: '2026-11-09T15:40:28.879022+00:00'
+  processed: true
+  notes: query='Moderna 2026 revenue guidance fourth quarter implied international
+    partnerships UK Canada Australia COVID'
+  mineru_state: not_needed
+  addresses:
+  - K5@2026Q3-earnings
+  confidence: 0.9
+  search_meta:
+    query: Moderna 2026 revenue guidance fourth quarter implied international partnerships
+      UK Canada Australia COVID
+    url: https://www.reuters.com/business/healthcare-pharmaceuticals/moderna-lifts-annual-revenue-forecast-strong-covid-vaccine-demand-overseas-2026-11-06
+    domain: reuters.com
+    domain_tier: whitelist
+    searched_at: '2026-11-09T15:40:28.819031+00:00'
+    stale_at: '2026-12-09T15:40:28.819031+00:00'
+    expire_at: '2027-02-07T15:40:28.819031+00:00'
+    triggered_by: 05-critic

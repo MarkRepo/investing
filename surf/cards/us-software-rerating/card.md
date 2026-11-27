@@ -1,7 +1,7 @@
 ---
 slug: us-software-rerating
 title: 美股软件「SaaSpocalypse 错杀修复」
-status: following
+status: exited
 priority: secondary
 stage: 二波反弹 · 早中段
 market: US
@@ -48,6 +48,7 @@ falsifiers:
   - layer: 价格层
     text: IGV 收盘跌破 98.60（ma60，第一道止损）
     baseline: 收盘 104.35
+    note: "⚠️ 字面价 98.60 全程未触及（10-30 收 104.29）。但 ma60 已上移至 106.39，10-30 为首次收于 ma60 下方（1 日）——判据写死一个静态价而在文本里称其为 ma60，是判据缺陷，两种读法都记录在 log。判据写的是固定价，按字面记未触发，不事后改判据；ma60 破位另记入 log，不作为离场依据"
     triggered: false
   - layer: 价格层
     text: IGV 收盘跌破 96.00（-8% 硬止损）
@@ -58,6 +59,7 @@ falsifiers:
     baseline: 374 天跑输后反转，8 月 IGV +16% vs SOXX +1%
     note: 本卡片的核心观察量——比价反转则整个前提消失
     scan_002: ⚠️ 第 1 周走弱，计 1/4。IGV RS5 95.9→50.0（ret5 +0.46）、SOXX RS5 85.7→100.0（ret5 +12.53）
+    scan_003: "未触发且方向相反。IGV/SOXX 周末比价 0.1851 → 0.1841 → 0.2014 → 0.2115 → 0.2313 → 0.2212，09-25 至 10-30 五周 +19.5%；仅最后一周回落。SOXX 20 日 -19.93%，IGV -3.82%。核心观察量是对的，卡片输在别处"
     triggered: false
   - layer: 相对强度层
     text: IGV 的 RS60 跌出候选池前 25%
@@ -77,7 +79,8 @@ falsifiers:
     baseline: B组 -9.10 / +0.36 / +0.24；A组 +9.59 / +3.52
     note: 若触发说明把「AI受益方轮动」误读成「席位制SaaS错杀修复」，归因错误，卡片需重写——重写方向是把载体从 IGV 换成 CIBR/SKYY
     scan_002: ⚠️ 条件满足一半（1/2）。B组全改善 MDB -0.07(+9.03pct) / DDOG +5.70(+5.34pct) / PANW +1.25(+1.01pct)；A组全回落 CRM +6.86(-2.73pct) / NOW +2.52(-1.00pct)，但尚未转负
-    triggered: false
+    scan_003: "字面条件未满足（B 组 MDB +2.42 / DDOG -11.31 / PANW -5.45 未全转正；A 组 CRM +1.47 未转负）。但 2026-09-22 log 预先登记的重写触发「CRM 或 NOW 任一只超额20 转负」已满足：NOW 超额20 -17.95（10-29 财报后单日 -27%）。按预先登记执行：归因错误，卡片 exited。B 组也没赢——不能顺势改判成「B 才是对的」"
+    triggered: true
   - layer: 结构层
     text: 半导体设备（AMAT/LRCX/KLAC）与软件同步转强
     baseline: AMAT -24.44% / KLAC -26.32% / LRCX -23.13%（ret60）

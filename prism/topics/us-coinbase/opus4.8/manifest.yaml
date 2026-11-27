@@ -1,6 +1,6 @@
 slug: us-coinbase
 variant: opus4.8
-updated: '2026-08-03T01:54:02.964254+00:00'
+updated: '2026-11-25T07:13:40.185522+00:00'
 materials:
 - id: mat-e17bc8
   filename: 2026-07-14_coinbase-s-q1-earnings-jump-to-1-6-billion-as-tran.md
@@ -1446,3 +1446,225 @@ materials:
     stale_at: '2026-09-02T01:51:45.803532+00:00'
     expire_at: '2026-11-01T01:51:45.803532+00:00'
     triggered_by: 02-step0
+- id: mat-d138a5
+  filename: 2026-11-01_coin-q3-2026-earnings-10q-insider-plans.md
+  source_type: quarterly-report
+  added: '2026-10-31T17:10:16.255757+00:00'
+  processed: true
+  notes: Q3 26 新闻稿+对账表(一手)+deck/10-Q二手转述+10b5-1计划
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K3
+  - K4
+  - K5
+  rings:
+  - biz-moat-unit-econ
+  - consensus
+  - financial-arc
+  - mgmt-capital-alloc
+- id: mat-63bad7
+  filename: 2026-11-01_fed-hike-clarity-fail-genius-final-binance-hack.md
+  source_type: web-search
+  added: '2026-10-31T17:10:16.295690+00:00'
+  processed: true
+  notes: 9-10月市场/监管事件:Fed 9月加息、CLARITY 49-50失败、OCC GENIUS终稿删推定、Binance 6.36B被盗
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K3
+  rings:
+  - bull-bear
+  - consensus
+  confidence: 0.8
+- id: mat-44d80d
+  filename: coin10q.pdf
+  source_type: sec-filing
+  added: '2026-11-25T07:13:39.839464+00:00'
+  processed: false
+  notes: Q3 10-Q 一手直读
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K5
+  rings:
+  - biz-moat-unit-econ
+  - financial-arc
+  - mgmt-capital-alloc
+  confidence: 0.85
+- id: mat-7ea6a4
+  filename: 2026-11-25_bitcoin-november-crash.md
+  source_type: web-search
+  added: '2026-11-25T07:13:39.880727+00:00'
+  processed: false
+  notes: BTC 11月崩盘路径/ETF流出/12月加息计价
+  mineru_state: not_needed
+  addresses:
+  - K3
+  rings:
+  - consensus
+  - macro
+  confidence: 0.85
+  search_meta:
+    query: bitcoin crash November 2026 fed hike etf outflows
+    url: https://cryptoticker.io/en/bitcoin-crash-nasdaq-reasons-targets-hedge
+    domain: cryptoticker.io
+    domain_tier: other
+    searched_at: '2026-11-25T07:13:39.855026+00:00'
+    stale_at: '2026-12-25T07:13:39.855026+00:00'
+    expire_at: '2027-02-23T07:13:39.855026+00:00'
+    triggered_by: 04-synth
+- id: mat-3b7dec
+  filename: 2026-11-25_midterms-clarity-democrats.md
+  source_type: web-search
+  added: '2026-11-25T07:13:39.922860+00:00'
+  processed: false
+  notes: 民主党横扫两院→CLARITY 死/改写
+  mineru_state: not_needed
+  addresses:
+  - K2
+  rings:
+  - bull-bear
+  - consensus
+  confidence: 0.85
+  search_meta:
+    query: 2026 midterms CLARITY act democrats crypto
+    url: https://www.cnbc.com/make-it/2026/11/04/democrats-congress-crypto-regulation-clarity-act.html
+    domain: cnbc.com
+    domain_tier: other
+    searched_at: '2026-11-25T07:13:39.896480+00:00'
+    stale_at: '2026-12-25T07:13:39.896480+00:00'
+    expire_at: '2027-02-23T07:13:39.896480+00:00'
+    triggered_by: 04-synth
+- id: mat-95f262
+  filename: 2026-11-25_coinbase-occ-trust-charter.md
+  source_type: web-search
+  added: '2026-11-25T07:13:39.964491+00:00'
+  processed: false
+  notes: OCC 全国信托牌照 11-06 生效
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K2
+  rings:
+  - biz-moat-unit-econ
+  - consensus
+  confidence: 0.85
+  search_meta:
+    query: Coinbase OCC national trust charter final approval
+    url: https://www.fintechfutures.com/regulatory-actions/coinbase-national-trust-company-final-approval-occ-charter
+    domain: fintechfutures.com
+    domain_tier: other
+    searched_at: '2026-11-25T07:13:39.938311+00:00'
+    stale_at: '2026-12-25T07:13:39.938311+00:00'
+    expire_at: '2027-02-23T07:13:39.938311+00:00'
+    triggered_by: 04-synth
+- id: mat-ae931d
+  filename: 2026-11-25_stablecoin-supply-contraction.md
+  source_type: web-search
+  added: '2026-11-25T07:13:40.006635+00:00'
+  processed: false
+  notes: 稳定币供给 30 日 -$14.9B/USDC -4.4%
+  mineru_state: not_needed
+  addresses:
+  - K1
+  rings:
+  - consensus
+  - financial-arc
+  confidence: 0.85
+  search_meta:
+    query: stablecoin supply contraction November 2026 USDC
+    url: https://stablecoininsider.org/stablecoin-supply-drop
+    domain: stablecoininsider.org
+    domain_tier: other
+    searched_at: '2026-11-25T07:13:39.980278+00:00'
+    stale_at: '2026-12-25T07:13:39.980278+00:00'
+    expire_at: '2027-02-23T07:13:39.980278+00:00'
+    triggered_by: 04-synth
+- id: mat-181dc8
+  filename: 2026-11-25_coinbase-form4-november.md
+  source_type: web-search
+  added: '2026-11-25T07:13:40.049901+00:00'
+  processed: false
+  notes: 11-16 后 Form 4：仅 RSU 归属/代扣税，无 Armstrong/Ehrsam 卖出
+  mineru_state: not_needed
+  addresses:
+  - K5
+  rings:
+  - mgmt-capital-alloc
+  confidence: 0.85
+  search_meta:
+    query: Coinbase Form 4 November 2026
+    url: https://www.sec.gov/Archives/edgar/data/1679788/000185143226000002/form4-11172026_101156.xml
+    domain: sec.gov
+    domain_tier: whitelist
+    searched_at: '2026-11-25T07:13:40.022530+00:00'
+    stale_at: '2026-12-25T07:13:40.022530+00:00'
+    expire_at: '2027-02-23T07:13:40.022530+00:00'
+    triggered_by: 04-synth
+- id: mat-803499
+  filename: 2026-11-25_armstrong-buyback-comment.md
+  source_type: web-search
+  added: '2026-11-25T07:13:40.097600+00:00'
+  processed: false
+  notes: CEO 称本季在回购
+  mineru_state: not_needed
+  addresses:
+  - K5
+  rings:
+  - mgmt-capital-alloc
+  confidence: 0.85
+  search_meta:
+    query: Armstrong Coinbase buyback November 2026
+    url: https://x.com/brian_armstrong/status/2125392126280159681
+    domain: x.com
+    domain_tier: other
+    searched_at: '2026-11-25T07:13:40.067239+00:00'
+    stale_at: '2026-12-25T07:13:40.067239+00:00'
+    expire_at: '2027-02-23T07:13:40.067239+00:00'
+    triggered_by: 04-synth
+- id: mat-81f3a3
+  filename: 2026-11-25_analyst-target-cuts.md
+  source_type: web-search
+  added: '2026-11-25T07:13:40.141194+00:00'
+  processed: false
+  notes: MS UW$120/Goldman$181/共识均值$191.8
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K3
+  rings:
+  - consensus
+  confidence: 0.85
+  search_meta:
+    query: Coinbase analyst price target cuts November 2026
+    url: https://cryptobriefing.com/coinbase-stock-drops-64-percent-52-week-high
+    domain: cryptobriefing.com
+    domain_tier: other
+    searched_at: '2026-11-25T07:13:40.113765+00:00'
+    stale_at: '2026-12-25T07:13:40.113765+00:00'
+    expire_at: '2027-02-23T07:13:40.113765+00:00'
+    triggered_by: 04-synth
+- id: mat-f6a240
+  filename: 2026-11-25_binance-share-shift-kaiko.md
+  source_type: web-search
+  added: '2026-11-25T07:13:40.185510+00:00'
+  processed: false
+  notes: Binance 份额 48%→42%，COIN 9.0%→9.6%（Kaiko）
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K3
+  rings:
+  - biz-moat-unit-econ
+  - consensus
+  confidence: 0.85
+  search_meta:
+    query: Binance market share after hack Kaiko
+    url: https://sg.finance.yahoo.com/news/binance-loses-market-share-crypto-045250725.html
+    domain: yahoo.com
+    domain_tier: other
+    searched_at: '2026-11-25T07:13:40.157621+00:00'
+    stale_at: '2026-12-25T07:13:40.157621+00:00'
+    expire_at: '2027-02-23T07:13:40.157621+00:00'
+    triggered_by: 04-synth

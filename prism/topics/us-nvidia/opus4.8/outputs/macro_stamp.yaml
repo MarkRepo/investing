@@ -1,16 +1,22 @@
-as_of_regime_version: 3
-regime_composite: NVDA不在原transmission_map，已自注册provisional行(长久期高beta成长)待macro复核；织进case⑤(risk-off杀高估值)+②(贴现率敏感)
+as_of_regime_version: 5
+regime_composite: 美再紧缩(Fed 9/17重启加息至3.75-4.00%、10Y 4.98%/实际2.63%)+risk-off杀长久期高β;NVDA倍数承压是本轮下跌主因之一,已织进②折现率与⑤风险
 depends_on_states:
 - conclusion: rates_us
-  state: 现读数(见regime eval v3)
+  state: 重启加息(3.75-4.00%)·长端10月尖峰(5.31)后高位震荡
   role: load_bearing
-- conclusion: risk_appetite
-  state: 现读数
+- conclusion: liquidity_us
+  state: 由松转紧第一阶段
   role: confirming
-discount_rate: null
+- conclusion: fragility
+  state: high
+  role: confirming
+discount_rate:
+  risk_free: 4.98
+  applied_wacc: 10.0
+  rate_sensitivity: ±50bp → 概率加权现值约∓7%($164-189)
+  source_input: regime v5 10Y 4.98% + ERP~5%
 slug: us-nvidia
 variant: opus4.8
-stamped_at: '2026-07-23T23:46:12.367362+00:00'
-stale: true
-stale_reason: 依赖的『现读数(见regime eval v3)』已变『高位·官方/市场/长端同向再上·再通胀式熊陡(2s10s+34bp)·10Y实际利率2.43创周期新高』(regime
-  v3→v4)
+stamped_at: '2026-11-12T07:20:58.119255+00:00'
+stale: false
+stale_reason: null

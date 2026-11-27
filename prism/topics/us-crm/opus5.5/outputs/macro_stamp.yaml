@@ -1,0 +1,22 @@
+as_of_regime_version: null
+regime_composite: 软降级：opus5.5 无 macro regime eval；借参 global-macro-rates-liquidity/opus4.8
+  v4（2026-07-28）：美利率高位再通胀式熊陡、10Y 实际利率 2.43% 创周期新高、脆弱度 high——对 CRM（约 15x 远期 P/E 的成熟现金流股，净负债约
+  28B 美元、85% 固定利率）主要经贴现率压估值倍数，利息成本已锁定
+cross_variant_reference: global-macro-rates-liquidity/opus4.8 regime v4 @2026-07-28
+depends_on_states:
+- conclusion: rates_us
+  state: 高位·再通胀式熊陡·10Y实际利率2.43%（opus4.8 v4）
+  role: load_bearing
+- conclusion: liquidity_us
+  state: 偏松但缓冲抽干（opus4.8 v4）
+  role: confirming
+discount_rate:
+  risk_free: 4.69
+  applied_wacc: 9.5
+  rate_sensitivity: 贴现率±50bp → 公允 P/E 约 16.0x/13.8x（Gordon，g≈2.75%，派息率≈100%）→ 估值 ±7-8%
+  source_input: opus4.8 v4 2Y/10Y/30Y 国债 10Y=4.69% + ERP≈4.8%
+slug: us-crm
+variant: opus5.5
+stamped_at: '2026-09-24T13:37:13.861587+00:00'
+stale: false
+stale_reason: null

@@ -3,89 +3,121 @@ variant: opus4.8
 topic_type: company
 display_name: "Space Exploration Technologies Corp. (SpaceX, NASDAQ: SPCX)"
 ticker: US_SPCX
-generated: 2026-07-18T00:00:00Z
-data_freshness: 2026-07-17
+generated: 2026-10-01T14:00:00Z
+data_freshness: 2026-09-30
 
 buy_box:
   strong_buy_max: 60
   accumulate_min: 60
-  accumulate_max: 85
-  hold_min: 85
-  hold_max: 100
-  current_price: 124.20
-  price_as_of: 2026-07-17
+  accumulate_max: 90
+  hold_min: 90
+  hold_max: 135
+  current_price: 151.23
+  price_as_of: 2026-09-30
   current_zone: above_hold
 
 position_framework:
   position_tier: 试探
-  sizing_rationale: "黑箱式故事股(pre-profit+双层股权治理错配+Starship/AI肥尾双向)，信息完备度中、信心中、当前EV约-16%为负——不具上标准/重仓条件；即便跌入建仓区也只给试探档"
+  sizing_rationale: "AI租价已证实为CoreWeave约6倍(约50B/GW/年)但属短缺期溢价且几乎全部合同可短期退出;新签批次租价能否守在40B/GW以上是黑箱+约225B新债融资+治理减分+EV约-1%(中位数为负,正期望全靠右尾),只给试探档;现价在above_hold不建仓"
   initial_max_pct: 2
   full_max_pct: 5
-  add_ladder_prices: [60, 45, 30]
+  add_ladder_prices: [60, 75, 90]
   max_cluster_pct: 10
 
 valuation_models:
   - name: sotp
-    label: "SOTP 分部加总（Connectivity+Space+Starship期权+AI-净债）"
-    bull_fair_value: [60, 90]
-    base_fair_value: [20, 40]
-    bear_fair_value: [null, 15]
-  - name: reverse_ps_dcf
-    label: "反向 P/S-DCF（隐含收入 CAGR 现不现实）"
-    bull_fair_value: [90, 130]
-    base_fair_value: [50, 70]
-    bear_fair_value: [20, 40]
+    label: "SOTP(2027年底值折回0.878;Connectivity按2028E EBITDA前瞻倍数+Space/Starship+AI装机按每GW现值/投入资本倍数+2028-31新增产能净现值+应用-净债;base/bear 14.4B股,bull 15.8B股)"
+    bull_fair_value: [118, 137]
+    base_fair_value: [60, 68]
+    bear_fair_value: [18, 22]
+  - name: reverse_dcf_2031_ebitda
+    label: "反向DCF(2031年EBITDA×退出EV/EBITDA,11%贴现,扣2031净债约200B;bull档=TD Cowen 297B×13-15x即市场隐含情形本身,15.8B股;按14.4B股为147-171)"
+    bull_fair_value: [134, 156]
+    base_fair_value: [64, 88]
+    bear_fair_value: [25, 27]
   - name: peer_cross_section
-    label: "同业横截面（对标 IRDM/VSAT 成熟层 vs RKLB/ASTS 故事层）"
-    bull_fair_value: [80, 110]
-    base_fair_value: [35, 55]
-    bear_fair_value: [null, 20]
+    label: "同业横截面(2026年底运行率×EV口径:Connectivity×EV/S、AI已签年租41B×CoreWeave EV/运行率约5x、Space×发射倍数+Starship期权)"
+    bull_fair_value: [90, 100]
+    base_fair_value: [50, 57]
+    bear_fair_value: [20, 22]
 
 kill_criteria:
-  - id: starship_delivers
-    description: "IFT-13 及后续连续3次成功 + V3 Starlink 常态部署（命门3翻多，我错）"
+  - id: premium_rent_holds
+    description: "新签/续签大额租约(>=0.5B美元/月)单价>=40B美元/GW/年,或Anthropic/Google转为多年期不可撤销——租价衰减假设被证伪,上修评级"
     status: pending
-    check_at: 2026-Q4
-  - id: ai_heals
-    description: "AI分部季度营业亏损连续两季环比收窄>30% + Colossus合同扩容获证实（命门2翻多）"
+    check_at: 2026-11
+  - id: runrate_delivered
+    description: "Q4'26总收入>=20B美元(超出已签合同推算的约18.7B)且AI分部GAAP营业利润转正——偏空判断错,上修评级"
     status: pending
-    check_at: 2027-Q1
-  - id: price_breaks_200
-    description: "价格突破 200 美元且 backlog/收入超预期（市场证明我错）"
-    status: pending
-    check_at: 2026-Q4
-  - id: fcf_delayed
-    description: "集团FCF转正时点被推迟到2030+（thesis加强，下行加速）"
-    status: pending
-    check_at: 2027-Q1
-  - id: cash_to_xai
-    description: "xAI新增数十亿美元资本承诺 或 明确Starlink现金补贴xAI（命门2恶化）"
+    check_at: 2027-02
+  - id: starship_reuse
+    description: "Starship飞船塔抓回收+同一飞船复飞,且V3常态部署(>=3次入轨部署/季)——Starship乘数上修"
     status: pending
     check_at: 2027-Q2
+  - id: price_breaks_200
+    description: "价格站上200美元且2027E收入一致预期>=130B美元(市场证明我低估)"
+    status: pending
+    check_at: 2027-Q1
+  - id: ai_tenant_churn
+    description: "任一主要AI租户行使退出/降价>=20%,或AI基础设施收入环比下滑——下调至卖出"
+    status: pending
+    check_at: 2026-11
+  - id: rent_repricing
+    description: "新签大额租约单价<30B美元/GW/年,或公有云H100/B200小时价较2026-09下跌>30%——下调至卖出"
+    status: pending
+    check_at: 2027-Q1
+  - id: dilutive_financing
+    description: "为弥补现金缺口做股权/可转债融资(稀释>=3%)或新增大额关联方融资(以高倍数股权购买已签租户产能且披露合同覆盖者不算)——下调至卖出"
+    status: pending
+    check_at: 2027-Q1
+  - id: fcf_delayed
+    description: "公司撤回/推迟2029 FCF转正,或2027 capex指引>=200B美元且新增合同覆盖不足一半——thesis加强"
+    status: pending
+    check_at: 2027-Q1
 
 signposts:
-  - date: 2026-07-20
-    event: "IFT-13 及后续 Starship 试飞（V3 Starlink 首次载荷部署）— 2026-07-16 首次尝试最后一秒 abort（33台猛禽部分未点火），重试窗口约 2026-07-20"
-    bull_signal: "V3 成功部署 + 连续入轨节奏"
-    bear_signal: "再现事故/mishap 长停飞，商业化时钟右移"
+  - date: 2026-10-24
+    event: "10/9与10/24各至多328M股解禁"
+    bull_signal: "平稳吸收"
+    bear_signal: "放量下跌"
+    triggered: null
+  - date: 2026-11
+    event: "Q3'26财报(预计11月初):按合同推算AI租金约7.5B、总收入约14B;新租约及其单价/AI分部营业利润/capex与融资/订户"
+    bull_signal: "签下新大额租约且单价>=40B/GW/年,AI分部GAAP接近转正,capex靠经营现金流+IG债覆盖"
+    bear_signal: "无新租约或新约单价<30B/GW,租户退出/降价,出现补缺口式股权融资"
+    triggered: null
+  - date: 2026-11
+    event: "Q3财报后第2个交易日至多1.3B股解禁(最大一批)"
+    bull_signal: "解禁日平稳吸收,N100被动买盘对冲"
+    bear_signal: "放量跌破90美元(进入可建仓区,供给面de-rate)"
     triggered: null
   - date: 2026-Q4
-    event: "首份上市后季报（Connectivity 分部 FCF / AI 分部亏损环比 / 集团 FCF 轨迹）"
-    bull_signal: "Connectivity FCF 转正迹象 + AI 亏损收窄"
-    bear_signal: "FCF 继续恶化 + AI 亏损加速"
+    event: "Starship Flight 15:飞船塔抓尝试+第二次V3入轨部署"
+    bull_signal: "塔抓成功+V3再入轨部署,发动机问题已修复"
+    bear_signal: "再现mishap/FAA停飞,复用时钟右移"
     triggered: null
-  - date: 2026-Q4
-    event: "锁定期到期 / 提前出售窗口（供给面）"
-    bull_signal: "内部人不减持、供给平稳吸收"
-    bear_signal: "大额减持引发 de-rate"
+  - date: 2026-12-01
+    event: "第四租户1.11B美元/月开始计费"
+    bull_signal: "如期计费,公司披露更多合同细节"
+    bear_signal: "延期或规模缩减"
     triggered: null
-  - date: 2027-Q1
-    event: "Colossus 合同进展（Google 侧是否证实 / ARR 扩容）"
-    bull_signal: "Google 合同证实 + ARR 向 26B 扩容"
-    bear_signal: "仅 Anthropic 15B/年、无新增"
+  - date: 2026-12-08
+    event: "约0.8B股解禁"
+    bull_signal: "平稳吸收"
+    bear_signal: "放量下跌"
+    triggered: null
+  - date: 2027-02
+    event: "Q4'26财报:按合同推算总收入约18.7B;100B年化运行率需约25B/季"
+    bull_signal: "Q4收入>=20B且AI分部GAAP转正"
+    bear_signal: "收入仅达合同推算值或更低,capex未放缓,无新增租户"
+    triggered: null
+  - date: 2027-06
+    event: "Musk 6B+股解禁 + S&P 500资格窗口(需GAAP连续盈利)"
+    bull_signal: "GAAP季度盈利达标,S&P纳入预期升温,Musk不减持"
+    bear_signal: "GAAP仍亏损无缘S&P,Musk/关联方减持"
     triggered: null
 
-cluster_tags: [space-launch, satellite-broadband, ai-compute, story-stock, dual-class-governance]
+cluster_tags: [space-launch, satellite-broadband, ai-compute, neocloud, story-stock, dual-class-governance, musk-complex]
 
 chain_links:
   rings_present: [1, 2, 3, 4, 5, 6]
@@ -94,22 +126,22 @@ chain_links:
   r5_has_kill_signpost: true
 
 honest_gaps:
-  - ring: 3
+  - ring: 4
     kind: training-estimate
-    note: "Starship 常态化商业发射时间表本质未来不可知，命门3 depth 降级"
+    note: "新签批次AI租价的衰减(base起价约35B/GW、年降约25%;bull守在45B/GW年降10%)为判断非实证;每GW capex约40B、GPU寿命5年、EBITDA率约60%为训练知识估算(capex与TD 160B/约4GW交叉核对)"
   - ring: 2
     kind: data-missing
-    note: "AI 分部(250B mark vs 持续烧钱)独立 SOTP 定价口径依赖假设，给区间不给点估"
+    note: "合同最低承诺额/退出罚则未披露;自用(Grok/X/Cursor)与出租产能拆分未披露,按TD总产能扣约1GW自用估算;第四租户1.11B/月未披露MW,无法折算单价核查premium_rent_holds"
   - ring: 1
     kind: data-missing
-    note: "Starlink 地区级 churn / ARPU 分市场拆分公开仅总量，waived"
+    note: "1.331B股业绩/市值条件奖励的授予对象未披露;Starlink地区级churn/ARPU仍waived"
 
 market_implied:
-  metric: implied_rev_cagr_3y
-  value: 46
+  metric: implied_2031_ebitda_bn
+  value: 296
 
 my_vs_market_delta:
-  metric: implied_rev_cagr_3y
-  my_value: 30
-  delta: "-16pct"
+  metric: implied_2031_ebitda_bn
+  my_value: 210
+  delta: "-86bn"
   direction: short

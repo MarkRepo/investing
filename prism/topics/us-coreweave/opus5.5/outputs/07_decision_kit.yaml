@@ -1,0 +1,158 @@
+slug: us-coreweave
+variant: opus5.5
+topic_type: company
+display_name: CoreWeave (US CRWV)
+ticker: US_CRWV
+generated: 2026-11-20T12:30:00+08:00
+data_freshness: 2026-11-19
+
+buy_box:
+  strong_buy_max: 17
+  accumulate_min: 17
+  accumulate_max: 27
+  hold_min: 27
+  hold_max: 38
+  current_price: 44.91
+  price_as_of: 2026-11-19
+  current_zone: above_hold
+
+position_framework:
+  position_tier: 试探
+  sizing_rationale: 该标的最高只能给试探档——①归零 20% + ②停转 30% 合计 50% 概率亏掉仓位 90% 以上，P2（混合单价翻倍）与 P5（对手方）无一手证据。现价 44.91 高于无条件 2029 期望值 37.6，期望回报为负，不碰。框按成交条件期望值 34.2 倒推：22-27 试探（≤1.5%）、17-22 标准（≤3%）、≤17 强买（至 4%），执行前提是最近 kill 检查点已过且无 kill 触发。仓位按最大损失定：满仓 4% 的最坏情形即组合 −4%。
+  initial_max_pct: 1.5
+  full_max_pct: 4
+  add_ladder_prices: [17, 22, 27]
+  max_cluster_pct: 15
+  execution_precondition: 价格到位且最近一次 kill 检查点已过、当期无 kill 触发；kill 触发导致的下跌不买
+
+valuation_models:
+  - name: exit_multiple_2029
+    label: 2029 退出 EV/EBITDA（每股=(营收×EBITDA率×倍数−净债务)÷股本）
+    bull_fair_value: [121, 199]
+    base_fair_value: [9, 37]
+    bear_fair_value: [0, 0]
+  - name: steady_state_cash_power
+    label: 稳态现金收益力（EBITDA−利息−重置capex，无终值）
+    bull_fair_value: [0, 0]
+    base_fair_value: [0, 0]
+    bear_fair_value: [0, 0]
+  - name: ev_backlog_convergence
+    label: EV/backlog 折价收敛
+    bull_fair_value: [80, 100]
+    base_fair_value: [30, 40]
+    bear_fair_value: [0, 0]
+
+scenarios:
+  - {name: 归零, prob: 0.20, value_2029: 1}
+  - {name: 停转, prob: 0.30, value_2029: 4, note: EV<净债务，期权残值判断值}
+  - {name: 部分兑现, prob: 0.32, value_2029: 23, formula: "(300×58%×6.0−900)÷6.2"}
+  - {name: 完全兑现, prob: 0.18, value_2029: 160, formula: "(450×62%×7.5−942)÷7.2"}
+expected_value_2029: 37.6
+fair_value_pv10: 28.2
+fair_value_range: [20, 37]
+expected_return_3y: -0.163
+
+kill_criteria:
+  - id: unsecured_high_coupon_fill
+    description: 用票面 >9.5% 的无担保高息债补缺口，或任何到期债务违约/展期/获豁免
+    status: pending
+    check_at: 2027-03
+  - id: next_ddtl_pricing_breaks
+    description: 下一笔 DDTL 利差 >SOFR+400bp 或融资比例 <70%（管理层承诺 7-7.5%、>90%）
+    status: pending
+    check_at: 2027-02
+  - id: prepayment_shortfall
+    description: 3 个月内客户预付到账 <$50 亿（管理层称 $90 亿）
+    status: pending
+    check_at: 2027-02
+  - id: depreciation_shortened
+    description: FY2026 10-K 或 2027 年内把 GPU 折旧从 6 年缩短至 5 年，或计提重大减值
+    status: pending
+    check_at: 2027-03
+  - id: customer_credit_event
+    description: 前二客户任一出现付款延迟/重谈/坏账计提，或"合同变为可取消"重分类规模扩大
+    status: pending
+    check_at: 2027-02
+  - id: revenue_guide_below_arr
+    description: 2027 正式营收指引 <$200 亿（低于 2026 年 ARR 退出值）
+    status: pending
+    check_at: 2027-02
+  - id: cds_note_stress
+    description: CDS >1,200bp 持续两周且优先票据价格 <80 面值
+    status: pending
+    check_at: 2027-01
+  - id: atm_dilution_below_50
+    description: ATM 在 $50 以下大规模启用（>1,000 万股）
+    status: pending
+    check_at: 2027-06
+  - id: capex_stall_treadmill
+    description: 停转信号——capex 指引下修 >20%，或宣布暂停/推迟新园区开工，或 2027 capex 明显低于 2026 的 $370-390 亿（对应命门④跑步机）
+    status: pending
+    check_at: 2027-02
+
+signposts:
+  - date: 2027-01
+    event: 下一笔 IG 级 DDTL 定价落地（管理层称"未来几周"）
+    bull_signal: 利差 7-7.5%、融资比例 >90%
+    bear_signal: 利差 >8% 或发行推迟
+    triggered: null
+  - date: 2027-02
+    event: Q4 2026 财报 + 首次 2027 营收与 capex 指引
+    bull_signal: 营收指引 ≥$220 亿、capex 持平 $370-390 亿
+    bear_signal: 指引 <$200 亿，或 capex 下调 >20%（K9 停转）
+    triggered: null
+  - date: 2027-03
+    event: FY2026 10-K（折旧年限、NVIDIA 兜底披露、内控 material weakness 整改）
+    bull_signal: 维持 6 年 + 首次披露兜底条款 + 内控整改完成
+    bear_signal: 缩短年限 / 计提减值 / 兜底仍无披露
+    triggered: null
+  - date: 2027-06
+    event: 13 万张 GPU 合约到期续约结果
+    bull_signal: 续约价 ≥原合同价，新增年化收入接近 $40 亿
+    bear_signal: 续约价下跌或大规模流失
+    triggered: null
+  - date: 2027-06
+    event: DDTL 4.0 提款截止（$85 亿额度）
+    bull_signal: 额度用满，说明合格资产持续注入
+    bear_signal: 额度大量闲置
+    triggered: null
+  - date: 2027-09
+    event: 2027H1 混合收入/兆瓦（P2 验证点）
+    bull_signal: 升到 ≥$12M/MW/年
+    bear_signal: 仍停在 $9-10M/MW
+    triggered: null
+
+cluster_tags: [ai-compute, neocloud, us-equity, high-leverage]
+
+chain_links:
+  rings_present: [1, 2, 3, 4, 5, 6]
+  r4_anchors_r2: true
+  r6_takes_r4_ev: true
+  r5_has_kill_signpost: true
+
+honest_gaps:
+  - ring: 1
+    kind: data-missing
+    note: GPU 二手/续约价无第三方独立序列；高密度机柜（GB300/Rubin）capex/MW 无一手数据，P2 兑现后单位经济反转幅度不确定
+  - ring: 2
+    kind: training-estimate
+    note: 公允价 20-37 对③④两个倍数极敏感（③每 0.5x≈$14/股，因净债务占 EV 86%）；市场隐含 p4 条件于我的每股值地图，不是独立测量
+  - ring: 3
+    kind: data-missing
+    note: Q3 前二客户具体身份未披露；2027 年 $109.7 亿到期分项构成（DDTL/OEM/循环贷）未披露
+  - ring: 4
+    kind: training-estimate
+    note: 情景概率 20/30/32/18 为判断值；p1 由 CDS 3 年风险中性 35%×0.57 换算；②取 $4 为期权残值判断；EV 区间 −44%~+10%
+  - ring: 5
+    kind: data-missing
+    note: NVIDIA 兜底合同原文与覆盖范围在财报中完全未披露，全部依赖媒体报道；黄仁勋辞任仅单一来源
+
+market_implied:
+  metric: implied_p4_full_delivery
+  value: 0.34
+  note: 条件于本 case 每股值地图（④$160）；④取$121/$199 时为 0.48/0.27
+my_vs_market_delta:
+  metric: implied_p4_full_delivery
+  my_value: 0.18
+  delta: "-16pct"
+  direction: short
