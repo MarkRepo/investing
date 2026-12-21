@@ -1,0 +1,140 @@
+slug: cn-avic-chengfei-302132
+variant: opus5.5
+topic_type: company
+display_name: 中航成飞 AVIC Chengdu Aircraft (SZSE_302132)
+ticker: SZSE_302132
+generated: "2026-12-01T22:00:00+08:00"
+data_freshness: "2026-11-30"
+
+buy_box:
+  strong_buy_max: 40
+  accumulate_min: 40
+  accumulate_max: 45
+  hold_min: 45
+  hold_max: 55
+  current_price: 62.0
+  price_as_of: "2026-11-30"
+  current_zone: above_hold
+
+position_framework:
+  position_tier: 试探
+  sizing_rationale: "EV 49.4 元低于现价（年化约 -11%）；营收性质命门证据强度中等，型号量价与军贸分成不披露，信息不完整；40-45 元试探、≤40 元标准仓均以未触发 K-bear 为前提；K-bear 触发则仅 ≤33 元试探"
+  initial_max_pct: 2
+  full_max_pct: 5
+  add_ladder_prices: [40, 43, 45]
+  max_cluster_pct: 8
+
+valuation_models:
+  - name: reverse_pe_2028_ttm
+    label: 逆向 PE（2028E × TTM 退出倍数）
+    bull_fair_value: [85, 95]
+    base_fair_value: [42, 46]
+    bear_fair_value: [25, 29]
+  - name: normalized_pe
+    label: 正常化 PE（周期平均营收 × 3.7%-5.0% 净利率）
+    bull_fair_value: [60, 65]
+    base_fair_value: [44, 48]
+    bear_fair_value: [30, 33]
+  - name: peer_cross_section
+    label: 同业横截面（沈飞 2027E 37.8x，0-20% 溢价）
+    bull_fair_value: [55, 58]
+    base_fair_value: [34, 47]
+    bear_fair_value: [31, 34]
+
+kill_criteria:
+  - id: early_profit_2026_ge_22
+    description: "2026 全年归母 ≥22 亿（Q4 ≥13.25 亿；Bear 约 17、Base 约 19 到不了）→ 似然(0.05/0.30/0.80)×先验重分配 Bear5/Base45/Bull50，EV 约 68.2 元，买入线约 63 元；不附加股价条件"
+    status: pending
+    check_at: "2027-01"
+  - id: q1_2027_rev_ge_120_and_prepay_ge_150
+    description: "2027Q1 营收 ≥120 亿且合同负债 ≥150 亿（Bear Q1 ≤80 亿、Base ≤93 亿）→ 似然(0.02/0.15/0.70)×先验重分配 Bear3/Base34/Bull63，EV 约 74.8 元，买入线约 69 元"
+    status: pending
+    check_at: "2027-04"
+  - id: procure_budget_2027_ge_230
+    description: "2027 年度关联采购预算 ≥230 亿（Bear 路径按预算/营收 36-41% 推算 ≤205 亿）→ 上调 Base 营收、Bull 至 30%，重算买入框"
+    status: pending
+    check_at: "2027-04"
+  - id: h1_2027_revenue_ge_280
+    description: "2027H1 营收 ≥280 亿（Bear 需 H1 占全年 56% 以上，余量薄，须与采购预算互证）→ Base 改按卖方均值"
+    status: pending
+    check_at: "2027-08"
+  - id: prepay_ge_300_confirm
+    description: "合同负债余额 ≥300 亿且 K-procure 或 K-h1 同时成立 → Bull 升至 35%（单独不触发）"
+    status: pending
+    check_at: "2027-04"
+  - id: bear_confirm
+    description: "2026 全年归母 <15 亿，或 2027H1 营收 <180 亿，或 2027 关联采购预算 ≤165 亿 → 路径一致重分配 Bear70/Base25/Bull5，EV 约 35.3 元，标准仓暂停，仅 ≤33 元试探"
+    status: pending
+    check_at: "2027-04"
+
+signposts:
+  - date: "2027-01"
+    event: 2026 年业绩预告/快报
+    bull_signal: 全年归母 ≥22 亿（Q4 ≥13.25 亿）→ K-early 正式触发
+    bear_signal: 全年归母 <15 亿
+    triggered: null
+  - date: "2027-04"
+    event: 2026 年报（在产品、合同负债、关联销售、价差）
+    bull_signal: 在产品回落且关联销售 ≥45 亿
+    bear_signal: 在产品继续堆积而营收不起，或价差大额冲减收入
+    triggered: null
+  - date: "2027-04"
+    event: 2027 年度日常关联交易预计公告
+    bull_signal: 关联采购预算 ≥230 亿
+    bear_signal: 关联采购预算 ≤165 亿
+    triggered: null
+  - date: "2027-04"
+    event: 2027 一季报
+    bull_signal: Q1 营收 ≥120 亿且合同负债 ≥150 亿 → K-q1 触发
+    bear_signal: Q1 营收 <60 亿
+    triggered: null
+  - date: "2027-04"
+    event: 印尼首批 J-10CE 交付
+    bull_signal: 官方确认交付
+    bear_signal: 推迟
+    triggered: null
+  - date: "2027-06"
+    event: 孟加拉 20 架 J-10CE 合同
+    bull_signal: 正式签约并公布交付表
+    bear_signal: 停留在融资批准阶段
+    triggered: null
+  - date: "2027-08"
+    event: 2027 半年报
+    bull_signal: 营收 ≥280 亿
+    bear_signal: 营收 <180 亿
+    triggered: null
+
+cluster_tags: [china-defense, military-aircraft, avic, soe-reform]
+
+chain_links:
+  rings_present: [1, 2, 3, 4, 5, 6]
+  r4_anchors_r2: true
+  r6_takes_r4_ev: true
+  r5_has_kill_signpost: true
+honest_gaps:
+  - ring: 1
+    kind: data-missing
+    note: 董事长/总经理任期与业绩记录、股权激励未覆盖
+  - ring: 1
+    kind: data-missing
+    note: 型号产量、单价、各型号收入占比涉密不披露
+  - ring: 3
+    kind: training-estimate
+    note: 十五五装备结构（无人化是否挤占有人战斗机批产）无一手资料
+  - ring: 4
+    kind: training-estimate
+    note: 三情景 2027 路径与关联采购/营收 33% 比例为推算
+  - ring: 3
+    kind: computed-bound
+    note: 时点错位上限按存货同比增量 46.6 亿还原约 52 亿营收、占缺口约 21%；配套链（航发动力同比 −31 亿）未同步堆货；Q3 存货分类未披露
+  - ring: 5
+    kind: data-missing
+    note: 2024 年后审价价差处理、军贸分成比例未披露
+market_implied:
+  metric: net_profit_2028_yi_cny
+  value: 46
+my_vs_market_delta:
+  metric: net_profit_2028_yi_cny
+  my_value: 29.3
+  delta: "-36%"
+  direction: short

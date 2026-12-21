@@ -1,0 +1,167 @@
+slug: cn-amec-688012
+variant: opus5.5
+topic_type: company
+display_name: 中微公司
+ticker: SSE_688012
+generated: '2026-12-01T22:11:40+08:00'
+data_freshness: '2026-12-01'
+buy_box:
+  strong_buy_max: 228
+  accumulate_min: 228
+  accumulate_max: 258
+  hold_min: 258
+  hold_max: 352
+  current_price: 275.93
+  price_as_of: '2026-12-01'
+  current_zone: hold
+position_framework:
+  position_tier: 试探
+  sizing_rationale: v2：EV≈279(+1.1%/2年，年化+0.5%)<4%门槛；消息不变门槛价258(须K1a已过)、左尾劣化EV247→条件成交线228(带闸门)；转多三条件齐备→EV≈300、门槛≈278可试探；减仓≥352(Base×1.3)且转多未齐备；订单金额/分产品未披露→只配试探档
+  initial_max_pct: null
+  full_max_pct: 5
+  add_ladder_prices:
+  - 210
+  - 228
+  max_cluster_pct: 15
+valuation_models:
+- name: scenario_recurring_pe
+  label: 情景经常性PE（2029E经常性EPS×前瞻PE+投资15元/股，四档EV≈279；Base营收370亿含份额漂移、净利率14.7%）
+  bull_fair_value:
+  - 500
+  - 550
+  base_fair_value:
+  - 255
+  - 291
+  bear_fair_value:
+  - 65
+  - 95
+- name: peer_relative_pe
+  label: 同业相对（2027E经常性EPS×A股同业52.4x+投资15；口径不对称偏低估，仅作下限）
+  bull_fair_value:
+  - 257
+  - 257
+  base_fair_value:
+  - 195
+  - 195
+  bear_fair_value:
+  - 163
+  - 163
+- name: sellside_anchor
+  label: 卖方/独立目标价锚（转增后口径，11月）
+  bull_fair_value:
+  - 460
+  - 660
+  base_fair_value:
+  - 331
+  - 402
+  bear_fair_value:
+  - 264
+  - 264
+kill_criteria:
+- id: k1a_q4_revenue
+  description: 2026业绩快报全年营收<160亿（Q4<57亿）→"确认延迟"解释失效，Base权重45%→35%
+  status: pending
+  check_at: 2027-02
+- id: k1b_orders_backlog
+  description: 2026年报新签订单增速<+25%，或年末合同负债≤23亿且存货环比下降→转偏空
+  status: pending
+  check_at: 2027-03
+- id: k2_margin_share
+  description: 2026Q4+2027Q1毛利率连续<38%，或招标显示北方华创在两存新线介质刻蚀份额超过中微→Bear权重35%+
+  status: pending
+  check_at: 2027-04
+- id: k3_wfe_cycle
+  description: SEMI/华西/Bernstein下修2027中国WFE至≤2026，或长存/长鑫公告推迟扩产→崩塌+Bear升至45%
+  status: pending
+  check_at: 2027-06
+- id: k4_capitalization
+  description: 2026年报资本化比重≥38%且扣非增速<30%，或薄膜+CMP占比<8%→Base PE 45x→35x
+  status: pending
+  check_at: 2027-03
+- id: k5a_export_control_risk
+  description: K5a风险向：中微列入实体清单，或核心零部件禁运致公司公告交付延迟→短期Bear权重+10pct（神州股份已批量供应高压脉冲电源[mat-e67e3c]，断供风险较v1下调）
+  status: pending
+  check_at: '2027-01-10'
+- id: k5b_export_control_upside
+  description: K5b利好向（非kill，升档）：50%规则恢复/扩围或新管制限制Lam/AMAT在华存储产线新机与服务，且中微未被波及、国产电源供货不降→Base营收取份额漂移上沿(2029≈400亿)，EV+约9元
+  status: pending
+  check_at: '2027-01-10'
+- id: k6_recurring_consensus
+  description: 经常性2027E（野村口径，或"彭博一致−已披露投资收益"自算）<30亿而股价≥280→减；≥45亿（资本化不升）而股价≤250→买
+  status: pending
+  check_at: 2027-03
+signposts:
+- date: '2027-01-10'
+  event: BIS 50%关联规则暂停到期
+  bull_signal: 延长暂停，或恢复/扩围但只波及Lam/AMAT在华服务、不涉中微与其零部件（K5b）
+  bear_signal: 恢复并扩及零部件或中微
+  triggered: null
+- date: 2027-02
+  event: 2026业绩快报
+  bull_signal: Q4营收≥57亿（JPM预期68亿）
+  bear_signal: Q4<57亿
+  triggered: null
+- date: 2027-03
+  event: 2026年报
+  bull_signal: 扣非≥22亿且资本化≤35%、年末合同负债≥30亿（转多①②）；摊销远低于10亿
+  bear_signal: 订单<+25%、资本化≥38%、摊销跳升
+  triggered: null
+- date: 2027-04
+  event: 2027一季报
+  bull_signal: 毛利率≥40%、合同负债回升
+  bear_signal: 毛利率<38%
+  triggered: null
+- date: 2027-Q2
+  event: 长存三期/长鑫上海新厂刻蚀招标结果、90:1 XD-RIE重复订单
+  bull_signal: 中微介质刻蚀份额维持（≥长存现占比40%量级）、XD-RIE量产订单
+  bear_signal: 北方华创CCP份额超过中微
+  triggered: null
+- date: 2027-03
+  event: 转多三条件核对（快报+年报+第三方WFE更新）
+  bull_signal: ①Q4≥57亿且扣非≥22亿、资本化≤35%；②年末合同负债≥30亿；③第三方2027中国WFE预测≥2026×1.15，三条全齐→Bull
+    25→30%、Bear 20→15%，EV≈300、门槛≈278
+  bear_signal: 任一不齐→维持EV≈279、门槛258
+  triggered: null
+cluster_tags:
+- china-semi-equipment
+- memory-capex
+- china-localization
+- star-market-beta
+chain_links:
+  rings_present:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  r4_anchors_r2: true
+  r6_takes_r4_ev: true
+  r5_has_kill_signpost: true
+honest_gaps:
+- ring: 1
+  kind: data-missing
+  note: 2024-26新签订单金额、CCP/ICP/薄膜/MOCVD分产品收入未披露
+- ring: 3
+  kind: data-missing
+  note: 两存介质刻蚀招标份额无招标级数据，仅自媒体口径
+- ring: 4
+  kind: training-estimate
+  note: A2拆解的摊销年限(5年)、转无形资产时滞与研发强度"兑现一半"路径为假设；份额漂移区间(2028年4.2-5.0%)基于SEMI国产化率转引[mat-2a6ff5]，非招标级数据
+- ring: 5
+  kind: training-estimate
+  note: 崩塌/Bear概率靠Lam与中微历史类比，无量化校准
+- ring: 5
+  kind: data-missing
+  note: 长鑫是否在实体清单未核实；射频电源禁运传闻未证实，神州股份供货[mat-e67e3c]为部分反证
+- ring: 2
+  kind: data-missing
+  note: 卖方一致预期2029E营收无直接数据，约400亿为2028E 320亿按+25%外推
+market_implied:
+  metric: implied_2029_recurring_ni_bn
+  value: 60
+my_vs_market_delta:
+  metric: implied_2029_recurring_ni_bn
+  my_value: 54
+  delta: -9%
+  direction: short

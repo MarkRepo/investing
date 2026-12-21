@@ -1,19 +1,19 @@
-as_of_regime_version: 4
-regime_composite: 再通胀式利率再上/熊陡+脆弱度high已在利率+vol轴兑现——对久期最长的零现金流生物科技估值构成持续逆风；但股价由8/19特质性临床事件主导，宏观是二阶背景而非一阶driver
+as_of_regime_version: 5
+regime_composite: 美再紧缩体制(Fed 2026-09-17 重启加息25bp至3.75-4.00%·油价冲击·信用/资金面/债vol兑现·脆弱度high·强度7/10)——v5判'未盈利+再融资依赖的成长'为最受伤一类(估值实际利率+融资双通道);Moderna
+  现金厚(W5强)直接再融资冲击小,久期长的生物科技估值仍是二阶逆风;股价一阶驱动是INT临床读出
 depends_on_states:
 - conclusion: rates_us
-  state: 10Y实际利率2.43%创周期新高·再通胀式熊陡
+  state: 重启加息(3.75-4.00%)·官方市场双鹰加码·长端10月尖峰(5.31)后高位震荡·5y5y锚定=Fed信誉完好
   role: load_bearing
 - conclusion: liquidity_us
-  state: 偏松但缓冲抽干·MOVE解压=无减震器的宽松
+  state: 由松转紧第一阶段·SOFR-IORB转正已咬合·净流动性首降·HY离开地板·NFCI收紧中(仍宽松区)
   role: confirming
 - conclusion: fragility
-  state: high（利率+vol轴已进入兑现期）
+  state: high（兑现已蔓延到信用+资金面·股票vol是最后一道未破缓冲）
   role: confirming
 discount_rate: null
+stale: false
+stale_reason: null
+stamped_at: '2026-12-17T13:10:00+00:00'
 slug: us-moderna-mrna
 variant: opus4.8
-stamped_at: '2026-08-26T07:34:02.810287+00:00'
-stale: true
-stale_reason: 依赖的『10Y实际利率2.43%创周期新高·再通胀式熊陡』已变『重启加息(3.75-4.00%)·官方市场双鹰加码·长端10月尖峰(5.31)后高位震荡·5y5y锚定=Fed信誉完好』(regime
-  v4→v5)

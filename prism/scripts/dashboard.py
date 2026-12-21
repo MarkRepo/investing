@@ -437,15 +437,18 @@ def _collect_company_rows(progress=None) -> list[dict]:
         variant = topic.get("variant", "")
         sidecar = _load_sidecar(slug, variant)
         if not sidecar:
+            # 缺 sidecar 也带上 ticker：决策清单的市场筛选（美股/A股/港股）靠它归类。
+            scope = topic.get("scope") or {}
+            ticker = scope.get("ticker", "") or ""
             progress("ticker_done", {
-                "slug": slug, "name": topic.get("display_name", slug), "ticker": "",
+                "slug": slug, "name": topic.get("display_name", slug), "ticker": ticker,
                 "status": "skipped", "error": "缺 07 sidecar",
             })
             rows.append({
                 "slug": slug,
                 "variant": variant,
                 "display_name": topic.get("display_name", slug),
-                "ticker": "",
+                "ticker": ticker,
                 "missing_sidecar": True,
             })
             continue
@@ -980,8 +983,9 @@ def _render_decision_table(company_rows: list[dict]) -> list[str]:
     ]
     for r in company_rows:
         if r.get("missing_sidecar"):
+            ticker_str = f" ({r['ticker']})" if r.get("ticker") else ""
             lines.append(
-                f"| [{r['display_name']}](/prism/{r['slug']}/{r['variant']}) "
+                f"| [{r['display_name']}](/prism/{r['slug']}/{r['variant']}){ticker_str} "
                 f"| — | ⚪ 缺 sidecar | — | — | — | — | — | — | — |"
             )
             continue

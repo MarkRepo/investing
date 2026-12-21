@@ -1,0 +1,1783 @@
+slug: cn-pingan-601318
+variant: opus5.5
+updated: '2026-12-01T02:38:46.317988+00:00'
+materials:
+- id: mat-0a588e
+  filename: 2026-11-30_公司公告-中国平安-2025年业绩报告新浪财经-新浪网.md
+  source_type: web-search
+  added: '2026-11-30T17:14:42.914013+00:00'
+  processed: false
+  notes: query='中国平安 2025年年报 新业务价值 营运利润 每股股息'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 中国平安 2025年年报 新业务价值 营运利润 每股股息
+    url: https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12025028
+    domain: vip.stock.finance.sina.com.cn
+    domain_tier: whitelist
+    searched_at: '2026-11-30T17:14:42.913021+00:00'
+    stale_at: '2026-12-30T17:14:42.913021+00:00'
+    expire_at: '2027-02-28T17:14:42.913021+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-dbf5eb
+  filename: 2026-11-30_中国平安-601318-公司公告-中国平安-2025年年度报告摘要新浪财经-新浪网.md
+  source_type: web-search
+  added: '2026-11-30T17:14:42.916590+00:00'
+  processed: false
+  notes: query='中国平安 2025年年报 新业务价值 营运利润 每股股息'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 中国平安 2025年年报 新业务价值 营运利润 每股股息
+    url: https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=601318&id=12025016
+    domain: money.finance.sina.com.cn
+    domain_tier: whitelist
+    searched_at: '2026-11-30T17:14:42.915651+00:00'
+    stale_at: '2026-12-30T17:14:42.915651+00:00'
+    expire_at: '2027-02-28T17:14:42.915651+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-a73df6
+  filename: 2026-11-30_https-notice-10jqka-com-cn-api-pdf-d2ae85c95e04f89.md
+  source_type: web-search
+  added: '2026-11-30T17:14:42.924818+00:00'
+  processed: false
+  notes: query='中国平安 2025年年报 新业务价值 营运利润 每股股息' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中国平安 2025年年报 新业务价值 营运利润 每股股息
+    url: https://notice.10jqka.com.cn/api/pdf/d2ae85c95e04f892_1774538705/中国平安：中国平安2025年业绩报告.pdf
+    domain: notice.10jqka.com.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:14:42.923325+00:00'
+    stale_at: '2026-12-30T17:14:42.923325+00:00'
+    expire_at: '2027-02-28T17:14:42.923325+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-ff7615
+  filename: 2026-11-30_中国平安发布年报-营运利润重回双位数增长-岁末再派息1-75元每股---华尔街见闻.md
+  source_type: web-search
+  added: '2026-11-30T17:14:42.929145+00:00'
+  processed: false
+  notes: query='中国平安 2025年年报 新业务价值 营运利润 每股股息'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 中国平安 2025年年报 新业务价值 营运利润 每股股息
+    url: https://wallstreetcn.com/articles/3768461
+    domain: wallstreetcn.com
+    domain_tier: whitelist
+    searched_at: '2026-11-30T17:14:42.927534+00:00'
+    stale_at: '2026-12-30T17:14:42.927534+00:00'
+    expire_at: '2027-02-28T17:14:42.927534+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-cf5bbe
+  filename: 2026-11-30_中国平安-去年扣非净利润1437-73亿元-同比增长22-5.md
+  source_type: web-search
+  added: '2026-11-30T17:14:42.938508+00:00'
+  processed: false
+  notes: query='中国平安 2025年年报 新业务价值 营运利润 每股股息' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中国平安 2025年年报 新业务价值 营运利润 每股股息
+    url: https://m.bjnews.com.cn/detail/1774518447129297.html
+    domain: m.bjnews.com.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:14:42.936541+00:00'
+    stale_at: '2026-12-30T17:14:42.936541+00:00'
+    expire_at: '2027-02-28T17:14:42.936541+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-986748
+  filename: 2026-11-30_中国平安2025年营运利润1344-15亿元-归母股东权益首破万亿.md
+  source_type: web-search
+  added: '2026-11-30T17:14:42.949797+00:00'
+  processed: false
+  notes: query='中国平安 2025年年报 新业务价值 营运利润 每股股息' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中国平安 2025年年报 新业务价值 营运利润 每股股息
+    url: https://jg-static.eeo.com.cn/article/info?id=1ba13dc525454e738b1d6de0d45d2319&channelUuid=
+    domain: jg-static.eeo.com.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:14:42.947219+00:00'
+    stale_at: '2026-12-30T17:14:42.947219+00:00'
+    expire_at: '2027-02-28T17:14:42.947219+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-c902b8
+  filename: 2026-11-30_中国平安-601318-2026年半年报点评-nbv增速边际放缓-净利润及营运利润增速边际抬升-新浪.md
+  source_type: web-search
+  added: '2026-11-30T17:14:42.957735+00:00'
+  processed: false
+  notes: query='中国平安 2026年中报 NBV 营运利润 中期股息'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 中国平安 2026年中报 NBV 营运利润 中期股息
+    url: http://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/search/rptid/840645995209/index.phtml
+    domain: stock.finance.sina.com.cn
+    domain_tier: whitelist
+    searched_at: '2026-11-30T17:14:42.954999+00:00'
+    stale_at: '2026-12-30T17:14:42.954999+00:00'
+    expire_at: '2027-02-28T17:14:42.954999+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-0bd8af
+  filename: 2026-11-30_中国平安-2026-年三季报-三份账本-一个平安-引子-一个季度-两个相反的答案2026-年-10-.md
+  source_type: web-search
+  added: '2026-11-30T17:14:42.965844+00:00'
+  processed: false
+  notes: query='中国平安 2026年中报 NBV 营运利润 中期股息'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 中国平安 2026年中报 NBV 营运利润 中期股息
+    url: https://www.xueqiu.com/5674234122/416277054
+    domain: xueqiu.com
+    domain_tier: whitelist
+    searched_at: '2026-11-30T17:14:42.962713+00:00'
+    stale_at: '2026-12-30T17:14:42.962713+00:00'
+    expire_at: '2027-02-28T17:14:42.962713+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - bull-bear
+- id: mat-130b71
+  filename: 2026-11-30_中国平安-601318-研报一览-中财网.md
+  source_type: web-search
+  added: '2026-11-30T17:14:42.978941+00:00'
+  processed: false
+  notes: query='中国平安 2026年中报 NBV 营运利润 中期股息' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中国平安 2026年中报 NBV 营运利润 中期股息
+    url: https://quoteimg.cfi.cn/phonebaseinfo.aspx?stockid=7143&lm=p_ybyl&client=pc
+    domain: quoteimg.cfi.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:14:42.975562+00:00'
+    stale_at: '2026-12-30T17:14:42.975562+00:00'
+    expire_at: '2027-02-28T17:14:42.975562+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-7b2e05
+  filename: 2026-11-30_净利掉27-新单却贵了24-中国平安-sh601318-最新三季报摆出一对拧巴的数字-归母净利润-9.md
+  source_type: web-search
+  added: '2026-11-30T17:14:42.994141+00:00'
+  processed: false
+  notes: query='中国平安 2026年三季报 净利润 新业务价值 同比' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中国平安 2026年三季报 净利润 新业务价值 同比
+    url: https://www.sina.cn/news/detail/5360787860226788.html
+    domain: sina.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:14:42.990091+00:00'
+    stale_at: '2026-12-30T17:14:42.990091+00:00'
+    expire_at: '2027-02-28T17:14:42.990091+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - bull-bear
+- id: mat-a7222a
+  filename: 2026-11-30_净利跌超两成但营运利润正增长-平安三季报-温差-从何而来-中国平安-归母净利润-净利润-平安集团-百.md
+  source_type: web-search
+  added: '2026-11-30T17:14:43.013328+00:00'
+  processed: false
+  notes: query='中国平安 2026年三季报 净利润 新业务价值 同比' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中国平安 2026年三季报 净利润 新业务价值 同比
+    url: https://finance.sina.cn/2026-10-28/detail-iniwuzmr9344933.d.html?oid=%E2%9B%88%EC%9D%B4%EC%B2%B4%ED%95%9C%EB%8F%84%EC%83%81%ED%96%A5+%EC%9C%84%EC%A1%B0%EC%84%9C%EB%B9%84%EC%8A%A4%E2%84%97%40fck6944%E2%9D%AB%EC%82%AC%EA%B8%B0%EB%B2%94%EC%86%8C%EC%9E%AC%ED%8C%8C%EC%95%85+%EB%8C%80%ED%96%89%F0%9F%91%B5%E2%9D%99%EC%82%AC%EB%9E%8C%EC%B0%BE%EA%B8%B0+%EB%8C%80%ED%96%89%EC%86%8C%F0%9F%8E%89%F0%9F%94%8C%EC%9D%B4%ED%98%BC%EC%A6%9D%EA%B1%B0%EC%88%98%EC%A7%91+%EC%A0%95%EB%B3%B4%EC%84%BC%ED%84%B0%E2%80%9E&vt=4&cid=76659&node_id=76659
+    domain: finance.sina.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:14:43.007416+00:00'
+    stale_at: '2026-12-30T17:14:43.007416+00:00'
+    expire_at: '2027-02-28T17:14:43.007416+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - bull-bear
+- id: mat-1889bc
+  filename: 2026-11-30_每天烧掉3300亿token-中国平安三季报说了啥.md
+  source_type: web-search
+  added: '2026-11-30T17:14:43.025626+00:00'
+  processed: false
+  notes: query='中国平安 2026年三季报 净利润 新业务价值 同比'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 中国平安 2026年三季报 净利润 新业务价值 同比
+    url: https://wallstreetcn.com/articles/3784838
+    domain: wallstreetcn.com
+    domain_tier: whitelist
+    searched_at: '2026-11-30T17:14:43.020827+00:00'
+    stale_at: '2026-12-30T17:14:43.020827+00:00'
+    expire_at: '2027-02-28T17:14:43.020827+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-49b43c
+  filename: 2026-11-30_净利跌超两成但营运利润正增长-平安三季报-温差-从何而来---21经济网.md
+  source_type: web-search
+  added: '2026-11-30T17:14:43.038665+00:00'
+  processed: false
+  notes: query='中国平安 2026年三季报 净利润 新业务价值 同比'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 中国平安 2026年三季报 净利润 新业务价值 同比
+    url: https://www.21jingji.com/article/20261028/herald/385c57625c0f08895527471e67015254.html
+    domain: 21jingji.com
+    domain_tier: whitelist
+    searched_at: '2026-11-30T17:14:43.033649+00:00'
+    stale_at: '2026-12-30T17:14:43.033649+00:00'
+    expire_at: '2027-02-28T17:14:43.033649+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - bull-bear
+- id: mat-783de3
+  filename: 2026-11-30_中国平安估值分析-转载-中国平安-601318-合理估值分析一-核心财务与估值现状当前股价-63-4.md
+  source_type: web-search
+  added: '2026-11-30T17:14:43.053497+00:00'
+  processed: false
+  notes: query='中国平安 内含价值 每股 2025 P/EV 估值'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 中国平安 内含价值 每股 2025 P/EV 估值
+    url: https://xueqiu.com/3232743918/365934653
+    domain: xueqiu.com
+    domain_tier: whitelist
+    searched_at: '2026-11-30T17:14:43.048236+00:00'
+    stale_at: '2026-12-30T17:14:43.048236+00:00'
+    expire_at: '2027-02-28T17:14:43.048236+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - bull-bear
+- id: mat-6a56c3
+  filename: 2026-11-30_中国平安-601318-重估平安-系列之二-价值增长-估值提升.md
+  source_type: web-search
+  added: '2026-11-30T17:14:43.072261+00:00'
+  processed: false
+  notes: query='中国平安 内含价值 每股 2025 P/EV 估值' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中国平安 内含价值 每股 2025 P/EV 估值
+    url: https://quotedx.cfi.cn/ybdata.aspx?id=20260129000168
+    domain: quotedx.cfi.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:14:43.066704+00:00'
+    stale_at: '2026-12-30T17:14:43.066704+00:00'
+    expire_at: '2027-02-28T17:14:43.066704+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - consensus
+- id: mat-9c81ff
+  filename: 2026-11-30_证券研究报告-2026-年01-月29-日.md
+  source_type: web-search
+  added: '2026-11-30T17:14:43.092123+00:00'
+  processed: false
+  notes: query='中国平安 内含价值 每股 2025 P/EV 估值' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中国平安 内含价值 每股 2025 P/EV 估值
+    url: https://pdf.dfcfw.com/pdf/H3_AP202601291818550396_1.pdf?1769716811000.pdf=
+    domain: pdf.dfcfw.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:14:43.086145+00:00'
+    stale_at: '2026-12-30T17:14:43.086145+00:00'
+    expire_at: '2027-02-28T17:14:43.086145+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - consensus
+- id: mat-78219b
+  filename: 2026-11-30_证券研究报告-公司点评报告-保险.md
+  source_type: web-search
+  added: '2026-11-30T17:14:43.113070+00:00'
+  processed: false
+  notes: query='中国平安 内含价值 每股 2025 P/EV 估值' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中国平安 内含价值 每股 2025 P/EV 估值
+    url: https://pdf.dfcfw.com/pdf/H3_AP202603271820794989_1.pdf?1774623982000.pdf=
+    domain: pdf.dfcfw.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:14:43.128089+00:00'
+    stale_at: '2026-12-30T17:14:43.128089+00:00'
+    expire_at: '2027-02-28T17:14:43.128089+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - consensus
+- id: mat-8f3658
+  filename: 2026-11-30_1-93-预定利率研究值首次-止跌回升-保险产品-保险行业-分红险-存款利率-降息-预定利率研究值-.md
+  source_type: web-search
+  added: '2026-11-30T17:14:43.158719+00:00'
+  processed: false
+  notes: query='预定利率研究值 2026 下调 分红险 寿险' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 预定利率研究值 2026 下调 分红险 寿险
+    url: https://www.163.com/dy/article/KSFGTI3C0556BP4I.html
+    domain: 163.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:14:43.151626+00:00'
+    stale_at: '2026-12-30T17:14:43.151626+00:00'
+    expire_at: '2027-02-28T17:14:43.151626+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-a46be2
+  filename: 2026-11-30_预定利率下调冲击波下-保险业2026-开门红-的变与不变-财经频道-央视网-cctv-com.md
+  source_type: web-search
+  added: '2026-11-30T17:14:43.182005+00:00'
+  processed: false
+  notes: query='预定利率研究值 2026 下调 分红险 寿险' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 预定利率研究值 2026 下调 分红险 寿险
+    url: https://finance.cctv.com/2025/11/10/ARTIalP78TVyjKzaPEhjL369251110.shtml
+    domain: finance.cctv.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:14:43.174643+00:00'
+    stale_at: '2026-12-30T17:14:43.174643+00:00'
+    expire_at: '2027-02-28T17:14:43.174643+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-7cff57
+  filename: 2026-11-30_预定利率触底回升-年内人身险定价保持稳态-经济参考网-新华社-经济参考报-官方网站.md
+  source_type: web-search
+  added: '2026-11-30T17:14:43.206649+00:00'
+  processed: false
+  notes: query='预定利率研究值 2026 下调 分红险 寿险' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 预定利率研究值 2026 下调 分红险 寿险
+    url: http://jjckb.xinhuanet.com/20260727/a45dd3b64fa04728ad1d0205157da822/c.html
+    domain: jjckb.xinhuanet.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:14:43.198750+00:00'
+    stale_at: '2026-12-30T17:14:43.198750+00:00'
+    expire_at: '2027-02-28T17:14:43.198750+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-79ced8
+  filename: 2026-11-30_1-93-最新保险预定利率研究值环比上调4bp-凤凰网.md
+  source_type: web-search
+  added: '2026-11-30T17:14:43.232868+00:00'
+  processed: false
+  notes: query='预定利率研究值 2026 下调 分红险 寿险' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 预定利率研究值 2026 下调 分红险 寿险
+    url: https://finance.ifeng.com/c/8sbqRobjKsM
+    domain: finance.ifeng.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:14:43.224517+00:00'
+    stale_at: '2026-12-30T17:14:43.224517+00:00'
+    expire_at: '2027-02-28T17:14:43.224517+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-a0d466
+  filename: 2026-11-30_中国平安保险-集团-股份有限公司2026-年第一季度报告.md
+  source_type: web-search
+  added: '2026-11-30T17:14:43.261006+00:00'
+  processed: false
+  notes: query='中国平安 投资收益率 不动产敞口 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中国平安 投资收益率 不动产敞口 2026
+    url: https://www.pingan.com/app_upload/images/info/upload/e63117e6-98df-4bac-b7e3-27a69e94ab22.pdf
+    domain: pingan.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:14:43.252463+00:00'
+    stale_at: '2026-12-30T17:14:43.252463+00:00'
+    expire_at: '2027-02-28T17:14:43.252463+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-f60d45
+  filename: 2026-11-30_观点直击-不动产投资继续压降-中国平安答疑资产配置和投资策略-公司新闻-财经-证券之星.md
+  source_type: web-search
+  added: '2026-11-30T17:14:43.288260+00:00'
+  processed: false
+  notes: query='中国平安 投资收益率 不动产敞口 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中国平安 投资收益率 不动产敞口 2026
+    url: https://wap.stockstar.com/detail/IG2025032000040425
+    domain: wap.stockstar.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:14:43.279433+00:00'
+    stale_at: '2026-12-30T17:14:43.279433+00:00'
+    expire_at: '2027-02-28T17:14:43.279433+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - mgmt-capital-alloc
+- id: mat-3a4e63
+  filename: 2026-11-30_中国平安-近10年平均综合投资收益率4-9-搜狐网.md
+  source_type: web-search
+  added: '2026-11-30T17:14:43.313038+00:00'
+  processed: false
+  notes: query='中国平安 投资收益率 不动产敞口 2026'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 中国平安 投资收益率 不动产敞口 2026
+    url: https://m.sohu.com/a/1093949567_115865?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334
+    domain: m.sohu.com
+    domain_tier: whitelist
+    searched_at: '2026-11-30T17:14:43.303206+00:00'
+    stale_at: '2026-12-30T17:14:43.303206+00:00'
+    expire_at: '2027-02-28T17:14:43.303206+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-cb95b3
+  filename: 2026-11-30_首份a股上市银行三季报-平安银行前三季度营收净利双增-净息差同比回升-养老-不良贷款率-余额.md
+  source_type: web-search
+  added: '2026-11-30T17:14:43.340840+00:00'
+  processed: false
+  notes: query='平安银行 2026 三季报 净利润 不良率 净息差'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 平安银行 2026 三季报 净利润 不良率 净息差
+    url: https://www.sohu.com/a/1092400001_121157270
+    domain: sohu.com
+    domain_tier: whitelist
+    searched_at: '2026-11-30T17:14:43.330751+00:00'
+    stale_at: '2026-12-30T17:14:43.330751+00:00'
+    expire_at: '2027-02-28T17:14:43.330751+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-0a0e0c
+  filename: 2026-11-30_平安银行2026年三季报-经营稳健-服务实体-践行可持续发展-平安银行.md
+  source_type: web-search
+  added: '2026-11-30T17:14:43.372426+00:00'
+  processed: false
+  notes: query='平安银行 2026 三季报 净利润 不良率 净息差' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 平安银行 2026 三季报 净利润 不良率 净息差
+    url: https://bank.pingan.com/about/news/1792995929955.shtml
+    domain: bank.pingan.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:14:43.362271+00:00'
+    stale_at: '2026-12-30T17:14:43.362271+00:00'
+    expire_at: '2027-02-28T17:14:43.362271+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-43e18a
+  filename: 2026-11-30_平安银行股份有限公司2026年第三季度报告.md
+  source_type: web-search
+  added: '2026-11-30T17:14:43.399883+00:00'
+  processed: true
+  notes: query='平安银行 2026 三季报 净利润 不良率 净息差' | query='平安银行 2026 对公房地产贷款 不良率 陆金所 三季度业绩
+    净亏损'
+  mineru_state: not_needed
+  addresses:
+  - K4
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 平安银行 2026 对公房地产贷款 不良率 陆金所 三季度业绩 净亏损
+    url: https://stockmc.xueqiu.com/202610/601318_20261024_3X2A.pdf
+    domain: stockmc.xueqiu.com
+    domain_tier: whitelist
+    searched_at: '2026-11-30T17:22:44.746075+00:00'
+    stale_at: '2026-12-30T17:22:44.746075+00:00'
+    expire_at: '2027-02-28T17:22:44.746075+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-255a3e
+  filename: 2026-11-30_海量财经-银行板块三季报-开门红-平安银行营收净利双增-净息差同比回升-腾讯新闻.md
+  source_type: web-search
+  added: '2026-11-30T17:14:43.428805+00:00'
+  processed: false
+  notes: query='平安银行 2026 三季报 净利润 不良率 净息差'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 平安银行 2026 三季报 净利润 不良率 净息差
+    url: https://news.qq.com/rain/a/20261026A0DVG700
+    domain: news.qq.com
+    domain_tier: whitelist
+    searched_at: '2026-11-30T17:14:43.417711+00:00'
+    stale_at: '2026-12-30T17:14:43.417711+00:00'
+    expire_at: '2027-02-28T17:14:43.417711+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-1424e1
+  filename: 2026-11-30_中国平安-r-k82318-高管介绍-f10-同花顺金融服务网.md
+  source_type: web-search
+  added: '2026-11-30T17:14:43.465019+00:00'
+  processed: false
+  notes: query='中国平安 管理层变动 2026 总经理 马明哲' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中国平安 管理层变动 2026 总经理 马明哲
+    url: https://basic.10jqka.com.cn/176/K82318/manager.html
+    domain: basic.10jqka.com.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:14:43.453740+00:00'
+    stale_at: '2026-12-30T17:14:43.453740+00:00'
+    expire_at: '2027-02-28T17:14:43.453740+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-1d8f7e
+  filename: 2026-11-30_中国平安2026年中期业绩发布会-上海证券报-中国证券网.md
+  source_type: web-search
+  added: '2026-11-30T17:14:43.496831+00:00'
+  processed: false
+  notes: query='中国平安 管理层变动 2026 总经理 马明哲'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 中国平安 管理层变动 2026 总经理 马明哲
+    url: https://roadshow.cnstock.com/fbh/zgpa2026
+    domain: roadshow.cnstock.com
+    domain_tier: whitelist
+    searched_at: '2026-11-30T17:14:43.484808+00:00'
+    stale_at: '2026-12-30T17:14:43.484808+00:00'
+    expire_at: '2027-02-28T17:14:43.484808+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-54fb7c
+  filename: 2026-11-30_中国平安明确三大业务线-升级决策机制-马明哲之外增设3位联席ceo.md
+  source_type: web-search
+  added: '2026-11-30T17:14:43.529964+00:00'
+  processed: false
+  notes: query='中国平安 管理层变动 2026 总经理 马明哲'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 中国平安 管理层变动 2026 总经理 马明哲
+    url: https://www.cls.cn/detail/302004
+    domain: cls.cn
+    domain_tier: whitelist
+    searched_at: '2026-11-30T17:14:43.517621+00:00'
+    stale_at: '2026-12-30T17:14:43.517621+00:00'
+    expire_at: '2027-02-28T17:14:43.517621+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - mgmt-capital-alloc
+- id: mat-72e5ab
+  filename: 2026-11-30_马明哲-再出山-背后-透视中国平安的人事棋局.md
+  source_type: web-search
+  added: '2026-11-30T17:14:43.561322+00:00'
+  processed: false
+  notes: query='中国平安 管理层变动 2026 总经理 马明哲'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 中国平安 管理层变动 2026 总经理 马明哲
+    url: https://m.mp.oeeee.com/a/BAAFRD000020240205908929.html
+    domain: m.mp.oeeee.com
+    domain_tier: whitelist
+    searched_at: '2026-11-30T17:14:43.549235+00:00'
+    stale_at: '2026-12-30T17:14:43.549235+00:00'
+    expire_at: '2027-02-28T17:14:43.549235+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - mgmt-capital-alloc
+- id: mat-dd74e0
+  filename: 2026-11-30_马明哲-罕见发声-腾讯新闻.md
+  source_type: web-search
+  added: '2026-11-30T17:14:43.593292+00:00'
+  processed: false
+  notes: query='中国平安 管理层变动 2026 总经理 马明哲'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 中国平安 管理层变动 2026 总经理 马明哲
+    url: https://news.qq.com/rain/a/20250325A04LP200
+    domain: news.qq.com
+    domain_tier: whitelist
+    searched_at: '2026-11-30T17:14:43.581131+00:00'
+    stale_at: '2026-12-30T17:14:43.581131+00:00'
+    expire_at: '2027-02-28T17:14:43.581131+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-d37a6d
+  filename: 2026-11-30_中国平安今年以来获机构集体看好-券商研报平均目标价为83-73元-每经网.md
+  source_type: web-search
+  added: '2026-11-30T17:14:43.633157+00:00'
+  processed: false
+  notes: query='中国平安 目标价 评级 2026 券商 一致预期' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中国平安 目标价 评级 2026 券商 一致预期
+    url: https://www.nbd.com.cn/articles/2026-03-21/4302334.html
+    domain: nbd.com.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:14:43.620897+00:00'
+    stale_at: '2026-12-30T17:14:43.620897+00:00'
+    expire_at: '2027-02-28T17:14:43.620897+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - consensus
+- id: mat-6f1b82
+  filename: 2026-11-30_績後-一文綜合大行對中國平安-02318-hk-最新評級-目標價及觀點.md
+  source_type: web-search
+  added: '2026-11-30T17:14:43.671453+00:00'
+  processed: false
+  notes: query='中国平安 目标价 评级 2026 券商 一致预期' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中国平安 目标价 评级 2026 券商 一致预期
+    url: https://hk.finance.yahoo.com/news/%E7%B8%BE%E5%BE%8C-%E6%96%87%E7%B6%9C%E5%90%88%E5%A4%A7%E8%A1%8C%E5%B0%8D%E4%B8%AD%E5%9C%8B%E5%B9%B3%E5%AE%89-02318-hk-%E6%9C%80%E6%96%B0%E8%A9%95%E7%B4%9A-031843092.html
+    domain: hk.finance.yahoo.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:14:43.658442+00:00'
+    stale_at: '2026-12-30T17:14:43.658442+00:00'
+    expire_at: '2027-02-28T17:14:43.658442+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - consensus
+- id: mat-2bde7b
+  filename: 2026-11-30_机构评级-8家机构更新中国平安评级.md
+  source_type: web-search
+  added: '2026-11-30T17:14:43.710864+00:00'
+  processed: false
+  notes: query='中国平安 目标价 评级 2026 券商 一致预期' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中国平安 目标价 评级 2026 券商 一致预期
+    url: http://stock.10jqka.com.cn/20261029/c681234730.shtml
+    domain: stock.10jqka.com.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:14:43.697178+00:00'
+    stale_at: '2026-12-30T17:14:43.697178+00:00'
+    expire_at: '2027-02-28T17:14:43.697178+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - consensus
+- id: mat-cf01f9
+  filename: 2026-11-30_机构评级-9家机构更新中国平安评级.md
+  source_type: web-search
+  added: '2026-11-30T17:14:43.754704+00:00'
+  processed: false
+  notes: query='中国平安 目标价 评级 2026 券商 一致预期' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中国平安 目标价 评级 2026 券商 一致预期
+    url: https://m.10jqka.com.cn/20260429/c676382173.shtml
+    domain: m.10jqka.com.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:14:43.737749+00:00'
+    stale_at: '2026-12-30T17:14:43.737749+00:00'
+    expire_at: '2027-02-28T17:14:43.737749+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - consensus
+- id: mat-4b44c0
+  filename: 2026-11-30_险资三季报调仓-新进27股-银行底仓仍稳-滚动新闻-财经-证券之星.md
+  source_type: web-search
+  added: '2026-11-30T17:14:43.799024+00:00'
+  processed: false
+  notes: query='中国平安 举牌 银行股 2026 权益仓位 偿付能力' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中国平安 举牌 银行股 2026 权益仓位 偿付能力
+    url: https://wap.stockstar.com/detail/SS2026102900038209
+    domain: wap.stockstar.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:14:43.784860+00:00'
+    stale_at: '2026-12-30T17:14:43.784860+00:00'
+    expire_at: '2027-02-28T17:14:43.784860+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-44b2c9
+  filename: 2026-11-30_险资密集举牌-长钱加速入市.md
+  source_type: web-search
+  added: '2026-11-30T17:14:43.840592+00:00'
+  processed: false
+  notes: query='中国平安 举牌 银行股 2026 权益仓位 偿付能力' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中国平安 举牌 银行股 2026 权益仓位 偿付能力
+    url: https://invest.10jqka.com.cn/20250820/c670506793.shtml
+    domain: invest.10jqka.com.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:14:43.826144+00:00'
+    stale_at: '2026-12-30T17:14:43.826144+00:00'
+    expire_at: '2027-02-28T17:14:43.826144+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - mgmt-capital-alloc
+- id: mat-79b562
+  filename: 2026-11-30_42家银行全部破净-股息率却冲上6-这波-类固收-行情-到底谁在抢-险资-a股-h股-分红-举牌-银.md
+  source_type: web-search
+  added: '2026-11-30T17:14:43.883260+00:00'
+  processed: false
+  notes: query='中国平安 举牌 银行股 2026 权益仓位 偿付能力' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中国平安 举牌 银行股 2026 权益仓位 偿付能力
+    url: https://www.163.com/dy/article/L5QKN1I00519QIKK.html
+    domain: 163.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:14:43.868354+00:00'
+    stale_at: '2026-12-30T17:14:43.868354+00:00'
+    expire_at: '2027-02-28T17:14:43.868354+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - mgmt-capital-alloc
+- id: mat-7185f5
+  filename: 2026-11-30_复盘-47-6-押注中国平安-补仓银行和伊利---2026年价值投资者的守与攻-银行股-股票-债券-.md
+  source_type: web-search
+  added: '2026-11-30T17:14:43.926364+00:00'
+  processed: false
+  notes: query='中国平安 举牌 银行股 2026 权益仓位 偿付能力' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中国平安 举牌 银行股 2026 权益仓位 偿付能力
+    url: https://k.sina.cn/article_7879922977_1d5ae152101901c8km.html?from=finance
+    domain: k.sina.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:14:43.911281+00:00'
+    stale_at: '2026-12-30T17:14:43.911281+00:00'
+    expire_at: '2027-02-28T17:14:43.911281+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-5dd322
+  filename: 2026-11-30_平安人寿再度举牌中国人寿h股-持股比例达10-中国太保-中国平安-基金加仓榜-分红-银行股-手机新浪.md
+  source_type: web-search
+  added: '2026-11-30T17:14:43.970955+00:00'
+  processed: false
+  notes: query='中国平安 举牌 银行股 2026 权益仓位 偿付能力' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中国平安 举牌 银行股 2026 权益仓位 偿付能力
+    url: https://finance.sina.cn/2026-02-13/detail-inhmqwcx3583538.d.html?oid=3819123446273211&vt=4&wm=4007&cid=76659&node_id=76659
+    domain: finance.sina.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:14:43.955645+00:00'
+    stale_at: '2026-12-30T17:14:43.955645+00:00'
+    expire_at: '2027-02-28T17:14:43.955645+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - mgmt-capital-alloc
+- id: mat-5858ea
+  filename: 2026-11-30_陆金所控股-发布盈利预警-凤凰网.md
+  source_type: web-search
+  added: '2026-11-30T17:14:44.018821+00:00'
+  processed: false
+  notes: query='陆金所控股 2026 业绩 平安好医生 亏损' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 陆金所控股 2026 业绩 平安好医生 亏损
+    url: https://finance.ifeng.com/c/8xJmgZ9IJ3y
+    domain: finance.ifeng.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:14:44.002888+00:00'
+    stale_at: '2026-12-30T17:14:44.002888+00:00'
+    expire_at: '2027-02-28T17:14:44.002888+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-2ca411
+  filename: 2026-11-30_陆金所控股-发布盈利预警-东方财富网.md
+  source_type: web-search
+  added: '2026-11-30T17:14:44.067023+00:00'
+  processed: false
+  notes: query='陆金所控股 2026 业绩 平安好医生 亏损' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 陆金所控股 2026 业绩 平安好医生 亏损
+    url: https://finance.eastmoney.com/a/202610183899105091.html
+    domain: finance.eastmoney.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:14:44.049957+00:00'
+    stale_at: '2026-12-30T17:14:44.049957+00:00'
+    expire_at: '2027-02-28T17:14:44.049957+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-e4beeb
+  filename: 2026-11-30_陆金所控股-发布盈利预警-搜狐网.md
+  source_type: web-search
+  added: '2026-11-30T17:14:44.111031+00:00'
+  processed: false
+  notes: query='陆金所控股 2026 业绩 平安好医生 亏损'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 陆金所控股 2026 业绩 平安好医生 亏损
+    url: https://m.sohu.com/a/1089239831_177992?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334
+    domain: m.sohu.com
+    domain_tier: whitelist
+    searched_at: '2026-11-30T17:14:44.094223+00:00'
+    stale_at: '2026-12-30T17:14:44.094223+00:00'
+    expire_at: '2027-02-28T17:14:44.094223+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-e1684a
+  filename: 2026-11-30_陆金所控股-lu-裁员30-业绩持续亏损-普惠系高层批量更替.md
+  source_type: web-search
+  added: '2026-11-30T17:14:44.165383+00:00'
+  processed: false
+  notes: query='陆金所控股 2026 业绩 平安好医生 亏损' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 陆金所控股 2026 业绩 平安好医生 亏损
+    url: https://fintecdaily.com/lujinsuokonggu511
+    domain: fintecdaily.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:14:44.146942+00:00'
+    stale_at: '2026-12-30T17:14:44.146942+00:00'
+    expire_at: '2027-02-28T17:14:44.146942+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-592382
+  filename: 2026-11-30_险企三季报ab面-净利缩水三成与分红险-接棒---新浪财经.md
+  source_type: web-search
+  added: '2026-11-30T17:15:41.015326+00:00'
+  processed: false
+  notes: query='中国平安 三季报 新业务价值 下降 原因 银保 分红险 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中国平安 三季报 新业务价值 下降 原因 银保 分红险 2026
+    url: https://www.xincai.com/article/nixnitu2173379
+    domain: xincai.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:15:40.997949+00:00'
+    stale_at: '2026-12-30T17:15:40.997949+00:00'
+    expire_at: '2027-02-28T17:15:40.997949+00:00'
+    triggered_by: 00-prescan
+  rings:
+  - bull-bear
+- id: mat-5ae0c2
+  filename: 2026-11-30_2026年三季度业绩报告.md
+  source_type: web-search
+  added: '2026-11-30T17:15:41.065960+00:00'
+  processed: false
+  notes: query='中国平安 三季报 新业务价值 下降 原因 银保 分红险 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中国平安 业绩会 2026 三季度 权益市场 净利润 分红 可持续
+    url: https://www.pingan.com/app_upload/images/info/upload/d16560ec-ea2a-4383-8224-e478e1d47a23.pdf
+    domain: pingan.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:15:41.327585+00:00'
+    stale_at: '2026-12-30T17:15:41.327585+00:00'
+    expire_at: '2027-02-28T17:15:41.327585+00:00'
+    triggered_by: 00-prescan
+    prev_queries:
+    - 中国平安 三季报 新业务价值 下降 原因 银保 分红险 2026
+- id: mat-f336fc
+  filename: 2026-11-30_净利跌超两成但营运利润正增长-平安三季报-温差-从何而来.md
+  source_type: web-search
+  added: '2026-11-30T17:15:41.111798+00:00'
+  processed: false
+  notes: query='中国平安 三季报 新业务价值 下降 原因 银保 分红险 2026'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 中国平安 三季报 新业务价值 下降 原因 银保 分红险 2026
+    url: https://m.21jingji.com/article/20261028/herald/385c57625c0f08895527471e67015254_zaker.html
+    domain: m.21jingji.com
+    domain_tier: whitelist
+    searched_at: '2026-11-30T17:15:41.094142+00:00'
+    stale_at: '2026-12-30T17:15:41.094142+00:00'
+    expire_at: '2027-02-28T17:15:41.094142+00:00'
+    triggered_by: 00-prescan
+  rings:
+  - bull-bear
+- id: mat-118ecc
+  filename: 2026-11-30_公司公告-中国平安-2026年中期报告.md
+  source_type: web-search
+  added: '2026-11-30T17:15:41.159039+00:00'
+  processed: false
+  notes: query='中国平安 三季报 新业务价值 下降 原因 银保 分红险 2026'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 中国平安 三季报 新业务价值 下降 原因 银保 分红险 2026
+    url: https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=601318&id=12512669
+    domain: money.finance.sina.com.cn
+    domain_tier: whitelist
+    searched_at: '2026-11-30T17:15:41.140589+00:00'
+    stale_at: '2026-12-30T17:15:41.140589+00:00'
+    expire_at: '2027-02-28T17:15:41.140589+00:00'
+    triggered_by: 00-prescan
+- id: mat-aec498
+  filename: 2026-11-30_中国平安提交10月证券变动月报表a股及h股股本均无变动---财闻网.md
+  source_type: web-search
+  added: '2026-11-30T17:15:41.214814+00:00'
+  processed: false
+  notes: query='中国平安 2026年11月 公告 回购 可转债 股东' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中国平安 2026年11月 公告 回购 可转债 股东
+    url: https://www.caiwennews.com/article/1681861.shtml
+    domain: caiwennews.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:15:41.196150+00:00'
+    stale_at: '2026-12-30T17:15:41.196150+00:00'
+    expire_at: '2027-02-28T17:15:41.196150+00:00'
+    triggered_by: 00-prescan
+- id: mat-728ce9
+  filename: 2026-11-30_中国平安保险-集团-股份有限公司2026-年第三季度报告.md
+  source_type: web-search
+  added: '2026-11-30T17:15:41.269043+00:00'
+  processed: false
+  notes: query='中国平安 2026年11月 公告 回购 可转债 股东' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中国平安 2026年11月 公告 回购 可转债 股东
+    url: https://www.pingan.com/app_upload/images/info/upload/85b3c437-c2f4-447a-b87e-d8983983117d.pdf
+    domain: pingan.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:15:41.249783+00:00'
+    stale_at: '2026-12-30T17:15:41.249783+00:00'
+    expire_at: '2027-02-28T17:15:41.249783+00:00'
+    triggered_by: 00-prescan
+- id: mat-f06086
+  filename: 2026-11-30_中国平安-601318-公司公告-中国平安-2026年第三季度业绩报告.md
+  source_type: web-search
+  added: '2026-11-30T17:15:41.378161+00:00'
+  processed: false
+  notes: query='中国平安 业绩会 2026 三季度 权益市场 净利润 分红 可持续'
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 中国平安 业绩会 2026 三季度 权益市场 净利润 分红 可持续
+    url: https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=601318&id=12672445
+    domain: vip.stock.finance.sina.com.cn
+    domain_tier: whitelist
+    searched_at: '2026-11-30T17:15:41.358368+00:00'
+    stale_at: '2026-12-30T17:15:41.358368+00:00'
+    expire_at: '2027-02-28T17:15:41.358368+00:00'
+    triggered_by: 00-prescan
+  rings:
+  - biz-moat-unit-econ
+- id: mat-f2ee82
+  filename: 2026-11-30_中国平安前三季度实现稳健增长-归母营运利润同比增8-3-归母净资产较年初增4-4.md
+  source_type: web-search
+  added: '2026-11-30T17:15:41.434067+00:00'
+  processed: false
+  notes: query='中国平安 业绩会 2026 三季度 权益市场 净利润 分红 可持续' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中国平安 业绩会 2026 三季度 权益市场 净利润 分红 可持续
+    url: https://www.pingan.cn/cn/zh/info/detail-28667624
+    domain: pingan.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:15:41.414106+00:00'
+    stale_at: '2026-12-30T17:15:41.414106+00:00'
+    expire_at: '2027-02-28T17:15:41.414106+00:00'
+    triggered_by: 00-prescan
+- id: mat-14a525
+  filename: 2026-11-30_中国平安-前三季度归母营运利润同比增长8-3.md
+  source_type: web-search
+  added: '2026-11-30T17:15:41.490680+00:00'
+  processed: false
+  notes: query='中国平安 业绩会 2026 三季度 权益市场 净利润 分红 可持续' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中国平安 业绩会 2026 三季度 权益市场 净利润 分红 可持续
+    url: https://wap.eastmoney.com/a/202610283912077027.html
+    domain: wap.eastmoney.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:15:41.470511+00:00'
+    stale_at: '2026-12-30T17:15:41.470511+00:00'
+    expire_at: '2027-02-28T17:15:41.470511+00:00'
+    triggered_by: 00-prescan
+- id: mat-1e574b
+  filename: 2025_601318_annual_2026-03-26_中国平安.PDF
+  source_type: annual-report
+  added: '2026-11-30T17:19:53.093189+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — 中国平安
+  mineru_state: not_needed
+  rings:
+  - biz-moat-unit-econ
+  - financial-arc
+  - mgmt-capital-alloc
+  addresses:
+  - K1
+  - K2
+  - K3
+  - K4
+  - K5
+- id: mat-342e2a
+  filename: 2026_601318_semi_2026-08-20_中国平安.PDF
+  source_type: quarterly-report
+  added: '2026-11-30T17:19:53.782305+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — 中国平安
+  mineru_state: not_needed
+  rings:
+  - biz-moat-unit-econ
+  - financial-arc
+  addresses:
+  - K1
+  - K2
+  - K5
+- id: mat-a8dbaa
+  filename: 2026_601318_quarterly_2026-10-23_中国平安.PDF
+  source_type: quarterly-report
+  added: '2026-11-30T17:19:54.387389+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — 中国平安 | ⚠ 实为平安银行(000001)2026Q3 报告（中国平安代披露），非集团三季报；集团三季报见
+    2026-10-28_601318_announce_kzz_*
+  mineru_state: not_needed
+  rings:
+  - financial-arc
+  addresses:
+  - K4
+- id: mat-40c461
+  filename: 2026-10-28_601318_announce_kzz_中国平安2026年第三季度业绩报告.PDF
+  source_type: announcement
+  added: '2026-11-30T17:20:12.531412+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — 中国平安
+  mineru_state: not_needed
+  rings:
+  - biz-moat-unit-econ
+  - financial-arc
+  addresses:
+  - K1
+  - K2
+  - K3
+  - K4
+- id: mat-d62d06
+  filename: 2026-10-28_601318_announce_kzz_中国平安2026年第三季度报告.PDF
+  source_type: announcement
+  added: '2026-11-30T17:20:12.761822+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — 中国平安
+  mineru_state: not_needed
+  rings:
+  - financial-arc
+  addresses:
+  - K1
+  - K2
+  - K3
+  - K4
+- id: mat-db330e
+  filename: 2026-10-15_601318_announce_kzz_中国平安非执行董事辞任公告.PDF
+  source_type: announcement
+  added: '2026-11-30T17:20:12.986114+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — 中国平安
+  mineru_state: not_needed
+  rings:
+  - financial-arc
+- id: mat-98c44b
+  filename: 2026-11-30_中国平安-601318-盈利预测-f10-同花顺金融服务网.md
+  source_type: web-search
+  added: '2026-11-30T17:22:42.860637+00:00'
+  processed: true
+  notes: query='中国平安 三季报点评 2026 维持买入 目标价 NBV 预测 EPS 2027E' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K3
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: 中国平安 三季报点评 2026 维持买入 目标价 NBV 预测 EPS 2027E
+    url: http://basic.10jqka.com.cn/601318/worth.html
+    domain: basic.10jqka.com.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:22:42.838492+00:00'
+    stale_at: '2026-12-30T17:22:42.838492+00:00'
+    expire_at: '2027-02-28T17:22:42.838492+00:00'
+    triggered_by: 00-deep-fetch
+  rings:
+  - consensus
+- id: mat-1fb89d
+  filename: 2026-11-30_三季度财报多项指标向好-中国平安如何诠释-更具韧性的增长.md
+  source_type: web-search
+  added: '2026-11-30T17:22:42.927375+00:00'
+  processed: true
+  notes: query='中国平安 三季报点评 2026 维持买入 目标价 NBV 预测 EPS 2027E' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K3
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: 中国平安 2026年三季度业绩说明会 新业务价值 开门红 分红 管理层 回应
+    url: https://www.pingan.cn/cn/zh/info/detail-28685624
+    domain: pingan.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:22:43.071524+00:00'
+    stale_at: '2026-12-30T17:22:43.071524+00:00'
+    expire_at: '2027-02-28T17:22:43.071524+00:00'
+    triggered_by: 00-deep-fetch
+    prev_queries:
+    - 中国平安 三季报点评 2026 维持买入 目标价 NBV 预测 EPS 2027E
+  rings:
+  - bull-bear
+- id: mat-7c6e7b
+  filename: 2026-11-30_中国平安2026年3季报点评-股市下跌拖累短期业绩-资管分部改善明显.md
+  source_type: web-search
+  added: '2026-11-30T17:22:42.996159+00:00'
+  processed: true
+  notes: query='中国平安 三季报点评 2026 维持买入 目标价 NBV 预测 EPS 2027E' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K3
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: 中国平安 三季报点评 2026 维持买入 目标价 NBV 预测 EPS 2027E
+    url: https://stock.stockstar.com/JC2026103100033930.shtml
+    domain: stock.stockstar.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:22:42.972227+00:00'
+    stale_at: '2026-12-30T17:22:42.972227+00:00'
+    expire_at: '2027-02-28T17:22:42.972227+00:00'
+    triggered_by: 00-deep-fetch
+  rings:
+  - consensus
+- id: mat-d9d3f8
+  filename: 2026-11-30_居民风险偏好回落-2027年保险-开门红-有望超预期.md
+  source_type: web-search
+  added: '2026-11-30T17:22:43.141093+00:00'
+  processed: true
+  notes: query='中国平安 2026年三季度业绩说明会 新业务价值 开门红 分红 管理层 回应' | query='2027年 寿险开门红 展望 银保
+    报行合一 NBV 增速 保险行业 年度策略'
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K3
+  confidence: 0.9
+  search_meta:
+    query: 2027年 寿险开门红 展望 银保 报行合一 NBV 增速 保险行业 年度策略
+    url: https://timeline.sohu.com/news/rzWwn6rZSG
+    domain: timeline.sohu.com
+    domain_tier: whitelist
+    searched_at: '2026-11-30T17:22:44.442073+00:00'
+    stale_at: '2026-12-30T17:22:44.442073+00:00'
+    expire_at: '2027-02-28T17:22:44.442073+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-f71f62
+  filename: 2026-11-30_资本市场波动影响中国平安单季度业绩业内人士-非基本面问题应多元审视长期经营质地.md
+  source_type: web-search
+  added: '2026-11-30T17:22:43.213589+00:00'
+  processed: true
+  notes: query='中国平安 2026年三季度业绩说明会 新业务价值 开门红 分红 管理层 回应'
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K3
+  confidence: 0.9
+  search_meta:
+    query: 中国平安 2026年三季度业绩说明会 新业务价值 开门红 分红 管理层 回应
+    url: https://www.cls.cn/detail/2518576
+    domain: cls.cn
+    domain_tier: whitelist
+    searched_at: '2026-11-30T17:22:43.187523+00:00'
+    stale_at: '2026-12-30T17:22:43.187523+00:00'
+    expire_at: '2027-02-28T17:22:43.187523+00:00'
+    triggered_by: 00-deep-fetch
+  rings:
+  - bull-bear
+- id: mat-308fc4
+  filename: 2026-11-30_4大港股保险公司的估值和业务情况根据当前港股保险股的股价-对4大保险公司做了基于内含价值-p-ev.md
+  source_type: web-search
+  added: '2026-11-30T17:22:43.287162+00:00'
+  processed: true
+  notes: query='保险行业 P/EV 估值 历史分位 中国平安 中国人寿 中国太保 新华保险 AH溢价'
+  mineru_state: not_needed
+  addresses:
+  - K5
+  confidence: 0.9
+  search_meta:
+    query: 保险行业 P/EV 估值 历史分位 中国平安 中国人寿 中国太保 新华保险 AH溢价
+    url: https://xueqiu.com/7676862888/336712849
+    domain: xueqiu.com
+    domain_tier: whitelist
+    searched_at: '2026-11-30T17:22:43.260871+00:00'
+    stale_at: '2026-12-30T17:22:43.260871+00:00'
+    expire_at: '2027-02-28T17:22:43.260871+00:00'
+    triggered_by: 00-deep-fetch
+  rings:
+  - valuation-percentile
+- id: mat-b3b551
+  filename: 2026-11-30_保险行业2024-年年报回顾与展望-资负共振驱动业绩高增.md
+  source_type: web-search
+  added: '2026-11-30T17:22:43.366917+00:00'
+  processed: true
+  notes: query='保险行业 P/EV 估值 历史分位 中国平安 中国人寿 中国太保 新华保险 AH溢价' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: 保险行业 P/EV 估值 历史分位 中国平安 中国人寿 中国太保 新华保险 AH溢价
+    url: https://pdf.dfcfw.com/pdf/H3_AP202504021650216021_1.pdf
+    domain: pdf.dfcfw.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:22:43.339924+00:00'
+    stale_at: '2026-12-30T17:22:43.339924+00:00'
+    expire_at: '2027-02-28T17:22:43.339924+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-752b6d
+  filename: 2026-11-30_当利率开始暴跌-日本保险公司懵了.md
+  source_type: web-search
+  added: '2026-11-30T17:22:43.445441+00:00'
+  processed: true
+  notes: query='日本寿险 利差损 破产 1990年代 日产生命 东邦生命 启示 中国保险'
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K5
+  confidence: 0.9
+  search_meta:
+    query: 日本寿险 利差损 破产 1990年代 日产生命 东邦生命 启示 中国保险
+    url: https://wallstreetcn.com/articles/3714671
+    domain: wallstreetcn.com
+    domain_tier: whitelist
+    searched_at: '2026-11-30T17:22:43.417566+00:00'
+    stale_at: '2026-12-30T17:22:43.417566+00:00'
+    expire_at: '2027-02-28T17:22:43.417566+00:00'
+    triggered_by: 00-deep-fetch
+  rings:
+  - historical-mirror
+- id: mat-966a95
+  filename: 2026-11-30_日本险企如何走出利差损及对我们的启示---myqcloud-com.md
+  source_type: web-search
+  added: '2026-11-30T17:22:43.529488+00:00'
+  processed: true
+  notes: query='日本寿险 利差损 破产 1990年代 日产生命 东邦生命 启示 中国保险' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: 日本寿险 利差损 破产 1990年代 日产生命 东邦生命 启示 中国保险
+    url: https://reportify-1252068037.cos.ap-beijing.myqcloud.com/media/production/s_b80b4aa9_b80b4aa9f3171f13741867b79f6afd0f.pdf
+    domain: reportify-1252068037.cos.ap-beijing.myqcloud.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:22:43.501940+00:00'
+    stale_at: '2026-12-30T17:22:43.501940+00:00'
+    expire_at: '2027-02-28T17:22:43.501940+00:00'
+    triggered_by: 00-deep-fetch
+  rings:
+  - historical-mirror
+- id: mat-6e5fc6
+  filename: 2026-11-30_日本寿险业利差损危机的启示.md
+  source_type: web-search
+  added: '2026-11-30T17:22:43.604018+00:00'
+  processed: true
+  notes: query='日本寿险 利差损 破产 1990年代 日产生命 东邦生命 启示 中国保险'
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K5
+  confidence: 0.9
+  search_meta:
+    query: 日本寿险 利差损 破产 1990年代 日产生命 东邦生命 启示 中国保险
+    url: https://www.yicai.com/news/102257847.html
+    domain: yicai.com
+    domain_tier: whitelist
+    searched_at: '2026-11-30T17:22:43.576544+00:00'
+    stale_at: '2026-12-30T17:22:43.576544+00:00'
+    expire_at: '2027-02-28T17:22:43.576544+00:00'
+    triggered_by: 00-deep-fetch
+  rings:
+  - historical-mirror
+- id: mat-43f6fb
+  filename: 2026-11-30_以邻为镜-日本寿险行业的过去与现在.md
+  source_type: web-search
+  added: '2026-11-30T17:22:43.685256+00:00'
+  processed: true
+  notes: query='日本寿险 利差损 破产 1990年代 日产生命 东邦生命 启示 中国保险' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: 日本寿险 利差损 破产 1990年代 日产生命 东邦生命 启示 中国保险
+    url: https://pdf.dfcfw.com/pdf/H3_AP202409021639694084_1.pdf
+    domain: pdf.dfcfw.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:22:43.657443+00:00'
+    stale_at: '2026-12-30T17:22:43.657443+00:00'
+    expire_at: '2027-02-28T17:22:43.657443+00:00'
+    triggered_by: 00-deep-fetch
+  rings:
+  - historical-mirror
+- id: mat-ee88b8
+  filename: 2026-11-30_二零二四年年报.md
+  source_type: web-search
+  added: '2026-11-30T17:22:43.771683+00:00'
+  processed: true
+  notes: query='中国平安 投资 华夏幸福 汇丰 陆金所 汽车之家 出售 资本配置 复盘' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.7
+  search_meta:
+    query: 中国平安 投资 华夏幸福 汇丰 陆金所 汽车之家 出售 资本配置 复盘
+    url: https://www.pingan.com/app_upload/images/info/upload/eb52da50-5b94-4fb7-a7d5-a36500e8ed9d.pdf
+    domain: pingan.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:22:43.743737+00:00'
+    stale_at: '2026-12-30T17:22:43.743737+00:00'
+    expire_at: '2027-02-28T17:22:43.743737+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-00a39f
+  filename: 2026-11-30_中国平安2024年年度报告.md
+  source_type: web-search
+  added: '2026-11-30T17:22:43.854562+00:00'
+  processed: true
+  notes: query='中国平安 投资 华夏幸福 汇丰 陆金所 汽车之家 出售 资本配置 复盘' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.7
+  search_meta:
+    query: 中国平安 投资 华夏幸福 汇丰 陆金所 汽车之家 出售 资本配置 复盘
+    url: https://www.cnfin.com/announ/detail/index.html?id=795752571057&code=601318&dannoun=lcdetail&announ=lc
+    domain: cnfin.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:22:43.825748+00:00'
+    stale_at: '2026-12-30T17:22:43.825748+00:00'
+    expire_at: '2027-02-28T17:22:43.825748+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-4607c6
+  filename: 2026-11-30_分红险演示利率-降温-上限调降至3-5.md
+  source_type: web-search
+  added: '2026-11-30T17:22:43.944218+00:00'
+  processed: true
+  notes: query='金融监管总局 人身保险产品预定利率动态调整机制 通知 分红险演示利率 3.5%' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: 金融监管总局 人身保险产品预定利率动态调整机制 通知 分红险演示利率 3.5%
+    url: http://www.xinhuanet.com/money/20260408/0effa00d9a9241e7aecbb1c417de12ba/c.html
+    domain: xinhuanet.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:22:43.915682+00:00'
+    stale_at: '2026-12-30T17:22:43.915682+00:00'
+    expire_at: '2027-02-28T17:22:43.915682+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-4bbeaf
+  filename: 2026-11-30_国家金融监督管理总局关于健全人身保险产品定价机制的通知.md
+  source_type: web-search
+  added: '2026-11-30T17:22:44.023844+00:00'
+  processed: true
+  notes: query='金融监管总局 人身保险产品预定利率动态调整机制 通知 分红险演示利率 3.5%'
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K2
+  confidence: 0.9
+  search_meta:
+    query: 金融监管总局 人身保险产品预定利率动态调整机制 通知 分红险演示利率 3.5%
+    url: https://www.nfra.gov.cn/cn/view/pages/ItemDetail.html?docId=1175200&itemId=4110&generaltype=1
+    domain: nfra.gov.cn
+    domain_tier: whitelist
+    searched_at: '2026-11-30T17:22:43.991755+00:00'
+    stale_at: '2026-12-30T17:22:43.991755+00:00'
+    expire_at: '2027-02-28T17:22:43.991755+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-b4a09a
+  filename: 2026-11-30_监管发文人身险产品预定利率动态调整机制来了.md
+  source_type: web-search
+  added: '2026-11-30T17:22:44.112628+00:00'
+  processed: true
+  notes: query='金融监管总局 人身保险产品预定利率动态调整机制 通知 分红险演示利率 3.5%' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: 金融监管总局 人身保险产品预定利率动态调整机制 通知 分红险演示利率 3.5%
+    url: https://wap.eastmoney.com/a/202501123294377071.html
+    domain: wap.eastmoney.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:22:44.081534+00:00'
+    stale_at: '2026-12-30T17:22:44.081534+00:00'
+    expire_at: '2027-02-28T17:22:44.081534+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-556403
+  filename: 2026-11-30_保险业2027年度策略-资负匹配渐进转型---a股-研报详情--新浪.md
+  source_type: web-search
+  added: '2026-11-30T17:22:44.204010+00:00'
+  processed: true
+  notes: query='2027年 寿险开门红 展望 银保 报行合一 NBV 增速 保险行业 年度策略'
+  mineru_state: not_needed
+  addresses:
+  - K1
+  confidence: 0.9
+  search_meta:
+    query: 2027年 寿险开门红 展望 银保 报行合一 NBV 增速 保险行业 年度策略
+    url: https://stock.finance.sina.com.cn/stock/view/paper.php?symbol=sh000001&reportid=847531657415
+    domain: stock.finance.sina.com.cn
+    domain_tier: whitelist
+    searched_at: '2026-11-30T17:22:44.173620+00:00'
+    stale_at: '2026-12-30T17:22:44.173620+00:00'
+    expire_at: '2027-02-28T17:22:44.173620+00:00'
+    triggered_by: 00-deep-fetch
+  rings:
+  - consensus
+- id: mat-97127a
+  filename: 2026-11-30_2027-开门红-预热-多家险企上新分红险产品-加码银保渠道.md
+  source_type: web-search
+  added: '2026-11-30T17:22:44.297657+00:00'
+  processed: true
+  notes: query='2027年 寿险开门红 展望 银保 报行合一 NBV 增速 保险行业 年度策略' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  confidence: 0.7
+  search_meta:
+    query: 2027年 寿险开门红 展望 银保 报行合一 NBV 增速 保险行业 年度策略
+    url: https://finance.eastmoney.com/a/202611273941628415.html
+    domain: finance.eastmoney.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:22:44.265188+00:00'
+    stale_at: '2026-12-30T17:22:44.265188+00:00'
+    expire_at: '2027-02-28T17:22:44.265188+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-0ecf00
+  filename: 2026-11-30_中信建投保险业2027年投资策略-资负匹配-渐进转型.md
+  source_type: web-search
+  added: '2026-11-30T17:22:44.382902+00:00'
+  processed: true
+  notes: query='2027年 寿险开门红 展望 银保 报行合一 NBV 增速 保险行业 年度策略'
+  mineru_state: not_needed
+  addresses:
+  - K1
+  confidence: 0.9
+  search_meta:
+    query: 2027年 寿险开门红 展望 银保 报行合一 NBV 增速 保险行业 年度策略
+    url: https://news.qq.com/rain/a/20261110A03BVF00
+    domain: news.qq.com
+    domain_tier: whitelist
+    searched_at: '2026-11-30T17:22:44.350738+00:00'
+    stale_at: '2026-12-30T17:22:44.350738+00:00'
+    expire_at: '2027-02-28T17:22:44.350738+00:00'
+    triggered_by: 00-deep-fetch
+  rings:
+  - bull-bear
+  - consensus
+- id: mat-a862d1
+  filename: 2026-11-30_2027保险-开门红-分红险站上c位.md
+  source_type: web-search
+  added: '2026-11-30T17:22:44.573789+00:00'
+  processed: true
+  notes: query='2027年 寿险开门红 展望 银保 报行合一 NBV 增速 保险行业 年度策略' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  confidence: 0.7
+  search_meta:
+    query: 2027年 寿险开门红 展望 银保 报行合一 NBV 增速 保险行业 年度策略
+    url: https://zhuanlan.zhihu.com/p/2107055583107072990
+    domain: zhuanlan.zhihu.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:22:44.541435+00:00'
+    stale_at: '2026-12-30T17:22:44.541435+00:00'
+    expire_at: '2027-02-28T17:22:44.541435+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-bbc91c
+  filename: 2026-11-30_中国平安三季报中银行业绩如何.md
+  source_type: web-search
+  added: '2026-11-30T17:22:44.682016+00:00'
+  processed: true
+  notes: query='平安银行 2026 对公房地产贷款 不良率 陆金所 三季度业绩 净亏损' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.7
+  search_meta:
+    query: 平安银行 2026 对公房地产贷款 不良率 陆金所 三季度业绩 净亏损
+    url: https://www.pingan.cn/cn/zh/info/detail-28686344
+    domain: pingan.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:22:44.643353+00:00'
+    stale_at: '2026-12-30T17:22:44.643353+00:00'
+    expire_at: '2027-02-28T17:22:44.643353+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-d2d1a7
+  filename: 2026-11-30_平安银行亮出a股上市银行2026年首份三季度-成绩单.md
+  source_type: web-search
+  added: '2026-11-30T17:22:44.880052+00:00'
+  processed: true
+  notes: query='平安银行 2026 对公房地产贷款 不良率 陆金所 三季度业绩 净亏损' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.7
+  search_meta:
+    query: 平安银行 2026 对公房地产贷款 不良率 陆金所 三季度业绩 净亏损
+    url: http://www.financeun.com/newsDetail/66420.shtml
+    domain: financeun.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:22:44.845813+00:00'
+    stale_at: '2026-12-30T17:22:44.845813+00:00'
+    expire_at: '2027-02-28T17:22:44.845813+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-11b246
+  filename: 2026-11-30_中国平安在华夏幸福的损失远超过540亿-我之前多次发文讽嘲平安不平安-说实话它们的投资风险基本无控制.md
+  source_type: web-search
+  added: '2026-11-30T17:24:29.679376+00:00'
+  processed: true
+  notes: query='中国平安 华夏幸福 投资亏损 减值 复盘 马明哲 富通 教训'
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.9
+  search_meta:
+    query: 中国平安 华夏幸福 投资亏损 减值 复盘 马明哲 富通 教训
+    url: https://xueqiu.com/1785441490/346699041
+    domain: xueqiu.com
+    domain_tier: whitelist
+    searched_at: '2026-11-30T17:24:29.648679+00:00'
+    stale_at: '2026-12-30T17:24:29.648679+00:00'
+    expire_at: '2027-02-28T17:24:29.648679+00:00'
+    triggered_by: 00-deep-fetch
+  rings:
+  - historical-mirror
+  - mgmt-capital-alloc
+- id: mat-6dab42
+  filename: 2026-11-30_平安翻脸了巨资下注多年之后-马明哲的中国平安系终究还是和华夏幸福-600340-sh-彻底翻脸-我们.md
+  source_type: web-search
+  added: '2026-11-30T17:24:29.762063+00:00'
+  processed: true
+  notes: query='中国平安 华夏幸福 投资亏损 减值 复盘 马明哲 富通 教训'
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.9
+  search_meta:
+    query: 中国平安 华夏幸福 投资亏损 减值 复盘 马明哲 富通 教训
+    url: https://xueqiu.com/5876440134/350557134
+    domain: xueqiu.com
+    domain_tier: whitelist
+    searched_at: '2026-11-30T17:24:29.730840+00:00'
+    stale_at: '2026-12-30T17:24:29.730840+00:00'
+    expire_at: '2027-02-28T17:24:29.730840+00:00'
+    triggered_by: 00-deep-fetch
+  rings:
+  - historical-mirror
+  - mgmt-capital-alloc
+- id: mat-cd330f
+  filename: 2026-11-30_我国台湾地区人身险行业发展现状及应对利差损风险策略研究.md
+  source_type: web-search
+  added: '2026-11-30T17:29:24.962438+00:00'
+  processed: true
+  notes: query='台湾寿险 利差损 低利率 国泰人寿 富邦人寿 经验 启示 中国寿险'
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K5
+  confidence: 0.9
+  search_meta:
+    query: 台湾寿险 利差损 低利率 国泰人寿 富邦人寿 经验 启示 中国寿险
+    url: http://mp.weixin.qq.com/s?__biz=MzU1NjY1NzU2MA==&mid=2247491204&idx=1&sn=a243af7cecbc13e54ea26407e2af142e
+    domain: mp.weixin.qq.com
+    domain_tier: whitelist
+    searched_at: '2026-11-30T17:29:24.933741+00:00'
+    stale_at: '2026-12-30T17:29:24.933741+00:00'
+    expire_at: '2027-02-28T17:29:24.933741+00:00'
+    triggered_by: 01-deep-fetch-fallback
+  rings:
+  - historical-mirror
+- id: mat-721e87
+  filename: 2026-11-30_这次把h换-中国平安-a.md
+  source_type: web-search
+  added: '2026-11-30T17:29:25.122700+00:00'
+  processed: true
+  notes: query='中国平安 H股 A股 溢价 港股通 红利税 南向资金 2026'
+  mineru_state: not_needed
+  addresses:
+  - K5
+  confidence: 0.9
+  search_meta:
+    query: 中国平安 H股 A股 溢价 港股通 红利税 南向资金 2026
+    url: https://ai.xueqiu.com/2340719306/375766201
+    domain: ai.xueqiu.com
+    domain_tier: whitelist
+    searched_at: '2026-11-30T17:29:25.093126+00:00'
+    stale_at: '2026-12-30T17:29:25.093126+00:00'
+    expire_at: '2027-02-28T17:29:25.093126+00:00'
+    triggered_by: 01-deep-fetch-fallback
+  rings:
+  - valuation-percentile
+- id: mat-10f83a
+  filename: 2026-11-30_地产的雷排完后-中国平安又开始收紧海外风险敞口---观点网.md
+  source_type: web-search
+  added: '2026-11-30T17:30:48.122121+00:00'
+  processed: true
+  notes: query='中国平安 减持汇丰 收益 出售汽车之家 海尔 资本配置' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.7
+  search_meta:
+    query: 中国平安 减持汇丰 收益 出售汽车之家 海尔 资本配置
+    url: https://www.guandian.cn/article/20260415/555392.html
+    domain: guandian.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:30:48.082120+00:00'
+    stale_at: '2026-12-30T17:30:48.082120+00:00'
+    expire_at: '2027-02-28T17:30:48.082120+00:00'
+    triggered_by: 01-deep-fetch
+  rings:
+  - mgmt-capital-alloc
+- id: mat-0933fb
+  filename: 2026-11-30_平安从汽车之家9年赚超百亿-转手卖给海尔.md
+  source_type: web-search
+  added: '2026-11-30T17:30:48.234522+00:00'
+  processed: true
+  notes: query='中国平安 减持汇丰 收益 出售汽车之家 海尔 资本配置' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  confidence: 0.7
+  search_meta:
+    query: 中国平安 减持汇丰 收益 出售汽车之家 海尔 资本配置
+    url: https://news.lanjinger.com/d/251741
+    domain: news.lanjinger.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:30:48.196358+00:00'
+    stale_at: '2026-12-30T17:30:48.196358+00:00'
+    expire_at: '2027-02-28T17:30:48.196358+00:00'
+    triggered_by: 01-deep-fetch
+  rings:
+  - mgmt-capital-alloc
+- id: mat-ef7d60
+  filename: 2026-12-01_中国平安-02318-寿险行业负债成本测算与利差损危机分析---会议纪要.md
+  source_type: web-search
+  added: '2026-12-01T02:38:46.249380+00:00'
+  processed: true
+  notes: query='中国平安 寿险 存量负债成本 测算 券商 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.7
+  search_meta:
+    query: 中国平安 寿险 存量负债成本 测算 券商 2026
+    url: https://www.echo.sh.cn/static/research/37437.html
+    domain: echo.sh.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-12-01T02:38:46.205460+00:00'
+    stale_at: '2026-12-31T02:38:46.205460+00:00'
+    expire_at: '2027-03-01T02:38:46.205460+00:00'
+    triggered_by: 05-critic

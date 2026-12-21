@@ -1,0 +1,142 @@
+slug: cn-tencent-00700
+variant: opus5.5
+topic_type: company
+display_name: 腾讯控股 Tencent (HKEX_00700 / TCEHY)
+ticker: HKEX_00700
+generated: 2026-12-01T23:00:00+08:00
+data_freshness: 2026-11-30
+data_freshness_basis: 3Q26 业绩公告 mat-e1c761（2026-09-30）+ 电话会 mat-565cb9（2026-11-18）+ yfinance 收盘 2026-11-30
+
+buy_box:
+  strong_buy_max: 290
+  accumulate_min: 290
+  accumulate_max: 348
+  hold_min: 348
+  hold_max: 363
+  current_price: 359.2
+  price_as_of: 2026-11-30
+  current_zone: hold
+
+position_framework:
+  position_tier: 标准
+  sizing_rationale: v3(05两轮+chain-critic两轮)13个月EV约HK$363(含息；A′=(净利−联营240亿)×经营倍数+组合×情景折扣−情景净负债；同一公式FCF转化(同分母)÷(10%−g)对称用于各档：熊5.5x(转化50%,g1%)/基按时14x(81%,4.2%)与时间错11.5x(8.9x与14x中点)各半/牛17x(81%,5.3%)；地缘NS-CMIC 10%进均值；折旧250/200/150亿)，现价年化约+1%低于4%门槛→观望，HK$348以下分笔建首批1/3；买入线合理区间335-360(熊≥7.5x或按时权重≥89%现价才过)；r取11%或扣SBC全档重算EV约323为最大下行敏感项；熊值约−59%+地缘尾部→满仓上限取正常的2/3；任一kill触发整条阶梯(含首批)冻结；第二批须2027上半年新AI拖累合计≤430亿且全年AI投入指引≤900亿(无指引则2027Q3≤240亿)；强买≤290仅在2027Q1业绩后kill有实测数据且未触发时生效且最多补到第二批；>405持有者分批减
+  initial_max_pct: null
+  full_max_pct: 6
+  add_ladder_prices: [290, 348]
+  max_cluster_pct: 15
+
+valuation_models:
+  - name: pe_2027_ttm_horizon
+    label: A′主模型：(2027 Non-IFRS净利−联营240亿)×年底TTM经营PE + 组合9,026亿×情景折扣(5/7/8.5折) − 情景净负债(2,000/500/0亿)；经营倍数=FCF转化(同分母)÷(10%−g)对称用于各档：熊5.5x/基按时14x与时间错11.5x各半/牛17x；净利熊1,850/基2,280/牛2,590亿；HKDCNY 0.8513，90.8亿股；另有地缘档约HK$220、概率10%
+    bull_fair_value: [590, 640]
+    base_fair_value: [379, 445]
+    bear_fair_value: [135, 160]
+  - name: sotp_core_ai_portfolio
+    label: 分部加总（(核心−联营应占)×倍数 + AI业务 + 投资组合×折扣 − 净负债；熊情景AI业务按永续拖累现值打折约−6,000亿）
+    bull_fair_value: [630, 690]
+    base_fair_value: [460, 510]
+    bear_fair_value: [265, 310]
+  - name: normalized_fcf_yield
+    label: 2028后正常化FCF÷合理收益率 + 投资组合×折扣 − 净负债（熊情景收益率9%=r−g与A′同公式、净负债2,000亿；2028年底值按10%折回2027年底）
+    bull_fair_value: [600, 660]
+    base_fair_value: [430, 490]
+    bear_fair_value: [120, 150]
+
+kill_criteria:
+  - id: kill_k1_bear
+    description: 任一季新AI产品净拖累>250亿或2027年AI投入指引>1,100亿——非地缘概率改45/40/15、基准利润−80亿，EV约HK$314，买入线约HK$301；整条阶梯(含首批)冻结，持有者在新EV以上分批减（k1+k2同时：EV约HK$298，买入线约HK$285）
+    status: pending
+    check_at: 2027-03
+  - id: kill_k2_bear
+    description: 2027-03年报会2027年现金capex指引>2,800亿或撤回"2028年下降"——基准两档都按11x，EV约HK$343，买入线约HK$328，阶梯冻结；注：命门2在2028年前无法用capex数据区分熊/基
+    status: pending
+    check_at: 2027-03
+  - id: kill_k4_return
+    description: 2027-03年报会2027年回购<HK$300亿且股息增速<10%——第三批取消，≤290强买档失效
+    status: pending
+    check_at: 2027-03
+  - id: kill_k6_cons
+    description: 一致预期2027E Non-IFRS净利下修到<2,200亿（低于本case基准）——基准利润−80亿，EV约HK$357，买入线约HK$343，阶梯冻结
+    status: pending
+    check_at: 2027-03
+  - id: kill_k7_timeout
+    description: 到2027-08（Q2业绩）2027上半年新AI产品净拖累合计>430亿——时间错占基准75%，EV约HK$356，买入线约HK$341，阶梯冻结
+    status: pending
+    check_at: 2027-08
+  - id: kill_k3_core
+    description: 营销服务增速<10%或本土游戏转负，持续两个季度——基准核心增速+5%→+2%(利润约2,190亿)，EV约HK$356，买入线约HK$342，阶梯冻结
+    status: pending
+    check_at: 2027-08
+  - id: kill_k9_portfolio
+    description: 投资组合公允价值较2026-09-30的9,026亿下跌>25%——按新组合值重算(−28%时EV约HK$342、买入线约HK$328)，阶梯冻结
+    status: pending
+    check_at: quarterly
+  - id: kill_k8_price
+    description: 股价≤HK$277(=TTM扣联营净利2,435亿×7x+组合5折−现净负债137亿)而基本面kill均未触发——市场可能在定价比本case更坏的东西，暂停一切自动买入(含强买档)，查明原因再决定
+    status: pending
+    check_at: continuous
+  - id: kill_k5_geo
+    description: 美国财政部将腾讯列入NS-CMIC，或COINS细则明确覆盖1260H实体的二级市场证券——清仓（挡不住跳空，故地缘10%已进均值）
+    status: pending
+    check_at: 2027-12
+
+signposts:
+  - date: 2027-02
+    event: 小微全量开放（春节前？）
+    bull_signal: 全量上线且DAU迈向1亿
+    bear_signal: 推迟，或字节/阿里AI助手在外卖电商场景明显抢量
+    triggered: null
+  - date: 2027-03
+    event: 2026年报+Q4业绩会（capex/AI投入/回购指引）
+    bull_signal: 2027 AI投入指引≤900亿、给出2028 capex下降幅度、回购≥HK$500亿
+    bear_signal: AI投入指引>1,000亿、回购继续缩减、股息增速<10%
+    triggered: null
+  - date: 2027-03
+    event: 美国财政部COINS实施细则（立法后450天内）
+    bull_signal: 未覆盖1260H实体（地缘概率降到约5%）
+    bear_signal: 覆盖1260H实体
+    triggered: null
+  - date: 2027-05
+    event: 2027Q1业绩
+    bull_signal: AI拖累≤225亿、WorkBuddy年化≥10亿美元、预付款回流
+    bear_signal: 拖累>250亿、核心经营利润同比转负
+    triggered: null
+  - date: 2027-08
+    event: 2027Q2业绩
+    bull_signal: 上半年AI拖累合计≤430亿、核心≥+5%、营销服务≥15%
+    bear_signal: 上半年AI拖累合计>430亿(kill_k7)、营销服务<10%
+    triggered: null
+  - date: 2027-12
+    event: NS-CMIC评估期限（COINS两年）
+    bull_signal: 未列入
+    bear_signal: 列入→清仓
+    triggered: null
+
+cluster_tags: [china-internet, ai-capex, hk-southbound, us-china-geopolitics, gaming]
+
+chain_links:
+  rings_present: [1, 2, 3, 4, 5, 6]
+  r4_anchors_r2: true
+  r6_takes_r4_ev: true
+  r5_has_kill_signpost: true
+honest_gaps:
+  - ring: 2
+    kind: training-estimate
+    note: 剔除AI后核心净利约3,090亿、2026Q4 AI拖累约170亿为训练知识估算；一致预期仅prescan快照级媒体转述，无FactSet全表
+  - ring: 4
+    kind: data-missing
+    note: WorkBuddy收入币种存疑、AI收入绝对值未披露，命门1证据薄
+  - ring: 4
+    kind: training-estimate
+    note: 2027增量折旧为训练估算(基准取200亿，合理区间100-300亿：100亿时EV约371、300亿时约356)；时间错档11.5x(中点)、地缘10%、组合情景折扣为判断值；Non-IFRS净利含股息/利息收入与组合加回有轻度重叠(偏多，未量化)；r=10%与FCF未扣SBC均偏宽松——r取11%或扣SBC全档重算EV约323；A4剥离组合的历史核心PE带未核
+  - ring: 5
+    kind: data-missing
+    note: 预付款可回流金额、长约规模、2028年capex降幅均未披露
+market_implied:
+  metric: implied_longterm_growth_core_ex_portfolio_at_81pct_fcf_conversion
+  value: 0.9
+my_vs_market_delta:
+  metric: implied_longterm_growth_core_ex_portfolio_at_81pct_fcf_conversion
+  my_value: 4.2
+  delta: "约+3pct（剥离组合后核心TTM PE 8.9x→按时14x；组合按5折读则市场隐含g约1.6%；基准一半权重给11.5x时间错，熊按同公式5.5x，EV≈现价）"
+  direction: long

@@ -3,7 +3,7 @@ display_name: 小马智行 Pony.ai (US_PONY)
 type: company
 created: '2026-11-24T14:06:10.635458+00:00'
 status: active
-stage: 05-critic-review
+stage: 02-gather-materials
 canonical: true
 parent_topic: null
 monitoring_tier: dormant
@@ -56,8 +56,8 @@ outputs_state:
     last_error: null
     critic_passed: true
   c_investment_case:
-    version: 1
-    last_updated: '2026-11-25T01:44:38.640821+00:00'
+    version: 4
+    last_updated: '2026-12-16T07:04:12.287633+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
@@ -83,24 +83,23 @@ outputs_state:
     - mat-ea848d
     last_error: null
   07_decision_kit:
-    version: 1
-    last_updated: '2026-11-25T01:44:38.655718+00:00'
+    version: 4
+    last_updated: '2026-12-16T07:04:12.301113+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids: []
     last_error: null
   08_living_feed:
-    version: 1
-    last_updated: '2026-11-25T01:38:42.895709+00:00'
+    version: 3
+    last_updated: '2026-12-16T07:12:05.814594+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids: null
     last_error: null
 parent_materials: []
 next_actions:
-- 说「评审 us-pony」对 v2 复评（重点：观望结论是否矫枉过正、熊市0.85折是否有据）
-- 07 深挖 P0：W6 倍数锚（烧钱期出行/自动驾驶公司车队翻倍后的 EV/S 路径）
-- 2027-03 全年业绩后按 06 监控重算框
+- 说「prism 推进 us-pony」回到 02-gather-materials，先跑 web-search prescan
+- critic 评审：v4 方向稳健（不持有，参数扰动下中位E[V]低于现价）但量级偏重：现金构成描述有事实错误（受限现金仅$3.7M，理财约$796M），修正折扣后E[V]$2.52/年化-6.0%；W7现金可兑现性、W3车费纯度、W6倍数外部锚仍单线承重，需20-F与一手披露
 user_todos:
 - task: 2026Q3 财报全文与电话会纪要（收入三分拆、现金/capex/FCF、指引）
   priority: P0
@@ -297,6 +296,39 @@ user_todos:
   fetch_status: unattempted
   fetch_attempts: 0
   disposition: undecided
+- task: 2026 年 20-F（预计 2027-04）：现金及理财 $1,154M 的构成——债务型理财短/长期拆分与到期结构、长期投资 $287.6M 中是否含摩尔线程股权（是否与
+    $1,154M 重复计入）
+  priority: P0
+  info_tier: public
+  addresses:
+  - K3
+  source_hint: ''
+  status: pending
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+- task: 2026Q4 业绩（预计 2027-03）：自营/共建车队拆分与车费绝对额；现有仅 Citi 估算自营约 900 台，未经公司确认
+  priority: P0
+  info_tier: public
+  addresses:
+  - K1
+  - K2
+  source_hint: ''
+  status: pending
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+- task: 倍数外部锚：除中金（2027 P/S 6.5x）外再找 ≥2 家卖方的估值方法与目标价（含 EV/S 或 EV/GP 口径），及文远知行最新 EV/S
+    的现算值
+  priority: P1
+  info_tier: half_public
+  addresses:
+  - K3
+  source_hint: ''
+  status: pending
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
 suggested_drilldowns:
 - question: Robotaxi 分部三分拆：车费 / 共建车队整车交付 / 工程服务各多少？Q3 产品收入 $19.4M > 分部 $17.8M 的口径如何对上？
   rationale: 命门4（车费纯度）决定估值能否给出行平台倍数；公司不披露，需从 20-F 附注、电话会问答、卖方模型交叉还原
@@ -341,15 +373,60 @@ suggested_drilldowns:
   priority: P1
   status: open
   suggested_at: '2026-11-25T01:38:42.899660+00:00'
+- question: 2027 车队翻倍到 7,000 台的增量 4,200 台，谁出钱、出多少？伙伴出资比例与 Pony 自有 capex 的分账（含 JDM
+    / Pony Inside / 海外部署三种模式的资产负债表归属）
+  rationale: 05 反方：基准退出现金 $591M 未含 $252–336M 车队 capex，是 v3 最实的结构洞
+  source: critic_weak_k
+  related:
+  - K3
+  - W2
+  priority: P0
+  status: open
+  suggested_at: '2026-12-16T04:14:49.509287+00:00'
+- question: 现金及理财 $1,154M 的可分配性：受限现金规模、债务型理财到期结构、双层股权下是否存在任何返还股东的机制
+  rationale: 05 反方：现金是预算不是地板；四档应各自设折扣而非只在熊市打 0.85 折
+  source: critic_weak_k
+  related:
+  - K3
+  - W4
+  priority: P0
+  status: open
+  suggested_at: '2026-12-16T04:14:49.509287+00:00'
+- question: 车费收入的直接证据：自营车队台数 × 广深单车日收入 × 运营天数，反推车费绝对额与 Robotaxi 分部里整车交付/授权费的占比
+  rationale: 05 反方：W3 零直接证据却决定 2.5x 分母真伪；Citi 拆出 2,768 台中自营约 900 台
+  source: critic_weak_k
+  related:
+  - K1
+  - W3
+  priority: P0
+  status: open
+  suggested_at: '2026-12-16T04:14:49.509287+00:00'
+- question: 独立 AV 运营商的生存/成功基率：Cruise/Argo/Motional/Embark/TuSimple/Aurora 与 PONY 的可比性（牌照、双城
+    UE 打平、伙伴承诺是否构成差异）
+  rationale: 05 反方按 1/8 基率给出 E[V] $2.07；需判断能否直接套用，否则尾部概率无锚
+  source: critic_weak_k
+  related:
+  - W6
+  priority: P1
+  status: open
+  suggested_at: '2026-12-16T04:14:49.509287+00:00'
+- question: 买入框价格触发与 kill 条件的相关性：历史上该类标的跌到框内时，有多大比例同时伴随 kill 类事件？是否需要把「价格≤框且无 kill」改成基于现金跑道/融资窗口的执行规则
+  rationale: 05 第二轮多头反方：价格触发建仓只在出事世界成交，case 6.1 只有提醒、没有机制
+  source: critic_weak_k
+  related:
+  - K3
+  priority: P1
+  status: open
+  suggested_at: '2026-12-16T07:12:05.781325+00:00'
 monitoring:
   enabled: false
   cadence: daily
 critic:
-  verdict: request-rewrite
-  summary: 修正口径（烧钱$26.8M/月、NTM $433M、熊市现金0.85折）后模型A年化+3.0%跌破4%现金线；W6 2.5x无锚；k8中点笔误、kill拦不住低价融资路径→重写case/kit、升thesis_v2转观望
-  at: '2026-11-25T01:38:42.881097+00:00'
-  thesis_version: 1
-  next_stage: 04-synthesizing
+  verdict: request-more
+  summary: v4 方向稳健（不持有，参数扰动下中位E[V]低于现价）但量级偏重：现金构成描述有事实错误（受限现金仅$3.7M，理财约$796M），修正折扣后E[V]$2.52/年化-6.0%；W7现金可兑现性、W3车费纯度、W6倍数外部锚仍单线承重，需20-F与一手披露
+  at: '2026-12-16T07:12:05.749917+00:00'
+  thesis_version: 4
+  next_stage: 02-gather-materials
 decomposition:
   current_version: 1
   last_updated: '2026-11-25T01:29:58.140058+00:00'
@@ -367,8 +444,8 @@ decomposition:
     changelog: 加命门4收入质量(凭mat-7bc1f8车费≤$10.6M、mat-340a13产品收入>分部)；改写命门2(v0"EV≈0期权白送"被证伪,现价EV$295M隐含49%CAGR)；命门1降至低并升为杠杆第一；删v0"招股书$45/日、每100辆$4000万"(查无此据,出自mat-4b8cad媒体稿)；primer目标+2(车辆层vs公司级打平、财报三噪声)、v0第11条坍缩入争议节；对照全历史无震荡；待05
       critic定稿
 thesis:
-  current_version: 2
-  last_updated: '2026-11-25T01:44:38.608343+00:00'
+  current_version: 4
+  last_updated: '2026-12-16T11:30:00.000000+00:00'
   history:
   - version: 0
     stage_set_at: 01-roadmap-pending
@@ -385,6 +462,15 @@ thesis:
     stage_set_at: 04-post-synthesis
     set_at: '2026-11-25T01:44:38.608502+00:00'
     summary: 观望0%：经营在进步但长期增速定价公允（隐含CAGR 49% vs 我46%）；唯一预期差W6倍数翻倍无锚，修正口径后即使兑现年化仅+3.0%<4%现金线；≤$3.28且无kill才建0.5%首仓
+  - version: 3
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-12-16T11:30:00.000000+00:00'
+    summary: 试探0.5%：价格$3.33→$2.77，EV降至$51.5M、扣摩尔线程后为负；隐含CAGR 37% vs 我46%（预期差翻正）； 守4%线只需0.93x
+      NTM EV/S，倍数不再承重；E[V]$3.36、年化+13.7%；k3/k8放宽并披露新旧版，新增k10
+  - version: 4
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-12-16T13:00:00.000000+00:00'
+    summary: 不持有0%：05反方后加入系统现金折扣、实测烧钱率、毛利口径倍数(基准1.8x≈9.5x EV/GP)、尾部概率15%；E[V]$2.44、年化-8.0%；翻转主要由倍数与尾部概率两个主观参数驱动，合理区间$2.1-3.1；买入框下移至≤$2.30
 stage_history:
 - stage: 01-roadmap-pending
   entered_at: '2026-11-24T14:19:43.119458+00:00'
@@ -431,6 +517,14 @@ stage_history:
     empty_pending_decision: 0
 - stage: 05-critic-review
   entered_at: '2026-11-25T01:44:52.123593+00:00'
+  exited_at: '2026-12-16T07:04:12.313989+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 04-post-synthesis
+  entered_at: '2026-12-16T07:04:12.313989+00:00'
   exited_at: null
   gap_snapshot:
     uncovered_ks: []

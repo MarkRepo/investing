@@ -1,0 +1,76 @@
+# roadmap.yaml — 研究路线图 (workflow 01)
+slug: cn-tencent-00700
+created: 2026-12-01
+primer_scope: "三大分部商业模式与微信流量中枢；游戏递延确认与版号；广告=曝光×eCPM 与视频号 ad load；Non-IFRS 调节与'剔除新AI产品'口径；会计 capex/现金 capex/算力预付款三口径；训练 vs 推理算力与美国管制层级；投资组合与控股公司折价；1260H/NS-CMIC/COINS 法律效力；港股定价结构（南向/外资/回购/Prosus）；字节/阿里竞争机理"
+learning_track:
+  l3_debates:
+    - question: "AI 投入是'可复用工厂'还是'入场费/竞争税'？WorkBuddy 年化 US$5 亿 vs 单季净拖累 152 亿元，收入增速能否在 2027 年跑赢拖累增速？百度'AI 占一半收入却无重估'会不会是腾讯的剧本？"
+      source_hint: "Q3 电话会（mat-565cb9）、瑞银/中信建投 AI 测算、百度镜鉴（mat-c1e669）"
+    - question: "资本强度是否永久上移？2028 年 capex 回到 ~1,000 亿以下（FCF 1,500 亿+、回购恢复），还是稳定在 2,000 亿+（倍数永久下移到'云厂商式'）？"
+      source_hint: "管理层'2028 起下降'口径、长约与预付款、Meta 2022-23 / Alphabet-MSFT 2024-26 capex 周期"
+    - question: "核心盘（剔除 AI +8%）能否在 2027 年保持高个位数？海外游戏 −9%、营销服务毛利率 −5pct、抖音时长份额超微信，是裂缝还是噪音？"
+      source_hint: "分部序列（年报/中报/Q3）、QuestMobile 时长、游戏管线与版号"
+    - question: "10.2x TTM（2018 以来最低，低于 2022-10 的 14.7x）是错杀，还是对'资本密集化 + 地缘可投资性受损'的合理重估？市场共识（8 家下调后 HK$470-700）是否滞后于股价？"
+      source_hint: "自算 PE 带（mat-c26ca9）、卖方目标价、2022 镜鉴（mat-d571ec）"
+    - question: "回购削减 + 南向持股创新高（12.04%）+ Prosus 仍在卖：边际定价者从'公司自己'换成'南向'，是底部换手还是承接力衰竭？1260H→NS-CMIC 会不会把外资变成强制卖家？"
+      source_hint: "南向数据（mat-371b30 等）、COINS Act 时间表（mat-cf2568 等）"
+  l4_hunting:
+    - question: "2026Q4/2027Q1 新 AI 产品净拖累是否 ≤150 亿/季且不再扩大；WorkBuddy 年化是否在 2027H1 前过 US$10 亿"
+      addresses: [K1]
+      search_keywords: [腾讯 AI 拖累 四季度, WorkBuddy 年化收入, 腾讯 新AI产品 亏损]
+      source_hint: "2027-03 年报会 / 2027-05 Q1 业绩；卖方前瞻"
+    - question: "现金 capex 是否 ≤700 亿/季、含预付款 FCF 是否转正；2027 capex 指引是否 >3,000 亿"
+      addresses: [K2]
+      search_keywords: [腾讯 资本开支 2027 指引, 腾讯 自由现金流 转正, 腾讯 算力预付款]
+      source_hint: "季报现金流量表、电话会"
+    - question: "营销服务 ≥15% / 本土游戏 ≥5% 能否延续到 2027H1；12 月《异人之下》《隐秘的前线》表现"
+      addresses: [K3]
+      search_keywords: [腾讯 营销服务 增速, 异人之下 流水, 视频号 广告 加载率]
+      source_hint: "季报、七麦/点点数据、卖方月度跟踪"
+    - question: "2027 回购+股息合计能否 ≥ HK$1,000 亿；南向持股比例是否继续上升"
+      addresses: [K4]
+      search_keywords: [腾讯 回购 2027 计划, 腾讯 股息 2026年度, 南向资金 腾讯 持股比例]
+      source_hint: "2027-03 年报会；HKEX 披露易 CCASS"
+    - question: "财政部 NS-CMIC 是否纳入腾讯；COINS 实施细则（2027-03 前）是否覆盖 1260H 实体"
+      addresses: [K5]
+      search_keywords: [腾讯 NS-CMIC, COINS Act 实施细则, 1260H 腾讯 投资禁令]
+      source_hint: "Treasury/OFAC 公告、律所 client alert"
+    - question: "一致预期 2027E Non-IFRS 净利是否下修到 < 2,300 亿；股价相对买入线位置"
+      addresses: [K6]
+      search_keywords: [腾讯 一致预期 2027, 腾讯 目标价 下调, 腾讯 盈利预测 下修]
+      source_hint: "aastocks/格隆汇大行汇总"
+    - question: "小微 2027 春节前全量开放与 DAU 是否破 1 亿；字节/阿里 AI 助手是否在交易场景抢走小程序流量"
+      addresses: [K7]
+      search_keywords: [微信 小微 全量, 小微 日活, 千问 豆包 外卖 下单]
+      source_hint: "微信公开课、QuestMobile、电话会"
+material_priority:
+  tier1:
+    - {title: "腾讯 2025 年报 + 2026 中报", type: annual-report, ticker: HKEX_00700, source: HKEXnews, why: "已收(mat-0ffd24/mat-8c4136)；分部、PP&E、预付款、投资组合、回购", addresses: [K1, K2, K4]}
+    - {title: "2026Q3 业绩公告全文 + 电话会纪要", type: sell-side-note, source: "tencent.com / investing.com", why: "已收(mat-e1c761/mat-565cb9)；AI 拖累、capex 口径、WorkBuddy/小微", addresses: [K1, K2, K7]}
+    - {title: "Q3 后卖方一致预期与目标价汇总", type: sell-side-note, source: "aastocks/格隆汇/大行报道", why: "已收(mat-b5a2c7/e5b50f/46e9b9/53a172/3d7380 等)；环④ EV 输入", addresses: [K6]}
+    - {title: "新 AI 产品净拖累序列 + 2027 AI 投入预测", type: sell-side-note, source: "瑞银/摩根大通/中信建投", why: "已收(mat-b0d53a/ece2ca/f12e6e/ff768a)；命门 1", addresses: [K1]}
+    - {title: "Non-IFRS TTM PE 带 2018-2026（自算）", type: data, source: "yfinance + 年报", why: "已收(mat-c26ca9)；环② 分位，当前 10.2x 史低", addresses: [K6]}
+  tier2:
+    - {title: "资本配置史 2022-2026（回购/股息/capex/实物分派）", type: annual-report, ticker: HKEX_00700, source: "年报+公告", why: "已收(mat-376811/219fec/e6bed8)；mgmt-capital-alloc", addresses: [K4]}
+    - {title: "本土/国际游戏管线与版号", type: industry-research, source: "媒体/卖方", why: "已收(mat-7d3e22/3e62b0/698d5c/8812f8)", addresses: [K3]}
+    - {title: "视频号 ad load / eCPM / 营销服务毛利率拆解", type: sell-side-note, source: "卖方/虎嗅", why: "已收(mat-1da41f 等)", addresses: [K3]}
+    - {title: "1260H / NS-CMIC / COINS 法律文本与时间表", type: policy, source: "WilmerHale/Gunderson/众议院/腾讯公告", why: "已收(mat-cf2568/b5c3c5/68b8fd 等)", addresses: [K5]}
+    - {title: "美国 11-16 算力新规与国产芯片", type: policy, source: "电话会/媒体", why: "已收(mat-be4b42/747143)", addresses: [K1, K2]}
+    - {title: "南向存量持股比例与流向、Prosus 减持", type: data, source: "数据宝/大华继显", why: "已收(mat-371b30/dd7db1/45116a/ef1940)；12.04% 创新高", addresses: [K4]}
+  tier3:
+    - {title: "镜鉴：Meta 2022 capex 恐慌→2023 效率年", type: industry-research, source: web, why: "已收(mat-3b1a22)；historical-mirror", addresses: [K2, K6]}
+    - {title: "镜鉴：腾讯 2018 版号暂停 / 2022 大底", type: industry-research, source: web, why: "已收(mat-d571ec/a773d4/ac0c45)；historical-mirror", addresses: [K6, K4]}
+    - {title: "镜鉴：百度 AI 十年未重估", type: industry-research, source: web, why: "已收(mat-c1e669)；命门 1 入场费分支", addresses: [K1, K2]}
+    - {title: "投资组合构成与 SOTP 折价", type: data, source: "中报/卖方", why: "已收(mat-371a3f/ff768a)；04 须以中报原文核", addresses: [K6]}
+    - {title: "小微/AI 助手竞争（字节/阿里交易场景）", type: industry-research, source: "媒体/中信建投", why: "已收(mat-98ce3c/bff9ca)", addresses: [K7]}
+key_risks_to_monitor:
+  - "2027-03 年报会：2027 capex、AI 投入、回购/股息指引"
+  - "Treasury COINS 实施细则（法定 450 天内，约 2027-03）与 NS-CMIC 评估（2027-12 前）"
+  - "季度 AI 拖累 >200 亿或 capex 指引上调"
+  - "一致预期 2027E 下修到 <2,300 亿"
+  - "南向转为持续净卖出 / Prosus 加速减持"
+  - "HKDCNY 汇率（人民币升值抬高港元价值；贬值反之）"
+analogies_to_study:
+  - {case: "Meta 2022-2023", logic: "元宇宙 capex 恐慌 → 股价 −77% → 效率年削 capex+首次分红+500 亿回购 → 7 倍反弹", limit: "Meta 核心广告从未失速、无地缘可投资性折价；腾讯 AI 是'不能不投'的防御战而非 CEO 个人押注"}
+  - {case: "腾讯 2021-2022", logic: "监管+版号暂停+Prosus 减持+外资撤离+利润首降 → 198.6 港元 / 14.7x TTM → 2023 修复", limit: "当时是政策冲击可逆；2026 是资本强度结构性上移，可逆性取决于 2028 capex"}
+  - {case: "百度 AI 十年", logic: "AI 先发、占收入一半，但传统业务萎缩、FCF 负、市值≈广义现金，无重估（'竞争税'）", limit: "百度无现金牛养 AI；腾讯核心盘剔除 AI 仍 +8%、利润率 40%"}

@@ -1,0 +1,127 @@
+# roadmap.yaml — 研究路线图 (由 workflow 01 生成)
+slug: cn-cxmt-688825
+variant: opus5.5
+created: '2026-12-01'
+thesis_version: 0
+primer_scope: "DRAM 是什么（vs NAND/HBM）、晶圆→制程→bit 成本经济学、HBM 吃晶圆机理、DRAM 周期机理（capex→3-4季设备交期→位元供给→价格）、价格可观测信号、长鑫历史（奇梦达→合肥模式→巨亏→日赚5亿）、股权与子公司结构（净利 vs 归母）、出口管制三层、科创板解禁机制、国产替代需求 vs 全球周期需求"
+learning_track:
+  l3_debates:
+    - question: "这轮 DRAM 是'AI 结构性抬升中枢'还是'又一个更高的周期顶'？TrendForce 基准 2028 转跌 vs 美光称 2028 比 2027 更紧——谁的供给假设更可信？"
+      source_hint: "TrendForce 2026-11 报告、美光 FQ4 FY26 电话会、花旗 2027 供需模型"
+    - question: "卖方 2027-28 毛利率 89%、2029-30 EBIT 率 68-74% 的'正常化'假设，相对存储历史峰值 60%、中周期 35-45%，是否把峰值当常态？"
+      source_hint: "瑞银/西南/太平洋/华创/野村模型；美光/海力士历史毛利率序列"
+    - question: "国产替代需求在下行周期是缓冲还是放大器？中国 CSP 已开始削减服务器 DRAM 采购，而这正是长鑫主场"
+      source_hint: "TrendForce RP261120IT、字节/腾讯长协条款、传音采购占比"
+    - question: "长鑫 A 股 PB 10.5x vs 海力士/三星 P/B<1、美光 5.4x TBV：'国产唯一'溢价在周期下行时能否保持？中芯国际 A/H 溢价是否可作类比？"
+      source_hint: "peer 估值（高盛 11-11 报告）、中芯 A/H 溢价史"
+    - question: "少数股东 38.8% 与子公司增资：上市公司股东实际拿到多少利润？增资对价如何定、是否稀释？"
+      source_hint: "招股书股权结构章节、三季报附注、子公司增资公告"
+  l4_hunting:
+    - question: "常规 DRAM 合约价环比何时转负？1Q27 +3-8% 后 2Q27 是否 ≤0？现货 DDR5 16Gb 是否持续走平转跌？"
+      addresses: [K1]
+      search_keywords: [DRAM合约价 2027年二季度, DDR5现货价 下跌, TrendForce 2028 DRAM 转跌]
+      source_hint: "TrendForce 月度/季度价格、DRAMeXchange 周报"
+    - question: "长鑫 4Q26/1Q27 毛利率与营收环比能否守住（≥88%、≥+10%）？每片晶圆收入与单位成本走势？"
+      addresses: [K2]
+      search_keywords: [长鑫科技 毛利率 四季度, 长鑫 单位成本 晶圆, 长鑫 年报 2026 预告]
+      source_hint: "三季报、业绩说明会、2026 年报预告（2027-01）"
+    - question: "长鑫对长鑫新桥/长鑫集电的权益比例与增资进度，少数股东损益占比能否降到 25% 以下？"
+      addresses: [K3]
+      search_keywords: [长鑫集电 增资, 长鑫新桥 持股比例, 长鑫科技 少数股东损益]
+      source_hint: "招股书、三季报、增资公告"
+    - question: "美国是否在 2026-12 NDAA/听证会窗口把长鑫列入实体清单或扩大设备/维护限制？"
+      addresses: [K4]
+      search_keywords: [长鑫 实体清单, CXMT entity list, 荷兰 光刻机 维护 中国 存储]
+      source_hint: "BIS 联邦公报、CNBC/Reuters、国会 NDAA 文本"
+    - question: "三大厂 + 长鑫 2027 位元供给增速与 2027-07-27 解禁前减持预披露，供给与筹码双重冲击多大？"
+      addresses: [K5]
+      search_keywords: [2027 DRAM 位元供给增速, 三星 海力士 2027 资本开支, 长鑫科技 解禁 减持]
+      source_hint: "三星/海力士 3Q26 电话会、上市公告书"
+    - question: "共识目标均价 68.5 元背后的 2027E 归母分布与倍数假设；是否已有下修？现价对应的隐含正常化利润是多少？"
+      addresses: [K6]
+      search_keywords: [长鑫科技 目标价 下调, 长鑫科技 盈利预测 2027, 长鑫科技 深度报告]
+      source_hint: "东财研报中心、券商深度 PDF"
+material_priority:
+  tier1:
+    - title: "长鑫科技招股说明书（注册稿）2026-07"
+      type: prospectus
+      ticker: SSE_688825
+      source: cninfo（已入库）
+      why: "产能/产品/客户/成本/股权结构的唯一一手来源；ring biz-moat-unit-econ + mgmt-capital-alloc"
+      addresses: [K2, K3]
+      status: done
+    - title: "长鑫科技 2026 Q3 季报 + 2026 半年报"
+      type: quarterly-report
+      ticker: SSE_688825
+      source: cninfo（已入库）
+      why: "少数股东、毛利率、现金流；ring financial-arc"
+      addresses: [K2, K3]
+      status: done
+    - title: "卖方深度：西南证券首覆（31页 PDF）+ 瑞银/太平洋/群益/野村/美银/高盛 TP"
+      type: sell-side-note
+      source: dfcfw PDF + 媒体转述（已入库 mat-fb8554/mat-104209）
+      why: "ring consensus：反推共识毛利率与倍数假设"
+      addresses: [K6]
+      status: done
+    - title: "TrendForce 2027Q1 价格预测 + 2028 转跌基准情景 + 中国 CSP 削减采购"
+      type: industry-research
+      source: kitguru/techpowerup 转述 + 美光 topic 复用 RP261120IT
+      why: "K1 价格拐点的核心观测"
+      addresses: [K1]
+      status: done
+    - title: "历史镜鉴：美光 2018→19 / 2022→23 下行、尔必达 2012 破产"
+      type: industry-research
+      source: 美光 topic 复用 mat-f3679c/mat-bc352c + 尔必达复盘
+      why: "ring historical-mirror：周期顶低 PE 陷阱、股价领先利润见底"
+      addresses: [K1, K6]
+  tier2:
+    - title: "中国 CSP 服务器 DRAM 采购动向 + 长鑫国内长协（字节 70 亿美元/腾讯 200 亿元）条款"
+      type: industry-research
+      source: web
+      why: "国产主场需求在下行期的韧性（L3-3）"
+      addresses: [K1, K2]
+    - title: "长鑫子公司（长鑫新桥/长鑫集电）增资与权益比例"
+      type: data
+      source: 招股书/公告/媒体
+      why: "归母口径 K3"
+      addresses: [K3]
+    - title: "三星/SK海力士 3Q26 财报电话会：DRAM 位出货、2027 capex 与扩产节奏"
+      type: industry-research
+      source: web
+      why: "K5 供给侧"
+      addresses: [K5]
+    - title: "美国出口管制最新（Cotton 信、1260H 诉讼、BIS 动作）全文"
+      type: policy
+      source: Export Compliance Daily / CNBC
+      why: "K4"
+      addresses: [K4]
+  tier3:
+    - title: "长鑫 vs 三大厂制程/成本差距（美光称领先至少 2 个节点；4F² 第六代）"
+      type: industry-research
+      source: web
+      why: "命门2 相对成本位"
+      addresses: [K2, K4]
+    - title: "长鑫 HBM3/HBM3E 量产与良率（20-30%）全文"
+      type: industry-research
+      source: web
+      why: "bull 期权 + 管制敏感"
+      addresses: [K4, K2]
+key_risks_to_monitor:
+  - "TrendForce 季度合约价环比转负（K1）"
+  - "长鑫季度毛利率 <80%（K2）"
+  - "BIS 实体清单公告（K4）"
+  - "2027-07-27 解禁前减持预披露（K5）"
+  - "卖方一致预期下修（K6）"
+analogies_to_study:
+  - name: "美光 2018→2019（美国存储，周期顶）"
+    logic: "利润创新高、价格斜率转负、前瞻 PE 4.5x 时见顶，股价 −57%，领先利润谷底约 3 个季度"
+    limits: "无 AI 结构性需求；无国产替代溢价；美股无解禁供给"
+  - name: "美光/海力士 2022→2023（全球存储，周期顶）"
+    logic: "需求端（PC/手机）库存上升先于价格转负；毛利率 45%→负"
+    limits: "本轮服务器需求占比更高，HBM 挤占供给"
+  - name: "尔必达 2012（日本 DRAM，产能扩张后的下行破产）"
+    logic: "政府扶持 + 逆周期大扩产，下行中现金流断裂"
+    limits: "长鑫现金 2500 亿+、负债率 36%，生存风险远低；类比的是'国家队扶持不等于股东回报'"
+  - name: "中芯国际 A 股科创板上市后（2020-07 → 之后）"
+    logic: "'国产唯一'稀缺溢价 + 小流通盘，上市首月高点后长期回落，A/H 溢价持续但绝对估值回撤"
+    limits: "代工是成长型、非强周期；无利润峰值问题"

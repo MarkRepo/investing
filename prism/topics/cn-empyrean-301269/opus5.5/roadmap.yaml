@@ -1,0 +1,113 @@
+# roadmap.yaml — 研究路线图 (workflow 01)
+slug: cn-empyrean-301269
+variant: opus5.5
+created: 2026-12-01
+primer_scope: "EDA 在芯片设计流程中的位置（前端/后端/模拟定制/制造/封装）；点工具 vs 全流程；EDA 与代工 PDK 协同；license/维护/服务商业模式；全球三巨头与中国市场规模、国产份额；美国 EDA 管制沿革；补助会计（增值税即征即退）"
+learning_track:
+  l3_debates:
+    - question: "2025 年营收只增长 8% 是'个别客户'造成的一次性缺口，还是国产 EDA 的天花板（客户只用国产工具做非关键环节）？"
+      source_hint: "2025 年报前五大客户占比变化；业绩说明会；卖方点评"
+    - question: "40x PS 是战略资产的合理定价（政策+国资+稀缺），还是中望软件式的 IPO 溢价残留、终将向 15-20x 收敛？"
+      source_hint: "上市以来 PS 区间；中望/金山/概伦估值路径；SNPS/CDNS 成长期倍数"
+    - question: "研发费用率 60%+ 是主动选择（规模效应终会显现），还是国产 EDA 的结构性成本（每补一个全流程环节都要新增大团队/并购亏损标的）？"
+      source_hint: "研发人员数/人均薪酬；股份支付摊销计划；奇捷/新禹思亏损"
+    - question: "多笔小并购+平台整合（奇捷、新禹思、芯行纪）能否真正拼出可用的数字全流程，还是生态碎片化、整合失败（芯和终止已是一例）？"
+      source_hint: "新禹思治理/持股结构；奇捷业绩；合见工软竞争"
+    - question: "华为'韬 EDA'与合见工软是盟友还是数字 EDA 的直接竞争者？会不会把华大九天挤在模拟/FPD 的小池子里？"
+      source_hint: "华为 EDA 布局报道；合见工软融资/产品"
+  l4_hunting:
+    - question: "2026 全年营收能否 ≥16.5 亿（+25%）且 2027Q1 增速仍 ≥25%？Q4 在手订单/合同负债是否支撑？"
+      addresses: [K1]
+      search_keywords: [华大九天 在手订单, 华大九天 2026 营收预告, 华大九天 合同负债]
+      source_hint: "2026 年报（2027-04）/ 业绩预告（2027-01）；季度合同负债"
+    - question: "扣非能否在 2026 年转正，研发费用率是否开始下行？股份支付摊销何时退坡？"
+      addresses: [K2]
+      search_keywords: [华大九天 扣非净利润, 华大九天 股份支付, 华大九天 研发费用率]
+      source_hint: "2025 年报股权激励章节；三季报"
+    - question: "数字类 EDA 收入能否单独可计量并高速增长？头部设计公司是否签约数字全流程？"
+      addresses: [K3]
+      search_keywords: [华大九天 数字EDA 收入, 新禹思 客户, 华大九天 布局布线]
+      source_hint: "年报产品线拆分；新禹思/奇捷报道"
+    - question: "卖方一致预期与目标价是否低估/高估？可比 PS 中枢在哪？"
+      addresses: [K4]
+      search_keywords: [华大九天 目标价, 国产EDA 估值, 中望软件 估值 回落]
+      source_hint: "券商研报摘要；可比公司估值快照"
+    - question: "美国是否在 2026-27 再度收紧/放松对华 EDA 出口？大基金/九创汇新减持节奏？"
+      addresses: [K5]
+      search_keywords: [EDA 出口管制 中国, 华大九天 减持, 大基金 减持 华大九天]
+      source_hint: "BIS；公司公告"
+material_priority:
+  tier1:
+    - title: "华大九天 2025 年报 + 2026 半年报 + 2026 三季报"
+      type: annual-report
+      ticker: SZSE_301269
+      source: cninfo（已下载 mat-8d6abc / mat-7890bb / mat-95e96e）
+      why: "分产品线、客户集中度、研发人员、补助、股份支付 — K1/K2"
+      addresses: [K1, K2]
+    - title: "卖方一致预期与目标价（中邮/国海/国泰海通等）"
+      type: sell-side-note
+      source: 已入库摘要 + investing 汇总
+      why: "环④ EV 锚 — K4"
+      addresses: [K4]
+    - title: "并购与资本配置史（芯和终止、奇捷、新禹思、芯行纪、增减持）"
+      type: data
+      source: cninfo 临时公告（已下载 10 份）
+      why: "mgmt-capital-alloc — K3/K5"
+      addresses: [K3, K5]
+    - title: "2025 年营收放缓的'个别客户'身份与影响金额"
+      type: data
+      source: 年报前五大客户 / 业绩说明会 / 媒体
+      why: "命门1 — K1"
+      addresses: [K1]
+    - title: "EDA 可比估值快照（概伦/广立微/SNPS/CDNS）"
+      type: data
+      source: market_data（已落盘）
+      why: "环② 定价锚 — K4"
+      addresses: [K4]
+  tier2:
+    - title: "2026-05 业绩说明会记录"
+      type: data
+      source: 已入库
+      why: "在手订单 8.45 亿、境外 +127%、数字覆盖 80%"
+      addresses: [K1, K3]
+    - title: "数字 EDA 竞争格局：合见工软、芯和 IPO、华为韬 EDA"
+      type: industry-research
+      source: web
+      why: "命门1/K3 — 数字全流程被挤压风险"
+      addresses: [K3]
+    - title: "股权激励/股份支付摊销计划"
+      type: data
+      source: 股权激励草案公告 / 年报
+      why: "K2 — 剔除股份支付后利润口径"
+      addresses: [K2]
+    - title: "中国 EDA 市场规模与国产份额"
+      type: industry-research
+      source: 已入库（CSIA 184.9 亿预测）
+      why: "K1 渗透率天花板"
+      addresses: [K1]
+  tier3:
+    - title: "historical-mirror：中望软件 2021 IPO 后估值回落、华大九天 2022-24 PS 压缩、信创软件 2021 泡沫"
+      type: industry-research
+      source: web 复盘
+      why: "环⑤ 镜鉴 — K4"
+      addresses: [K4]
+    - title: "美国对华 EDA 管制 2026 动态"
+      type: policy
+      source: 已入库
+      why: "K5"
+      addresses: [K5]
+key_risks_to_monitor:
+  - "大基金 2026-10-20 至 2027-01-19 减持窗口"
+  - "2027-01 业绩预告 / 2027-04 年报"
+  - "美国 BIS EDA 相关规则"
+  - "新禹思/奇捷整合进展"
+analogies_to_study:
+  - name: "中望软件（688083）2021 年科创板上市后估值回落"
+    logic: "同为国产工业设计软件龙头、国产替代叙事、上市时 PS 极高"
+    limit: "CAD 门槛低于 EDA；中望面向海外中小客户，受政策保护程度不同"
+  - name: "华大九天 2022-24 年 PS 70x → 35x"
+    logic: "自身历史：叙事不变下估值如何收敛"
+    limit: "期间经历过美国管制催化"
+  - name: "Synopsys/Cadence 1990 年代成长期"
+    logic: "EDA 从点工具走向全流程并购整合时的估值与利润率路径"
+    limit: "美国市场、全球客户，无政策溢价"

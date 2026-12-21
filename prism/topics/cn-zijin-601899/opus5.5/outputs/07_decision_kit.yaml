@@ -1,0 +1,172 @@
+slug: cn-zijin-601899
+variant: opus5.5
+topic_type: company
+display_name: 紫金矿业 (Zijin Mining, SSE 601899 / HKEX 02899)
+ticker: SSE_601899
+generated: '2026-12-01T16:52:44+08:00'
+data_freshness: '2026-11-30'
+buy_box:
+  strong_buy_max: 21.3
+  accumulate_min: 21.3
+  accumulate_max: 23.75
+  hold_min: 23.75
+  hold_max: 25.0
+  current_price: 24.9
+  price_as_of: '2026-11-30'
+  current_zone: hold
+  # 参考价 5 日均（2026-11-24~30）COMEX 金 $3,611 / 铜 $12,037；联动：所有价位 += 0.43×(金−3611)/100 + 1.40×(铜−12037)/1000（5 日均）
+  # 现价 ¥24.90 ≈ 零回报线 ¥24.8；成交条件：无 K2-K5 事件 + 前瞻 PE≥9x + 20 日内框下移<¥1.5 + 分两笔间隔≥1 季
+position_framework:
+  position_tier: null
+  sizing_rationale: 当前观望(0仓)。远期居中、退出锚=同业前瞻PE中位9.65x、扣赤峰归母漏损后 EV ¥24.8、年化−0.4%<4%；现价≈零回报线。进框(联动后≤¥23.75)按试探档，分两笔间隔≥1季，20日内框下移≥¥1.5则冻结20日；升标准档=2027H1连续两月金≥$3,500且铜≥$11,000 + 2027Q1实际产量金≥27t/铜≥28.5万t + 固定锚重算≥4%
+  initial_max_pct: null
+  full_max_pct: 6
+  add_ladder_prices:
+  - 21.3
+  max_cluster_pct: 12
+valuation_models:
+- name: forward_centered_macro_paths_peer_pe
+  label: 远期居中五条宏观路径 × 2028E EPS × 同业前瞻 PE 中位数 9.65x（固定）+ 13 个月分红，扣赤峰归母漏损（2027 年底）；牛/基/衰退-鹰派/深熊
+  bull_fair_value:
+  - 34.6
+  - 34.6
+  base_fair_value:
+  - 25.0
+  - 25.0
+  bear_fair_value:
+  - 12.4
+  - 20.1
+- name: sotp_zgi_market_plus_rest
+  label: SOTP：紫金黄金国际 85% 按港股市值(HKD→CNY 0.857) + 剩余业务 8.9x 2027E（修复至 10-12x 的期权 ¥27.0-30.7 不入基准）
+  bull_fair_value:
+  - 31.5
+  - 31.5
+  base_fair_value:
+  - 25.0
+  - 25.0
+  bear_fair_value:
+  - 17.2
+  - 17.2
+- name: pb_roe_normalized
+  label: P/B-ROE（贯穿周期正常化 ROE 12/15/20/27%；股权成本 9%、g 3%；2027 年底 BVPS 9.4/9.6/10.1/10.6）
+  bull_fair_value:
+  - 42.4
+  - 42.4
+  base_fair_value:
+  - 28.6
+  - 28.6
+  bear_fair_value:
+  - 14.1
+  - 19.2
+kill_criteria:
+- id: k1_gold_regime
+  description: COMEX 金连续 2 个月月均 < $3,000 且美联储 2026-12 至 2027-03 累计加息 ≥50bp → 未建仓：冻结买入、按当时期货曲线重算；已建仓：封加仓阶梯，按触发价重算零回报线（股价高于零回报线则退出）
+  status: pending
+  check_at: 2027-03
+- id: k2_volume_guidance
+  description: 2027-03 年报给出 2027 指引金 <105 吨或铜 <112 万吨，或下调 2028 规划 → 下调增长系数重算；未建仓转回避，已建仓按新零回报线执行
+  status: pending
+  check_at: 2027-03
+- id: k3_unit_cost
+  description: 任一季度矿产金综合单位销售成本（控股口径、金锭+金精矿按销量加权）>340 元/克，或矿产铜综合 >3.2 万元/吨（2026Q3 约 313 / 2.9 万）
+  status: pending
+  check_at: 2027-04
+- id: k4_capital_discipline
+  description: 2027 年内新公告单笔 >200 亿元的收购且以股权或可转债融资，或 2026 年度分红率 <35% → 基准倍数减 1x
+  status: pending
+  check_at: 2027-03
+- id: k5_geopolitics
+  description: 塞尔维亚正式暂停 Bor/Jama/JM 扩建，或任一国权益金上调 ≥5pct 且影响 ≥5% 金或铜产量 → 单独计地缘折价
+  status: pending
+  check_at: 2027-06
+- id: k6_multiple_compression
+  description: 按本模型当时金铜价算的 2027E，A 股前瞻 PE 连续 1 季 <9x → 封加仓阶梯；连续 2 季 → 退出锚 9.65x 下调为 9.0x 重算框与零回报线（4% 线约 −¥1.5；禁用当时倍数重算，防循环）
+  status: pending
+  check_at: 2027-03
+signposts:
+- date: '2026-12-11'
+  event: 联合黄金 9.2% 参股锁定期结束
+  bull_signal: 不追加或低价增持
+  bear_signal: 重启高价全面收购
+  triggered: null
+- date: 2026-12
+  event: FOMC 议息
+  bull_signal: 暂停加息、点阵图下移
+  bear_signal: 再加息 ≥25bp、点阵图上移
+  triggered: null
+- date: 2027-01
+  event: 2026 年业绩预告 + 全年产量
+  bull_signal: 矿产金 ≥95 吨（含赤峰）、Q4 扣非环比持平
+  bear_signal: Q4 扣非环比再降 >10%
+  triggered: null
+- date: 2027-02
+  event: WGC 2026Q4 黄金需求趋势
+  bull_signal: 央行购金同比不降、ETF 续流入
+  bear_signal: 央行购金同比降 >20%、ETF 流出
+  triggered: null
+- date: 2027-03
+  event: 2026 年报 + 2027 产量指引；卡莫阿新 LOM
+  bull_signal: 2027 指引金 ≥110 吨、铜 ≥118 万吨；分红率 ≥35%
+  bear_signal: 金 <105 吨或铜 <112 万吨；下调 2028 规划
+  triggered: null
+- date: 2027-04
+  event: 2027Q1 季报单位成本
+  bull_signal: 矿产金综合成本 ≤320 元/克
+  bear_signal: 矿产金综合成本 >340 元/克
+  triggered: null
+- date: 2027-06
+  event: 塞尔维亚扩建审批 / 刚果金精矿禁令豁免期到期
+  bull_signal: 扩建继续、豁免延续
+  bear_signal: 扩建正式暂停
+  triggered: null
+- date: 每季
+  event: 本模型口径 A 股前瞻 PE（K6）
+  bull_signal: ≥10x
+  bear_signal: <9x
+  triggered: null
+cluster_tags:
+- gold-miners
+- copper
+- cn-resources
+- cyclical-commodity
+chain_links:
+  rings_present:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  r4_anchors_r2: true
+  r6_takes_r4_ev: true
+  r5_has_kill_signpost: true
+honest_gaps:
+- ring: 2
+  kind: training-estimate
+  note: 赤峰黄金年产约 15t 金为训练估计（未取一手），归母按 75%×25.85% 扣漏损；基准路径影响约 25 亿/年化约 4pct
+- ring: 2
+  kind: training-estimate
+  note: 退出锚=6 家同业前瞻 PE 截面中位 9.65x（同业亦在周期高位）；A 股今日 10.48x 含约 8% 同业溢价；4% 门槛需 ≥10.14x；前瞻 PE 历史与 A/H 溢价序列缺
+- ring: 1
+  kind: data-missing
+  note: 权益金/资源税在单位成本中的金额未披露，命门 3（成本随价浮动 vs 刚性）无法定量
+- ring: 2
+  kind: training-estimate
+  note: 利润模型系数（0.93 / 0.58 / −60 亿）只用 2025 全年与 2026H1 两点校准；未建逐矿 NAV
+- ring: 2
+  kind: data-missing
+  note: 赤峰黄金并表口径的产量与归母贡献、卡莫阿持股口径换算未取得
+- ring: 4
+  kind: training-estimate
+  note: 情景概率（10/25/45/20）为判断，非市场隐含分布
+- ring: 2
+  kind: data-missing
+  note: LME 远期曲线未取，2027 均价用 3M $12,289 + 小幅升水近似 $12,400；联动用 COMEX 铜前月作代理
+market_implied:
+  metric: implied_exit_forward_pe_at_4pct_hurdle_forward_prices
+  value: 10.14
+my_vs_market_delta:
+  metric: implied_exit_forward_pe_at_4pct_hurdle_forward_prices
+  my_value: 9.65
+  delta: -0.49x（现价要求约 5% 同业溢价才跑赢现金；0% 线需 9.70x ≈ 锚）
+  direction: short

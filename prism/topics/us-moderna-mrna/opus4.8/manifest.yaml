@@ -1,6 +1,6 @@
 slug: us-moderna-mrna
 variant: opus4.8
-updated: '2026-11-09T15:40:28.976743+00:00'
+updated: '2026-12-17T12:46:29.007765+00:00'
 materials:
 - id: mat-f6808b
   filename: 2026-08-25_merck-and-moderna-announce-phase-3-interpath-001.md
@@ -3240,3 +3240,468 @@ materials:
     stale_at: '2026-12-09T15:40:28.819031+00:00'
     expire_at: '2027-02-07T15:40:28.819031+00:00'
     triggered_by: 05-critic
+- id: mat-cf18d6
+  filename: 2026-12-17_moderna-outlines-next-phase-of-growth-at-analyst-d.md
+  source_type: web-search
+  added: '2026-12-17T12:32:12.066061+00:00'
+  processed: true
+  notes: query='Moderna Analyst Day November 12 2026 next phase of growth 4 billion
+    cash costs' | query='Moderna Analyst Day November 12 2026 next phase of growth
+    4 billion cash costs' | 待用户确认
+  mineru_state: not_needed
+  confidence: 0.75
+  search_meta:
+    query: Moderna Analyst Day November 12 2026 next phase of growth 4 billion cash
+      costs
+    url: https://www.morningstar.com/news/accesswire/1250432msn/moderna-outlines-next-phase-of-growth-at-analyst-day
+    domain: morningstar.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-12-17T12:32:50.028881+00:00'
+    stale_at: '2027-01-16T12:32:50.028881+00:00'
+    expire_at: '2027-03-17T12:32:50.028881+00:00'
+    triggered_by: 04-synth
+- id: mat-9600f7
+  filename: 2026-12-17_car-t-in-myeloma-new-challenger-established-leader.md
+  source_type: web-search
+  added: '2026-12-17T12:32:12.464069+00:00'
+  processed: true
+  notes: query='Moderna mRNA-2808 ASH 2026 multiple myeloma ORR 45%'
+  mineru_state: not_needed
+  confidence: 0.9
+  search_meta:
+    query: Moderna mRNA-2808 ASH 2026 multiple myeloma ORR 45%
+    url: https://www.linkedin.com/posts/vladimir-ivo%C5%A1ev-15477646_car-t-in-myeloma-new-challenger-established-activity-7537819333754834944-KBXb
+    domain: linkedin.com
+    domain_tier: whitelist
+    searched_at: '2026-12-17T12:32:12.401247+00:00'
+    stale_at: '2027-01-16T12:32:12.401247+00:00'
+    expire_at: '2027-03-17T12:32:12.401247+00:00'
+    triggered_by: 04-synth
+- id: mat-27f3d0
+  filename: 2026-12-17_moderna-presents-updated-mrna-2808-phase-1-2-data-.md
+  source_type: web-search
+  added: '2026-12-17T12:32:12.652601+00:00'
+  processed: true
+  notes: query='Moderna mRNA-2808 ASH 2026 multiple myeloma ORR 45%'
+  mineru_state: not_needed
+  confidence: 0.9
+  search_meta:
+    query: Moderna mRNA-2808 ASH 2026 multiple myeloma ORR 45%
+    url: https://faqsir.com/news/moderna-presents-updated-phase-12-data-for-mrna-2808-in-relapsedrefractory-multiple-myeloma
+    domain: faqsir.com
+    domain_tier: whitelist
+    searched_at: '2026-12-17T12:32:12.592490+00:00'
+    stale_at: '2027-01-16T12:32:12.592490+00:00'
+    expire_at: '2027-03-17T12:32:12.592490+00:00'
+    triggered_by: 04-synth
+- id: mat-255961
+  filename: 2026-12-17_moderna-presents-updated-phase-1-2-data-for-invest.md
+  source_type: web-search
+  added: '2026-12-17T12:32:12.831783+00:00'
+  processed: true
+  notes: query='Moderna mRNA-2808 ASH 2026 multiple myeloma ORR 45%'
+  mineru_state: not_needed
+  confidence: 0.9
+  search_meta:
+    query: Moderna mRNA-2808 ASH 2026 multiple myeloma ORR 45%
+    url: https://www.nasdaq.com/press-release/moderna-presents-updated-phase-1-2-data-investigational-multiplexed-t-cell-engager
+    domain: nasdaq.com
+    domain_tier: whitelist
+    searched_at: '2026-12-17T12:32:12.771640+00:00'
+    stale_at: '2027-01-16T12:32:12.771640+00:00'
+    expire_at: '2027-03-17T12:32:12.771640+00:00'
+    triggered_by: 04-synth
+- id: mat-db775b
+  filename: 2026-12-17_european-medicines-agency-s-committee-for-medicina.md
+  source_type: web-search
+  added: '2026-12-17T12:32:13.379681+00:00'
+  processed: true
+  notes: query='Moderna mFLUSIVA CHMP positive opinion December 2026 EU flu'
+  mineru_state: not_needed
+  confidence: 0.9
+  search_meta:
+    query: Moderna mFLUSIVA CHMP positive opinion December 2026 EU flu
+    url: https://firstwordpharma.com/story/8552578
+    domain: firstwordpharma.com
+    domain_tier: whitelist
+    searched_at: '2026-12-17T12:32:52.829583+00:00'
+    stale_at: '2027-01-16T12:32:52.829583+00:00'
+    expire_at: '2027-03-17T12:32:52.829583+00:00'
+    triggered_by: 04-synth
+- id: mat-5936f6
+  filename: 2026-12-17_moderna-mrna-stock-news-updates-stocktitan.md
+  source_type: web-search
+  added: '2026-12-17T12:32:49.021701+00:00'
+  processed: true
+  notes: query='Moderna MRNA news December 2026' | 待用户确认
+  mineru_state: not_needed
+  confidence: 0.75
+  search_meta:
+    query: Moderna MRNA news December 2026
+    url: https://stocktitan.net/news/MRNA
+    domain: stocktitan.net
+    domain_tier: llm-judged-official
+    searched_at: '2026-12-17T12:32:48.961339+00:00'
+    stale_at: '2027-01-16T12:32:48.961339+00:00'
+    expire_at: '2027-03-17T12:32:48.961339+00:00'
+    triggered_by: 04-synth
+- id: mat-5f1dc4
+  filename: 2026-12-17_mrna-news-today-why-did-moderna-stock-go-down-toda.md
+  source_type: web-search
+  added: '2026-12-17T12:32:49.190309+00:00'
+  processed: true
+  notes: query='Moderna MRNA news December 2026' | 待用户确认
+  mineru_state: not_needed
+  confidence: 0.75
+  search_meta:
+    query: Moderna MRNA news December 2026
+    url: https://www.marketbeat.com/stocks/NASDAQ/MRNA/news
+    domain: marketbeat.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-12-17T12:32:49.131045+00:00'
+    stale_at: '2027-01-16T12:32:49.131045+00:00'
+    expire_at: '2027-03-17T12:32:49.131045+00:00'
+    triggered_by: 04-synth
+- id: mat-43b75e
+  filename: 2026-12-17_https-www-quantisnow-com-articles-moderna-falls-7-.md
+  source_type: web-search
+  added: '2026-12-17T12:32:49.570594+00:00'
+  processed: true
+  notes: query='Moderna Analyst Day November 12 2026 next phase of growth 4 billion
+    cash costs' | 待用户确认
+  mineru_state: not_needed
+  confidence: 0.75
+  search_meta:
+    query: Moderna Analyst Day November 12 2026 next phase of growth 4 billion cash
+      costs
+    url: https://www.quantisnow.com/articles/moderna-falls-7-on-analyst-day-as-4-billion-cost-plan-lands-without-2027-revenue-guide.md
+    domain: quantisnow.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-12-17T12:32:49.509541+00:00'
+    stale_at: '2027-01-16T12:32:49.509541+00:00'
+    expire_at: '2027-03-17T12:32:49.509541+00:00'
+    triggered_by: 04-synth
+- id: mat-b262ad
+  filename: 2026-12-17_moderna-lifts-2026-revenue-growth-outlook-to-15--2.md
+  source_type: web-search
+  added: '2026-12-17T12:32:49.746830+00:00'
+  processed: true
+  notes: query='Moderna Analyst Day November 12 2026 next phase of growth 4 billion
+    cash costs' | 待用户确认
+  mineru_state: not_needed
+  confidence: 0.75
+  search_meta:
+    query: Moderna Analyst Day November 12 2026 next phase of growth 4 billion cash
+      costs
+    url: https://www.stocktitan.net/news/MRNA/moderna-outlines-next-phase-of-growth-at-analyst-h470biqs2x4t.html
+    domain: stocktitan.net
+    domain_tier: llm-judged-official
+    searched_at: '2026-12-17T12:32:49.684470+00:00'
+    stale_at: '2027-01-16T12:32:49.684470+00:00'
+    expire_at: '2027-03-17T12:32:49.684470+00:00'
+    triggered_by: 04-synth
+- id: mat-2afef0
+  filename: 2026-12-17_moderna-lays-out-oncology-driven-growth-plan-at-20.md
+  source_type: web-search
+  added: '2026-12-17T12:32:49.917847+00:00'
+  processed: true
+  notes: query='Moderna Analyst Day November 12 2026 next phase of growth 4 billion
+    cash costs' | 待用户确认
+  mineru_state: not_needed
+  confidence: 0.75
+  search_meta:
+    query: Moderna Analyst Day November 12 2026 next phase of growth 4 billion cash
+      costs
+    url: https://www.pharmexec.com/view/moderna-oncology-driven-growth-plan-2026-analyst-day
+    domain: pharmexec.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-12-17T12:32:49.857232+00:00'
+    stale_at: '2027-01-16T12:32:49.857232+00:00'
+    expire_at: '2027-03-17T12:32:49.857232+00:00'
+    triggered_by: 04-synth
+- id: mat-52068c
+  filename: 2026-12-17_analyst-day-2026.md
+  source_type: web-search
+  added: '2026-12-17T12:32:50.262605+00:00'
+  processed: true
+  notes: query='Moderna Analyst Day November 12 2026 next phase of growth 4 billion
+    cash costs' | 待用户确认
+  mineru_state: not_needed
+  confidence: 0.75
+  search_meta:
+    query: Moderna Analyst Day November 12 2026 next phase of growth 4 billion cash
+      costs
+    url: https://irp.cdn-website.com/89dd0539/files/uploaded/Moderna+Analyst+Day+2026_FINAL.pdf
+    domain: irp.cdn-website.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-12-17T12:32:50.200806+00:00'
+    stale_at: '2027-01-16T12:32:50.200806+00:00'
+    expire_at: '2027-03-17T12:32:50.200806+00:00'
+    triggered_by: 04-synth
+- id: mat-73aba0
+  filename: 2026-12-17_deutsche-bank-downgrades-moderna-to-sell-lifts-tar.md
+  source_type: web-search
+  added: '2026-12-17T12:32:50.947357+00:00'
+  processed: true
+  notes: query='Moderna Deutsche Bank downgrade Sell 175 December 2026' | 待用户确认
+  mineru_state: not_needed
+  confidence: 0.75
+  search_meta:
+    query: Moderna Deutsche Bank downgrade Sell 175 December 2026
+    url: https://www.financial-news.co.uk/deutsche-bank-downgrades-moderna-to-sell-lifts-target-to-175
+    domain: financial-news.co.uk
+    domain_tier: llm-judged-official
+    searched_at: '2026-12-17T12:32:50.886016+00:00'
+    stale_at: '2027-01-16T12:32:50.886016+00:00'
+    expire_at: '2027-03-17T12:32:50.886016+00:00'
+    triggered_by: 04-synth
+- id: mat-522972
+  filename: 2026-12-17_deutsche-bank-downgrades-moderna-mrna-to-sell-sets.md
+  source_type: web-search
+  added: '2026-12-17T12:32:51.121199+00:00'
+  processed: true
+  notes: query='Moderna Deutsche Bank downgrade Sell 175 December 2026' | 待用户确认
+  mineru_state: not_needed
+  confidence: 0.75
+  search_meta:
+    query: Moderna Deutsche Bank downgrade Sell 175 December 2026
+    url: https://www.gurufocus.com/news/9237696/deutsche-bank-downgrades-moderna-mrna-to-sell-sets-175-target
+    domain: gurufocus.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-12-17T12:32:51.059429+00:00'
+    stale_at: '2027-01-16T12:32:51.059429+00:00'
+    expire_at: '2027-03-17T12:32:51.059429+00:00'
+    triggered_by: 04-synth
+- id: mat-5c040d
+  filename: 2026-12-17_deutsche-bank-sees-31-downside-in-moderna-after-it.md
+  source_type: web-search
+  added: '2026-12-17T12:32:51.295081+00:00'
+  processed: true
+  notes: query='Moderna Deutsche Bank downgrade Sell 175 December 2026' | 待用户确认
+  mineru_state: not_needed
+  confidence: 0.75
+  search_meta:
+    query: Moderna Deutsche Bank downgrade Sell 175 December 2026
+    url: https://www.tikr.com/blog/deutsche-bank-sees-31-downside-in-moderna-after-its-950-run?ref=yahoofinance&tlnk=yf-261204-fmrf7gm4
+    domain: tikr.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-12-17T12:32:51.407964+00:00'
+    stale_at: '2027-01-16T12:32:51.407964+00:00'
+    expire_at: '2027-03-17T12:32:51.407964+00:00'
+    triggered_by: 04-synth
+- id: mat-8361c8
+  filename: 2026-12-17_moderna-s-mrna-2808-hits-45-response-rate-in-heavi.md
+  source_type: web-search
+  added: '2026-12-17T12:32:52.076575+00:00'
+  processed: true
+  notes: query='Moderna mRNA-2808 ASH 2026 multiple myeloma ORR 45%' | 待用户确认
+  mineru_state: not_needed
+  confidence: 0.75
+  search_meta:
+    query: Moderna mRNA-2808 ASH 2026 multiple myeloma ORR 45%
+    url: https://healthcarequant.com/news/moderna-mrna-2808-myengage-myeloma-phase1-2-ash-2026
+    domain: healthcarequant.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-12-17T12:32:52.014416+00:00'
+    stale_at: '2027-01-16T12:32:52.014416+00:00'
+    expire_at: '2027-03-17T12:32:52.014416+00:00'
+    triggered_by: 04-synth
+- id: mat-3e08fd
+  filename: 2026-12-17_ash-2026-moderna-s-numbers-improve-apexonco---clin.md
+  source_type: web-search
+  added: '2026-12-17T12:32:52.253169+00:00'
+  processed: true
+  notes: query='Moderna mRNA-2808 ASH 2026 multiple myeloma ORR 45%' | 待用户确认
+  mineru_state: not_needed
+  confidence: 0.75
+  search_meta:
+    query: Moderna mRNA-2808 ASH 2026 multiple myeloma ORR 45%
+    url: https://www.apexonco.com/ash-2026-modernas-numbers-improve
+    domain: apexonco.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-12-17T12:32:52.190827+00:00'
+    stale_at: '2027-01-16T12:32:52.190827+00:00'
+    expire_at: '2027-03-17T12:32:52.190827+00:00'
+    triggered_by: 04-synth
+- id: mat-c2e9a8
+  filename: 2026-12-17_mflusiva-chmp-nod-and-registry-rve-of-26-6.md
+  source_type: web-search
+  added: '2026-12-17T12:32:52.651877+00:00'
+  processed: true
+  notes: query='Moderna mFLUSIVA CHMP positive opinion December 2026 EU flu' | 待用户确认
+  mineru_state: not_needed
+  confidence: 0.75
+  search_meta:
+    query: Moderna mFLUSIVA CHMP positive opinion December 2026 EU flu
+    url: https://novapharmanews.com/eu/news/mflusiva-chmp-flu-rve-26-6-percent
+    domain: novapharmanews.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-12-17T12:32:52.589148+00:00'
+    stale_at: '2027-01-16T12:32:52.589148+00:00'
+    expire_at: '2027-03-17T12:32:52.589148+00:00'
+    triggered_by: 04-synth
+- id: mat-5be695
+  filename: 2026-12-17_moderna-mrna-q3-2026-earnings-call-transcript-the-.md
+  source_type: web-search
+  added: '2026-12-17T12:32:53.228668+00:00'
+  processed: true
+  notes: query='Moderna intismeran BLA submission year-end 2026 status December' |
+    待用户确认
+  mineru_state: not_needed
+  confidence: 0.75
+  search_meta:
+    query: Moderna intismeran BLA submission year-end 2026 status December
+    url: https://www.fool.com/earnings/call-transcripts/2026/11/06/moderna-mrna-q3-2026-earnings-call-transcript
+    domain: fool.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-12-17T12:32:53.165778+00:00'
+    stale_at: '2027-01-16T12:32:53.165778+00:00'
+    expire_at: '2027-03-17T12:32:53.165778+00:00'
+    triggered_by: 04-synth
+- id: mat-b95f14
+  filename: 2026-12-17_merck-and-moderna-announce-phase-2-interpath-005-t.md
+  source_type: web-search
+  added: '2026-12-17T12:46:27.087185+00:00'
+  processed: true
+  notes: query='Moderna Merck intismeran bladder cancer INTerpath-005 interim analysis
+    December 17 2026'
+  mineru_state: not_needed
+  addresses:
+  - K3@bladder-interim
+  confidence: 0.95
+  search_meta:
+    query: Moderna Merck intismeran bladder cancer INTerpath-005 interim analysis
+      December 17 2026
+    url: https://www.stocktitan.net/news/MRNA/merck-and-moderna-announce-phase-2-in-terpath-005-trial-evaluating-xxq9cf094z0c.html
+    domain: stocktitan.net
+    domain_tier: llm-judged-official
+    searched_at: '2026-12-17T12:46:27.023242+00:00'
+    stale_at: '2027-01-16T12:46:27.023242+00:00'
+    expire_at: '2027-03-17T12:46:27.023242+00:00'
+    triggered_by: 04-synth
+- id: mat-c5d7b3
+  filename: 2026-12-17_moderna-merck-say-individualized-cancer-vaccine-sh.md
+  source_type: web-search
+  added: '2026-12-17T12:46:27.271484+00:00'
+  processed: true
+  notes: query='Moderna Merck intismeran bladder cancer INTerpath-005 interim analysis
+    December 17 2026'
+  mineru_state: not_needed
+  addresses:
+  - K3@bladder-interim
+  confidence: 0.9
+  search_meta:
+    query: Moderna Merck intismeran bladder cancer INTerpath-005 interim analysis
+      December 17 2026
+    url: https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html
+    domain: cnbc.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-12-17T12:46:27.205898+00:00'
+    stale_at: '2027-01-16T12:46:27.205898+00:00'
+    expire_at: '2027-03-17T12:46:27.205898+00:00'
+    triggered_by: 04-synth
+- id: mat-bd5d5f
+  filename: 2026-12-17_merck-moderna-cancer-shot-shows-early-promise-in-b.md
+  source_type: web-search
+  added: '2026-12-17T12:46:27.461887+00:00'
+  processed: true
+  notes: query='Moderna Merck intismeran bladder cancer INTerpath-005 interim analysis
+    December 17 2026'
+  mineru_state: not_needed
+  addresses:
+  - K3@bladder-interim
+  confidence: 0.9
+  search_meta:
+    query: Moderna Merck intismeran bladder cancer INTerpath-005 interim analysis
+      December 17 2026
+    url: https://www.bloomberg.com/news/articles/2026-12-17/merck-moderna-cancer-shot-shows-early-promise-in-bladder-cancer
+    domain: bloomberg.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-12-17T12:46:27.393364+00:00'
+    stale_at: '2027-01-16T12:46:27.393364+00:00'
+    expire_at: '2027-03-17T12:46:27.393364+00:00'
+    triggered_by: 04-synth
+- id: mat-54de2c
+  filename: 2026-12-17_merck-moderna-see-positive-results-for-cancer-vacc.md
+  source_type: web-search
+  added: '2026-12-17T12:46:27.652922+00:00'
+  processed: true
+  notes: query='Moderna Merck intismeran bladder cancer INTerpath-005 interim analysis
+    December 17 2026'
+  mineru_state: not_needed
+  addresses:
+  - K3@bladder-interim
+  confidence: 0.9
+  search_meta:
+    query: Moderna Merck intismeran bladder cancer INTerpath-005 interim analysis
+      December 17 2026
+    url: https://www.wsj.com/health/pharma/merck-moderna-see-positive-results-for-cancer-vaccine-in-bladder-cancer-study-49a05e0f
+    domain: wsj.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-12-17T12:46:27.584739+00:00'
+    stale_at: '2027-01-16T12:46:27.584739+00:00'
+    expire_at: '2027-03-17T12:46:27.584739+00:00'
+    triggered_by: 04-synth
+- id: mat-e4d247
+  filename: 2026-12-17_an-mrna-vaccine-shows-promise-for-bladder-cancer.md
+  source_type: web-search
+  added: '2026-12-17T12:46:27.842606+00:00'
+  processed: true
+  notes: query='Moderna Merck intismeran bladder cancer INTerpath-005 interim analysis
+    December 17 2026'
+  mineru_state: not_needed
+  addresses:
+  - K3@bladder-interim
+  confidence: 0.9
+  search_meta:
+    query: Moderna Merck intismeran bladder cancer INTerpath-005 interim analysis
+      December 17 2026
+    url: https://www.nytimes.com/2026/12/17/business/mrna-cancer-vaccine-bladder-merck-moderna.html
+    domain: nytimes.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-12-17T12:46:27.776395+00:00'
+    stale_at: '2027-01-16T12:46:27.776395+00:00'
+    expire_at: '2027-03-17T12:46:27.776395+00:00'
+    triggered_by: 04-synth
+- id: mat-01d645
+  filename: 2026-12-17_moderna-jumps-40-premarket-on-early-bladder-cancer.md
+  source_type: web-search
+  added: '2026-12-17T12:46:28.029298+00:00'
+  processed: true
+  notes: query='Moderna Merck intismeran bladder cancer INTerpath-005 interim analysis
+    December 17 2026'
+  mineru_state: not_needed
+  addresses:
+  - K3@bladder-interim
+  confidence: 0.8
+  search_meta:
+    query: Moderna Merck intismeran bladder cancer INTerpath-005 interim analysis
+      December 17 2026
+    url: https://mlq.ai/news/moderna-surges-40-premarket-as-individualized-merck-cancer-vaccine-shows-early-bladder-cancer-signal
+    domain: mlq.ai
+    domain_tier: llm-judged-official
+    searched_at: '2026-12-17T12:46:27.962405+00:00'
+    stale_at: '2027-01-16T12:46:27.962405+00:00'
+    expire_at: '2027-03-17T12:46:27.962405+00:00'
+    triggered_by: 04-synth
+- id: mat-c0677b
+  filename: 2026-12-17_dream-of-custom-cancer-vaccines-runs-head-first-in.md
+  source_type: web-search
+  added: '2026-12-17T12:46:28.217232+00:00'
+  processed: true
+  notes: query='Moderna Merck intismeran bladder cancer INTerpath-005 interim analysis
+    December 17 2026'
+  mineru_state: not_needed
+  addresses:
+  - K3@bladder-interim
+  confidence: 0.8
+  search_meta:
+    query: Moderna Merck intismeran bladder cancer INTerpath-005 interim analysis
+      December 17 2026
+    url: https://www.bloomberg.com/news/features/2026-12-17/moderna-merck-mrna-cancer-vaccine-faces-unprecedented-engineering-hurdles
+    domain: bloomberg.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-12-17T12:46:28.150996+00:00'
+    stale_at: '2027-01-16T12:46:28.150996+00:00'
+    expire_at: '2027-03-17T12:46:28.150996+00:00'
+    triggered_by: 04-synth

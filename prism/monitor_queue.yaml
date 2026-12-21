@@ -1119,19 +1119,19 @@ pending:
   expected_current: null
   evidence: []
   evidence_urls: []
-  living_feed_entry: '## 2026-11-27 价格破位:跌入买入框
+  living_feed_entry: '## 2026-12-21 价格破位:跌入买入框
 
     **来源**:market_data 自动行情
 
-    **关键信息**:现价 138.10000610351562（2026-11-26）落入 **accumulate** 区间（强买≤135 / 可建仓 135-150）
+    **关键信息**:现价 137.0（2026-12-18）落入 **accumulate** 区间（强买≤135 / 可建仓 135-150）
 
     **对已有判断的影响**:触及预设买入区,需按 position_framework 复核建仓
 
     **当前判断更新**:维持原判断,价格信号待人工确认'
-  rationale: 现价 138.10000610351562 落入 accumulate（零 LLM 价格判定）
+  rationale: 现价 137.0 落入 accumulate（零 LLM 价格判定）
   requires_thesis_review: false
   status: awaiting_confirm
-  created_at: '2026-11-26T22:10:28.383781+00:00'
+  created_at: '2026-12-20T22:11:56.804571+00:00'
   confirmed_at: null
   writeback_done: false
   living_feed_appended: false
@@ -1144,19 +1144,19 @@ pending:
   expected_current: null
   evidence: []
   evidence_urls: []
-  living_feed_entry: '## 2026-11-26 价格破位:跌入买入框
+  living_feed_entry: '## 2026-12-16 价格破位:跌入买入框
 
     **来源**:market_data 自动行情
 
-    **关键信息**:现价 62.564998626708984（2026-11-25）落入 **accumulate** 区间（强买≤60.6 / 可建仓 60.6-65.3）
+    **关键信息**:现价 63.93000030517578（2026-12-15）落入 **accumulate** 区间（强买≤60.6 / 可建仓 60.6-65.3）
 
     **对已有判断的影响**:触及预设买入区,需按 position_framework 复核建仓
 
     **当前判断更新**:维持原判断,价格信号待人工确认'
-  rationale: 现价 62.564998626708984 落入 accumulate（零 LLM 价格判定）
+  rationale: 现价 63.93000030517578 落入 accumulate（零 LLM 价格判定）
   requires_thesis_review: false
   status: awaiting_confirm
-  created_at: '2026-11-25T22:08:34.961315+00:00'
+  created_at: '2026-12-15T22:00:06.126130+00:00'
   confirmed_at: null
   writeback_done: false
   living_feed_appended: false
@@ -1452,19 +1452,19 @@ pending:
   expected_current: null
   evidence: []
   evidence_urls: []
-  living_feed_entry: '## 2026-11-27 价格破位:跌入买入框
+  living_feed_entry: '## 2026-12-21 价格破位:跌入买入框
 
     **来源**:market_data 自动行情
 
-    **关键信息**:现价 149.3000030517578（2026-11-25）落入 **accumulate** 区间（强买≤143 / 可建仓 143-209）
+    **关键信息**:现价 141.22000122070312（2026-12-18）落入 **accumulate** 区间（强买≤125 / 可建仓 125-183）
 
     **对已有判断的影响**:触及预设买入区,需按 position_framework 复核建仓
 
     **当前判断更新**:维持原判断,价格信号待人工确认'
-  rationale: 现价 149.3000030517578 落入 accumulate（零 LLM 价格判定）
+  rationale: 现价 141.22000122070312 落入 accumulate（零 LLM 价格判定）
   requires_thesis_review: false
   status: awaiting_confirm
-  created_at: '2026-11-26T22:10:28.383797+00:00'
+  created_at: '2026-12-20T22:11:56.804580+00:00'
   confirmed_at: null
   writeback_done: false
   living_feed_appended: false
@@ -1477,19 +1477,19 @@ pending:
   expected_current: null
   evidence: []
   evidence_urls: []
-  living_feed_entry: '## 2026-11-25 价格破位:跌入买入框
+  living_feed_entry: '## 2026-12-16 价格破位:跌入买入框
 
     **来源**:market_data 自动行情
 
-    **关键信息**:现价 105.83499908447266（2026-11-24）落入 **accumulate** 区间（强买≤105 / 可建仓 105-125）
+    **关键信息**:现价 90.30000305175781（2026-12-15）落入 **accumulate** 区间（强买≤88 / 可建仓 88-102）
 
     **对已有判断的影响**:触及预设买入区,需按 position_framework 复核建仓
 
     **当前判断更新**:维持原判断,价格信号待人工确认'
-  rationale: 现价 105.83499908447266 落入 accumulate（零 LLM 价格判定）
+  rationale: 现价 90.30000305175781 落入 accumulate（零 LLM 价格判定）
   requires_thesis_review: false
   status: awaiting_confirm
-  created_at: '2026-11-24T22:00:14.507900+00:00'
+  created_at: '2026-12-15T22:00:06.126152+00:00'
   confirmed_at: null
   writeback_done: false
   living_feed_appended: false
@@ -1498,23 +1498,23 @@ pending:
   variant: opus5
   kind: price
   locator: buy_box
-  proposed_value: accumulate
+  proposed_value: strong_buy
   expected_current: null
   evidence: []
   evidence_urls: []
-  living_feed_entry: '## 2026-11-27 价格破位:跌入买入框
+  living_feed_entry: '## 2026-12-21 价格破位:跌入买入框
 
     **来源**:market_data 自动行情
 
-    **关键信息**:现价 37.02000045776367（2026-11-25）落入 **accumulate** 区间（强买≤36.7 / 可建仓 36.7-45.9）
+    **关键信息**:现价 35.400001525878906（2026-12-18）落入 **strong_buy** 区间（强买≤36.7 / 可建仓 36.7-45.9）
 
     **对已有判断的影响**:触及预设买入区,需按 position_framework 复核建仓
 
     **当前判断更新**:维持原判断,价格信号待人工确认'
-  rationale: 现价 37.02000045776367 落入 accumulate（零 LLM 价格判定）
+  rationale: 现价 35.400001525878906 落入 strong_buy（零 LLM 价格判定）
   requires_thesis_review: false
   status: awaiting_confirm
-  created_at: '2026-11-26T22:10:28.383802+00:00'
+  created_at: '2026-12-20T22:11:56.804584+00:00'
   confirmed_at: null
   writeback_done: false
   living_feed_appended: false

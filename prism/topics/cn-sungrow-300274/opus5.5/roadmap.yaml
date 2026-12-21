@@ -1,0 +1,69 @@
+# roadmap.yaml — 研究路线图 (workflow 01)
+slug: cn-sungrow-300274
+created: '2026-12-01'
+primer_scope: "primer 覆盖：逆变器/PCS/储能系统集成技术与价值链、大储/工商储/户储商业模式、全球储能需求驱动与主要市场、中美欧贸易与非关税壁垒机制、136号文、bankability、SST/800V HVDC、阳光分业务财报口径、储能毛利拐点观测信号"
+learning_track:
+  l3_debates:
+    - question: 储能毛利 34%→21% 是滞后成本冲击(可逆)还是集成环节商品化(不可逆)？新签单报价相对电芯价是否已重定价？
+      source_hint: 10-30 IR纪要 + 卖方点评 + 海博/特斯拉/Fluence 季度毛利对照
+    - question: 阳光份额增速(+43%)显著低于行业(+73%)，丢的是低毛利国内单还是海外高端单？
+      source_hint: InfoLink/Wood Mac 分区域出货排名 + 招股书分区域收入
+    - question: 存货+50%(409.7亿)、经营现金流-63%——是为2027翻倍备货还是滞销/项目沉淀？会不会重演 SolarEdge 2023 库存减值？
+      source_hint: 三季报资产负债表明细 + 合同负债变化 + IR 纪要
+    - question: 一致预期下修到哪里？市场在为多少 2027E 定价？
+      source_hint: 三季报后卖方点评 EPS 表、iFinD/同花顺一致预期
+    - question: 出口退税取消(2027)、欧盟融资限制、美国 41% 关税叠加，海外毛利结构性下移多少？
+      source_hint: 财政部公告 + EU 指引 + 公司 IR 回应
+  l4_hunting:
+    - question: 26Q4/27Q1 储能单季毛利率能否回到 ≥25%？
+      addresses: [K1]
+      search_keywords: [阳光电源 储能毛利率 四季度, 阳光电源 毛利率 修复, PowerTitan3.0 降本]
+      source_hint: 2026 年报(2027-03/04)、业绩预告、IR 纪要
+    - question: 2027H1 储能发货能否 ≥45GWh、新签单 >10GWh/季？
+      addresses: [K2]
+      search_keywords: [阳光电源 储能订单 GWh, 阳光电源 2027 储能出货, 阳光电源 签约 储能项目]
+      source_hint: 公司官宣订单 + 行家说储能统计 + IR
+    - question: 314Ah 电芯 2027H1 是否回落 <0.35 元/Wh，公司是否有电芯价格联动条款？
+      addresses: [K3]
+      search_keywords: [314Ah 电芯价格, 储能电芯 降价, 碳酸锂 价格 走势]
+      source_hint: SMM/InfoLink 周价 + IR 纪要合同条款问答
+    - question: 欧盟/美国壁垒是否扩散为市场准入禁令？
+      addresses: [K4]
+      search_keywords: [欧盟 网络安全法 逆变器, FEOC 储能 细则, 中国逆变器 禁令]
+      source_hint: EU Cybersecurity Act 修法、美国财政部 FEOC 指引
+    - question: 一致预期 2026E EPS 是否下修至 ≤4.2；AIDC 是否首次披露 ≥5 亿订单？
+      addresses: [K5]
+      search_keywords: [阳光电源 盈利预测 下调, 阳光电源 目标价, 阳光电源 AIDC 订单]
+      source_hint: 卖方点评 + 公司公告
+material_priority:
+  tier1:
+    - {title: 阳光电源2025年年报, type: annual-report, ticker: SZSE_300274, source: cninfo, why: 分业务毛利/区域结构基线, addresses: [K1, K2], status: done}
+    - {title: 阳光电源2026年三季报+半年报, type: quarterly-report, ticker: SZSE_300274, source: cninfo, why: 毛利断崖与存货现金流, addresses: [K1, K5], status: done}
+    - {title: 投资者关系活动记录表2026（7份）, type: announcement, source: cninfo relation, why: 管理层归因/2027指引/订单, addresses: [K1, K2, K3], status: done}
+    - {title: H股申请版本2026-04, type: prospectus, source: hkexnews, why: 分区域毛利/产能利用率/治理, addresses: [K2, K4], status: done}
+    - {title: 三季报后卖方深度/点评（含完整 EPS 下修表与估值模型）, type: sell-side-note, source: dfcfw/fxbaogao/慧博, why: 环②一致预期锚, addresses: [K5]}
+  tier2:
+    - {title: 阳光电源2022-2024年年报（财务弧线）, type: annual-report, ticker: SZSE_300274, source: cninfo, why: 3-5Y 财务弧线/储能毛利历史/存货周期, addresses: [K1]}
+    - {title: 储能同业季度毛利对照（海博思创/特斯拉能源/Fluence/比亚迪储能 2026Q3）, type: data, source: 财报/新闻, why: 毛利地板判定, addresses: [K1, K2]}
+    - {title: 储能电芯价格序列与2027供需展望, type: industry-research, source: SMM/InfoLink/卖方, why: K3, addresses: [K3], status: done}
+    - {title: 欧盟非关税壁垒与美国FEOC, type: policy, source: EU/InfoLink, why: K4, addresses: [K4], status: done}
+    - {title: 2027全球储能需求预测（BNEF/CNESA/卖方年度策略）, type: industry-research, source: 卖方2027年度策略, why: 2027翻倍指引的需求侧校验, addresses: [K2]}
+  tier3:
+    - {title: 阳光电源2018-531后股价与毛利路径（历史镜鉴）, type: data, source: 年报+新闻, why: 环⑤镜鉴, addresses: [K1]}
+    - {title: AIDC/SST 进展, type: industry-research, source: 新闻, why: 期权, addresses: [K5], status: done}
+key_risks_to_monitor:
+  - 储能单季毛利率持续 ≤20%
+  - 存货减值/合同违约
+  - 一致预期持续下修
+  - 欧盟网络安全法修法通过
+  - 港股IPO终止或折价发行
+analogies_to_study:
+  - name: SolarEdge/Enphase 2023-24 欧洲户储去库存
+    logic: 逆变器/储能龙头高海外毛利 → 渠道去库存 + 价格战，毛利腰斩、股价-80%
+    limit: 阳光为大储项目制、非分销渠道库存；需求仍高增
+  - name: 阳光电源 2018 "531" 新政
+    logic: 同一公司，政策冲击下国内需求断崖、利润下滑、估值杀到 ~15x 以下后 2019-20 修复
+    limit: 当年是需求冲击，本次是成本+竞争冲击
+  - name: Fluence 长期低毛利
+    logic: 无电芯、无 PCS 的纯集成商毛利长期 <15%——"集成商化"的终点样本
+    limit: 阳光自研 PCS + bankability 第一

@@ -1,0 +1,661 @@
+slug: cn-zijin-601899
+display_name: 紫金矿业 Zijin Mining (SSE_601899 / HKEX_02899)
+type: company
+created: '2026-11-30T17:11:30.361015+00:00'
+status: active
+stage: 05-critic-review
+canonical: true
+parent_topic: null
+monitoring_tier: dormant
+concepts: []
+scope:
+  geo: CN
+  question: 紫金矿业(601899/02899)是全球铜金双龙头、矿产量增长最快的综合矿企——赌买/卖/持有？先验赌注偏「持有，回调买」：核心命门是在金价/铜价高位下，2026-2028
+    铜金矿产量增长(卡莫阿-卡库拉、巨龙二期、塞尔维亚、新并购金矿)能否兑现并抵消商品价格均值回归；估值须用正常化商品价×产量而非现货EPS，警惕高资本开支/海外地缘(刚果金/塞尔维亚/苏里南等)与紫金黄金国际分拆后的价值分配。给目标价区间与介入纪律。
+  depth: deep
+  terminal: 买/卖/持有 + 期望收益(EV) + 目标价/介入纪律
+  ticker: SSE_601899
+  market: SSE
+  extra_tickers:
+  - HKEX_02899
+  extra_markets:
+  - HKEX
+  short_name: 紫金矿业
+  search_terms:
+  - 紫金矿业 矿产铜 产量指引
+  - 紫金矿业 矿产金 2026
+  - 紫金矿业 一致预期 目标价
+  - 紫金黄金国际 估值
+outputs_state:
+  00_primer:
+    version: 2
+    last_updated: '2026-12-01T08:54:47.117111+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-08850e
+    - mat-1714a0
+    - mat-19ceb2
+    - mat-1ac6bf
+    - mat-1ae554
+    - mat-1b49d2
+    - mat-2bd5da
+    - mat-2da8ec
+    - mat-2df0eb
+    - mat-302ab7
+    - mat-337036
+    - mat-358a80
+    - mat-39d55d
+    - mat-403e92
+    - mat-548765
+    - mat-585aa0
+    - mat-5baaa7
+    - mat-5c3ca4
+    - mat-5daf3e
+    - mat-5f6d6c
+    - mat-6604ee
+    - mat-69f5c9
+    - mat-6c522b
+    - mat-840687
+    - mat-934ded
+    - mat-9b4a62
+    - mat-a01079
+    - mat-b395a2
+    - mat-bd29d9
+    - mat-c710e6
+    - mat-d18c87
+    - mat-dcd99e
+    - mat-e1e3b3
+    - mat-e69d7c
+    - mat-e8c3ae
+    - mat-eb9949
+    - mat-ebf62a
+    - mat-eed859
+    - mat-f15764
+    - mat-f7b90b
+    - mat-fb4dd5
+    - mat-fcbfde
+    - mat-ff9c8f
+    last_error: null
+    critic_passed: true
+  c_investment_case:
+    version: 3
+    last_updated: '2026-12-01T08:54:47.078038+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-08850e
+    - mat-1714a0
+    - mat-19ceb2
+    - mat-1ac6bf
+    - mat-1ae554
+    - mat-1b49d2
+    - mat-2bd5da
+    - mat-2da8ec
+    - mat-2df0eb
+    - mat-302ab7
+    - mat-337036
+    - mat-358a80
+    - mat-39d55d
+    - mat-403e92
+    - mat-548765
+    - mat-585aa0
+    - mat-5baaa7
+    - mat-5c3ca4
+    - mat-5daf3e
+    - mat-5f6d6c
+    - mat-6604ee
+    - mat-69f5c9
+    - mat-6c522b
+    - mat-840687
+    - mat-934ded
+    - mat-9b4a62
+    - mat-a01079
+    - mat-b395a2
+    - mat-bd29d9
+    - mat-c710e6
+    - mat-d18c87
+    - mat-dcd99e
+    - mat-e1e3b3
+    - mat-e69d7c
+    - mat-e8c3ae
+    - mat-eb9949
+    - mat-ebf62a
+    - mat-eed859
+    - mat-f15764
+    - mat-f7b90b
+    - mat-fb4dd5
+    - mat-fcbfde
+    - mat-ff9c8f
+    last_error: null
+  07_decision_kit:
+    version: 3
+    last_updated: '2026-12-01T08:54:47.099141+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-08850e
+    - mat-1714a0
+    - mat-19ceb2
+    - mat-1ac6bf
+    - mat-1ae554
+    - mat-1b49d2
+    - mat-2bd5da
+    - mat-2da8ec
+    - mat-2df0eb
+    - mat-302ab7
+    - mat-337036
+    - mat-358a80
+    - mat-39d55d
+    - mat-403e92
+    - mat-548765
+    - mat-585aa0
+    - mat-5baaa7
+    - mat-5c3ca4
+    - mat-5daf3e
+    - mat-5f6d6c
+    - mat-6604ee
+    - mat-69f5c9
+    - mat-6c522b
+    - mat-840687
+    - mat-934ded
+    - mat-9b4a62
+    - mat-a01079
+    - mat-b395a2
+    - mat-bd29d9
+    - mat-c710e6
+    - mat-d18c87
+    - mat-dcd99e
+    - mat-e1e3b3
+    - mat-e69d7c
+    - mat-e8c3ae
+    - mat-eb9949
+    - mat-ebf62a
+    - mat-eed859
+    - mat-f15764
+    - mat-f7b90b
+    - mat-fb4dd5
+    - mat-fcbfde
+    - mat-ff9c8f
+    last_error: null
+  08_living_feed:
+    version: 3
+    last_updated: '2026-12-01T08:29:55.326549+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids: null
+    last_error: null
+parent_materials: []
+next_actions:
+- case v3 已按 05 第2轮修正（观望，EV年化−0.4%，可建仓≤¥23.75 联动）；可「评审 cn-zijin-601899」复评或深挖 赤峰产量与归母口径(P0)
+- 监控：价格进框（联动后≤¥23.75）+ 成交条件 / K6 季度 PE / 2027-03 年报
+user_todos:
+- task: 紫金矿业 2025 年年度报告（分金属毛利/分矿山产量/成本/储量）
+  priority: P0
+  info_tier: public
+  addresses:
+  - K2
+  - K3
+  source_hint: fetch SSE_601899 annual 2025
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-5daf3e
+  last_fetch_note: cninfo 年报
+- task: 紫金矿业 2026 半年报 + 三季报（产量进度、单位成本、少数股东）
+  priority: P0
+  info_tier: public
+  addresses:
+  - K2
+  - K3
+  source_hint: fetch SSE_601899 quarterly 2026
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-a01079
+  - mat-e8c3ae
+  last_fetch_note: cninfo 半年报+三季报
+- task: 卖方深度报告：一致预期 2026-2028E、金铜价格假设、EPS 敏感性、目标价模型
+  priority: P0
+  info_tier: half_public
+  addresses:
+  - K1
+  - K2
+  source_hint: dfcfw 研报 PDF / 中信 / 国泰君安 / 高盛
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-39d55d
+  - mat-585aa0
+  last_fetch_note: adapter sidecar 搜索入库
+- task: 2027 金价展望：美联储加息路径、实际利率、央行购金(WGC)、黄金 ETF 流量
+  priority: P0
+  info_tier: public
+  addresses:
+  - K1
+  source_hint: WGC Gold Demand Trends Q3 2026 / 投行金价预测
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-6604ee
+  - mat-934ded
+  last_fetch_note: adapter sidecar 搜索入库
+- task: 卡莫阿-卡库拉 2026Q3 业绩与 2026/2027 产量指引最新版
+  priority: P1
+  info_tier: public
+  addresses:
+  - K2
+  source_hint: ivanhoemines.com 2026 Q3
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-403e92
+  - mat-bd29d9
+  last_fetch_note: adapter sidecar 搜索入库
+- task: 历史镜鉴：2011-2015 金价熊市中紫金股价/PE/PB 谷底、减值与应对；Barrick/Newmont 2013 减值潮
+  priority: P1
+  info_tier: public
+  addresses:
+  - K1
+  - K4
+  source_hint: 历史研报/新闻 + market_data 历史行情
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 2
+  disposition: undecided
+  covered_by:
+  - mat-302ab7
+  - mat-358a80
+  - mat-e1e3b3
+  - mat-ebf62a
+  - mat-f7b90b
+  last_fetch_note: 'exa: BNN/Globe and Mail'
+- task: 管理层资本配置史：2020 年以来并购清单、对价/吨资源量、并购后 ROIC；邹来昌新班子战略
+  priority: P1
+  info_tier: half_public
+  addresses:
+  - K4
+  source_hint: 界面新闻/年报/卖方专题
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-840687
+  - mat-b395a2
+  last_fetch_note: adapter sidecar 搜索入库
+- task: 资源民族主义：马里(Sadiola/联合黄金)、刚果金权益金、塞尔维亚、苏里南政策动态 + 联合黄金收购交割状态
+  priority: P1
+  info_tier: public
+  addresses:
+  - K5
+  source_hint: Reuters/Mining.com/公司公告
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-6c522b
+  - mat-ff9c8f
+  last_fetch_note: adapter sidecar 搜索入库
+- task: 同行估值对标：Newmont/Barrick/Agnico/FCX/洛阳钼业/山东黄金 PE、EV/EBITDA、P/NAV
+  priority: P1
+  info_tier: public
+  addresses:
+  - K1
+  source_hint: market_data / yfinance
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-e69d7c
+  last_fetch_note: yfinance info
+- task: A 股近 180 天临时公告分诊（并购/融资/回购/可转债/产量）
+  priority: P1
+  info_tier: public
+  addresses:
+  - K4
+  - K5
+  source_hint: list_announcements_cn SSE_601899
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-1714a0
+  - mat-2bd5da
+  - mat-337036
+  - mat-69f5c9
+  - mat-d18c87
+  - mat-eed859
+  - mat-fcbfde
+  last_fetch_note: 180天29条标题分诊选7
+- task: 卖方 PDF 全文：东吴 2026Q3 点评 + 其他券商深度（一致预期/金铜价格假设/敏感性）——ring consensus
+  priority: P0
+  info_tier: half_public
+  addresses:
+  - K1
+  - K2
+  source_hint: pdf.dfcfw.com H3_AP202611031831373091
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-08850e
+  - mat-2df0eb
+  - mat-9b4a62
+  - mat-dcd99e
+  last_fetch_note: dfcfw PDF + exa 卖方/独立研究
+- task: 历史镜鉴数据：紫金 2010-2016 股价/PE/PB 序列——ring historical-mirror
+  priority: P0
+  info_tier: public
+  addresses:
+  - K1
+  source_hint: yfinance 601899.SS + 年报每股净资产
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-548765
+  last_fetch_note: yfinance+年报
+- task: 紫金矿业 2013 + 2015 年报（金熊市减值与应对）——ring historical-mirror
+  priority: P1
+  info_tier: public
+  addresses:
+  - K1
+  - K4
+  source_hint: fetch SSE_601899 annual 2013/2015
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-1b49d2
+  - mat-eb9949
+  last_fetch_note: cninfo 2014(含2013比较数)+2015；2013 cninfo 无
+- task: 紫金黄金国际 02259 2026 中期报告（SOTP/AISC/2028 目标）
+  priority: P1
+  info_tier: public
+  addresses:
+  - K2
+  - K4
+  source_hint: HKEX_02259 semi 2026
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-5baaa7
+  last_fetch_note: HKEXnews
+- task: 并购逐项对价/资源量/产量表 2019-2026——ring mgmt-capital-alloc
+  priority: P1
+  info_tier: half_public
+  addresses:
+  - K4
+  source_hint: 界面/财联社/卖方专题
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-19ceb2
+  - mat-1ac6bf
+  - mat-5f6d6c
+  last_fetch_note: 'exa: 民生招股书拆解+公告+历程'
+- task: 2027 铜价展望：ICSG 供需平衡 + 投行铜价预测——ring bull-bear
+  priority: P1
+  info_tier: public
+  addresses:
+  - K1
+  source_hint: ICSG 2026-10 forecast
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-1ae554
+  - mat-fb4dd5
+  last_fetch_note: 'exa: ICSG + mining.com 投行'
+- task: 资料提取中：41/42 份可处理资料已抽，东吴 Q3 点评 PDF 待 MinerU
+  priority: P1
+  info_tier: public
+  addresses: []
+  source_hint: ''
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-08850e
+  last_fetch_note: 东吴 PDF 已 MinerU 转换并抽取 mat-08850e
+- task: 资料提取完成：42/95 份已处理（其余为 prescan 料，已在 thesis 阶段消化）
+  priority: P1
+  info_tier: public
+  addresses: []
+  source_hint: ''
+  status: done
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+- task: roadmap 需补 K6：thesis v1 升版后 K6 在 L4-hunting + tier-material 中未闭环
+  priority: P1
+  info_tier: public
+  addresses:
+  - K6
+  source_hint: auto-generated by set_thesis reverse-check (v1)
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-548765
+  - mat-e69d7c
+  last_fetch_note: 已有同业估值+历史 PE/PB 料；10 年前瞻 PE 分布挂 suggested_drilldowns P0
+- task: 04 合成完成：00_primer + c_investment_case + 07_decision_kit + thesis_v1(中性观望5/10)
+  priority: P1
+  info_tier: public
+  addresses: []
+  source_hint: ''
+  status: done
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+suggested_drilldowns:
+- question: 紫金A/H过去10年前瞻PE分布与商品周期位置的关系——10.3x是低位还是中枢？
+  rationale: EV正负完全取决于退出倍数(10.3x→年化−0.6%，11x→+5.4%)，现缺历史锚
+  source: critic_weak_k
+  related:
+  - K1
+  - K6
+  priority: P0
+  status: open
+  suggested_at: '2026-12-01T02:58:12.201463+00:00'
+- question: 权益金/资源税/矿权出让收益金在矿产金/铜单位成本中的金额与随价弹性
+  rationale: 命门3：母公司年报与紫金黄金国际中报对"成本随价回落"给出相反信号，熊情景利润弹性无法定量
+  source: critic_weak_k
+  related:
+  - K3
+  priority: P0
+  status: open
+  suggested_at: '2026-12-01T02:58:12.201463+00:00'
+- question: 新班子产量指引兑现率(2024-2026计划vs实际)及赤峰并表口径产量/归母贡献
+  rationale: 管理层维度仅"定性有据"；K2升档门槛依赖指引可信度
+  source: critic_weak_k
+  related:
+  - K2
+  - K4
+  priority: P1
+  status: open
+  suggested_at: '2026-12-01T02:58:12.201463+00:00'
+- question: 紫金 A/H 历史前瞻 PE（按当时一致预期）序列与 A/H 溢价分布
+  rationale: K6 单源：本轮只补到 TTM 分布(mat-2da8ec)，前瞻口径与 H 股 7.8x 收敛风险仍无锚
+  source: critic_weak_k
+  related:
+  - K6
+  priority: P1
+  status: open
+  suggested_at: '2026-12-01T03:16:38.411594+00:00'
+- question: LME 铜远期曲线 2027 均价与 COMEX 关税溢价
+  rationale: 05 反方：市场隐含应用远期；模型为 LME 口径，COMEX 含溢价
+  source: critic_weak_k
+  related:
+  - K1
+  priority: P0
+  status: open
+  suggested_at: '2026-12-01T03:16:38.411594+00:00'
+- question: H 股 2899.HK 10 年 PE/PB 分布与 A/H 溢价序列
+  rationale: 9.7x 退出锚介于 A 10.07x 与 H 8.70x，EV 每 0.1x≈年化1pct，锚缺历史
+  source: critic_weak_k
+  related:
+  - K6
+  priority: P0
+  status: open
+  suggested_at: '2026-12-01T08:09:14.379691+00:00'
+- question: 赤峰黄金 2026-2027 金产量、归母比例与并表口径
+  rationale: 05 第2轮：模型 0.58 系数未扣赤峰 74% 少数股东漏损，15t 为训练估计，EV 承重
+  source: critic_weak_k
+  related:
+  - K2
+  priority: P0
+  status: open
+  suggested_at: '2026-12-01T08:29:55.275111+00:00'
+monitoring:
+  enabled: false
+  cadence: daily
+critic:
+  verdict: request-rewrite
+  summary: 第2轮：赤峰并表归母多计(基准~25亿)；9.7x锚七成来自今日A价→改同业中位9.65x；成交条件需非倍数冻结规则。修正后EV年化≈−0.4%，维持观望，框降至≤¥23.75/≤¥21.3
+  at: '2026-12-01T08:29:55.264405+00:00'
+  thesis_version: 2
+  next_stage: 04-synthesizing
+decomposition:
+  current_version: 3
+  last_updated: '2026-12-01T08:54:10.078577+00:00'
+  history:
+  - version: 0
+    stage_set_at: 00-research-pending
+    set_at: '2026-11-30T17:21:06.954567+00:00'
+    summary: 命门1=正常化金价体制(低); 命门2=增长质量:内生vs高位并购ROIC(中低); 命门3=成本中权益金vs刚性成本(中)
+    convergence_status: open
+  - version: 1
+    stage_set_at: 04-synthesizing
+    set_at: '2026-12-01T02:58:11.824727+00:00'
+    summary: 命门1正常化金价(低,不变)；命门2增长质量+归母漏损(中,扩充)；命门3成本刚性(中低,两源矛盾)；新增命门4退出倍数(低,EV正负取决于它)
+    convergence_status: open
+    changelog: 加命门4退出倍数(凭chain-critic复算:10.3x→EV年化−0.6%/11x→+5.4%)；命门2扩充归母漏损(凭mat-e8c3ae少数股东22.5%、mat-1714a0赤峰25.85%并表)；命门3置信度中→中低(mat-5daf3e与mat-5baaa7矛盾)；primer目标+2(#11历史镜鉴凭mat-eb9949/1b49d2/548765；#12争议双方)；无删除；首次升版无震荡；待05
+      critic后定稿
+  - version: 2
+    stage_set_at: '2026-12-01T16:08:51+08:00'
+    set_at: '2026-12-01T08:08:51.923996+00:00'
+    summary: 命门4退出倍数升第一威胁(固定锚9.7x vs 隐含9.74x)；命门1改金铜路径以远期居中
+    convergence_status: open
+    changelog: 见 decomposition_v2.md §3
+  - version: 3
+    stage_set_at: '2026-12-01T16:54:10+08:00'
+    set_at: '2026-12-01T08:54:10.078586+00:00'
+    summary: 命门2下调(赤峰漏损入模)；命门4锚改同业中位9.65x去循环
+    convergence_status: open
+    changelog: 见 decomposition_v3.md §3
+thesis:
+  current_version: 3
+  last_updated: '2026-12-01T08:54:10.046242+00:00'
+  history:
+  - version: 0
+    stage_set_at: 01-roadmap-pending
+    set_at: '2026-11-30T17:21:06.945632+00:00'
+    summary: 偏多分批建仓(6.5/10)：股价-45%已大体对齐金价-31%；现价≈金$3,600/铜$11,500定价。粗框熊¥17/基¥30/牛¥43，年化约12%；命门=金价体制(加息周期)与高位并购ROIC
+    prescan_status: full
+  - version: 1
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-12-01T02:58:11.420631+00:00'
+    summary: 中性观望(5/10)：现价¥24.90(10.3x现货2027E)按4%门槛隐含2027金价≈$3,470，与我概率加权$3,490几乎一致，无edge；EV¥24.7年化−0.6%<4%。买入框随金铜联动(基准金$3,600/铜$12,000：≤¥23.7试探、≤¥21.3强买；今日折¥24.3/¥21.9)；等2027-03指引与成本拐点
+  - version: 2
+    stage_set_at: '2026-12-01T16:08:51+08:00'
+    set_at: '2026-12-01T08:08:51.894306+00:00'
+    summary: 中性(刀口)观望 5/10：远期居中+固定9.7x锚 EV ¥25.9 年化+3.7%<4%；可建仓≤¥24.8(联动)；v1反推与v2初稿当前倍数均为循环已修
+  - version: 3
+    stage_set_at: '2026-12-01T16:54:10+08:00'
+    set_at: '2026-12-01T08:54:10.046368+00:00'
+    summary: 中性观望 5/10：远期居中+同业中位9.65x锚+扣赤峰漏损 EV ¥24.8 年化−0.4%≈零回报线；可建仓≤¥23.75/强买≤¥21.3(联动)；A股含~8%同业溢价
+stage_history:
+- stage: 01-roadmap-pending
+  entered_at: '2026-11-30T17:21:06.959047+00:00'
+  exited_at: '2026-11-30T17:50:03.322042+00:00'
+  gap_snapshot:
+    uncovered_ks:
+    - K1
+    - K2
+    - K3
+    - K4
+    - K5
+    uncovered_ring_inputs:
+    - biz-moat-unit-econ
+    - mgmt-capital-alloc
+    - consensus
+    - bull-bear
+    - historical-mirror
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 03-extracting
+  entered_at: '2026-11-30T17:50:03.322042+00:00'
+  exited_at: '2026-12-01T02:15:49.181803+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 04-synthesizing
+  entered_at: '2026-12-01T02:15:49.181803+00:00'
+  exited_at: '2026-12-01T02:58:11.464429+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 1
+    empty_pending_decision: 0
+- stage: 01-roadmap-reopen
+  entered_at: '2026-12-01T02:58:11.464429+00:00'
+  exited_at: '2026-12-01T02:58:12.284268+00:00'
+  gap_snapshot:
+    uncovered_ks:
+    - K6
+    uncovered_ring_inputs: []
+    autofetch_debt: 1
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-12-01T02:58:12.284268+00:00'
+  exited_at: '2026-12-01T08:09:14.014119+00:00'
+  gap_snapshot:
+    uncovered_ks:
+    - K6
+    uncovered_ring_inputs: []
+    autofetch_debt: 1
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-12-01T08:09:14.014119+00:00'
+  exited_at: '2026-12-01T08:54:10.213177+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-12-01T08:54:10.213177+00:00'
+  exited_at: null
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0

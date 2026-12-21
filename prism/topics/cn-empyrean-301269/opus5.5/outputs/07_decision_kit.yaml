@@ -1,0 +1,133 @@
+slug: cn-empyrean-301269
+variant: opus5.5
+topic_type: company
+display_name: 华大九天 Empyrean (SZSE 301269)
+ticker: SZSE_301269
+generated: 2026-12-01T21:41:31+08:00
+data_freshness: "2026-11-30"
+
+buy_box:
+  strong_buy_max: 77
+  accumulate_min: 77
+  accumulate_max: 94
+  hold_min: 94
+  hold_max: 102
+  current_price: 110.03
+  price_as_of: "2026-11-30"
+  current_zone: above_hold
+
+position_framework:
+  position_tier: 试探
+  sizing_rationale: "现价在 above_hold（EV 约 102 元，两年约 -7%）：新资金 0、已持有者 ≤1% 观察仓；首仓 2% 只适用于 ≤94 元；Q3 软件回升为推算，2027-04 年报确认 upside_hold 前不升档；跌入框内须先排除 sw_rev_stall 兑现"
+  initial_max_pct: 2
+  full_max_pct: 4
+  add_ladder_prices: [77, 85, 94]
+  max_cluster_pct: 20
+
+valuation_models:
+  - name: ps_exit_2028
+    label: 两年 PS 退出（2028 年末 TTM 收入 × TTM PS + 净现金 30 亿）
+    bull_fair_value: [155, 175]
+    base_fair_value: [90, 108]
+    bear_fair_value: [52, 65]
+  - name: intrinsic_dcf_2033
+    label: 内在 DCF（2033 成熟期净利 × PE，9% 折现；训练知识参数）
+    bull_fair_value: [85, 100]
+    base_fair_value: [35, 50]
+    bear_fair_value: [20, 26]
+  - name: peer_ps_cross_section
+    label: 同业横截面（2026E 16.1 亿 × 同业 PS，as-of 2026-11-30）
+    bull_fair_value: [100, 110]
+    base_fair_value: [52, 85]
+    bear_fair_value: [44, 48]
+
+kill_criteria:
+  - id: upside_hold
+    description: 2026 年报软件 ≥+15%（前五大回补为加分项）→ 概率改为 Bear10/Base60/Bull30，EV 约 115 元，可建仓上沿约 106 元，现价落入持有区 106-115
+    status: pending
+    check_at: "2027-04"
+  - id: sw_rev_stall
+    description: 2026 年报软件 <+12%（Q3 回升为一次性）→ 概率改为 Bear40/Base45/Bull15，EV 约 93 元，可建仓上沿约 85 元，强力买入约 70 元
+    status: pending
+    check_at: "2027-04"
+  - id: peer_ps_rerate
+    description: 国内同业（概伦/广立微/合见上市后）PS 中位 ≥30x 并维持 6 个月 → Base 退出 PS 22x→27x，EV 约 114 元，可建仓上沿约 105 元
+    status: pending
+    check_at: "2027-12"
+  - id: peer_ps_derate
+    description: 国内同业 PS 中位 <15x 或合见上市 PS <20x → Base 退出 PS 22x→18x，EV 约 93 元，可建仓上沿约 85 元、强力买入约 69 元
+    status: pending
+    check_at: "2027-12"
+  - id: subsidy_cliff
+    description: EDA 专项补助到期或增值税即征即退收紧 → 不改倍数；K2 判结构性，分红与情绪下修
+    status: pending
+    check_at: "2027-04"
+  - id: ps_overheat
+    description: PS(TTM) >50x 或股价 ≥150 元 → 观察仓清零（需 Bull 约 77%）
+    status: pending
+    check_at: "2027-12"
+  - id: holder_supply
+    description: 新的 5% 以上股东减持预披露，或 CEC 锁定期（2027-04-28）后减持 → 筹码转空
+    status: pending
+    check_at: "2027-05"
+
+signposts:
+  - date: "2027-01"
+    event: 2026 年度业绩预告
+    bull_signal: 归母 ≥1.4 亿且扣非为正
+    bear_signal: 扣非仍为负
+    triggered: null
+  - date: "2027-01-19"
+    event: 大基金 ≤1% 减持窗口结束
+    bull_signal: 未减满
+    bear_signal: 减满后又有新的预披露
+    triggered: null
+  - date: "2027-04"
+    event: 2026 年报（软件/服务拆分、前五大客户）
+    bull_signal: 软件 ≥+15%（前五大 ≥5 亿加分）
+    bear_signal: 软件 <+12%
+    triggered: null
+  - date: "2027-04-28"
+    event: CEC 增持锁定期结束
+    bull_signal: 继续增持
+    bear_signal: 减持
+    triggered: null
+  - date: "2027"
+    event: 合见工软/芯和科创板上市定价
+    bull_signal: 上市 PS ≥30x
+    bear_signal: 上市 PS <20x
+    triggered: null
+  - date: "2027-08"
+    event: 2027 半年报（奇捷并表后）
+    bull_signal: 软件 H1 ≥+15%，数字收入可见
+    bear_signal: 软件回落到个位数
+    triggered: null
+
+cluster_tags: [china-semis-selfreliance, eda, china-software, state-owned]
+
+chain_links:
+  rings_present: [1, 2, 3, 4, 5, 6]
+  r4_anchors_r2: true
+  r6_takes_r4_ev: true
+  r5_has_kill_signpost: true
+honest_gaps:
+  - ring: 1
+    kind: training-estimate
+    note: 2026Q3 软件同比 +29% 到 +37% 为成本结构反推，2025Q3 软件基数按 H2 收入比例估算，非披露
+  - ring: 1
+    kind: data-missing
+    note: 个别客户身份未披露；年报附注中补助与股份支付明细未入提取版
+  - ring: 2
+    kind: training-estimate
+    note: 内在 DCF 参数为类比 Cadence 的训练知识估算；退出倍数无历史分位定量锚
+  - ring: 5
+    kind: training-estimate
+    note: 华大自身 2022-24 PS 收敛与 2021 信创回撤为训练知识估算
+market_implied:
+  metric: implied_exit_ps_2028_ttm
+  value: 24.7
+my_vs_market_delta:
+  metric: implied_exit_ps_2028_ttm
+  my_value: 22
+  delta: "-2.7x"
+  direction: short

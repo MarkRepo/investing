@@ -1,0 +1,136 @@
+slug: cn-cmb-600036
+variant: opus5.5
+topic_type: company
+display_name: 招商银行 China Merchants Bank (600036.SH / 3968.HK)
+ticker: SSE_600036
+generated: '2026-12-01T16:27:47+08:00'
+data_freshness: '2026-11-30'
+
+buy_box:
+  strong_buy_max: 33
+  accumulate_min: 33
+  accumulate_max: 36.5
+  hold_min: 36.5
+  hold_max: 42.6
+  current_price: 41.99
+  price_as_of: '2026-11-30'
+  current_zone: hold
+
+position_framework:
+  position_tier: 试探
+  sizing_rationale: '收息（carry）交易而非错误定价。05 第二轮 + chain-critic 后，退出 PB = 2028E ROE × 招行 2023-26 实际 PB/ROE 比率均值 0.063（四档统一，0.80/0.76/0.64/0.57），概率 15/40/35/10：24 个月 EV 约 +1.4%（年化约 0.7%），远低于 4% 现金门槛 → 现价不建仓、持有观望；比率口径 0.060/0.063/0.067 下现价年化 −1.4%/0.7%/3.6%，均低于门槛。36.5-39.4 元且门槛满足建试探仓（参考 2-3%；sidecar 四态里该段归 hold，语义见此），≤36.5 升标准档，≤33 强买。按揭关注率单季升幅目前 15bp > 10bp，门槛当前关闭。若按 v1/v2 已开仓：价 <42.6 持有，>42.6 减半'
+  initial_max_pct: null
+  full_max_pct: 8
+  add_ladder_prices: [33, 36.5, 39.4]  # 39.4 试探 → 36.5 标准 → 33 强买；每档须满足门槛：单季不良生成率 ≤1.15%、按揭关注率单季升幅 ≤10bp 且信用卡不良单季升幅 ≤5bp、拨备覆盖率 ≥360%、NIM ≥1.76%、kill 均未触发（Bear 与拨备平滑的 Bear 均过不了第 1 条）
+  max_cluster_pct: 15
+
+valuation_models:
+  - name: pb_roe
+    label: PB-ROE 公式（g 3%，COE 11-12%，2026 年末 BVPS 约 47.2 元；长期 ROE bull 12.5 / base 11 / bear 9.5%；g 3% 隐含稳态分红率约 73%，只作长期锚，24 个月退出 PB 不用公式值）
+    bull_fair_value: [50, 56]
+    base_fair_value: [42, 47]
+    bear_fair_value: [34, 38]
+  - name: dividend_yield_band
+    label: 股息率区间法（2027 年度 DPS 约 2.14 元；要求股息率 bull 4.0% / base 4.5% / bear 5.5%）
+    bull_fair_value: [53, 54]
+    base_fair_value: [47, 48]
+    bear_fair_value: [38, 39]
+  - name: scenario_24m_pbroe_ratio
+    label: 24 个月情景加权（含累计股息；退出 PB = 0.063 × 2028E ROE（12.6/12.1/10.2/9.0%）→ 0.80/0.76/0.64/0.57；概率 15/40/35/10；尾部 34.1；加权 42.6；比率 0.060 → 40.8、0.067 → 45.1；现价年化 4% 需 Base 退出 PB ≥ 0.89）
+    bull_fair_value: [48.6, 48.6]
+    base_fair_value: [46.0, 46.0]
+    bear_fair_value: [38.5, 38.5]
+
+kill_criteria:
+  - id: nim_breakdown
+    description: 单季 NIM < 1.75% → 概率 10/35/45/10；新规则线 38.6 / 新零回报线 41.7 元（价>零回报线减半，两线间持有，触发期间阶梯关闭）
+    status: pending
+    check_at: '2027-04'
+  - id: credit_cost_bear
+    description: 滚动四季信用成本 > 0.80%，或非 Q4 单季年化 ≥ 0.82% → 概率 5/35/50/10；新规则线 38.1 / 新零回报线 41.2 元
+    status: pending
+    check_at: '2027-04'
+  - id: retail_npl_surge
+    description: 单季年化不良生成率 ≥ 1.18%（Q3 约 1.08%，Bear 约 1.20-1.27%），或信用卡不良率 > 2.20%，或按揭关注率 > 2.40% → 概率 5/30/45/20；新规则线 37.3 / 新零回报线 40.4 元
+    status: pending
+    check_at: '2027-04'
+  - id: provision_buffer_drain
+    description: 拨备覆盖率 < 350%（拨备平滑只能靠不良生成率识别，见 retail_npl_surge）→ 概率 15/30/35/20；新规则线 38.3 / 新零回报线 41.4 元
+    status: pending
+    check_at: '2027-04'
+  - id: corporate_npl_wave
+    description: 滚动四季对公不良生成 > 100 亿元（Q3 单季约 21 亿，滚动值待年报核），或对公房地产不良余额环比上升（看余额避分母效应）→ 概率 15/30/40/15；新规则线 38.5 / 新零回报线 41.6 元
+    status: pending
+    check_at: '2027-04'
+  - id: rate_shock
+    description: 中国 10 年期国债一个季度内上行 ≥ 30bp → 用季报 OCI 重算 BVPS，比率锚下调 0.003，重算
+    status: pending
+    check_at: '2027-03'
+  - id: dividend_cut
+    description: 2026 年度分红率 < 35%，或 2026 年中期分红推迟/取消 → 类债逻辑破，转中性清仓
+    status: pending
+    check_at: '2027-03'
+  - id: roe_floor_break
+    description: 2026 全年 ROAE < 12.7%，或 2027H1 年化 < 12.0% → Base 的 ROE 假设破，重算全部情景
+    status: pending
+    check_at: '2027-03'
+  - id: capital_squeeze
+    description: 核心一级资本充足率（高级法）< 13.5% → 分红风险上升，重算
+    status: pending
+    check_at: '2027-04'
+  - id: upgrade_two_quarters
+    description: 转积极（正向）——2027Q1 起连续两季单季不良生成率 ≤ 1.0%，且 NIM ≥ 1.80%、信用卡不良率与按揭关注率均回落、拨备覆盖率未下降 → 概率 25/45/25/5，规则线 40.9 / 零回报线 44.2 元
+    status: pending
+    check_at: '2027-08'
+
+signposts:
+  - date: '2027-01'
+    event: 2026 年中期分红派发（35% 已获批）
+    bull_signal: 每股 ≥ 1.04 元按时派发
+    bear_signal: 推迟或比例下调
+    triggered: null
+  - date: '2027-01'
+    event: 每月 LPR、10 年期国债、红利板块资金
+    bull_signal: LPR 维持；10Y 在 1.5-1.8%
+    bear_signal: 5 年期以上 LPR 单独大降；10Y 单季上行 ≥ 30bp；险资减持
+    triggered: null
+  - date: '2027-03'
+    event: 2026 年报 + 业绩会
+    bull_signal: Q4 NIM ≥ 1.80%；不良生成率 ≤ 1.07%；分红率 ≥ 35%
+    bear_signal: Q4 NIM < 1.78%；信用卡不良 > 2.0%；ROAE < 12.7%
+    triggered: null
+  - date: '2027-04'
+    event: 2027 一季报
+    bull_signal: 不良生成率环比回落；按揭关注率单季升幅 ≤ 10bp
+    bear_signal: 不良生成率 > 1.15%；按揭关注率单季升幅 > 15bp
+    triggered: null
+  - date: '2027-08'
+    event: 2027 中报
+    bull_signal: 零售分部税前利润止跌
+    bear_signal: 零售分部利润继续两位数下滑
+    triggered: null
+
+cluster_tags: [cn-banks, cn-high-dividend, cn-financials, ah-dual-listing]
+
+chain_links:
+  rings_present: [1, 2, 3, 4, 5, 6]
+  r4_anchors_r2: true
+  r6_takes_r4_ev: true
+  r5_has_kill_signpost: true
+honest_gaps:
+  - ring: 2
+    kind: data-missing
+    note: 一致预期缺 BVPS / ROE / DPS 与 A 股目标价汇总，隐含 ROE 由净利一致预期自行推算
+  - ring: 4
+    kind: training-estimate
+    note: 退出 PB = 2028E ROE × 2023-26 实际 PB/ROE 比率均值 0.063（亿牛网 PB ×1.09 换算为推算，各年系数略异）；比率四年未单调压缩，若开始压缩比率法也会偏多；比率 0.060/0.063/0.067 下现价年化 −1.4%/0.7%/3.6%
+  - ring: 5
+    kind: data-missing
+    note: K7 对公分行业不良与新增房地产贷款结构 0 专项材料（P0 drilldown）；K-CORP 滚动四季阈值 100 亿待年报核实
+market_implied:
+  metric: implied_long_run_roe_coe12
+  value: 11.1
+my_vs_market_delta:
+  metric: implied_long_run_roe_coe12
+  my_value: 11.0
+  delta: '≈0pct（无 ROE edge，carry 交易；现价 PB/ROE 0.067 高于四年均值 0.063，叠加 ROE 下行，carry 不足以覆盖 PB 回落 → 现价观望）'

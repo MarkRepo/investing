@@ -1,0 +1,120 @@
+slug: cn-smic-688981
+variant: opus5.5
+topic_type: company
+display_name: 中芯国际
+ticker: SSE_688981
+generated: 2026-12-01T23:00:00+08:00
+data_freshness: 2026-11-30
+
+buy_box:
+  strong_buy_max: 95
+  accumulate_min: 95
+  accumulate_max: 118
+  hold_min: 118
+  hold_max: 128
+  current_price: 135.68
+  price_as_of: 2026-11-30
+  current_zone: above_hold
+
+position_framework:
+  position_tier: 试探
+  sizing_rationale: v3 25个月EV约¥128.0、期望年化约-2.8%，信心中等；A股PB处新体制上端(6.72x vs 均值5.98x)；Bear拆为Bear-A(毛利率失败但体制维持,PB4.7x,¥96,20%)与Bear-B(体制断裂,PB3.5x,¥76,13%,与毛利率独立)；2027-08按毛利率状态切换框：G_high约135(升标准档)/G_mid约125/G_low约98按95执行；k4触发全部暂停；regime_break触发则Bear-B升至60%、EV约100、阶梯封存改用新框约94(按触发价)；持有者>=145分批减
+  initial_max_pct: null
+  full_max_pct: 5
+  add_ladder_prices: [95, 105, 118]
+  max_cluster_pct: null
+
+valuation_models:
+  - name: a_pb_regime_bvps
+    label: A股归母PB体制分布×2028末BVPS（主模型；Bear-A新体制下沿4.7x≈¥96 / Bear-B旧体制3.5x≈¥76）
+    bull_fair_value: [165, 185]
+    base_fair_value: [122, 140]
+    bear_fair_value: [72, 100]
+  - name: h_price_anchor_ah
+    label: H股价位锚×A/H溢价
+    bull_fair_value: [150, 165]
+    base_fair_value: [120, 135]
+    bear_fair_value: [62, 76]
+  - name: reverse_pe_dcf
+    label: Reverse PE-DCF（温和溢价40x，r=8%，2031折回2028末）
+    bull_fair_value: [120, 135]
+    base_fair_value: [65, 75]
+    bear_fair_value: [35, 42]
+
+kill_criteria:
+  - id: kill_upgrade_k1
+    description: G_high：2027H1实际毛利率(IFRS)>=25%且Q3'27指引>=24%且H1推算ASP未环比下降——体制维持分支内概率50/48/2(Bear-B固定13%)，条件EV约142.6，买入框约135（与现价相当，升标准档）
+    status: pending
+    check_at: 2027-08
+  - id: kill_k1_bear
+    description: G_low：Q1'27毛利率指引<22%或2027任一季度实际<22%（IFRS）——体制维持分支内概率2/30/68，条件EV约104，买入框约98按95执行
+    status: pending
+    check_at: 2027-02
+  - id: kill_k2_price
+    description: 2027任一季度推算ASP环比下降，或华虹/晶合公开降价——按G_low处理，买入框95
+    status: pending
+    check_at: 2027-05
+  - id: kill_k4_maint
+    description: 美荷日落地对在华设备维护/零部件禁令且利用率<90%——暂停所有档位买入，Bear-B改用PB 3.0x
+    status: pending
+    check_at: 2027-12
+  - id: kill_regime_break
+    description: A股归母PB连续两个季末<4.5x且H股PB<1.8x（H股条件为必要条件，区分Bear-A式回落）——Bear-B 13%→60%，EV约99.8；触发时股价约93以下；原阶梯95/105/118封存，改用新框约94（剩余约18个月，按触发价判断）
+    status: pending
+    check_at: 2027-06
+
+signposts:
+  - date: 2027-02
+    event: Q4'26业绩会+2027全年展望（折旧/capex指引）
+    bull_signal: 2027折旧增幅<=20%，capex下调
+    bear_signal: Q1毛利率指引<22%，折旧增幅>30%
+    triggered: null
+  - date: 2027-05
+    event: Q1'27业绩
+    bull_signal: ASP环比上涨，利用率>=95%
+    bear_signal: ASP环比下降，存货增速快于收入且预收款下降
+    triggered: null
+  - date: 2027-06-23
+    event: 中芯北方5.47亿股A股解禁（成本74.20元）
+    bull_signal: 无大股东减持预披露
+    bear_signal: 大基金一期预披露减持
+    triggered: null
+  - date: 2027-08
+    event: Q2'27业绩/半年报
+    bull_signal: H1毛利率>=25%（升档条件之一），华虹/晶合维持涨价
+    bear_signal: 华虹/晶合降价，利用率<90%
+    triggered: null
+  - date: 2027
+    event: 资本运作——换股收购合资厂少数股东权益（南方/京城/东方/深圳）
+    bull_signal: 公告换股收购（Bull路径，EPS/BVPS增厚）
+    bear_signal: 无
+    triggered: null
+
+cluster_tags: [china-semis, foundry, china-localization, export-controls, ah-premium]
+
+chain_links:
+  rings_present: [1, 2, 3, 4, 5, 6]
+  r4_anchors_r2: true
+  r6_takes_r4_ev: true
+  r5_has_kill_signpost: true
+honest_gaps:
+  - ring: 3
+    kind: data-missing
+    note: 先进制程（N+2/N+3）产能、良率、收入占比、毛利率公司不披露，仅低可信度第三方估计
+  - ring: 2
+    kind: data-missing
+    note: 2027年折旧与capex具体指引待2027-02业绩会；新体制A/H联合样本仅7个季末；Bear-B(体制断裂)13%为判断性权重，敏感性测到40%
+  - ring: 5
+    kind: training-estimate
+    note: 中芯2020-22年A股峰谷股价镜鉴为训练知识估算
+  - ring: 1
+    kind: data-missing
+    note: 非全资子公司净利约80%归少数股东的原因未拆明；股份奖励归属节奏未披露
+market_implied:
+  metric: implied_pb_2028_end
+  value: 7.3
+my_vs_market_delta:
+  metric: implied_pb_2028_end
+  my_value: 6.0
+  delta: "-1.3x"
+  direction: short

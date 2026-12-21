@@ -1,0 +1,149 @@
+slug: cn-hygon-688041
+variant: opus5.5
+topic_type: company
+display_name: 海光信息 (688041, x86 CPU + DCU)
+ticker: SSE_688041
+generated: "2026-12-01T22:10:00+08:00"
+data_freshness: 2026-Q3
+data_freshness_basis: mat-8ba5d0（2026 三季报）+ mat-011061（一致预期 2026-11-30）+ 行情 2026-11-30 收盘
+
+buy_box:
+  strong_buy_max: 150
+  accumulate_min: 150
+  accumulate_max: 165
+  hold_min: 165
+  hold_max: 230
+  current_price: 199.70
+  price_as_of: "2026-11-30"
+  current_zone: hold
+
+position_framework:
+  position_tier: 试探
+  sizing_rationale: 四情景EV在现价约-4%（低于年化4%现金门槛）；DCU收入与代工/HBM来源是黑箱、最大客户为匿名关联方且占比升至约63%，信息不完备+治理及格，只配试探档
+  initial_max_pct: 2
+  full_max_pct: 5
+  add_ladder_prices: [135, 150, 163]
+  max_cluster_pct: 15
+
+valuation_models:
+  - name: four_scenario_reverse_pe
+    label: 四情景反推（24个月后价值，终点TTM×倍数）
+    bull_fair_value: [243, 311]
+    base_fair_value: [183, 183]
+    bear_fair_value: [72, 72]
+  - name: base_plus_option
+    label: CPU基本盘+DCU期权（今日公允）
+    bull_fair_value: [130, 130]
+    base_fair_value: [94, 94]
+    bear_fair_value: [65, 65]
+  - name: peg_cross_section
+    label: PEG横截面（今日公允，对标寒武纪）
+    bull_fair_value: [247, 247]
+    base_fair_value: [128, 161]
+    bear_fair_value: [56, 56]
+
+kill_criteria:
+  - id: q4_profit_beat
+    description: 2026年度预告/快报Q4单季归母≥13亿，且2027Q1营收同比≥40%、毛利率≥57%、货款类合同负债≥5亿 → 上修（概率调至30/30/30/10，门槛约211元）
+    status: pending
+    check_at: "2027-04"
+  - id: q4_profit_mid
+    description: Q4单季归母11-13亿 → C向B迁移（概率调至10/35/40/15，门槛约185元，可建仓上限可上移至约174元（D加重5/35/40/20））
+    status: pending
+    check_at: "2027-01"
+  - id: q4_profit_miss
+    description: Q4单季归母<7亿（全年<35.5亿）→ 下修（概率调至5/15/45/35，门槛约147元）
+    status: pending
+    check_at: "2027-01"
+  - id: cash_conversion_fail
+    description: 2026全年经营现金流<-15亿且有息负债>80亿 → 订单质量下修
+    status: pending
+    check_at: "2027-04"
+  - id: supply_bis_block
+    description: 公司或可靠渠道确认主力产品需BIS审批且出货延迟，或单季营收同比<20% → 强下修
+    status: pending
+    check_at: "2027-06"
+  - id: related_party_concentration
+    description: 2026年报关联方（公司A）占营收>65%且应收公司A>30亿 → 治理下修，满仓上限降至3%
+    status: pending
+    check_at: "2027-04"
+  - id: dcu_gen4_ramp
+    description: 深算四号2027H1量产交付+互联网≥1万卡订单公告 → 上修A/B档概率
+    status: pending
+    check_at: "2027-06"
+  - id: multiple_lead_peers
+    description: 未来一年一致预期利润增速20-35%的A股半导体/算力龙头PE(TTM)中位数连续两季≥80x → 倍数前提失效，C档65x→85x重算（门槛约201元，可能翻转为可建仓）；中位≤50x则确认65x
+    status: pending
+    check_at: "2027-03"
+  - id: inventory_discriminator
+    description: 2027Q1存货+预付较2026Q3（约148亿）降≥15%且营收同比≥40% → 上修C→B（同K-B）；继续上升且营收同比<30%或单季减值>3亿 → 下修（同K-q4）
+    status: pending
+    check_at: "2027-04"
+  - id: multiple_holds_high
+    description: 单季归母同比连续两季<30%但PE(TTM)仍连续一季≥100x（或国产算力龙头TTM中位≥100x）→ 倍数前提失效，C档退出倍数65x→85x重算（门槛约201元，可能翻转为可建仓）
+    status: pending
+    check_at: "2027-10"
+
+signposts:
+  - date: "2027-01"
+    event: 2026年度业绩预告（Q4单季归母）
+    bull_signal: Q4归母≥13亿（A档）；11-13亿（B档）
+    bear_signal: Q4归母<8亿（全年<36.5亿）
+    triggered: null
+  - date: "2027-02"
+    event: 2026年度业绩快报
+    bull_signal: 全年归母≥39.5亿（B档及以上）
+    bear_signal: 全年归母<36.5亿
+    triggered: null
+  - date: "2027-04"
+    event: 2026年报（现金流/关联交易/合同负债/知识产权费）
+    bull_signal: 经营现金流回正、关联占比回落、合同负债重新蓄水
+    bear_signal: 经营现金流<-15亿、关联占比>65%
+    triggered: null
+  - date: "2027-04"
+    event: 2027Q1季报
+    bull_signal: 毛利率≥57%、营收同比+40%、存货+预付降≥15%、研发费用率<27%
+    bear_signal: 毛利率<55%、营收同比<+30%、存货+预付继续上升
+    triggered: null
+  - date: "2027-06"
+    event: 深算四号量产与运营商/互联网集采结果
+    bull_signal: 万卡级订单、FP8产品交付
+    bear_signal: 份额继续被昇腾挤压、深算四号延期
+    triggered: null
+  - date: "2027-11"
+    event: 回购期满（5-8亿）与大股东减持
+    bull_signal: 回购执行到上限、无减持
+    bear_signal: 曙光或成都国资减持
+    triggered: null
+
+cluster_tags: [ai-compute, china-semis, xinchuang, china-ai-chip]
+
+chain_links:
+  rings_present: [1, 2, 3, 4, 5, 6]
+  r4_anchors_r2: true
+  r6_takes_r4_ev: true
+  r5_has_kill_signpost: true
+honest_gaps:
+  - ring: 1
+    kind: data-missing
+    note: 公司不拆CPU/DCU收入与毛利，DCU规模只能情景化（二手口径45亿vs卖方18亿冲突）
+  - ring: 3
+    kind: data-missing
+    note: 晶圆代工厂、工艺节点、HBM来源公司从未披露，W3供给假设无一手证据
+  - ring: 1
+    kind: data-missing
+    note: 最大客户公司A与知识产权费收取方公司G均为匿名关联方，身份为推断
+  - ring: 2
+    kind: training-estimate
+    note: 基本盘+期权模型的CPU/DCU利润拆分与CPU倍数为训练知识估算，仅作方向性交叉检查
+  - ring: 4
+    kind: training-estimate
+    note: C档65x退出倍数是最大单一判断性假设；C档单独≥约84x TTM时现价即跑赢现金（05反方指出，v2已披露翻转点）
+market_implied:
+  metric: implied_2028_net_profit_bn
+  value: 82
+my_vs_market_delta:
+  metric: implied_2028_net_profit_bn
+  my_value: 69
+  delta: "-16%"
+  direction: short

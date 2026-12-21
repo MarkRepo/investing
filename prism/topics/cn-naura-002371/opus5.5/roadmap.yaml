@@ -1,0 +1,114 @@
+slug: cn-naura-002371
+created: '2026-12-01'
+primer_scope: 前道工艺与设备品类地图（刻蚀/薄膜/热处理/清洗/注入/涂胶显影）、ICP vs CCP / PVD-CVD-ALD 原理、设备采购验证周期与收入确认、WFE×国产化率×份额三层乘法、美国管制工具箱、设备商营运资本模式、存储 vs 逻辑设备需求差异、平台型 vs 专精型商业模式、零部件国产化卡点、景气度观测信号
+learning_track:
+  l3_debates:
+    - question: 毛利率从 42.9%(2024) 降到 38.3%(2026Q3)：是新品验证期的零部件迭代成本（可逆），还是平台后发者靠商务优惠换份额（结构性）？市场共识偏"可逆"，看空派偏"结构"
+      source_hint: 年报分品类毛利、IR 纪要、中微/拓荆毛利对比、CCP 定价差传闻
+    - question: 订单在、收入延后——Q3 +1.3% 是物料瓶颈造成的时间差，还是新签订单增速见顶？合同负债 +12.7%、存货 +12.3% 同比都在涨，哪个解释更站得住？
+      source_hint: 三季报资产负债表、伯恩斯坦零部件报告、管理层订单表述
+    - question: 卖方目标价分布极宽（招银 540 ~ 伯恩斯坦 1380），一致预期 2026E 营收 494 亿隐含 Q4 +49%——共识是否滞后于基本面？
+      source_hint: 同花顺 F10 一致预期、三季报点评
+    - question: 美国管制升级（14nm 新规、MATCH 法案限制 DUV）对北方华创是净利好（加速国产替代）还是净利空（光刻受限→晶圆厂扩产受阻→其他设备需求下降；零部件断供）？
+      source_hint: 伯恩斯坦 MATCH 报告、BIS 新规、金杜分析
+    - question: 平台化并购（芯源微、成都真空、诺合键维关联收购、光学镀膜）是能力补全，还是低回报的国资体系内资产腾挪？
+      source_hint: 诺合键维关联交易公告、芯源微业绩、并购对价
+  l4_hunting:
+    - question: 2026Q4 + 2027Q1 单季营收同比能否恢复到 ≥20%（交付瓶颈缓解）？市场一致预期是否已隐含 Q4 +49% 的过高假设？
+      addresses: [K1]
+      search_keywords: [北方华创 四季度 交付, 北方华创 2026 业绩快报, 半导体设备 零部件 缓解]
+      source_hint: 2026 业绩快报（2027-01/02）、2027Q1 季报
+    - question: 2026 年报或 2027Q1 的单季毛利率能否回到 ≥40%？还是跌破 37%？
+      addresses: [K2]
+      search_keywords: [北方华创 毛利率, 北方华创 商务优惠, CCP 刻蚀 价格]
+      source_hint: 年报分品类、IR 纪要
+    - question: 在手/新签订单与合同负债能否确认订单兑现力（新签 ≥+25%，合同负债 ≥70 亿）？
+      addresses: [K3]
+      search_keywords: [北方华创 在手订单, 北方华创 合同负债, 北方华创 新签订单]
+      source_hint: 年报、调研纪要
+    - question: MATCH 法案是否进入 FY27 NDAA 终审文本？14nm 新规是否把设备子系统/零部件纳入对实体清单企业的 FDPR？
+      addresses: [K4]
+      search_keywords: [MATCH 法案 NDAA, 实体清单 零部件 管制, BIS 14纳米 新规]
+      source_hint: 国会 NDAA 文本、BIS 公告、伯恩斯坦
+    - question: 2027 年中国大陆设备支出预测是上修（伯恩斯坦 $73B）还是下修（<$40B）？长鑫/长存 IPO 募投扩产节奏如何？
+      addresses: [K5]
+      search_keywords: [中国大陆 半导体设备 2027, 长鑫存储 IPO 扩产, 长江存储 三期 设备]
+      source_hint: SEMI、长鑫招股书、卖方
+    - question: 2027E 一致预期归母（约 106 亿）在 2027Q2 前会不会下修超过 10%？现价对应的隐含增速是否超过了合理区间？
+      addresses: [K6]
+      search_keywords: [北方华创 盈利预测 下调, 北方华创 目标价, 北方华创 估值]
+      source_hint: 同花顺 F10 跟踪
+material_priority:
+  tier1:
+    - title: 北方华创 2025 年年度报告（分品类收入/毛利、合同负债、存货、研发资本化）
+      type: annual-report
+      ticker: SZSE_002371
+      source: cninfo（已收 mat-bfbea5）
+      why: 命门1 分品类毛利；financial-arc；biz-moat
+      addresses: [K1, K2, K3]
+    - title: 北方华创 2026 Q3 三季度报告
+      type: quarterly-report
+      ticker: SZSE_002371
+      source: cninfo（已收 mat-a8b804）
+      why: Q3 增速塌陷、合同负债/存货
+      addresses: [K1, K3]
+    - title: IR 活动记录表 2026-001 + 诺合键维/激励/换所公告
+      type: data
+      source: 已收 mat-21541a 等
+      why: 管理层对毛利/订单/零部件口径
+      addresses: [K1, K2, K3, K4]
+    - title: 卖方一致预期 + 三季报点评 + 外资目标价模型
+      type: sell-side-note
+      source: 已收 mat-464467 / mat-fa0105 / mat-3fe9fe / mat-5ead67 / mat-c301ca
+      why: consensus / valuation-anchor（环②④）
+      addresses: [K6, K2]
+  tier2:
+    - title: 北方华创 2026 年半年度报告（H1 分品类与费用结构）
+      type: semi-annual-report
+      ticker: SZSE_002371
+      source: cninfo
+      why: 2026H1 vs 2025 分品类毛利趋势，补命门1 时间序列
+      addresses: [K2, K3]
+    - title: 中微公司 / 拓荆科技 2026 Q3 季报
+      type: quarterly-report
+      source: 已收 mat-3c9c52 / mat-ad3ac2
+      why: 专精对手毛利率与订单对照（命门1）
+      addresses: [K2, K6]
+    - title: 美国管制材料（14nm 新规、MATCH 法案、伯恩斯坦零部件）
+      type: policy
+      source: 已收 mat-627842 / mat-8b0e1b / mat-c301ca / mat-39dec5
+      why: K4
+      addresses: [K4, K5]
+    - title: SEMI 年中预测 + 伯恩斯坦中国 WFE 2026-28 + 两存扩产
+      type: industry-research
+      source: 已收 mat-a355e3 / mat-d66ba2 / mat-c2f0b7
+      why: K5 需求端
+      addresses: [K5]
+  tier3:
+    - title: 北方华创 2023/2024 年报（多年分品类对比）
+      type: annual-report
+      ticker: SZSE_002371
+      source: cninfo
+      why: financial-arc 3-5 年弧线 + 毛利率拐点定位
+      addresses: [K2]
+    - title: 历史镜鉴：半导体设备周期见顶回撤 + 后发平台增收不增利
+      type: data
+      source: 已收 mat-40f0a6 / mat-d0abac；美股回撤 04 环⑤ 用行情自算
+      why: historical-mirror
+      addresses: [K5, K2]
+key_risks_to_monitor:
+  - MATCH 法案 / FY27 NDAA 终审文本（2026-12 第一周）
+  - 2026 业绩快报（2027-01/02）Q4 营收是否达到一致预期隐含的 +49%
+  - 毛利率单季 <37%
+  - 存货继续上升而合同负债下降
+  - 长鑫/长存扩产节奏与 IPO 进度
+analogies_to_study:
+  - case: 美国设备商 2000-2002 / 2008-09 / 2019 capex 见顶（AMAT/LRCX 股价 -50%~-80%）
+    logic: 设备是 capex 高贝塔，订单见顶前股价先见顶；北方华创 2026-08→10 已经 -38%
+    limit: 中国本轮 capex 由安全/政策驱动、周期性更弱；国产化率提升有对冲
+  - case: 中国光伏设备平台（捷佳伟创/迈为 2021-24）
+    logic: 国产后发平台在扩产潮中增收，周期反转时价格战 + 存货减值，利润和估值双杀
+    limit: 半导体设备技术壁垒与客户验证粘性远高于光伏；客户是国家队晶圆厂
+  - case: 东京电子 / ASM 国际在本土替代期的估值演化
+    logic: 平台型后发者份额提升期估值溢价，成熟期回归 20-25x
+    limit: 日本没有遭遇对等的出口管制

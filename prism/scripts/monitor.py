@@ -405,15 +405,15 @@ def propose_price_breaches(within_days: int = 14) -> dict:
             f"**关键信息**:现价 {b['close']}（{b.get('price_date') or '—'}）"
             f"落入 **{b['zone']}** 区间"
             f"（强买≤{bb.get('strong_buy_max')} / 可建仓 {bb.get('accumulate_min')}-{bb.get('accumulate_max')}）\n"
-            f"**对已有判断的影响**:触及预设买入区,需按 position_framework 复核建仓\n"
-            f"**当前判断更新**:维持原判断,价格信号待人工确认"
+            f"**对已有判断的影响**:价格落入旧买入框——这是**重评信号,不是买入信号**;须走 04 重评:先冻结输入复算估值框(去锚定四件套,见 _case_chain.md §1.5),再决定旧阶梯是否仍有效;**未经复算不得按旧框建仓**\n"
+            f"**当前判断更新**:旧框基于 {bb.get('price_as_of') or bb.get('data_freshness') or '—'} 时点估算,未经复算不执行;价格信号待重评确认"
         )
         proposals.append({
             "slug": b["slug"], "variant": b["variant"], "kind": "price",
             "locator": "buy_box", "proposed_value": b["zone"],
             "evidence_urls": [], "living_feed_entry": entry,
-            "rationale": f"现价 {b['close']} 落入 {b['zone']}（零 LLM 价格判定）",
-            "requires_thesis_review": False,
+            "rationale": f"现价 {b['close']} 落入旧框 {b['zone']}（零 LLM 价格判定）→ 触发重评:先复算框再看价,不得直接按旧框建仓",
+            "requires_thesis_review": True,
         })
     result = propose_flips(proposals)
     result["scanned_breaches"] = len(scan["price_breach"])

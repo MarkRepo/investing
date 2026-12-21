@@ -3,7 +3,7 @@ display_name: 英伟达 (NVIDIA, US NVDA)
 type: company
 created: '2026-07-23T16:38:28.339464+00:00'
 status: active
-stage: done
+stage: 04-synthesizing
 canonical: true
 parent_topic: null
 monitoring_tier: dormant
@@ -47,9 +47,9 @@ outputs_state:
       - 缺自检清单节
       - 未过 critic（set_output_critic_passed 未置位）
   c_investment_case:
-    version: 2
-    last_updated: '2026-11-12T07:20:58.149351+00:00'
-    status: fresh
+    version: 3
+    last_updated: '2026-12-16T07:02:04.716355+00:00'
+    status: stale
     data_freshness: null
     referenced_mat_ids:
     - mat-2e1732
@@ -77,9 +77,9 @@ outputs_state:
     - mat-ff0402
     last_error: null
   07_decision_kit:
-    version: 2
-    last_updated: '2026-11-12T07:20:58.178577+00:00'
-    status: fresh
+    version: 3
+    last_updated: '2026-12-16T07:02:04.716357+00:00'
+    status: stale
     data_freshness: null
     referenced_mat_ids:
     - mat-2e1732
@@ -107,18 +107,17 @@ outputs_state:
     - mat-ff0402
     last_error: null
   08_living_feed:
-    version: 4
-    last_updated: '2026-08-05T21:04:34.227719+00:00'
+    version: 5
+    last_updated: '2026-12-16T04:01:15.215940+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids: null
     last_error: null
 parent_materials: []
 next_actions:
-- case v2.1(2026-11-12)已按最新信息重估并过chain-critic(revise-major已修):温和偏多5/10,年化+10.6%,按4%规则现价在标准买入带
-- 11/17 Q3财报后复核K-2(Q4指引≥$118B?)决定第二批加仓
-- 可选:「评审 us-nvidia」跑05对抗式重审(重点攻WMBT-6倍数重估)
-- thesis_v1未随v2重写,下次评审时一并升thesis_v2
+- 'critic 标 stale: c_investment_case, 07_decision_kit'
+- 主 agent 即将在本对话续跑 04（见 workflow 05 Step 7.5）
+- critic 评审：2026-12-16 round-3(v3)独立反方(做空方向,opus)六条质疑:四条成立(费半锚被周期峰值污染属循环论证/空深空12x高于中性11x的数值硬伤/§4.5(4)与§4.5(2)相关性口径冲突/治理折价过小且'无重述'被当利好记两次)、一条部分成立(供给承诺是take-or-pay非需求证据)、一条数值夸张(11.5%折现+11x'归零'实为+12.5%,因3年年化公式不含折现率)。致命一击'13x'方法成立数值不成立:Step6.5补查自身历史峰值后前瞻PE低点为2018/19约15-20x、2022约22.6-22.7x,均高于13x→三锚分歧自身15-23x>费半14x>美光10x>今天7.2x,13x偏保守。承重充分性=单线承重(环②终值倍数13x仅单一板块锚)。重写范围:环②三锚并列、环④修改空10x/深空9x并统一相关性口径、环⑥加仓顺序改'capex指引先落地'与K-8阈值降为'1家具名或计提减值即触发'。按修正重算:加权终值216.3→210.2、净终值205.5→199.7、4%线183→178、18%线125→122、年化+19.9%→+18.8%,但3年后亏钱概率9%→29%。方向维持偏多不翻空。
 user_todos:
 - task: 下载 NVIDIA FY2026 10-K 年报（截至 2026-01）
   priority: P0
@@ -350,12 +349,11 @@ monitoring:
   enabled: false
   cadence: daily
 critic:
-  verdict: approve
-  summary: round-2重写后定稿:两漏洞已闭合(终值倍数梁压测+分布与去重声明自洽+尾部按自身历史基率23%+Lucent镜鉴).结论=审慎中性(长期温和偏建设性),EV演进+14%→+5%→−3%,现价$208.76无正edge/略负偏斜、明确不新建,正赔率仅$175以下.末轮定稿,空头AVOID/−9%已判过火不采纳.命门②与终值倍数正常化并行挂P0
-    drilldown
-  at: '2026-07-24T00:57:10.739350+00:00'
-  thesis_version: 1
-  next_stage: done
+  verdict: request-rewrite
+  summary: 2026-12-16 round-3(v3)独立反方(做空方向,opus)六条质疑:四条成立(费半锚被周期峰值污染属循环论证/空深空12x高于中性11x的数值硬伤/§4.5(4)与§4.5(2)相关性口径冲突/治理折价过小且'无重述'被当利好记两次)、一条部分成立(供给承诺是take-or-pay非需求证据)、一条数值夸张(11.5%折现+11x'归零'实为+12.5%,因3年年化公式不含折现率)。致命一击'13x'方法成立数值不成立:Step6.5补查自身历史峰值后前瞻PE低点为2018/19约15-20x、2022约22.6-22.7x,均高于13x→三锚分歧自身15-23x>费半14x>美光10x>今天7.2x,13x偏保守。承重充分性=单线承重(环②终值倍数13x仅单一板块锚)。重写范围:环②三锚并列、环④修改空10x/深空9x并统一相关性口径、环⑥加仓顺序改'capex指引先落地'与K-8阈值降为'1家具名或计提减值即触发'。按修正重算:加权终值216.3→210.2、净终值205.5→199.7、4%线183→178、18%线125→122、年化+19.9%→+18.8%,但3年后亏钱概率9%→29%。方向维持偏多不翻空。
+  at: '2026-12-16T07:02:04.716219+00:00'
+  thesis_version: 3
+  next_stage: 04-synthesizing
 decomposition:
   current_version: 1
   last_updated: '2026-07-23T23:48:59.313137+00:00'

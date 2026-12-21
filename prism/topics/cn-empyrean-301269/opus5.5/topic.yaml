@@ -1,0 +1,619 @@
+slug: cn-empyrean-301269
+display_name: 华大九天 Empyrean (SZSE 301269)
+type: company
+created: '2026-11-30T17:15:14.489453+00:00'
+status: active
+stage: 05-critic-review
+canonical: true
+parent_topic: null
+monitoring_tier: dormant
+concepts: []
+scope:
+  geo: CN
+  question: 华大九天A股(301269)，deep。赌注：国产EDA龙头的稀缺性与卡脖子溢价已被极高PS/PE充分定价，偏持有/估值回落再介入；命门=数字全流程(含并购芯和/先进工艺点工具)能否把收入增速撑在30%+并兑现利润率拐点，而非长期高研发吞噬利润；目标价区间待prescan校准
+  depth: deep
+  terminal: 买/卖/持有 + 期望收益(EV) + 目标价/介入纪律
+  ticker: SZSE_301269
+  market: SZSE
+  short_name: 华大九天
+  search_terms:
+  - 华大九天
+  - 华大九天 EDA
+  - 国产EDA 替代
+outputs_state:
+  00_primer:
+    version: 1
+    last_updated: '2026-12-01T13:42:44.681988+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-1b8eec
+    - mat-1c137b
+    - mat-1f9ec9
+    - mat-20ca50
+    - mat-26fbee
+    - mat-29f30a
+    - mat-2b6a9f
+    - mat-30eee7
+    - mat-34ab12
+    - mat-544f29
+    - mat-5966dd
+    - mat-5f1743
+    - mat-72087e
+    - mat-732ce9
+    - mat-737fc1
+    - mat-7386f5
+    - mat-7405d0
+    - mat-752316
+    - mat-75db6e
+    - mat-7890bb
+    - mat-897c46
+    - mat-8d6abc
+    - mat-904989
+    - mat-95e96e
+    - mat-9ceaa4
+    - mat-a68631
+    - mat-ac80eb
+    - mat-adf2ac
+    - mat-b2ae01
+    - mat-b5d856
+    - mat-b6b5fd
+    - mat-be2ea2
+    - mat-c014c9
+    - mat-c3631e
+    - mat-c55925
+    - mat-c59a33
+    - mat-c7ff86
+    - mat-c8c579
+    - mat-cdcb16
+    - mat-cea87c
+    - mat-d39f53
+    - mat-d890a8
+    - mat-efbfac
+    - mat-f549cf
+    last_error: null
+    critic_passed: true
+  c_investment_case:
+    version: 2
+    last_updated: '2026-12-01T13:42:44.700153+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-1b8eec
+    - mat-1c137b
+    - mat-1f9ec9
+    - mat-20ca50
+    - mat-26fbee
+    - mat-29f30a
+    - mat-2b6a9f
+    - mat-30eee7
+    - mat-34ab12
+    - mat-544f29
+    - mat-5966dd
+    - mat-5f1743
+    - mat-72087e
+    - mat-732ce9
+    - mat-737fc1
+    - mat-7386f5
+    - mat-7405d0
+    - mat-752316
+    - mat-75db6e
+    - mat-7890bb
+    - mat-897c46
+    - mat-8d6abc
+    - mat-904989
+    - mat-95e96e
+    - mat-9ceaa4
+    - mat-a68631
+    - mat-ac80eb
+    - mat-adf2ac
+    - mat-b2ae01
+    - mat-b5d856
+    - mat-b6b5fd
+    - mat-be2ea2
+    - mat-c014c9
+    - mat-c3631e
+    - mat-c55925
+    - mat-c59a33
+    - mat-c7ff86
+    - mat-c8c579
+    - mat-cdcb16
+    - mat-cea87c
+    - mat-d39f53
+    - mat-d890a8
+    - mat-daf33f
+    - mat-efbfac
+    - mat-f549cf
+    last_error: null
+  07_decision_kit:
+    version: 2
+    last_updated: '2026-12-01T13:42:44.716054+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-1b8eec
+    - mat-1c137b
+    - mat-1f9ec9
+    - mat-20ca50
+    - mat-26fbee
+    - mat-29f30a
+    - mat-2b6a9f
+    - mat-30eee7
+    - mat-34ab12
+    - mat-544f29
+    - mat-5966dd
+    - mat-5f1743
+    - mat-72087e
+    - mat-732ce9
+    - mat-737fc1
+    - mat-7386f5
+    - mat-7405d0
+    - mat-752316
+    - mat-75db6e
+    - mat-7890bb
+    - mat-897c46
+    - mat-8d6abc
+    - mat-904989
+    - mat-95e96e
+    - mat-9ceaa4
+    - mat-a68631
+    - mat-ac80eb
+    - mat-adf2ac
+    - mat-b2ae01
+    - mat-b5d856
+    - mat-b6b5fd
+    - mat-be2ea2
+    - mat-c014c9
+    - mat-c3631e
+    - mat-c55925
+    - mat-c59a33
+    - mat-c7ff86
+    - mat-c8c579
+    - mat-cdcb16
+    - mat-cea87c
+    - mat-d39f53
+    - mat-d890a8
+    - mat-daf33f
+    - mat-efbfac
+    - mat-f549cf
+    last_error: null
+  08_living_feed:
+    version: 1
+    last_updated: '2026-12-01T13:42:18.150974+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-1b8eec
+    - mat-1c137b
+    - mat-1f9ec9
+    - mat-20ca50
+    - mat-26fbee
+    - mat-29f30a
+    - mat-2b6a9f
+    - mat-30eee7
+    - mat-34ab12
+    - mat-544f29
+    - mat-5966dd
+    - mat-5f1743
+    - mat-72087e
+    - mat-732ce9
+    - mat-737fc1
+    - mat-7386f5
+    - mat-7405d0
+    - mat-752316
+    - mat-75db6e
+    - mat-7890bb
+    - mat-897c46
+    - mat-8d6abc
+    - mat-904989
+    - mat-95e96e
+    - mat-9ceaa4
+    - mat-a68631
+    - mat-ac80eb
+    - mat-adf2ac
+    - mat-b2ae01
+    - mat-b5d856
+    - mat-b6b5fd
+    - mat-be2ea2
+    - mat-c014c9
+    - mat-c3631e
+    - mat-c55925
+    - mat-c59a33
+    - mat-c7ff86
+    - mat-c8c579
+    - mat-cdcb16
+    - mat-cea87c
+    - mat-d39f53
+    - mat-d890a8
+    - mat-efbfac
+    - mat-f549cf
+    last_error: null
+parent_materials: []
+next_actions:
+- 说「评审 cn-empyrean-301269」对 v2 复评（预期可 approve → done 进监控）
+- 关键检验：2027-01 业绩预告、2027-04 年报软件增速(upside_hold ≥15% / sw_rev_stall <12%)
+user_todos:
+- task: 下载华大九天2025年报+2026半年报+2026三季报（分产品线/客户/研发人员/补助拆分）
+  priority: P0
+  info_tier: public
+  addresses:
+  - K1
+  - K2
+  source_hint: cninfo
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-7890bb
+  - mat-8d6abc
+  - mat-95e96e
+  last_fetch_note: 00 eager-fetch
+- task: 收集2-3份卖方深度报告与一致预期（中邮/国海/国泰海通 2026-10~11）含营收利润预测与目标价
+  priority: P0
+  info_tier: half_public
+  addresses:
+  - K4
+  source_hint: 慧博/东财研报/dfcfw pdf
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-3f7245
+  - mat-4ab850
+  - mat-629d9f
+  - mat-904989
+  - mat-a68631
+  - mat-d65c78
+  - mat-daf33f
+  last_fetch_note: 00 eager-fetch
+- task: 华大九天并购与资本配置史：芯和终止、奇捷收购公告、新禹思/芯行纪/亚科鸿禹投资、实控人增持、大基金减持
+  priority: P0
+  info_tier: public
+  addresses:
+  - K3
+  - K5
+  source_hint: cninfo 临时公告
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-009ef8
+  - mat-1a82e7
+  - mat-1c137b
+  - mat-2b6a9f
+  - mat-2efc0a
+  - mat-4b9e8d
+  - mat-5f1743
+  - mat-752316
+  - mat-7b7a69
+  - mat-ac80eb
+  - mat-b2ae01
+  - mat-b6b5fd
+  - mat-c3631e
+  - mat-c59a33
+  - mat-c8611c
+  - mat-c8c579
+  - mat-cdee83
+  - mat-d408bb
+  - mat-efbfac
+  - mat-f549cf
+  last_fetch_note: 00 eager-fetch
+- task: 国内外EDA可比公司估值：SNPS/CDNS/概伦电子/广立微 PS历史区间与华大九天上市以来PS分位
+  priority: P0
+  info_tier: public
+  addresses:
+  - K4
+  source_hint: 理杏仁/akshare/yfinance
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-1b8eec
+  - mat-737fc1
+  - mat-7386f5
+  - mat-75db6e
+  - mat-d890a8
+  last_fetch_note: 00 eager-fetch
+- task: 中国EDA市场规模与国产份额2025-2026数据（赛迪/中国半导体行业协会/TrendForce）
+  priority: P1
+  info_tier: half_public
+  addresses:
+  - K1
+  source_hint: 行业报告/媒体转引
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-30eee7
+  - mat-34ab12
+  - mat-7405d0
+  - mat-7bd861
+  - mat-adf2ac
+  - mat-cdcb16
+  last_fetch_note: 00 eager-fetch
+- task: 数字全流程落地证据：新禹思(芯华章+思尔芯)业务规模、头部设计公司数字流程签约/流片案例
+  priority: P1
+  info_tier: hard
+  addresses:
+  - K3
+  source_hint: IC China/HUG大会报道、业绩说明会纪要
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-c3631e
+  - mat-c55925
+  - mat-c7ff86
+  - mat-d408bb
+  - mat-f549cf
+  last_fetch_note: 00 eager-fetch
+- task: 美国对华EDA出口管制2026年最新动态（BIS规则/三巨头中国区业务）
+  priority: P1
+  info_tier: public
+  addresses:
+  - K5
+  source_hint: BIS/Reuters/eet-china
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-544f29
+  - mat-732ce9
+  - mat-be2ea2
+  last_fetch_note: 00 eager-fetch
+- task: 历史镜鉴：国产软件国产化溢价消退案例与华大九天2022-24年估值回落路径
+  priority: P2
+  info_tier: public
+  addresses:
+  - K4
+  source_hint: 媒体复盘/行情数据
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-1c137b
+  - mat-1f9ec9
+  - mat-904989
+  last_fetch_note: 00 eager-fetch
+- task: 华大九天2026业绩说明会/投资者关系活动记录（订单、合同负债、研发投入指引）
+  priority: P1
+  info_tier: public
+  addresses:
+  - K1
+  - K2
+  source_hint: 深交所互动易/cninfo 调研记录
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 2
+  disposition: undecided
+  covered_by:
+  - mat-5966dd
+  last_fetch_note: exa 找到 2026-05-20 业绩说明会记录
+- task: 2025年营收放缓"个别客户"身份与影响金额（前五大客户集中度变化）
+  priority: P0
+  info_tier: hard
+  addresses:
+  - K1
+  source_hint: 年报前五大客户/业绩说明会/媒体 ring:financial-arc
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-26fbee
+  - mat-29f30a
+  last_fetch_note: 01 deep-fetch exa + 年报一手
+- task: 数字EDA竞争格局：合见工软、芯和IPO、华为韬EDA与华大九天关系
+  priority: P1
+  info_tier: public
+  addresses:
+  - K3
+  source_hint: web ring:competition
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-cea87c
+  last_fetch_note: 01 deep-fetch exa + 年报一手
+- task: 股权激励与股份支付摊销计划（剔除后利润口径）
+  priority: P1
+  info_tier: public
+  addresses:
+  - K2
+  source_hint: 股权激励草案/年报 ring:mgmt-capital-alloc
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-29f30a
+  last_fetch_note: 01 deep-fetch exa + 年报一手
+- task: historical-mirror：中望软件上市后估值回落与华大九天2022-24年PS压缩复盘
+  priority: P2
+  info_tier: public
+  addresses:
+  - K4
+  source_hint: web 复盘 ring:historical-mirror
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-20ca50
+  last_fetch_note: 01 deep-fetch exa + 年报一手
+- task: 资料提取完成：112 份，44 份可处理资料全部抽取
+  priority: P1
+  info_tier: public
+  addresses: []
+  source_hint: ''
+  status: done
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+- task: 04 合成完成：00_primer v1 + c_investment_case v1 + 07_decision_kit + thesis_v1
+  priority: P1
+  info_tier: public
+  addresses: []
+  source_hint: ''
+  status: done
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+- task: 05 request-rewrite 已完成：case v2 + sidecar + thesis_v2 + decomposition_v2
+  priority: P1
+  info_tier: public
+  addresses: []
+  source_hint: ''
+  status: done
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+suggested_drilldowns:
+- question: 2025年"个别客户"(第一大客户2.48亿/前五大缩水2.08亿)是谁、2026是否回补？
+  rationale: 命门1核心，决定软件增速能否回到Base/Bull
+  source: critic_weak_k
+  related:
+  - K1
+  priority: P0
+  status: open
+  suggested_at: '2026-12-01T12:02:22.472097+00:00'
+- question: 2026Q3单季3.94亿中软件vs服务构成；补助项目到期时点与可持续性
+  rationale: 命门1/2残留，sw_rev_stall正踩分界线
+  source: critic_weak_k
+  related:
+  - K1
+  - K2
+  priority: P1
+  status: open
+  suggested_at: '2026-12-01T12:02:22.472097+00:00'
+- question: 实体清单一手核实 + 九创汇新减持一手公告
+  rationale: K5事实层未一手核实
+  source: critic_weak_k
+  related:
+  - K5
+  priority: P2
+  status: open
+  suggested_at: '2026-12-01T12:02:22.472097+00:00'
+- question: 2025Q3/Q4 软件 vs 服务的季度拆分（校准 Q3 2026 软件同比的推算基数）
+  rationale: 05 致命一击依赖成本结构反推，基数为按 H2 比例估算
+  source: critic_weak_k
+  related:
+  - K1
+  priority: P0
+  status: open
+  suggested_at: '2026-12-01T12:51:02.789754+00:00'
+monitoring:
+  enabled: false
+  cadence: daily
+critic:
+  verdict: request-rewrite
+  summary: 致命一击成立：Q3 成本结构反推软件同比约+30%，Bear 前提(2026 软件≤5%)近证伪；补助双罚；kill 缺上行对称触发器。重写
+    case+sidecar 并升 thesis_v2
+  at: '2026-12-01T12:51:02.769301+00:00'
+  thesis_version: 1
+  next_stage: 04-synthesizing
+decomposition:
+  current_version: 2
+  last_updated: '2026-12-01T13:41:55.343496+00:00'
+  history:
+  - version: 0
+    stage_set_at: 00-research-pending
+    set_at: '2026-11-30T17:24:04.407026+00:00'
+    summary: 命门1=2026收入加速是结构性导入还是递延回补+服务拉动(低); 命门2=研发率能否随规模下降/补助可持续(低); 命门3=24个月后国产EDA稀缺溢价PS倍数(uncertain)
+    convergence_status: open
+  - version: 1
+    stage_set_at: 04-synthesizing
+    set_at: '2026-12-01T12:02:22.052201+00:00'
+    summary: 命门1 增长质量(中,偏服务拉动)/命门2 利润真伪(中,偏补助+SBC退坡)/命门3 退出倍数(中低,主杠杆)
+    convergence_status: open
+    changelog: 命门未增未砍、置信度全上调(凭mat-29f30a/95e96e/737fc1)；收入质量与数字竞争并入命门1；primer目标+2(#10国产数字玩家与参股拼图,#11股权结构)凭mat-cea87c/c59a33/c8c579；无震荡；残留需2027-04年报，待05定稿
+  - version: 2
+    stage_set_at: 04-synthesizing
+    set_at: '2026-12-01T13:41:55.343504+00:00'
+    summary: 命门1 增长(中,Q3软件回升推算)/命门2 补助(中,独立风险)/命门3 退出倍数(中低,主杠杆,双向触发)
+    convergence_status: open
+    changelog: 05 独立反方致命一击(凭mat-95e96e/7890bb成本结构反推)→命门1方向由偏服务改为Q3软件回升；命门2移出倍数去双罚；命门3加双向触发；非震荡(新证据)；primer目标无变化
+thesis:
+  current_version: 2
+  last_updated: '2026-12-01T13:41:55.318258+00:00'
+  history:
+  - version: 0
+    stage_set_at: 01-roadmap-pending
+    set_at: '2026-11-30T17:24:04.400046+00:00'
+    summary: 持有不追，≤90元进买入框(强度4/10)：国产EDA稀缺性确定，但603亿/40xPS已定价2028前增长，利润靠补贴；2年EV约-4%，未过年化4%门槛
+    prescan_status: full
+  - version: 1
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-12-01T12:02:22.024836+00:00'
+    summary: 新资金不买、已持有者降至观察仓（强度3/10）：软件license 2025 -1.6%/2026H1 +4.9%，增长靠服务、利润靠补助；现价隐含两年后PS约26x
+      vs 我20x；EV约90元(-18%/2年)；可建仓68-83元，强买≤68，83-90持有，>90减持
+  - version: 2
+    stage_set_at: 05-critic-rewrite
+    set_at: '2026-12-01T13:41:55.318264+00:00'
+    summary: 现价略贵(EV约102 vs 110)，新资金不买、已持有降观察仓；强度4/10。Q3软件成本结构反推同比约+30%(推算)，分歧集中在退出PS(我22x
+      vs 隐含24.7x)。框：强买≤77、可建仓77-94、持有94-102、>102减持；2027-04年报软件≥15%则持有区上移至106-115
+stage_history:
+- stage: 01-roadmap-pending
+  entered_at: '2026-11-30T17:24:04.415988+00:00'
+  exited_at: '2026-11-30T17:36:22.345958+00:00'
+  gap_snapshot:
+    uncovered_ks:
+    - K1
+    - K2
+    - K3
+    - K4
+    - K5
+    uncovered_ring_inputs:
+    - consensus
+    - bull-bear
+    - historical-mirror
+    autofetch_debt: 9
+    empty_pending_decision: 0
+- stage: 03-extracting
+  entered_at: '2026-11-30T17:36:22.345958+00:00'
+  exited_at: '2026-11-30T18:03:50.964490+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 04-synthesizing
+  entered_at: '2026-11-30T18:03:50.964490+00:00'
+  exited_at: '2026-12-01T12:02:22.551796+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-12-01T12:02:22.551796+00:00'
+  exited_at: '2026-12-01T13:41:55.386747+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-12-01T13:41:55.386747+00:00'
+  exited_at: null
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+prescan_log:
+- round_at: '2026-11-30T17:38:05.532007+00:00'
+  status: partial
+  triggered_by: 01-prescan
+  failure_reason: adapter 三家 provider 当日额度耗尽，走原生 WebSearch fallback；5 条 L4 槽全部有命中并以
+    llm-judged-official 入库（snippet 留空，03 需取全文）；postprocess 首轮因白名单丢弃计入了 5 次低命中，故健康度显示
+    60%

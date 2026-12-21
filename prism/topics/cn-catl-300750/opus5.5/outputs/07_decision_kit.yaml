@@ -1,0 +1,215 @@
+slug: cn-catl-300750
+variant: opus5.5
+topic_type: company
+display_name: 宁德时代
+ticker: SZSE_300750
+generated: '2026-12-01T16:51:50+08:00'
+data_freshness: 2026-Q3
+data_freshness_basis: mat-e41406 三季报 + mat-fa2b3c 联盟10月装车 + 2026-11-30 收盘
+buy_box:
+  strong_buy_max: null
+  accumulate_min: null
+  accumulate_max: 200
+  hold_min: 200
+  hold_max: 256
+  current_price: 218.8
+  price_as_of: '2026-11-30'
+  current_zone: hold
+position_framework:
+  position_tier: 观望
+  sizing_rationale: v3(05第2轮后)：单Wh桥双向(补费用摊薄⑦/汇兑⑧)→E[价值]≈220，13个月EV≈+0.4%<4%门槛→边界观望；规则线≈211，条件成交线≈200(人为映射)；信息路径E-1(2027Q1扣非≥0.069元/Wh≈186亿+管理层未表态自行消化+Q4减值前扣非≥212亿)后规则线≈246；两季连续达标才升档
+  initial_max_pct: 2
+  full_max_pct: 6
+  add_ladder_prices:
+  - 200
+  max_cluster_pct: 12
+valuation_models:
+- name: reverse_pe_dcf
+  label: Reverse PE-DCF（5年EPS CAGR×终值PE，r=10%）
+  bull_fair_value:
+  - 278
+  - 330
+  base_fair_value:
+  - 205
+  - 245
+  bear_fair_value:
+  - 149
+  - 149
+- name: normalized_pe
+  label: Normalized PE（2021-25均值净利率13%×2027E收入7000亿）
+  bull_fair_value:
+  - 309
+  - 309
+  base_fair_value:
+  - 237
+  - 237
+  bear_fair_value:
+  - 166
+  - 166
+- name: peer_cross_section
+  label: 同业横截面（2027E EPS×10-14x）
+  bull_fair_value:
+  - 326
+  - 326
+  base_fair_value:
+  - 247
+  - 247
+  bear_fair_value:
+  - 159
+  - 159
+- name: scenario_exit_2027
+  label: 情景退出（2027实际归母×年底TTM PE+9.3元分红；五档含慢磨）
+  bull_fair_value:
+  - 335
+  - 335
+  base_fair_value:
+  - 210
+  - 256
+  bear_fair_value:
+  - 127
+  - 177
+kill_criteria:
+- id: entry_e1_q1_2027
+  description: E-1进场：2027Q1单Wh扣非≥0.069元(≈≥186亿@270GWh；基≈194/慢磨≈177/熊≈162)+管理层未表态"基本自行消化"或长协含税费条款+2026Q4加回资产减值前扣非≥212亿→规则线≈246，线下建2%
+  status: pending
+  check_at: 2027-04
+- id: upgrade_e2_two_quarters
+  description: E-2升档：E-1后2027Q2单Wh扣非仍≥0.069且经营现金流转正、存货<1300亿→升标准档约4%(两季连续才升)
+  status: pending
+  check_at: 2027-08
+- id: grind_band_q1_2027
+  description: K-a'中段：2027Q1单Wh扣非0.0625-0.0685元(≈169-185亿)→慢磨坐实，概率8/20/50/18/4，规则线下移至≈205
+  status: pending
+  check_at: 2027-04
+- id: bear_confirmed_q1_or_impairment
+  description: K-a：2027Q1单Wh扣非≤0.0624元(≈≤168亿)→熊坐实，概率20/50/20/8/2，规则线下移至≈178(v3减值去重：减值>80亿不再作触发，仅作存货结构信号)
+  status: pending
+  check_at: 2027-04
+- id: domestic_share_below_38
+  description: 动力电池联盟国内单月份额连续2个月<38%→下修出货与议价假设
+  status: pending
+  check_at: 2027-02
+- id: consensus_2027_below_800
+  description: 一致预期2027E归母下修至<800亿→市场开始定价慢磨档，框复核
+  status: pending
+  check_at: 2027-03
+- id: geopolitics_battery_case
+  description: 欧盟对中国电池/储能电芯新立案，或美国1260H/FEOC扩到技术授权→海外溢价重估
+  status: pending
+  check_at: 2027-12
+- id: insider_large_disposal
+  description: 实控人(瑞庭)或现任高管大额减持→重估管理层梁
+  status: pending
+  check_at: 2027-12
+- id: multiple_not_rerating
+  description: K-g：进场后基本面达标但2027年底前PE(TTM)仍≤11x→倍数修复证伪，下次分红后退出
+  status: pending
+  check_at: 2027-12
+- id: time_review_2027q2
+  description: 到2027Q2季报E-1仍未满足且价格未到200→降为季度跟踪
+  status: pending
+  check_at: 2027-08
+signposts:
+- date: 2026-12
+  event: 动力电池联盟11月装车份额
+  bull_signal: 宁德国内份额≥41%
+  bear_signal: <39%
+  triggered: null
+- date: 2027-01
+  event: 消费税/出口退税分担与2027长协
+  bull_signal: 长协加入税费条款或调研确认转嫁
+  bear_signal: 管理层表态"基本自行消化"
+  triggered: null
+- date: 2027-01
+  event: 2026年度业绩预告(辅助，区分力弱)
+  bull_signal: 全年扣非≥784亿(隐含Q4扣非≥205亿)
+  bear_signal: <779亿(Q4扣非<200亿)
+  triggered: null
+- date: 2027-03
+  event: 2026年报
+  bull_signal: Q4加回减值前扣非≥212亿、发出商品占比高
+  bear_signal: 加回减值前<205亿、库存商品主导(减值大小本身不作判据)
+  triggered: null
+- date: 2027-04
+  event: 2027Q1季报(主判据)
+  bull_signal: 扣非≥186亿(E-1)
+  bear_signal: 169-185亿(K-a'慢磨)；≤168亿(K-a熊)
+  triggered: null
+- date: 2027-08
+  event: 200-400亿注销式回购期限
+  bull_signal: 完成≥200亿下限
+  bear_signal: 明显不足下限
+  triggered: null
+- date: 2027-12
+  event: 碳酸锂价格区间
+  bull_signal: 稳定8-12万(成本重置)
+  bear_signal: 再冲>15万或跌破6万(需求塌缩)
+  triggered: null
+cluster_tags:
+- lithium-battery
+- ev-supply-chain
+- energy-storage
+- china-manufacturing-leader
+- cyclical-rerating
+chain_links:
+  rings_present:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  r4_anchors_r2: true
+  r6_takes_r4_ev: true
+  r5_has_kill_signpost: true
+honest_gaps:
+- ring: 4
+  kind: judgment
+  note: 单Wh桥⑤持续让价与⑥锂价留存无直接数据；慢磨档权重25%为判断，结论对其敏感(15%→EV+2.6%，0%→+5.8%)
+- ring: 3
+  kind: data-missing
+  note: Q3末1448亿存货结构(库存商品/发出商品/原材料)与跌价准备余额，待2026年报附注
+- ring: 4
+  kind: data-missing
+  note: 宁德消费税/退税转嫁实际进度(亿纬已谈妥，宁德未披露)
+- ring: 4
+  kind: training-estimate
+  note: 出口退税归零对宁德的成本量级(自算80-160亿税前)，中国出口占境外收入比例未披露
+- ring: 2
+  kind: data-missing
+  note: 华创11月/摩根大通/东吴11月/大摩预测仅prescan媒体摘要，无全文
+- ring: 1
+  kind: data-missing
+  note: 季度出货GWh无公司口径，单Wh净利依赖卖方估算
+market_implied:
+  metric: implied_eps_cagr_5y_at_12x
+  value: 5.4
+my_vs_market_delta:
+  metric: implied_eps_cagr_5y_at_12x
+  my_value: 5.0
+  delta: -0.4pct
+  direction: neutral
+  note: 概率加权2027E归母约844亿(一致预期918亿)；属判断值
+scenario_ev:
+  horizon_months: 13
+  expected_value: 219.8
+  ev_pct: 0.4
+  ev_annualized_pct: 0.4
+  rule_line_4pct: 211
+  conditional_fill_line: 200
+  scenarios:
+  - name: 深熊
+    prob: 0.1
+    value: 127.4
+  - name: 熊
+    prob: 0.25
+    value: 176.5
+  - name: 慢磨
+    prob: 0.25
+    value: 209.8
+  - name: 基
+    prob: 0.3
+    value: 256.4
+  - name: 牛
+    prob: 0.1
+    value: 335.3

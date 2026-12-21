@@ -938,6 +938,249 @@ holdings:
   as_of_regime: v5
   source: self_registered
   provisional: true
+- slug: cn-cmb-600036
+  display_name: 招商银行
+  duration: long
+  rate_beta: high
+  liquidity_beta: mid
+  usd_exposure: low
+  exposure_score: high
+  regime_favor:
+  - 中国低利率/资产荒抬高股息资产估值锚(10Y 1.65%)
+  - 险资OCI高股息配置需求
+  regime_hurt:
+  - 中国政策利率/LPR下调压NIM
+  - 紧信用+制造业PMI破线→零售/小微信用成本上行
+  - 市场利率续降压债券投资收益率
+  plain: 中国利率体制的双刃:10Y下行抬股息估值(PB分母),但LPR/资产收益率下行压NIM、紧信用推信用成本(ROE分子);美端几乎无直接暴露
+  as_of_regime: v5
+  source: self_registered
+  provisional: true
+- slug: cn-pingan-601318
+  display_name: 中国平安
+  duration: long
+  rate_beta: high
+  liquidity_beta: mid
+  usd_exposure: low
+  exposure_score: high
+  regime_favor:
+  - 人民币真强(资金流驱动)→H股外资流出压力缓
+  - 中国宽货币→高股息险企/银行H股作类债资产估值锚抬升
+  regime_hurt:
+  - 中国长端利率低位续降(10Y~1.65)→再投资收益率下行、EV 4.0%回报假设可信度下降(利差渠道,负久期缺口)
+  - 紧信用/PMI破线→权益与地产资产减值、FVTPL净利波动
+  - 风险偏好走弱→A股调整直接打到净利(2026Q3 短期投资波动-381亿)
+  plain: 寿险=负债久期>资产久期的利差生意:国内长端利率每降50bp→集团EV约-9.6%;美加息基本无直接传导;人民币强对H股估值略利;核心看中国10Y与权益市场
+  as_of_regime: v5
+  source: self_registered
+  provisional: true
+- slug: cn-naura-002371
+  display_name: 北方华创
+  duration: long
+  rate_beta: mid
+  liquidity_beta: high
+  usd_exposure: low
+  exposure_score: mid
+  regime_favor:
+  - 中国低利率(10Y~1.7)宽货币抬成长股估值锚
+  - 人民币真强缓外资流出(北向持股10.3%)
+  - 中美背离/管制加码强化国产替代叙事
+  regime_hurt:
+  - A股风险偏好走弱/科技成长高β回撤(2026-08→10 已-49%)
+  - 中国紧信用/制造业收缩(PMI49.3)拖晶圆厂扩产融资
+  - 美再紧缩→全球半导体估值压缩外溢
+  plain: 人民币计价、内需(国内晶圆厂capex)驱动的高PE成长;美元利率直接渠道弱,主看A股风险偏好与国内信用;管制升级对估值是双刃(替代加速 vs 零部件断供)
+  as_of_regime: v5
+  source: self_registered
+  provisional: true
+- slug: cn-catl-300750
+  display_name: 宁德时代
+  duration: mid
+  rate_beta: low
+  liquidity_beta: mid
+  usd_exposure: mid
+  exposure_score: mid
+  regime_favor:
+  - 中国低利率(10Y~1.65)抬高股息/现金充裕龙头估值锚(股息率~3.5%)
+  - 油价冲击强化电动化/储能经济性
+  - 人民币真强缓外资流出(4月询价转让QFII承接过半)
+  regime_hurt:
+  - 人民币走强压境外收入(~31%)折算与出口竞争力
+  - 中国紧信用/制造业PMI49.3→国内乘用车/储能需求放缓
+  - 全球风险偏好走弱→外资交易型筹码(UBS/JPM)流出
+  - 美再紧缩→EU/美贸易与FEOC政策更易收紧
+  plain: 人民币计价、低PE(~11x)高现金的周期制造龙头;利率渠道弱(久期中等),主看国内信用/需求周期+锂价+政策税负;境外收入约三成使人民币升值成为汇兑逆风;外资筹码对全球风险偏好敏感
+  as_of_regime: v5
+  source: self_registered
+  provisional: true
+- slug: cn-cxmt-688825
+  display_name: 长鑫科技
+  duration: mid
+  rate_beta: mid
+  liquidity_beta: high
+  usd_exposure: mid
+  exposure_score: mid
+  regime_favor:
+  - 中国宽货币/低利率(A股流动性托估值)
+  - 风险偏好回升(小流通盘高beta)
+  regime_hurt:
+  - 风险偏好走弱/股票vol解压(最后一道缓冲)
+  - 全球存储股derate外溢(海力士/美光已在定价周期顶)
+  plain: A股人民币计价、内需+出口混合;估值主看DRAM价格周期与A股风险偏好,利率渠道次要;美再紧缩通过全球半导体风险偏好间接传导
+  as_of_regime: v5
+  provisional: true
+  source: self_registered
+- slug: cn-zijin-601899
+  display_name: 紫金矿业
+  duration: long
+  rate_beta: high
+  liquidity_beta: mid
+  usd_exposure: high
+  exposure_score: high
+  regime_favor:
+  - 央行购金/去美元化再配置(Q3央行净购321t,+42%)
+  - 地缘与金融压力避险
+  - Fed过度紧缩→硬着陆后转向降息(金先受益)
+  regime_hurt:
+  - Fed重启加息+实际利率2.63%高位(金价逆风,本轮金已-31%)
+  - 美元走强/再紧缩压铜需求
+  - 人民币真强(6.67)→美元计价营收折算逆风
+  - 全球衰退→铜需求萎缩(ICSG 2027过剩36.8万t)
+  plain: 金铜双核心矿企:利润≈产量×(美元价−成本)×汇率;实际利率上行直接压金价,再紧缩+衰退压铜,人民币升值再折一道;央行购金是唯一托底
+  as_of_regime: v5
+  source: self_registered
+  provisional: true
+- slug: cn-sungrow-300274
+  display_name: 阳光电源
+  duration: long
+  rate_beta: mid
+  liquidity_beta: mid
+  usd_exposure: high
+  exposure_score: mid
+  regime_favor:
+  - 人民币贬值
+  - 中国利率低位(估值支撑)
+  - 全球风险偏好回升
+  regime_hurt:
+  - 人民币升值(海外收入60-73%,汇兑损失)
+  - 美国贸易/国家安全壁垒升级
+  - 大宗(锂/铜)上涨
+  plain: 海外收入占六到七成且以美元欧元结算，人民币强势直接压毛利与汇兑；A股成长估值受益国内低利率
+  as_of_regime: v5
+  source: self_registered
+  provisional: true
+- slug: cn-tencent-00700
+  display_name: 腾讯控股
+  duration: long
+  rate_beta: mid
+  liquidity_beta: high
+  usd_exposure: low
+  exposure_score: mid
+  regime_favor:
+  - 人民币走强（RMB利润换算港元增厚）
+  - 中国宽货币/消费修复
+  - 美元流动性转松、外资回流港股
+  regime_hurt:
+  - 美联储再紧缩/美元流动性收紧（港股外资流出）
+  - 中国紧信用+制造业收缩（广告/支付走弱）
+  - 美中地缘升级（COINS/NS-CMIC）
+  plain: 人民币利润×港元估值：人民币升值增厚港元价值；港股倍数受美元流动性与外资风险偏好压制；广告/支付跟中国消费信用走
+  as_of_regime: v5
+  source: self_registered
+  provisional: true
+- slug: cn-empyrean-301269
+  display_name: 华大九天
+  duration: long
+  rate_beta: high
+  liquidity_beta: high
+  usd_exposure: low
+  exposure_score: mid
+  regime_favor:
+  - 中国利率下行
+  - A股风险偏好/科技主题资金回流
+  - 美对华EDA断供(国产替代催化)
+  regime_hurt:
+  - A股成长股风险偏好收缩
+  - 国内利率反弹
+  - 中美科技缓和(三巨头全面恢复)
+  plain: 40x PS 超长久期资产：估值几乎全由国内贴现率与科技主题风险偏好定价，盈利贡献小
+  as_of_regime: v5
+  source: self_registered
+  provisional: true
+- slug: cn-amec-688012
+  display_name: 中微公司
+  duration: long
+  rate_beta: mid
+  liquidity_beta: high
+  usd_exposure: low
+  exposure_score: mid
+  regime_favor:
+  - 中国低利率(10Y~1.65)宽货币抬成长股估值锚
+  - 中美背离/管制加码强化国产替代叙事
+  - 人民币真强缓外资流出
+  regime_hurt:
+  - A股科创高β风险偏好回撤(2026-07→11 前复权-56%)
+  - 中国紧信用/制造业收缩拖晶圆厂扩产融资与回款(9M收现-20%)
+  - 美再紧缩→全球半导体估值压缩外溢(Lam PE 28x 为天花板参照)
+  plain: 人民币计价、国内存储扩产capex驱动的高PE成长;美元利率直接渠道弱,主看A股风险偏好与国内信用;管制升级双刃(替代加速 vs 零部件断供)
+  as_of_regime: v5
+  source: self_registered
+  provisional: true
+- slug: cn-luxshare-002475
+  display_name: 立讯精密
+  duration: mid
+  rate_beta: mid
+  liquidity_beta: mid
+  usd_exposure: high
+  exposure_score: mid
+  regime_favor:
+  - 人民币走弱/美元走强(外销84%美元计价,汇兑收益)
+  - 中国宽货币低利率(短借1019亿融资成本低,回购再贷款1%)
+  - 风险偏好回升/南向流入(H股)
+  regime_hurt:
+  - 人民币真强(6.65)→汇兑损失(9M约28亿)
+  - 美国关税/实体清单/337
+  - 风险偏好走弱时高β果链/AI链杀估值
+  plain: 美元营收出口制造商:人民币升值直接吃毛利与财务费用(套保收益进非经常);国内低利率托融资成本;估值随AI/果链风险偏好波动
+  as_of_regime: v5
+  source: self_registered
+  provisional: true
+- slug: cn-sgmicro-300661
+  display_name: 圣邦股份
+  duration: long
+  rate_beta: mid
+  liquidity_beta: high
+  usd_exposure: low
+  exposure_score: mid
+  regime_favor:
+  - 中国宽货币/低利率(10Y1.65)托A股成长估值
+  - 人民币强势缓外资流出
+  - 海外原厂涨价/供给紧(行业而非宏观)
+  regime_hurt:
+  - 中国制造业PMI 49.3破线→泛工业下游需求逆风
+  - 风险偏好走弱/波动反转时高PE半导体先挨打
+  - 美再紧缩→港股H股(港元盯美元)贴现率抬升,压A/H溢价两端
+  plain: 人民币计价、内需工业驱动的高PE成长股;主看国内流动性与制造业景气,PMI破线是需求端逆风;H股额外承受美元贴现率
+  as_of_regime: v5
+  source: self_registered
+  provisional: true
+- slug: cn-insta360-688775
+  display_name: 影石创新
+  duration: long
+  rate_beta: mid
+  liquidity_beta: high
+  usd_exposure: high
+  exposure_score: high
+  regime_favor:
+  - 中国宽货币/低利率抬成长估值锚(科创板高β受益于流动性)
+  regime_hurt:
+  - 人民币真强(6.656)→海外收入~63%折算缩水+汇兑损失
+  - 美国再紧缩→美欧可选消费降级+风险偏好走弱
+  - 股票vol是最后未破缓冲→高PE科创成长股回撤β大
+  plain: 出海消费电子成长股:收入约63%海外(美元/欧元计价),人民币强直接伤收入与汇兑;估值靠2028利润修复=长久期+高β,风险偏好退潮时先跌;中国宽货币是唯一顺风
+  as_of_regime: v5
+  source: self_registered
+  provisional: true
 categorical_tail:
 - name: 中美地缘/关税
   state: 平静

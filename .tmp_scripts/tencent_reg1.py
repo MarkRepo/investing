@@ -1,0 +1,61 @@
+from prism.scripts.web_prescan import register_web_search_batch
+S, V, TB = 'cn-tencent-00700', 'opus5.5', '00-prescan-baseline'
+O = 'llm-judged-official'
+def h(url, title, snip, tier=O): return {'url': url, 'title': title, 'snippet': snip, 'domain_tier': tier}
+batches = [
+ ('腾讯控股 2026年第三季度业绩 营收 非国际财务报告准则 净利润 毛利率', [
+   h('https://static.www.tencent.com/website-2026-upload/Tencent-Announces-2026-Third-Quarter-Results-1800-6d9a2a.pdf','TENCENT ANNOUNCES 2026 THIRD QUARTER RESULTS','Revenues 207,336 192,869 204,785 VAS 98,326 95,860 98,414 Marketing Services 43,049 36,242 43,565 FinTech and Business Services 63,655 58,174 60,286 ... Gross margin 56% 56% 58% ... Operating profit 59,147 63,554 67,276. During 3Q2026, the Company repurchased approximately 15.9 million shares on the Hong Kong Stock Exchange for an aggregate consideration of approximately HKD7.0 billion.'),
+   h('https://www.tencent.com/wp-content/uploads/2026/11/%E8%85%BE%E8%AE%AF%E5%85%AC%E5%B8%83%E4%BA%8C%E9%9B%B6%E4%BA%8C%E5%85%AD%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E4%B8%9A%E7%BB%A9.pdf','腾讯公布二零二六年第三季业绩','总收入为人民币2,073 亿元，同比增长8%。毛利为人民币1,159 亿元，同比增长7%。按非国际财务报告准则，经营盈利为人民币681 亿元，同比下降6%；经营利润率由去年的38%下降至33%。若剔除新AI 产品贡献，经营盈利为人民币833 亿元，同比增长8%；经营利润率为40%。盈利为人民币684 亿元，同比下降6%。'),
+   h('https://news.qq.com/rain/a/20261118A0GLHP00','从净现金582亿到净负债137亿，腾讯把家底打光了','三季度腾讯单季资本开支814.33亿元，同比大增527%。单季经营活动现金净额只剩26亿元，自由现金流更是录得负691亿元。...固定资产已从年初的1499.05亿元猛增至2425.00亿元，“预付款项、按金及其他资产”从年初的245.40亿元暴增至1629.01亿元。'),
+   h('https://original.ifeng.com/c/8yA5AWvmdzW','腾讯日赚近7亿元，股价跌回去年初：一个季度814亿元花哪了','11月18日，港股腾讯控股（00700.HK）收报372.8港元...年初至今，腾讯股价累计下跌约40%；较2025年10月初683港元的近三年高点，回撤约45%。...国信证券已将2026年至2028年调整后净利润预测分别下调2%、9%和12%。'),
+   h('https://m.sohu.com/a/1103577710_115565?pvid=000115_3w_a','腾讯三季度AI投入651亿元，元宝不及预期，管理层再谈裁员','营销服务的毛利率为52%，同比下降5个百分点...“从现金资本开支来看，我们认为目前已经处于峰值水平附近。在2026年剩余时间及2027年，季度现金资本开支可能围绕这一峰值水平上下波动；此后，我们预计资本开支将逐步下降。”'),
+ ]),
+ ('Tencent 2026 capex guidance GPU supply third quarter results', [
+   h('https://www.gurufocus.com/news/9208271/tencent-holdings-ltd-tcehy-q3-2026-earnings-call-highlights-ai-investments-weigh-on-profits-as-workbuddy-and-cloud-surge','Tencent Holdings Ltd (TCEHY) (Q3 2026) Earnings Call Highlights','WorkBuddy Revenue: Over 5x the previous quarter; annualized gross revenue over last seven days exceeded $500 million. Operating CapEx Payments: RMB63.6 billion, up 257% year-on-year. Free Cash Flow: RMB-69.1 billion; excluding compute procurement prepayments, RMB+16.9 billion. Net Debt Position: RMB13.7 billion, compared with net cash of RMB58.2 billion as of June 30, 2026.'),
+   h('https://www.investing.com/news/transcripts/earnings-call-transcript-tencent-q3-2026-profit-slips-as-ai-spending-surges-93CH-5036117','Earnings call transcript: Tencent Q3 2026 profit slips as AI spending surges','Regarding prepayments, the second and third quarter were abnormally high levels, and we have now entered into the long-term contracts that we wanted to enter into, so our prepayment outflows will decline... cash CapEx may bounce up and down around this peak level through the rest of 2026 and 2027 on a quarterly basis, and then we expect it to reduce beyond there.'),
+   h('https://lens.kristal.ai/p/tencent-3q26-tencent-found-the-market','Tencent 3Q26: Tencent Found the Market. The Chip Owners Get Paid First.','The RMB86 billion difference, added to capex, implies roughly RMB151 billion of cash directed toward assets and advance commitments in one quarter, equivalent to 73% of revenue.'),
+   h('https://finance.biggo.com/news/US_TCEHY_2026-11-18','Tencent Q3 2026 Earnings Call — BigGo Finance','Management guided that cash CapEx is at peak levels and may fluctuate around this level through 2026-2027 before declining. Xiaowei, the AI assistant embedded in Weixin, reached 30 million daily active users. Delta Force exceeded 58 million peak daily active users in October.'),
+ ]),
+ ('腾讯 2026 回购 金额 股息 港元 计划', [
+   h('https://wallstreetcn.com/articles/3767836','腾讯电话会：马化腾首谈“养虾”构想，今年AI投资至少翻倍','2025年全年，我们回购了1.53亿股，总代价为800亿港元...我们可能将2026年的股票回购金额低于2025年，以便为AI投资提供资金，同时增加股息。...建议派发年度股息每股5.3港元，同比增长18%。'),
+   h('https://global.hk01.com/%E8%B4%A2%E7%BB%8F%E5%BF%AB%E8%AE%AF/60331797/%E8%85%BE%E8%AE%AF%E4%BB%8A%E5%B9%B4%E6%8B%9F%E5%89%8A%E5%9B%9E%E8%B4%AD-%E5%A2%9Eai%E6%8A%95%E8%B5%84%E8%87%B3%E5%B0%91%E7%BF%BB%E5%80%8D-%E9%A9%AC%E5%8C%96%E8%85%BE%E7%A7%B0-%E9%BE%99%E8%99%BE-%E4%BA%88%E5%90%AF%E5%8F%91','腾讯今年拟削回购　增AI投资至少翻倍','第四季经调整溢利录得646.9亿元，同比增17%...全年收入增14%至7517.7亿元。腾讯去年全年资本开支为792亿元...去年对于AI新产品的总投入为180亿元，相信今年该数字会较180亿至少翻倍。'),
+   h('https://static.weeklyonstock.com/26/0911/wd170447.html','下半年消费股回购动作频现（证券市场周刊）','2026年1月至9月1日，腾讯控股回购金额约293.33亿港元，回购约6105万股，日均回购约5亿港元...在2026年5月的股东会上，腾讯控股续期了回购授权——可回购不超过9.12亿股。'),
+ ]),
+ ('Tencent Q3 2026 domestic games international games revenue growth new titles', [
+   h('https://infotechlead.com/cloud/tencent-q3-2026-revenue-rises-8-to-rmb-207-3-billion-as-ai-cloud-growth-hits-35-domestic-games-revenue-jumps-11-99713','Tencent Q3 2026 Revenue Rises 8% (InfotechLead)','Delta Force recorded more than 50 percent year-on-year growth in average daily active users during the quarter. Tencent attributed the reduction to a high comparison base for certain Supercell games and the September 2025 release of Dying Light: The Beast.'),
+   h('https://finance.yahoo.com/quote/NNN1.MU/earnings/NNN1.MU-Q3-2026-earnings_call-731168.html','Tencent Q3 FY2026 earnings call transcript (Yahoo)','the slowdown for us predated the run-up to GTA VI, and flowed from a number of internal as well as external factors that we\'re working to address... We also will revert to a more normal cadence of more upfront sales-driven games next year'),
+   h('https://ng.investing.com/news/stock-market-news/tencent-q3-2026-slides-ai-spending-surge-pressures-margins-93CH-2816039','Tencent Q3 2026 slides: AI spending surge pressures margins','Non-IFRS operating margin compressed to 32.8% in the third quarter, down from 37.6% a year earlier. However, excluding new AI products, operating margin would have been 40.2%. Monster Hunter Outlanders ranking among the top 10 mobile games globally by downloads in its first week after launching October 29.'),
+ ]),
+ ('Tencent Q3 2026 marketing services advertising revenue Weixin Video Accounts AI ad', [
+   h('https://nobelselect.com/Analysis/tencent-q3-2026-earnings-update-heavy-ai-capex-masks-resilient-core-and-breakout-agent-monetization','Tencent Q3 2026 Earnings Update (Nobel Select)','Marketing services remained a standout at +19% YoY (RMB 43.0 billion), easing only slightly from Q2\'s 22% pace... breakout traction in the Green Bubble Short Drama platform (143 million MAU)'),
+ ]),
+ ('腾讯 元宝 小微 微信AI助手 WorkBuddy 2026 用户 商业化', [
+   h('https://news.qq.com/rain/a/20261119A04QD000','腾讯：元宝不及预期，已大幅削减投入；WorkBuddy已是“中国使用量最高的AI产品”','截至9月末，微信及WeChat合并月活跃账户数为14.49亿，同比增长2％。现在小微的日活是3000万...“在这个基础上增加10％或20％，会是一个非常大的数字”...“元宝没有我们预期的那样成功。”...中国前100大企业中已有60％成为客户。'),
+   h('https://finance.sina.com.cn/stock/t/2026-11-19/doc-inizfqem6378710.shtml','腾讯AI交出阶段性答卷，称Workbuddy成为国内规模最大的AI应用','针对美国最新收紧的限制，腾讯承认，无论租赁还是自建算力，可使用的先进算力都会减少，模型训练将受到影响，下一代混元模型的推出可能需要更长时间。...WorkBuddy已经成为中国几乎所有开放权重模型的最大客户。'),
+   h('https://eu.36kr.com/zh/p/4075374565774982','腾讯AI商业布局全景解析（36氪）','实际付出去的现金是651亿，同比多了226%...物业、设备及器材从年初的1499亿涨到了2425亿，在建工程也从96.7亿涨到了230亿。'),
+ ]),
+ ('Tencent 1260H Chinese military company list lawsuit 2026 Pentagon', [
+   h('https://timesofindia.indiatimes.com/world/us/us-adds-popular-chinese-firms-to-pentagons-chinese-military-company-list-whos-on-it/articleshow/131603607.cms','US adds popular Chinese firms to Pentagon\'s Chinese military company list (Jun 2026)','The Pentagon on Monday reinstated and expanded a list ... naming major firms including Alibaba Group Holding, Baidu Inc., Tencent Holdings and electric vehicle maker BYD Co. Tencent was first added to the list in 2025 and has since sought its removal.'),
+   h('https://www.straitstimes.com/business/companies-markets/alibaba-tencent-dropped-by-washington-lobbyists-to-comply-with-us-curbs','Alibaba, Tencent dropped by Washington lobbyists to comply with US curbs','“Industry has historically not paid attention to the 1260H list because there were no direct compliance requirements. That\'s changed,” ... Alibaba sued the Pentagon last week to seek its removal from the 1260H list.'),
+   h('https://globalvoices.org/2026/10/08/alibaba-sues-pentagon-to-denounce-being-classified-as-a-chinese-military-affiliate','Alibaba sues Pentagon (Global Voices)','Tencent and Baidu have not yet filed any appeal to be delisted from DoD\'s 1260H sanctions list.'),
+   h('https://mlq.ai/news/cxmt-sues-pentagon-over-section-1260h-military-company-designation','CXMT sues Pentagon over Section 1260H','Beginning June 30, 2026, the Defense Department may not enter into, renew or extend contracts with covered listed entities. Separate prohibitions involving goods or services produced or developed by listed entities, and grants or loans, take effect June 30, 2027.'),
+ ]),
+ ('腾讯控股 目标价 下调 大行 三季度业绩后 2026年11月 市盈率', [
+   h('https://www.moomoo.com/hans/news/post/1005136689','投行密集下调腾讯目标价：AI投入挤压利润，长期仍被看好','腾讯今日盘中跌幅扩大至超6%，跌至348.6港元，股价创2024年8月以来新低...摩根士丹利将目标价从550港元下调13%至480港元...瑞银将目标价从740港元下调至660港元...当前股价372.8港元对应2026年预计P/E 11.5倍...高盛将12个月目标价从650港元下调至610港元...预计FY27E为每股收益低谷...中金下调2026、2027年Non-IFRS净利润预测至2617亿元及2571亿元...目标价470港元，对应2027年Non-IFRS市盈率15倍。'),
+   h('https://www.hk01.com/%E6%8A%95%E8%B3%87%E7%90%86%E8%B2%A1/60414270/%E7%BE%8E%E9%8A%80-%E9%A8%B0%E8%A8%8A%E8%87%AA%E7%94%B1%E7%8F%BE%E9%87%91%E6%B5%81%E6%8B%90%E9%BB%9E%E5%88%9D%E7%8F%BE-%E7%9B%AE%E6%A8%99%E5%83%B9%E4%B8%8B%E8%AA%BF%E8%87%B3700%E5%85%83','美銀︰騰訊自由現金流拐點初現 目標價下調至700元','資本開支預測分別為2100億/2600億/2700億元人民幣...2027年預計營收8826億元、非IFRS淨利潤2346億元、每股收益25.80元、按年下降9.3%；自由現金流從2025年的2156億元降至2026年357億元、2027年420億元、2028年618億元...淨現金（每股92港元）'),
+   h('https://feng.ifeng.com/c/8yMYeLQU173','交银国际维持腾讯控股买入评级','期内AI产品单季亏损约152亿元人民币...该行预计公司2026-27年资本开支为2200/2700亿元人民币...下调2026/27/28年Non-IFRS盈利10%/16%/18%...以16倍（5年历史平均）2027年市盈率...目标价下调至488港元'),
+   h('https://app.myzaker.com/news/article.php?pk=6b04f2828e9f0940bc18bbd4','小摩：腾讯控股维持“增持”评级 目标价560港元','将腾讯控股2027年non-IFRS每股盈利预测下调10%...目标价由625港元下调10.4%至560港元，相当于预测明年non-IFRS市盈率18倍'),
+   h('https://www.stheadline.com/zh-hans/stock-market/3638816/','腾讯绩后遭高盛中金下调目标价 最熊看470元','瑞银则预测，2027年新AI产品投入将增至约1,100亿元人民币，经调整经营溢利及纯利或分别按年跌7%及5%。'),
+ ]),
+ ('Prosus Tencent stake sale 2026 southbound Stock Connect holding Tencent', [
+   h('https://www.tradingview.com/news/tradingview:3cc097dee4506:0-weekly-recap-share-buybacks-continue-and-tencent-stake-trimmed','Weekly Recap: Share buybacks continue and Tencent stake trimmed','Prosus cut its Tencent stake from 22.6% to 22.5% in the half-year, selling shares for US$1.3 billion and booking an US$817 million gain. Further sales through 20 November raised US$299 million.'),
+   h('https://www.wsj.com/business/earnings/prosus-posts-lower-net-profit-on-smaller-gain-from-tencent-stock-sales-c3996e02','Prosus Profit Declines Due to Smaller Tencent Stake Sale - WSJ','net profit for the half year ended Sept. 30 came to $4.1 billion compared with $5.63 billion for the same period last year. It attributed the decline to a $2.5 billion lower gain on the disposal of fewer Tencent shares.'),
+ ]),
+ ('US semiconductor export restrictions November 2026 China domestic chips Tencent impact Nvidia', [
+   h('https://fortune.com/2026/11/20/tencent-alibaba-us-chip-curbs-cloud-ai','Tencent, Alibaba pin cloud growth on domestic chips after new U.S. export controls','the department had approved nearly 880,000 AI chips for Chinese companies—including 75,000 for Alibaba and 150,000 for Tencent... Lau called the restrictions “unfortunate” and admitted that it would now take longer for Tencent to train the next version of its Hunyuan model.'),
+   h('https://emergent.sh/news/tencent-us-chip-curbs-delay-next-ai-model','Tencent: US Chip Curbs Will Delay Next AI Model Development','The US Department of Commerce introduced sweeping regulations on November 16, 2026... blocks Chinese companies from remotely accessing cutting-edge Nvidia processors housed in overseas data centers', 'other'),
+ ]),
+]
+for q, hits in batches:
+    r = register_web_search_batch(S, V, q, ['scope'], TB, hits)
+    print(q[:30], r['n_high'], r['n_mid'], r['n_dropped_low'], r['failure_mode'])

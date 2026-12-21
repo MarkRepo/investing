@@ -1,0 +1,166 @@
+slug: cn-pingan-601318
+variant: opus5.5
+topic_type: company
+display_name: 中国平安 Ping An (SSE_601318 / HKEX_02318)
+ticker: SSE_601318
+generated: '2026-12-01T03:11:30.067449+00:00'
+data_freshness: 2026-Q3
+data_freshness_basis: mat-d62d06 三季报(2026-10-28) / mat-98c44b 一致预期(2026-11-27) / 收盘价
+  2026-11-30
+buy_box:
+  strong_buy_max: 47.4
+  accumulate_min: 47.4
+  accumulate_max: 57.9
+  hold_min: 57.9
+  hold_max: 62.7
+  current_price: 55.8
+  price_as_of: '2026-11-30'
+  current_zone: accumulate
+position_framework:
+  position_tier: 试探
+  sizing_rationale: v2(05对抗评审后由标准降为试探):主情景24个月E H税后+14.4%(年化7.0%)、A+12.3%(6.0%),仅高出4%门槛4-6pp;对抗参数(Bear40%/−30%)下H年化3.5%、A2.8%均跌破;NBV结构与平安个体存量负债成本为data-missing。H略优A约2pp/2年(税后股息几乎相同)。买入框为A股口径(元);H股框:强力买入≤HK$46.7/可建仓HK$46.7-57.1/观望HK$57.1-61.7/>HK$61.7不持有,现价HK$53.95=可建仓。加仓阶梯为H股HKD价,每档须K1-K5未触发;升档触发=2026年报NBV降幅≤10%且EV回报假设≥3.5%且2027Q1
+    NBV转正(Bear不可达)
+  initial_max_pct: null
+  full_max_pct: 6
+  add_ladder_prices:
+  - 42.0
+  - 46.7
+  max_cluster_pct: 25
+valuation_models:
+- name: pev_3_5pct_basis
+  label: P/EV(3.5%回报口径EV 78.26元/股)
+  bull_fair_value:
+  - 62.6
+  - 62.6
+  base_fair_value:
+  - 48.5
+  - 48.5
+  bear_fair_value:
+  - 35.2
+  - 35.2
+- name: ddm_gordon
+  label: DDM(D1/(r−g);g=1%时Base 37.3)
+  bull_fair_value:
+  - 63.3
+  - 63.3
+  base_fair_value:
+  - 50.9
+  - 50.9
+  bear_fair_value:
+  - 31.8
+  - 31.8
+- name: p_opat
+  label: P/OPAT(辅助,4.0%锁定有美化)
+  bull_fair_value:
+  - 70.4
+  - 70.4
+  base_fair_value:
+  - 54.6
+  - 54.6
+  bear_fair_value:
+  - 37.5
+  - 37.5
+- name: scenario_24m_terminal
+  label: 24个月情景期末价(A股,不含股息;Bear用3.0%口径)
+  bull_fair_value:
+  - 79.1
+  - 79.1
+  base_fair_value:
+  - 60.9
+  - 60.9
+  bear_fair_value:
+  - 35.0
+  - 39.1
+kill_criteria:
+- id: k1_nbv_structural_decline
+  description: 2026全年NBV同比降幅>15% 且 2027Q1 NBV继续同比负增长
+  status: pending
+  check_at: '2027-04-30'
+- id: k2_return_assumption_break
+  description: EV长期投资回报假设下调至<3.5%,或2026全年/2027H1年化净投资收益率<3.0%
+  status: pending
+  check_at: 2027-03
+- id: k3_dividend_chain_break
+  description: 2026全年DPS<2.70元,或归母OPAT全年增速<3%
+  status: pending
+  check_at: 2027-03
+- id: k4_tail_impairment
+  description: 单季新增地产/信托/陆金所相关减值>100亿,或平安银行不良率>1.2%/拨备覆盖率<180%
+  status: pending
+  check_at: 2027-04
+- id: k5_life_solvency
+  description: 平安寿险核心偿付能力<120%(叠加新一轮资本补充)
+  status: pending
+  check_at: 2027-04
+signposts:
+- date: 2027-01
+  event: 预定利率研究值(Q4)发布
+  bull_signal: 研究值≥1.90%,上限2.0%维持
+  bear_signal: 研究值≤1.75%,连续两季触发新一轮下调
+  triggered: null
+- date: 2027-03
+  event: 2027开门红(1-3月)
+  bull_signal: 新单保费两位数增长,银保重回强劲
+  bear_signal: 开门红新单负增长,分红险受存款利率回升压制
+  triggered: null
+- date: 2027-03
+  event: 2026年报(EV/NBV/假设/DPS/CSM)
+  bull_signal: NBV降幅≤10%,EV回报假设≥3.5%,DPS≥2.80,CSM正增长
+  bear_signal: NBV降幅>15%,假设<3.5%,DPS持平或下降
+  triggered: null
+- date: '2027-04-30'
+  event: 2027Q1季报
+  bull_signal: Q1 NBV同比转正
+  bear_signal: Q1 NBV继续负增长(与年报组合即K1)
+  triggered: null
+- date: 2027-08
+  event: 2027中报
+  bull_signal: H1 NBV正增长,年化净投资收益率≥3.0%
+  bear_signal: 年化净投资收益率<3.0%
+  triggered: null
+- date: '2027'
+  event: 中国10Y国债 / AH溢价(持续)
+  bull_signal: 10Y回升至1.8%+;AH溢价收敛至15%以下
+  bear_signal: 10Y跌破1.5%;AH溢价扩至30%以上
+  triggered: null
+cluster_tags:
+- china-insurance
+- china-financials
+- high-dividend
+- cn-long-rates
+- ah-dual-listed
+chain_links:
+  rings_present:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  r4_anchors_r2: true
+  r6_takes_r4_ev: true
+  r5_has_kill_signpost: true
+honest_gaps:
+- ring: 4
+  kind: data-missing
+  note: NBV结构性失速vs基数:仅Q3一个季度,缺月度/渠道拆分与开门红实绩
+- ring: 4
+  kind: data-missing
+  note: 平安个体存量负债成本未知;仅有管理层口径2.5%与行业独立测算均值2.25%(mat-ef7d60)
+- ring: 2
+  kind: training-estimate
+  note: 隐含回报1.5-2.2%为EV敏感性线性外推(超出±50bp披露区间)
+- ring: 4
+  kind: training-estimate
+  note: Bear尾部锚2022-10 H股约HK$31为训练知识;AH溢价情景路径为判断
+- ring: 1
+  kind: training-estimate
+  note: 2021-2024 OPAT/NBV/EV序列为训练知识近似
+market_implied:
+  metric: implied_long_term_investment_return_pct_a
+  value: 2.15
+my_vs_market_delta:
+  metric: implied_long_term_investment_return_pct_a
+  my_value: 2.65
+  delta: 约0~+0.7pp(A,终局2.5-2.8% vs 隐含2.1-2.6%); H隐含1.5-2.2%,delta+0.3~+1.3pp
+  direction: long

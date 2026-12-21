@@ -1,0 +1,21 @@
+as_of_regime_version: 5
+regime_composite: 中美背离加剧：美联储重启加息+美元流动性转紧压港股倍数与外资流向；中国宽货币×紧信用×PMI 49.3 压广告/支付；人民币强势(6.67)增厚港元换算价值
+depends_on_states:
+- conclusion: fx_cny
+  state: 人民币强势 USDCNY 6.67，HKDCNY 0.851
+  role: load_bearing
+- conclusion: liquidity_us
+  state: 净流动性首次转降、SOFR-IORB 转正
+  role: load_bearing
+- conclusion: liquidity_cn
+  state: 宽货币×紧信用×制造业收缩
+  role: confirming
+- conclusion: rates_us
+  state: 重启加息 3.75-4.00%，零降息
+  role: confirming
+discount_rate: null
+slug: cn-tencent-00700
+variant: opus5.5
+stamped_at: '2026-12-01T03:16:50.162674+00:00'
+stale: false
+stale_reason: null

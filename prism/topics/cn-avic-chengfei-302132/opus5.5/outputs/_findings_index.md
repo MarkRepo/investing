@@ -1,0 +1,71 @@
+# Findings Index — cn-avic-chengfei-302132/opus5.5
+
+> 主 agent 调度提示：写每批 output 前重读本文件，按 addresses(K# 脊柱) + rings(决策链输入合同) 判断 context 是否覆盖所需维度；
+> 记忆模糊的 mat_id 单独 Read `outputs/findings_{mat_id}.md` 补回。
+
+## 自有 findings（64 份）
+
+- `mat-01a2c0` | 2026-11-30_图解财报-中航成飞前三季归母净利润8-75亿元-同比减少59-68---股票.md | addresses=[K1] | rings=[financial-arc] | medium/neutral | （exa 抓到正文，只有一段文字，图表未抓到）
+- `mat-042092` | 2026-11-30_国海证券-中航沈飞业绩逐季改善-首予-买入-评级-7x24快讯.md | addresses=[K1,K2,K4] | rings=[peer-comparison-financials,consensus,peer-valuation-anchor] | medium/bull | （tavily_extract 抓到全文；新浪 7x24，2026-11-10，转述国海证券 2026-11-09 研报，作者赵博轩）
+- `mat-06e397` | 2026-11-30_中航无人机招股书-军贸经中航技-毛利率与关联销售-2022-03.md | addresses=[K3] | rings=[value-chain-profit-pool,biz-value-chain-position,historical-mirror] | high/neutral | [中航（成都）无人机 招股说明书] [2022-03] 军贸业务主要客户为中航技，最终用户为境外单位。
+- `mat-07606e` | 2026-11-30_中航成飞-第三季度归母净利润1-65亿元同比下降86-8.md | addresses=[K1,K2] | rings=[financial-arc] | high/neutral | （exa 抓到全文；新浪/财中社，2026-10-29）
+- `mat-093e22` | 2025_302132_annual_2026-04-28_中航成飞.PDF | addresses=[K1,K3,命门1,命门2,K6] | rings=[financial-arc,mgmt-capital-alloc,biz-value-chain-position,biz-moat-unit-econ] | high/neutral | （页码 = 年报印刷页码 / PDF 页序号）
+- `mat-0a8923` | 2026-11-30_大信会计师事务所-特殊普通合伙.md | addresses=[K1] | rings=[financial-arc,historical-mirror] | medium/neutral | （exa 抓到正文前段：大信会计师事务所《关于湖北华强科技 IPO 发行注册环节反馈意见落实函的回复》，大信备字【2021】第 1-00779 号。主体是华强科技，不是成飞）
+- `mat-0aeb9a` | 2026-11-30_国金-中国军贸体系化高端化提速-2025-07.md | addresses=[K3] | rings=[value-chain-profit-pool,biz-value-chain-position,peer-comparison-financials] | high/bull | [国金证券 军贸专题] [2025-07-03] 行业「买入」（维持）。
+- `mat-16b054` | 2026-05-11_300114_announce_kzz_中信证券股份有限公司关于中航成飞股份有限公司发行股份购买资产暨关联交易2025年.PDF | addresses=[K1] | rings=[financial-arc,mgmt-capital-alloc] | high/neutral | [中信证券 2025 年度持续督导意见] [2026-05] [业绩承诺] 2025 年业绩承诺资产 1（成飞航产）扣非净利承诺 ≥1,699.06 万元、业绩承诺资产 2（成飞母公司/贵飞/长飞/成…
+- `mat-1a9747` | 2026-11-30_https-news-qq-com-rain-a-20240909a02sm900.md | addresses=[K3] | rings=[historical-mirror] | low/bear | [腾讯新闻 军武次位面] [2024-09-09] 标题「枭龙39架、歼-10CE也有38架，中国战斗机一举拿下4份订单？」。
+- `mat-1b78d6` | 2026-11-30_成飞-相关资讯---虎嗅网.md | addresses=[K4] | rings=[historical-mirror] | low/neutral | [虎嗅/每日经济新闻] [2023-01-12] 标题："歼 20 要来 A 股了？中航电测拟收购成飞集团。股民沸腾：排队数板"。
+- `mat-20e849` | 2026-11-30_bangladesh-s-j-10ce-fighter-plan-could-stretch-ind.md | addresses=[K3] | rings=[biz-value-chain-position] | medium/neutral | [Defence Security Asia] [2026-11-08] 孟加拉报道批准采购 20 架歼-10CE，计划金额 21.3 亿美元（US$2.13bn）。
+- `mat-22b08a` | 2026-11-30_中华人民共和国国民经济和社会发展第十五个五年规划纲要.md | addresses=[K5] | rings=[-] | low/neutral | [国防部网/规划纲要] [2026] 纲要回顾"十四五"：新质生产力稳步发展，经济运行稳中有进，国内生产总值突破 140 万亿元。
+- `mat-30ee69` | 2026-11-30_中航沈飛-2026年前三季度淨利潤10-07億元同比降26.md | addresses=[K1] | rings=[peer-comparison-financials] | low/neutral | [紫荆/bau.com.hk] [2026-10] 中航沈飞 9M26 净利润下降，"主要因產品結構調整及交付節奏階段性偏差所致"。
+- `mat-3163ff` | 2026-11-30_原创中国军贸出口增长-歼--10ce-带动体系化军购-2030-年市场值得关注.md | addresses=[K3] | rings=[-] | low/bull | [搜狐 自媒体「贺航谈游戏」] [2026-11-13] 全文仅一段泛论：东风-61 常态化训练、歼-20 挂八枚远程弹、红旗-9B 拦截等，称中国军事体系升级正通过海外订单重塑全球军贸格局。无任何客…
+- `mat-31d684` | 2026-11-30_国防军工行业2026年投资策略报告-建体系走出去军转民---a股-研报详情.md | addresses=[K5] | rings=[-] | low/bull | [新浪研报] [约2025-11] "十五五"规划明确"加快新质战斗力建设"，无人智能、高超音速武器等是投入重点。
+- `mat-3645f3` | 2026-04-28_302132_关于2026年度日常关联交易预计的公告.pdf | addresses=[K1,K2,K3,K6] | rings=[financial-arc,biz-value-chain-position,mgmt-capital-alloc] | high/neutral | （单位：万元；关联方均为"中国航空工业集团或其控股的下属单位"，财务公司单列）
+- `mat-38fd5d` | 2026-11-30_原创中国军售的底线-宁可少赚钱-也绝不让核心技术外流.md | addresses=[K3] | rings=[-] | low/neutral | [搜狐 自媒体] [2025-08-09] 称中国对战略性武器出口建立严格客户评估机制：政治关系稳定性、战略目标一致性、技术保护机制、装备使用监管。
+- `mat-396cb8` | 2026-11-30_中航成飞-65-25--4-04--2-75-302132-搜狐证券.md | addresses=[K4] | rings=[valuation-anchor] | low/neutral | [搜狐证券行情页] [抓取时] 页面标题显示中航成飞报价 65.25，涨跌 +4.04（+2.75%），抓取时点不明。
+- `mat-398cb5` | 2026-11-30_长江军工-持续看好军贸行情-2026-10-19-纪要.md | addresses=[K3] | rings=[biz-value-chain-position,bull-bear] | low/bull | [长江军工 周观军工第190期] [2026-10-19] 主题：珠海航展临近开幕，持续看好军贸行情；梳理主机厂军贸标的：中航成飞、中航沈飞、中航西飞、洪都航空。
+- `mat-3ada61` | 2026-11-30_研报指标速递-研报-股票频道-证券之星.md | addresses=[K4] | rings=[-] | low/neutral | [证券之星研报速递] [2026H1] 某公司（深耕特种橡胶、特种塑料及制品）2026 年 H1 营收 2.36 亿元（+16.32%），归母净利 2,003.79 万元（+19.50%）。主体不是中…
+- `mat-3bfb4a` | 2026-11-30_国海军工-11月金股-中航成飞-军贸大收益品种开启盈利兑现周期-2026-11-27.md | addresses=[K3,K4] | rings=[consensus,bull-bear] | low/bull | [国海军工 11月金股纪要] [2026-11-27] 中航成飞列为 11 月金股，标题定性「军贸大收益品种开启盈利兑现周期」（观点重申）。
+- `mat-445f4e` | 2026-11-30_军工产业链深度-外贸利润多留在出口公司-2020-02.md | addresses=[K3] | rings=[value-chain-profit-pool,biz-value-chain-position] | medium/neutral | [国信证券 国防军工全产业链综述] [2020-02-12] 内贸不存在经销商；外贸经销商由军工集团出口公司担任（如北方工业）。
+- `mat-4686ca` | 关联交易预计_2025实际vs2026预算_摘录.md | addresses=[K1,K3,K6] | rings=[financial-arc,mgmt-capital-alloc] | medium/neutral | [核对 vs mat-3645f3/mat-725ec3] 采购商品 274.80/247.32/162.84/162.84，-34.2%：与原文 2,748,042.66、2,473,245.69、…
+- `mat-522f17` | 2026-11-30_chengdu-j-10.md | addresses=[K3] | rings=[biz-value-chain-position] | medium/neutral | [Wikipedia Chengdu J-10] [抓取 2026-12-01] PLAAF（2023）：236 J-10A、55 J-10B、220 J-10C、77 J-10S。
+- `mat-526222` | 2026-11-30_原创11月19日-歼10ce外贸再下一城-第四个海外客户落地-竞争力凸显.md | addresses=[K3] | rings=[biz-value-chain-position,value-chain-profit-pool] | medium/bull | [搜狐 自媒体「与君长诀」] [2026-11-19] 孟加拉：11-04 总理塔里克·拉赫曼会见中方代表团；11-06 信息与财政双批通过。
+- `mat-54bc5e` | 2026-11-30_indonesia-to-take-delivery-of-first-chinese-j-10ce.md | addresses=[K3] | rings=[biz-value-chain-position] | medium/neutral | [SCMP Liu Zhen] [2026-10-06] 引 Republika：印尼预计 6 个月内接收首批歼-10CE，首批预计 2027-04，首批数量未知。
+- `mat-55e544` | 2026-11-30_几个最基本的逻辑-1-沈飞基本不受155落地时间的影响-内需基本盘稳固.md | addresses=[K2,K5] | rings=[bull-bear,peer-comparison-financials] | low/bull | （exa 抓到全文；雪球用户 Ecozjuer，2026-11-18，属个人观点）
+- `mat-591268` | 2026-11-30_中航沈飞-第三季度净利润2-25亿元-同比增长12-89.md | addresses=[K2] | rings=[peer-comparison-financials,historical-mirror] | medium/neutral | （exa 抓到全文；凤凰网/人民财讯，2025-10-29。注意：这是 2025 年三季报，不是 2026 年）
+- `mat-5ede49` | 2026-06-09_302132_announce_kzz_2025年年度权益分派实施公告.PDF | addresses=[-] | rings=[mgmt-capital-alloc] | high/neutral | [公告2026-026] [2026-06-09] [中航成飞 2025 年末期分红] 以总股本 2,672,091,376 股为基数，每 10 股派 3.86 元（含税），即每股 0.386 元，合…
+- `mat-5f04a0` | 2026-11-30_研报掘金丨国海证券-中航沈飞业绩逐季改善-首予-买入-评级.md | addresses=[K2,K4] | rings=[peer-comparison-financials,consensus] | medium/bull | （exa 抓到全文；凤凰网大风号，2026-11-10）
+- `mat-702fcd` | 2026-11-30_https-stock-cfi-cn-p20250731002700-html.md | addresses=[K4] | rings=[-] | low/neutral | （无。资料 snippet 为空；用 exa 抓取 url 返回 CRAWL_EMPTY_CONTENT）
+- `mat-708879` | 2026-11-30_indonesia-reportedly-expects-chinese-j-10-fighter-.md | addresses=[K3] | rings=[biz-value-chain-position] | medium/bull | [环球时报 Liu Xuanzun] [2026-10-07] 印尼空军参谋长 Tonny Harjono 称「Just wait」；Republika 报道歼-10 预计 6 个月内抵达，首批数量未…
+- `mat-725ec3` | 2026-08-23_302132_announce_kzz_关于签订金融服务框架协议及调整2026年度日常关联交易预计额度的公告.PDF | addresses=[K1,K2] | rings=[mgmt-capital-alloc,financial-arc] | high/bear | [公告2026-030] [2026-08-21 董事会] [2026 年关联交易预计调整] 只调整一项：向航空工业财务公司贷款的综合授信额度从 160,000 万元调到 600,000 万元（16 …
+- `mat-72f3b7` | 2026-11-30_盘前题材挖掘.md | addresses=[K3] | rings=[-] | low/bull | [财联社 电报] [2025-06-06 08:56] 「印尼考虑采购中国歼-10 战斗机，军工行业订单有望迎来拐点」。
+- `mat-731398` | 2026-04-30_302132_投资者关系活动记录表_2025年度业绩说明会.pdf | addresses=[K1,K2,K3,K6] | rings=[mgmt-capital-alloc,financial-arc,biz-value-chain-position] | medium/bull | [IR 2026-04-30 业绩说明会] [2025 业绩] 管理层原话："2025 年，公司实现利润总额 41.48 亿元，较调整后同比增长 7.99%；实现归属于上市公司股东的净利润 34.32…
+- `mat-7645ca` | 2026-11-30_中航成飞-q1母净利润1-93亿元-同比增加23-16.md | addresses=[K1,K2] | rings=[financial-arc] | high/neutral | （exa 抓到全文；格隆汇/TradingView，2026-04-28）
+- `mat-802c69` | 2026-11-30_国防强军是大国刚需-大军工行业景气度恢复.md | addresses=[K5] | rings=[-] | low/bull | [中证鹏元报告] [约2025] 第十五届中国航展于 2024 年 11 月在珠海举行，展示了中型隐身多用途战斗机歼-35A、红-19 地空导弹武器系统等新型装备。
+- `mat-85a7b3` | 2026-11-30_国海证券-中航成飞-2026-三季报点评-2026-10-31.md | addresses=[K1,K4] | rings=[consensus,financial-arc,valuation-anchor] | high/bull | [国海证券 赵博轩] [2026-10-31] 首次覆盖「买入」；未给目标价。
+- `mat-8666da` | 2026-11-30_中航沈飞-sh600760-研究报告-研究评级-机构研报.md | addresses=[K2,K4] | rings=[consensus,peer-comparison-financials] | medium/bull | （tavily_extract 抓到研报列表页：只有标题和日期，没有正文数字）
+- `mat-879c54` | 2026-11-30_中航沈飞最新公告-2026年半年度净利润4-73亿元同比下降58-37.md | addresses=[K1,K2] | rings=[peer-comparison-financials,historical-mirror] | high/neutral | （exa 抓到全文；凤凰网，2026-08-27）
+- `mat-8a68f1` | 2026_302132_semi_2026-08-23_中航成飞.PDF | addresses=[K1,K2,K3,K6] | rings=[financial-arc,biz-value-chain-position,biz-moat-unit-econ] | high/neutral | （页码为 PDF 物理页，印刷页码 = PDF 页 − 1）
+- `mat-8f9e69` | 2026-11-30_军工行业分析报告-军费1-94万亿创新高-十五五开局-建军百年冲刺.md | addresses=[K5] | rings=[-] | low/bull | [东方财富转载] [2026-09] 国防预算连续多年保持 7% 左右增速；2026 年为 1.94 万亿元，同比 +6.9%。
+- `mat-934545` | 2026-11-30_军品定价改革细则前瞻-国防军工行.md | addresses=[K1] | rings=[biz-moat-unit-econ,value-chain-profit-pool,historical-mirror] | high/bull | （已用 tavily_extract 抓取全文：东兴证券《国防军工行业点评报告：军品定价改革细则前瞻》，2018-12-03，作者陆洲/王习）
+- `mat-944463` | 2026-11-30_歼10ce海外爆单-爱乐达pk中航成飞受益分析-财富号-未经核实.md | addresses=[K3] | rings=[biz-value-chain-position,value-chain-profit-pool] | low/bull | [东方财富财富号 自媒体] [2026-10-12] 称「2025 年 3-5 月成飞已确认军贸订单 78.6 亿美元，主要为巴基斯坦和埃及采购 84 架歼-10CE，潜在订单或突破 120 亿美元」…
+- `mat-9488f3` | 2026-11-30_军工行业2026-年度策略-军贸放量叠加新质战力.md | addresses=[K1,K3,K5] | rings=[consensus,valuation-percentile,bull-bear] | medium/bull | （tavily_extract 抓到部分正文：东吴证券《军工行业 2026 年度策略：军贸放量叠加新质战力》，行业深度报告，2025-11 发布，共 34 页，只抓到 p5、p15、p24-25 及标…
+- `mat-9a803f` | 2024-07-15_300114_announce_zf_中航电测仪器股份有限公司发行股份购买资产暨关联交易报告书（草案）（注册稿）.PDF | addresses=[K1,K2,K3,K5] | rings=[biz-moat-unit-econ,biz-value-chain-position,financial-arc,historical-mirror,valuation-anchor,peer-comparison-financials,mgmt-capital-alloc] | high/neutral | （资料为 733 页重组报告书注册稿；标的=成都飞机工业（集团）有限责任公司，下称成飞；金额由万元折算为亿元。页码指文本 `<!-- pN -->`）
+- `mat-9b2f61` | 2026-11-30_深度解析军品定价与采购机制改革.md | addresses=[K1] | rings=[biz-moat-unit-econ,value-chain-profit-pool] | medium/bull | （tavily_extract 抓到部分正文；搜狐转载的研报，原文约 2017 年）
+- `mat-9b54d2` | 2026-11-30_东兴证券-国防军工行业点评报告-军品定价改革细则前瞻-181203.md | addresses=[K1] | rings=[biz-moat-unit-econ] | low/bull | [东兴证券] [2018-12-03] 展望军品定价改革细则，单一来源类军工企业净利润率有望从目前不足 5% 提升到 10% 以上。
+- `mat-a249fa` | 2026-11-30_中航沈飞-600760-公司公告.md | addresses=[K2] | rings=[peer-comparison-financials,mgmt-capital-alloc] | low/neutral | [中航沈飞公告] [2019 年度利润分配] 拟每 10 股派现 1.5 元（含税）；以 2019-12-31 总股本 1,400,389,285 股计，合计派发现金红利 210,058,392.75…
+- `mat-a2eece` | 2026-11-30_中航西飞-2026年前三季度营业收入及净利润同比下降-搜狐网.md | addresses=[K1,K2] | rings=[peer-comparison-financials,historical-mirror] | medium/neutral | （tavily_extract 抓到全文，内容与 snippet 一致；证券之星转载深交所互动易，2026-11-20）
+- `mat-a7349e` | 2026-11-30_军品审价机制-可变对价下的收入确认.md | addresses=[K1] | rings=[financial-arc] | medium/neutral | （tavily_extract 抓到全文；知乎专栏，作者为持证 CPA，发布于 2023-07-18）
+- `mat-b5b9eb` | 2026-11-30_相关新闻-美股.md | addresses=[K4] | rings=[-] | low/neutral | （无。snippet 只有新浪财经免责声明模板，页面为美股代码 BACHF 的相关新闻列表）
+- `mat-b898da` | 2026-11-30_中航成飞上半年归母净利润同比降22-3-经营现金流净额-72-44亿元.md | addresses=[K1,K2] | rings=[financial-arc] | high/neutral | （exa 抓到全文；搜狐/财中社，2026-08-23）
+- `mat-b89e7d` | 2026-11-30_长江证券-中航成飞深度-2026-11-23-新浪研报全文摘要.md | addresses=[K3,K4] | rings=[consensus,valuation-anchor,biz-value-chain-position,bull-bear] | high/bull | [长江证券 深度/首次覆盖] [2026-11-23] 中航成飞 评级：首次覆盖「买入」；正文未给出目标价。
+- `mat-bcf8c6` | 2026-11-30_中航沈飞-600760-sh-2026年中报净利润为4-73亿元-同比较去年同期下降58-37.md | addresses=[K1,K2] | rings=[peer-comparison-financials] | high/neutral | （exa 抓到全文；界面新闻自动稿，2026-08-28）
+- `mat-c74930` | 2026-10-29_302132_announce_kzz_第八届董事会第十三次会议决议公告.PDF | addresses=[K1] | rings=[financial-arc] | low/neutral | [公告2026-036] [2026-10-28] [中航成飞董事会] 第八届董事会第十三次会议以 11 票同意/0 反对/0 弃权审议通过《2026 年第三季度报告》（已经审计委员会审议通过），董事…
+- `mat-c9f69a` | 2026-11-30_中航沈飞-600760-均衡生产效果显著-预收款项大幅增长.md | addresses=[K1,K2] | rings=[historical-mirror,peer-comparison-financials,financial-arc] | high/bull | （tavily_extract 抓到全文：东吴证券《中航沈飞：均衡生产效果显著，预收款项大幅增长》，2019-10-30，陈显帆/周佳莹。属 2019 年历史镜鉴）
+- `mat-d82599` | 2026-11-30_中航沈飞-前三季度净利润10-07亿元-同比下降26.md | addresses=[K1,K2] | rings=[peer-comparison-financials,historical-mirror] | high/neutral | （exa 抓到全文；证券时报 e 公司/人民财讯，2026-10-29）
+- `mat-d9bf20` | 2026-11-30_indonesia-j-10ce-fighters-due-by-april-2027.md | addresses=[K3] | rings=[biz-value-chain-position] | medium/neutral | [MiGFlug Tamika Johnson] [2026-10-07] 印尼空军参谋长 2026-10-05 向 Republika 称「Just wait」，约 6 个月后、即约 2027-04…
+- `mat-d9ed47` | 2026_302132_quarterly_2026-10-29_中航成飞.PDF | addresses=[K1,K2] | rings=[financial-arc,biz-moat-unit-econ,mgmt-capital-alloc] | high/neutral | （PDF 共 11 页；Q3 单季 = 9M − H1，H1 数据取自 mat-8a68f1 半年报；本人计算项已标"计算"）
+- `mat-e1706b` | 2026-11-30_军贸深度之二-从枭龙-歼10c到fc-31-2023-04.md | addresses=[K3] | rings=[historical-mirror,biz-value-chain-position] | medium/bull | [中邮证券 军贸深度之二] [2023-04] 1979 年「军援转军贸」，中航技成立，航空军贸以歼-6、歼-7 出口起步。
+- `mat-e964e0` | 2026-11-30_中航沈飞-2026年前三季度净利润10-07亿元同比降26.md | addresses=[K1,K2] | rings=[peer-comparison-financials,historical-mirror] | high/neutral | （exa 抓到全文；中国基金报，2026-10-29）
+- `mat-ef2c24` | 2026-11-30_中航成飞-深度研报-利润还站着-现金没回来-2026-10-04.md | addresses=[K1,K4] | rings=[financial-arc,consensus,valuation-anchor,mgmt-capital-alloc] | medium/bear | [喜鸿达财富网 自媒体] [2026-10-04] 基准 9-30 收盘 57.76 元，总市值 1543.40 亿，流通市值 338.51 亿，总股本约 26.716 亿股。
+- `mat-f10528` | 2025-01-17_300114_announce_zf_中航电测仪器股份有限公司关于发行股份购买资产暨关联交易相关方承诺事项的公告.PDF | addresses=[-] | rings=[mgmt-capital-alloc] | high/neutral | [承诺事项公告] [2025-01-17] [航空工业集团认购股份锁定] 本次重组认购的上市公司股份「自本次重组新增股份发行结束之日起 36 个月内不得转让」（同一实控人内转让除外）；重组完成后 6 …

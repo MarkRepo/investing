@@ -1,6 +1,6 @@
 slug: us-nvidia
 variant: opus4.8
-updated: '2026-11-12T07:09:34.410608+00:00'
+updated: '2026-12-16T03:54:50.138398+00:00'
 materials:
 - id: mat-32a09a
   filename: 2026-07-23_nvidia-announces-financial-results-for-fourth-quar.md
@@ -1533,3 +1533,70 @@ materials:
     stale_at: '2026-12-12T07:09:34.335479+00:00'
     expire_at: '2027-02-10T07:09:34.335479+00:00'
     triggered_by: 04-update-v2
+- id: mat-2981c3
+  filename: nvda_q3fy27_press_release_20261117.md
+  source_type: web-search-inline
+  added: '2026-12-16T03:54:49.948686+00:00'
+  processed: false
+  notes: Q3 FY27 官方业绩新闻稿(PR全文抽取)
+  mineru_state: not_needed
+  addresses:
+  - K3
+  - K4
+  - K6
+  rings:
+  - consensus
+  confidence: 0.95
+- id: mat-28eff7
+  filename: nvda_10q_delayed_20261209.md
+  source_type: web-search-inline
+  added: '2026-12-16T03:54:49.995778+00:00'
+  processed: false
+  notes: 延迟10-Q:内控重大弱点/多机构调查/出口罚款/担保敞口
+  mineru_state: not_needed
+  addresses:
+  - K3
+  - K5
+  rings:
+  - mgmt-capital-alloc
+  confidence: 0.8
+- id: mat-5ab179
+  filename: nvda_governance_timeline_202612.md
+  source_type: web-search-inline
+  added: '2026-12-16T03:54:50.043660+00:00'
+  processed: false
+  notes: 黄仁勋辞职→复职全时间线(多源)
+  mineru_state: not_needed
+  addresses:
+  - K5
+  rings:
+  - bull-bear
+  confidence: 0.8
+- id: mat-c6d5af
+  filename: nvda_sellside_consensus_20261215.md
+  source_type: web-search-inline
+  added: '2026-12-16T03:54:50.091053+00:00'
+  processed: false
+  notes: 一致预期FY27/28/29+12月目标价下修清单
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K6
+  rings:
+  - bull-bear
+  - consensus
+  confidence: 0.8
+- id: mat-85daa8
+  filename: nvda_demand_side_cracks_202612.md
+  source_type: web-search-inline
+  added: '2026-12-16T03:54:50.138373+00:00'
+  processed: false
+  notes: 新云融资断裂/1180亿担保/出租模式/中信预警
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K2
+  rings:
+  - bull-bear
+  - historical-mirror
+  confidence: 0.8

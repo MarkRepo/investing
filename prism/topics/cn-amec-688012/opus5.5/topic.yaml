@@ -1,0 +1,620 @@
+slug: cn-amec-688012
+display_name: 中微公司 AMEC (SSE_688012)
+type: company
+created: '2026-11-30T17:15:22.599944+00:00'
+status: active
+stage: 04-post-synthesis
+canonical: true
+parent_topic: null
+monitoring_tier: dormant
+concepts: []
+scope:
+  geo: CN
+  question: 中微公司(688012)是中国刻蚀设备龙头(CCP/ICP介质与导体刻蚀+MOCVD)并向薄膜沉积(LPCVD/ALD/EPI)、量检测平台化扩张——赌买/卖/持有？先验赌注偏「持有→回调买」：核心命门是两存(长存/长鑫)+中芯先进制程扩产下高深宽比刻蚀份额与3D
+    NAND/DRAM层数提升带来的刻蚀用量能否撑住收入30%+复合，薄膜新品能否放量成为第二曲线并稳住~40%毛利率；对立面是国内扩产见顶/北方华创价格竞争/零部件与出口管制卡脖子令高估值杀回。给目标价区间与介入纪律。
+  depth: deep
+  terminal: 买/卖/持有 + 期望收益(EV) + 目标价/介入纪律
+  ticker: SSE_688012
+  market: SSE
+  short_name: 中微公司
+  search_terms:
+  - 中微公司 订单 毛利率
+  - 中微公司 业绩 2026
+  - 中微公司 刻蚀 薄膜 新品
+  - 中微公司 一致预期 目标价
+outputs_state:
+  00_primer:
+    version: 1
+    last_updated: '2026-12-01T14:13:29.967182+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-0485cc
+    - mat-0e5061
+    - mat-0ec3ff
+    - mat-104d17
+    - mat-160655
+    - mat-1976bd
+    - mat-21c717
+    - mat-2a6ff5
+    - mat-35c263
+    - mat-3e12ab
+    - mat-41369f
+    - mat-44ef02
+    - mat-54228c
+    - mat-57217e
+    - mat-5c49a9
+    - mat-61b19b
+    - mat-69a8f2
+    - mat-6d935a
+    - mat-7e00d4
+    - mat-7f0489
+    - mat-869986
+    - mat-937b8b
+    - mat-9b6245
+    - mat-9c6672
+    - mat-a41a7f
+    - mat-b14538
+    - mat-b70da8
+    - mat-bb40d1
+    - mat-c2a897
+    - mat-c879e1
+    - mat-cb19d5
+    - mat-d2430b
+    - mat-df335d
+    - mat-e19b49
+    - mat-e67e3c
+    - mat-e6fcab
+    - mat-f185fd
+    - mat-f803ab
+    - mat-fc5f8f
+    last_error: null
+    critic_passed: true
+  c_investment_case:
+    version: 2
+    last_updated: '2026-12-01T14:13:07.533590+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-0485cc
+    - mat-0e5061
+    - mat-0ec3ff
+    - mat-104d17
+    - mat-160655
+    - mat-1976bd
+    - mat-21c717
+    - mat-2a6ff5
+    - mat-35c263
+    - mat-3e12ab
+    - mat-41369f
+    - mat-44ef02
+    - mat-54228c
+    - mat-57217e
+    - mat-5c49a9
+    - mat-61b19b
+    - mat-69a8f2
+    - mat-6d935a
+    - mat-7e00d4
+    - mat-7f0489
+    - mat-869986
+    - mat-937b8b
+    - mat-9b6245
+    - mat-9c6672
+    - mat-a41a7f
+    - mat-b14538
+    - mat-b70da8
+    - mat-bb40d1
+    - mat-c2a897
+    - mat-c879e1
+    - mat-cb19d5
+    - mat-d2430b
+    - mat-df335d
+    - mat-e19b49
+    - mat-e67e3c
+    - mat-e6fcab
+    - mat-f185fd
+    - mat-f803ab
+    - mat-fc5f8f
+    last_error: null
+  07_decision_kit:
+    version: 2
+    last_updated: '2026-12-01T14:13:07.565889+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-0485cc
+    - mat-0e5061
+    - mat-0ec3ff
+    - mat-104d17
+    - mat-160655
+    - mat-1976bd
+    - mat-21c717
+    - mat-2a6ff5
+    - mat-35c263
+    - mat-3e12ab
+    - mat-41369f
+    - mat-44ef02
+    - mat-54228c
+    - mat-57217e
+    - mat-5c49a9
+    - mat-61b19b
+    - mat-69a8f2
+    - mat-6d935a
+    - mat-7e00d4
+    - mat-7f0489
+    - mat-869986
+    - mat-937b8b
+    - mat-9b6245
+    - mat-9c6672
+    - mat-a41a7f
+    - mat-b14538
+    - mat-b70da8
+    - mat-bb40d1
+    - mat-c2a897
+    - mat-c879e1
+    - mat-cb19d5
+    - mat-d2430b
+    - mat-df335d
+    - mat-e19b49
+    - mat-e67e3c
+    - mat-e6fcab
+    - mat-f185fd
+    - mat-f803ab
+    - mat-fc5f8f
+    last_error: null
+  08_living_feed:
+    version: 1
+    last_updated: '2026-12-01T13:37:15.385192+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids: null
+    last_error: null
+parent_materials: []
+next_actions:
+- 可选：05 复评 case v2
+- 2027-01-10 BIS 50%规则到期（K5 双向）
+- 2027-02 快报：Q4≥57亿（K1a/转多①）
+- 2027-03 年报：扣非/资本化/合同负债/摊销（转多①②、A2 证伪）
+- P0 深挖：中微实际份额走势
+user_todos:
+- task: 下载中微公司 2025 年年度报告（收入拆分/新签订单/客户集中度）
+  priority: P0
+  info_tier: public
+  addresses:
+  - K1
+  - K4
+  source_hint: cninfo SSE_688012 annual 2025
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-bb40d1
+  last_fetch_note: cninfo 年报
+- task: 下载中微公司 2026 年第三季度报告与半年度报告（合同负债/存货/应收序列）
+  priority: P0
+  info_tier: public
+  addresses:
+  - K1
+  - K6
+  source_hint: cninfo SSE_688012 quarterly
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-1976bd
+  - mat-3e12ab
+  last_fetch_note: cninfo 半年报+Q3
+- task: A股公告筛选：中微公司近180天订单/业绩预告/并购/减持/回购公告
+  priority: P0
+  info_tier: public
+  addresses:
+  - K1
+  - K5
+  - K6
+  source_hint: list_announcements_cn
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-0ec3ff
+  - mat-44ef02
+  - mat-6d935a
+  - mat-7f0489
+  - mat-937b8b
+  - mat-c2a897
+  - mat-cb19d5
+  - mat-d2430b
+  - mat-fc5f8f
+  last_fetch_note: cninfo 公告 9 份（LLM 标题分诊）
+- task: 卖方深度研报：扣非口径 2027E/2028E 盈利预测与目标价模型（2-3 家）
+  priority: P0
+  info_tier: half_public
+  addresses:
+  - K6
+  source_hint: 东吴/华泰/中金/交银国际 dfcfw pdf
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-0485cc
+  - mat-104d17
+  - mat-35c263
+  - mat-7e00d4
+  - mat-9a01de
+  - mat-e19b49
+  - mat-f185fd
+  last_fetch_note: 华泰/中金/东吴/国金/JPM/花旗/Bernstein/Qihan 入库
+- task: 中国大陆 WFE 2027-28 第三方预测与两存扩产期次（SEMI/Bernstein/TrendForce）
+  priority: P0
+  info_tier: half_public
+  addresses:
+  - K3
+  source_hint: SEMI 中国 / Bernstein 转载
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-a13f7e
+  - mat-c879e1
+  - mat-e19b49
+  last_fetch_note: Bernstein WFE 570/760/1080 + 华西 591/739/924
+- task: 北方华创 CCP 介质刻蚀在长存/长鑫/中芯中标与份额报道
+  priority: P1
+  info_tier: half_public
+  addresses:
+  - K2
+  source_hint: 招标网/行业媒体/集微网
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-0e5061
+  - mat-61b19b
+  - mat-df335d
+  last_fetch_note: 长存采购份额报道
+- task: 中微薄膜（LPCVD/ALD/EPI）与众硅 CMP 收入/订单/验证进展
+  priority: P1
+  info_tier: half_public
+  addresses:
+  - K4
+  source_hint: 业绩会纪要/投资者关系活动记录表
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-35c263
+  - mat-87bd06
+  - mat-d0bca6
+  - mat-f185fd
+  last_fetch_note: 花旗峰会纪要+业绩会
+- task: 美国出口管制对中微零部件供应与实体清单风险的最新动态（2026H2）
+  priority: P1
+  info_tier: public
+  addresses:
+  - K5
+  source_hint: BIS Federal Register / 律所解读
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-43a126
+  - mat-b14538
+  - mat-c879e1
+  last_fetch_note: 中美暂停延长+零部件禁运线索
+- task: 管理层与资本配置史：尹志尧履历、历次定增/并购(众硅)回报、回购、董高减持记录
+  priority: P1
+  info_tier: public
+  addresses:
+  - K6
+  source_hint: 年报治理章节/公告
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-29eb8b
+  - mat-2af40a
+  - mat-411b39
+  - mat-41369f
+  - mat-44ef02
+  - mat-4abacd
+  - mat-6cb9a7
+  - mat-6d935a
+  - mat-7f0489
+  - mat-937b8b
+  - mat-c0ef01
+  - mat-cb19d5
+  - mat-d158d2
+  - mat-d75fb9
+  - mat-d79a20
+  - mat-e63587
+  - mat-f4caa2
+  - mat-fc5f8f
+  last_fetch_note: 公告+减持/回购/并购
+- task: 历史镜鉴：2018-19、2022-23 半导体设备下行期中微/北方华创股价与PE回撤，Lam 存储capex崩塌期利润弹性
+  priority: P1
+  info_tier: public
+  addresses:
+  - K3
+  - K6
+  source_hint: 行情数据 + 复盘文章
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-9b6245
+  - mat-b70da8
+  last_fetch_note: 2022 回撤复盘；Lam 存储崩塌期未覆盖
+- task: 估值水位：中微历史PE区间 + 北方华创/拓荆/Lam/TEL 当前估值对比
+  priority: P1
+  info_tier: public
+  addresses:
+  - K6
+  source_hint: market_data / 行情站
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-35c263
+  - mat-b70da8
+  - mat-d606cb
+  last_fetch_note: 历史PE区间+同业
+- task: 中微股权投资组合当前公允价值（拓荆剩余持股、睿励等）
+  priority: P2
+  info_tier: public
+  addresses:
+  - K6
+  source_hint: 2026 半年报/三季报 交易性金融资产附注
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-35c263
+  - mat-3e12ab
+  last_fetch_note: Q3 其他非流动金融资产 48.4 亿；拓荆 1777.87 万股
+- task: 下载中微公司 2023、2024 年年度报告（多年订单/毛利率/研发资本化弧线）
+  priority: P1
+  info_tier: public
+  addresses:
+  - K1
+  - K4
+  source_hint: cninfo fetch_many；ring financial-arc
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-869986
+  - mat-f803ab
+  last_fetch_note: cninfo
+- task: 下载拓荆科技 2026 Q3 季报（薄膜竞品+中微持股）
+  priority: P1
+  info_tier: public
+  addresses:
+  - K4
+  - K6
+  source_hint: cninfo SSE_688072
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-160655
+  last_fetch_note: cninfo
+- task: 历史镜鉴：Lam Research 2008-09 存储capex崩塌期收入/利润跌幅
+  priority: P1
+  info_tier: public
+  addresses:
+  - K3
+  - K6
+  source_hint: web；ring historical-mirror
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-57217e
+  - mat-9c6672
+  - mat-e6fcab
+  last_fetch_note: web
+- task: 长鑫/长存 2027 扩产期次与设备招标节奏最新进展
+  priority: P1
+  info_tier: half_public
+  addresses:
+  - K3
+  source_hint: web
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-21c717
+  - mat-5c49a9
+  - mat-69a8f2
+  - mat-a41a7f
+  last_fetch_note: web
+- task: 资料提取完成：35 份可处理资料全部抽取（47 份预扫网页料按规则豁免）
+  priority: P1
+  info_tier: public
+  addresses: []
+  source_hint: ''
+  status: done
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+- task: 全部产出完成（primer/case/sidecar/thesis_v1），等待 05 评审
+  priority: P1
+  info_tier: public
+  addresses: []
+  source_hint: ''
+  status: done
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+suggested_drilldowns:
+- question: 2026-29年开发支出年摊销额与研发强度路径？经常性净利率可达区间（A2）
+  rationale: Base净利率每1pct≈EV 7元，现价是否越过4%门槛几乎由它决定；摊销年限为假设
+  source: critic_weak_k
+  related:
+  - K4
+  - K6
+  priority: P0
+  status: open
+  suggested_at: '2026-12-01T13:02:37.291596+00:00'
+- question: 长存三期/长鑫上海新厂介质刻蚀招标中中微vs北方华创份额（招标级数据）
+  rationale: K2份额只有自媒体口径，竞争壁垒维度定性
+  source: critic_weak_k
+  related:
+  - K2
+  priority: P0
+  status: open
+  suggested_at: '2026-12-01T13:02:37.291596+00:00'
+- question: 管理层"订单+50%"的口径与金额；9M权益法收益中拓荆占比
+  rationale: K1订单金额未披露；剔除权益法后的2026E经常性EPS
+  source: critic_weak_k
+  related:
+  - K1
+  - K6
+  priority: P1
+  status: open
+  suggested_at: '2026-12-01T13:02:37.291596+00:00'
+- question: 长鑫是否在实体清单；射频电源禁运传闻核实
+  rationale: K5两条作用路径的前提未核实
+  source: critic_weak_k
+  related:
+  - K5
+  priority: P1
+  status: open
+  suggested_at: '2026-12-01T13:02:37.291596+00:00'
+- question: 中微在中国 WFE 中的份额 2024-26 实际走势（营收÷中国WFE），国产化率 25%→35% 中刻蚀份额怎么分
+  rationale: 05 致命一击：份额固定假设关掉了国产替代
+  source: critic_weak_k
+  related:
+  - K3
+  - K2
+  priority: P0
+  status: open
+  suggested_at: '2026-12-01T13:37:15.390111+00:00'
+monitoring:
+  enabled: false
+  cadence: daily
+critic:
+  verdict: request-rewrite
+  summary: 致命一击：Base 营收低于一致预期约13%却未对账、份额固定；减仓/转多触发不对称；K5单边。方向(不新增资金)大概率维持，需重锚Base与买卖框
+  at: '2026-12-01T13:37:15.366759+00:00'
+  thesis_version: 1
+  next_stage: 04-synthesizing
+decomposition:
+  current_version: 2
+  last_updated: '2026-12-01T14:13:29.993791+00:00'
+  history:
+  - version: 0
+    stage_set_at: 00-research-pending
+    set_at: '2026-11-30T17:30:22.096059+00:00'
+    summary: M1=国内存储扩产推高WFE至2027-28(中); M2=刻蚀主业价格×份额守住vs北方华创CCP(低); M3=扣非经营杠杆/研发率回落(uncertain)
+    convergence_status: open
+  - version: 1
+    stage_set_at: 04-synthesizing
+    set_at: '2026-12-01T13:02:37.285725+00:00'
+    summary: M3经常性净利率路径升为第一命门(每1pct≈EV 7元)；M1存储WFE 2027-28(中)；M2介质刻蚀价×份额(低)
+    convergence_status: open
+    changelog: M3由第3升第1(凭chain-critic复算+mat-bb40d1/3e12ab资本化序列)；M3置信uncertain→低中；primer新增"研发资本化与基期"目标(凭mat-869986/f803ab/bb40d1)；无删除无复活；年报级数据(摊销/招标)2027-03前不可得，未开第二收料趟，待05定稿
+  - version: 2
+    stage_set_at: 04-synthesizing
+    set_at: '2026-12-01T14:13:29.993804+00:00'
+    summary: M3=经常性净利率(Base14.7%,翻转17.2%); M1=存储扩产×份额漂移(4.2-5.0%); M2=介质刻蚀价格份额
+    convergence_status: open
+    changelog: 05-critic:M1并入份额漂移;M3置信度升中
+thesis:
+  current_version: 2
+  last_updated: '2026-12-01T14:13:07.628530+00:00'
+  history:
+  - version: 0
+    stage_set_at: 01-roadmap-pending
+    set_at: '2026-11-30T17:30:22.088509+00:00'
+    summary: 中性偏多(6/10)：刻蚀龙头长逻辑未坏(存储扩产+自给率26%→49%)，但286元≈70x 2027E扣非PE、Q3减速+合同负债下降；持有不追，≤260分批建、≤220加；24个月EV≈328(+14%,年化~7%)
+    prescan_status: partial
+    prescan_failure_reason: prescan 校准率 88%（15/17，含 0 条已覆盖跳过），低于满分但高于失败阈值 50%
+  - version: 0
+    stage_set_at: 01-roadmap-pending
+    set_at: '2026-11-30T17:39:03.152792+00:00'
+    summary: 中性(5/10)：刻蚀龙头长逻辑未坏(存储扩产+26新签订单指引+50%)，但286元(11月+32%)≈53x 27E报表PE/~100x经常性PE；EV≈320(+12%,年化~5.5%)；持有不加，≤250建、≤220且Q4营收≥57亿+订单≥35%才加
+    prescan_status: partial
+    prescan_failure_reason: prescan 校准率 88%（15/17，含 0 条已覆盖跳过），低于满分但高于失败阈值 50%
+  - version: 1
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-12-01T13:02:37.259836+00:00'
+    summary: 中性偏空4/10：需求真(两存扩产/订单+50%)，但275.93隐含2029经常性净利60-67亿，A2拆解Base仅48亿；EV≈260(年化−3%)<4%门槛；持有不加、≥340减；≤240且Q4验证或≤212(带闸门)才试探；投资加项15元/股(拓荆权益法)
+  - version: 2
+    stage_set_at: 04-synthesizing
+    set_at: '2026-12-01T14:13:07.628537+00:00'
+    summary: 中性：份额漂移+摊销修正后Base营收370亿/净利率14.7%，EV≈279(+1.1%/2年)<4%门槛，不新增资金；≤258且K1a过或≤228试探；转多三条件齐备门槛升至≈278；≥352且转多未齐备才减
+stage_history:
+- stage: 01-roadmap-pending
+  entered_at: '2026-11-30T17:30:22.099693+00:00'
+  exited_at: '2026-11-30T18:05:31.853871+00:00'
+  gap_snapshot:
+    uncovered_ks:
+    - K1
+    - K2
+    - K3
+    - K4
+    - K5
+    - K6
+    uncovered_ring_inputs:
+    - biz-moat-unit-econ
+    - mgmt-capital-alloc
+    - consensus
+    - bull-bear
+    - historical-mirror
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 03-extracting
+  entered_at: '2026-11-30T18:05:31.853871+00:00'
+  exited_at: '2026-12-01T11:58:13.132162+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 04-synthesizing
+  entered_at: '2026-12-01T11:58:13.132162+00:00'
+  exited_at: '2026-12-01T13:02:37.728474+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-12-01T13:02:37.728474+00:00'
+  exited_at: '2026-12-01T14:13:41.274864+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 04-post-synthesis
+  entered_at: '2026-12-01T14:13:41.274864+00:00'
+  exited_at: null
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+prescan_log:
+- round_at: '2026-11-30T18:05:31.844677+00:00'
+  status: full
+  triggered_by: 01-prescan
+  failure_reason: 'skipped: 00-prescan 距今 0 天(should_run_step0=False)；L4 关键词已由 01-deep-fetch
+    覆盖'

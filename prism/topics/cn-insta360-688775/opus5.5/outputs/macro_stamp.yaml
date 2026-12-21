@@ -1,0 +1,18 @@
+as_of_regime_version: 5
+regime_composite: 中美背离加剧·美再紧缩·人民币真强·脆弱度high：对影石整体偏逆风（汇率+海外消费+风险偏好三路受压，仅中国宽货币顺风）
+depends_on_states:
+- conclusion: fx_cny
+  state: 人民币真强(资金流驱动)·PBoC逆向压升值
+  role: load_bearing
+- conclusion: fragility
+  state: high（股票vol是最后一道未破缓冲）
+  role: confirming
+- conclusion: liquidity_cn
+  state: 宽货币×紧信用×制造业转收缩
+  role: confirming
+discount_rate: null
+slug: cn-insta360-688775
+variant: opus5.5
+stamped_at: '2026-12-01T12:15:32.990371+00:00'
+stale: false
+stale_reason: null

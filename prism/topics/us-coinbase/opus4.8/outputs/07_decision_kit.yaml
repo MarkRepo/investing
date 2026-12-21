@@ -3,68 +3,70 @@ variant: opus4.8
 topic_type: company
 display_name: Coinbase (COIN, NASDAQ)
 ticker: US_COIN
-generated: '2026-11-25T00:00:00Z'
-data_freshness: '2026-11-24'
+generated: '2026-12-16T00:00:00Z'
+data_freshness: '2026-12-15'
 buy_box:
-  strong_buy_max: 88
-  accumulate_min: 88
-  accumulate_max: 102
-  hold_min: 102
-  hold_max: 165
-  current_price: 102.35
-  price_as_of: '2026-11-24'
+  strong_buy_max: 77
+  accumulate_min: 77
+  accumulate_max: 84
+  hold_min: 84
+  hold_max: 100
+  current_price: 90.3
+  price_as_of: '2026-12-15'
   current_zone: observe_probe
   ev_breakeven_price: 111
-  note: 'v8 重算(先复算后看价):基数下修——正常化经营净利 $1.6B→$1.4B(CLARITY 作废/稳定币供给收缩/take
-    rate 不可观测),倍数 16x→14x(10Y 4.91%、12月加息~88.5%、立法期权推迟),桥 $8.0B→$5.82B(净现金口径计短借、自持币按 BTC $59.7k
-    重估、CRCL 股权下修、Base/Deribit 期权 $3.5→$2.25B)。三模型 base $96/$113/$120→中枢 ~$110($100-120);概率加权 ~$111。现价 $102.35
-    EV ~+8.7%(18-24 月年化 4.3-5.7%),刚过"年化≥4% 跑赢现金",仅够 1% 试探。旧框(v7):≤$105 强买/105-125 吸纳/125-140 观察/≥190
-    减仓;新框:≤$88 强买/88-102 吸纳/102-140 观察/140-165 持有/≥165 减仓。新旧并列备查。'
+  note: 'v9 重算(先复算后看价):fed 12-09 加息至 4.00-4.25% + 2027 点阵 4.6%(再2次) + Warsh 不兜底 → 倍数 14x→13x(唯一主观下调)、
+    桥 $5.82B→$5.61B(自持币按 BTC ~$44k 重估);正常化经营净利维持 $1.4B(Q4 管理层口径偏好但无一手上修证据)。三模型 base
+    $96/$113/$120→$90/$105/$109,中枢 $110→~$100($90-110);概率加权 $111→$97.9。现价 $90.30 EV +8.4%(24月年化 4.1%、18月
+    5.6%),与 v8 的 +8.7% 几乎相同但现金利率已升到 4.00-4.25% → 维持 1% 试探、不加仓。价格虽下穿 v8 的 $95/$88 加仓梯,
+    但 base 同步下移,加仓梯改 $84/$77/$70。若倍数保持 14x 则 base ~$109、主力线 ~$89,现价仍高于主力线。现框:≤$77 强买/
+    $77-84 主力吸纳/84-100 薄边+1%试探/100-150 持有/≥155 减仓。收盘价双源确认(本地行情库 $90.30 = Yahoo 前收 $94.69×-4.64%)。'
 position_framework:
   position_tier: 试探
-  sizing_rationale: base ~$110、概率加权 $111、EV +8.7% 刚过现金门槛;beta 3.35 与加密敞口合并计风险预算。现价建 1%
-    试探,主力等 ≤$95-100(EV +17%),强买 ≤$88(EV +27%)。公司 9-30 仍有 $2.0B 回购授权、本季在买,构成边际支撑但不构成估值证明。
+  sizing_rationale: base ~$100、概率加权 $97.9、EV +8.4%;24 月口径年化 4.1% 与现金 4.00-4.25% 平手、18 月 5.6% 才过线 →
+    只够 1% 试探,已有仓位持有不加。主力线随 base 下移到 ≤$84(EV +17%),强买 ≤$77(EV +27%)。beta 3.4 与组合其他加密/高 beta
+    敞口合并计风险预算。回购授权剩 ~$2.0B、本季在买,但回购额 2 月才披露。
   initial_max_pct: 1
   full_max_pct: 5
   add_ladder_prices:
-  - 95
-  - 88
-  - 80
+  - 84
+  - 77
+  - 70
   max_cluster_pct: null
 valuation_models:
 - name: sotp_operating_pe_plus_balance_sheet
-  label: SOTP 经营 PE 14x($1.4B) + 资产负债表全桥($5.82B)(主模型)
+  label: SOTP 经营 PE 13x($1.4B) + 资产负债表全桥($5.61B)(主模型)
   bull_fair_value:
-  - 185
-  - 185
+  - 177
+  - 177
   base_fair_value:
-  - 96
-  - 96
+  - 90
+  - 90
   bear_fair_value:
-  - 55
-  - 55
+  - 52
+  - 52
 - name: ev_ebitda_blended_plus_bridge
-  label: EV/EBITDA 混合 12.5x(经营EBITDA $2.1B) + 金融资产桥$3.57B(净现金2.12+自持币0.93+战略股权0.52)
+  label: EV/EBITDA 混合 11.6x(经营EBITDA $2.1B) + 金融资产桥$3.36B(净现金2.12+自持币0.75+战略股权0.49)
   bull_fair_value:
-  - 238
-  - 238
+  - 225
+  - 225
   base_fair_value:
-  - 113
-  - 113
+  - 105
+  - 105
   bear_fair_value:
-  - 53
-  - 53
+  - 50
+  - 50
 - name: ps_cross_section
-  label: P/S 同业横截面(base 5.5x × 收入 $5.8B)
+  label: P/S 同业横截面(base 5.0x × 收入 $5.8B)
   bull_fair_value:
-  - 272
-  - 272
+  - 257
+  - 257
   base_fair_value:
-  - 120
-  - 120
+  - 109
+  - 109
   bear_fair_value:
-  - 72
-  - 72
+  - 67
+  - 67
 kill_criteria:
 - id: k1_ss_floor_break
   description: 【黄灯·Q4 再考】Q3 26 S&S $570M(+3% Q/Q)首次回升。解除=Q4 S&S≥$570M 且 Q1 27 不低于 Q4;重新翻红=Q4
@@ -72,8 +74,8 @@ kill_criteria:
   status: pending
   check_at: 2027-02
 - id: k2_yield_ban_closes_hole
-  description: 【偏多】OCC 10-21 终稿删第三方奖励推定 + 11-06 全国信托牌照生效(可托管/2027-01 后可为他方发行服务稳定币)。破=2027-01-18
-    生效后对 Coinbase USDC rewards 个案执法,或民主党版法案把分销方返奖并入禁令
+  description: 【有争议·v9 由偏多改】OCC 10-21 终稿删第三方奖励推定 + 11-06 全国信托牌照生效(可托管/2027-01 后可为他方发行服务稳定币)。破=2027-01-18
+    生效后对 Coinbase USDC rewards 个案执法,；Fed 拟议『间接付息推定』未撤,Coinbase 11-30 致函请求确认分销商奖励合法、ABA 要求保留并扩到分销商；或民主党版法案把分销方返奖并入禁令
   status: pending
   check_at: 2027-Q1
 - id: k4_take_rate_structural_erosion
@@ -147,11 +149,11 @@ honest_gaps:
   note: BTC 底部与 ETF 流出拐点不可提前证实;民主党版市场结构法案文本未出
 market_implied:
   metric: normalized_midcycle_operating_net_income_usd_bn
-  value: 1.68
+  value: 1.58
 my_vs_market_delta:
   metric: normalized_midcycle_operating_net_income_usd_bn
   my_value: 1.4
-  delta: '-17%'
+  delta: '-11%'
   direction: below
-  note: 同口径(扣 $3.57B 金融资产、14x)市场隐含正常化净利 ~$1.68B;我 $1.4B。现价 $102.35 低于 base ~7%、高于模型 A 最简式 ~6%;EV
-    +8.7%,盈亏平衡 ~$111。
+  note: 同口径(扣金融资产 $3.36B、13x)市场隐含正常化净利 ~$1.58B(14x 口径 ~$1.47B);我 $1.4B,低约 11%(v8 时低 17%,
+    分歧在收窄)。现价 $90.30 低于 base ~10%、与模型 A 最简式($89.9)持平;EV +8.4%,盈亏平衡 ~$98。

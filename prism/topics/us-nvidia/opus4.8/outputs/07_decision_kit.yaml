@@ -3,78 +3,122 @@ variant: opus4.8
 topic_type: company
 display_name: 英伟达 (NVIDIA, US NVDA)
 ticker: US_NVDA
-generated: 2026-11-12T00:00:00Z
-data_freshness: 2026-Q3
-data_freshness_basis: mat-eff7db (Q2 FY27 财报，截至2026-07-26，含Q3指引) + mat-8ecbe4 (超大厂Q3 capex) + yfinance 行情/一致预期 2026-11-11
+generated: 2026-12-16T00:00:00Z
+data_freshness: 2026-Q4
+data_freshness_basis: mat-2981c3 (Q3 FY27 财报，截至2026-10-25，含Q4指引与FY28口径) + mat-28eff7 (延迟10-Q/内控/调查/担保) + mat-c6d5af (一致预期与12月目标价下修) + yfinance 行情 2026-12-15 收盘
 
 buy_box:
-  strong_buy_max: 143
-  accumulate_min: 143
-  accumulate_max: 209
-  hold_min: 209
-  hold_max: 235
-  current_price: 173.73
-  price_as_of: 2026-11-11
-  current_zone: accumulate
+  strong_buy_max: 125
+  accumulate_min: 125
+  accumulate_max: 183
+  hold_min: 183
+  hold_max: 206
+  current_price: 119.22
+  price_as_of: 2026-12-15
+  current_zone: strong_buy
+  zone_note: 现价落入模型重仓带，但该带只比今天的7.2x高1.4个turn（翻转点8.7x）；若倍数钉在7.2x，同一模型的重仓线是$58。执行按事件分批，勿读成"闭眼重仓"
 
 position_framework:
   position_tier: 标准
-  sizing_rationale: 按用户规则(期望年化≥4%)现价在标准买入带(3年情景加权年化+10.6%,概率均值+8.2%),但按10%折现仅公允($176);一半edge来自无证据的倍数重估(FY28前瞻10.9x→16x,PE持平压测仅+1.9%)+CEO/出口合规二元尾部+11/17财报在即→标准档分批,现价先建目标仓40%,财报与董事会调查结论为加仓验证器
+  sizing_rationale: 现价$119.22低于10%折现公允值$154.4约23%，3年情景加权年化+19.9%（概率均值+18.8%），按用户4%规则深度在买入带内；但K-5已按原文触发过（黄仁勋11/12离任、11/23复职）、K-6已提前触发（倍数下修16x→13x）、卖方12月8家下调目标价、表内担保$1,180亿+出租自持抬高生意质量风险、出口罚款"可能重大"未计提→标准档分三批，现价先建40%，财报/调查结论/内控修复为加仓验证器
   initial_max_pct: 3
   full_max_pct: 8
-  add_ladder_prices: [143]
+  add_ladder_prices: [125]
   max_cluster_pct: 15
+  staged:
+    - trigger: now
+      pct_of_target: 40
+      condition: 现价$119.22已低于4%线$183与10%公允价$154；但K-5事件与调查未结→不一次买满
+    - trigger: 2027-02 下旬 Q4 FY27 财报
+      pct_of_target: 30
+      condition: FY28增速指引≥+55% 且 Q1毛利率≥72% → 加；若Q1毛利<70%(K-3)或FY28指引<+45% → 停
+    - trigger: 董事会/司法结论 + FY27 10-K 内控是否修复
+      pct_of_target: 30
+      condition: 未认定公司层面违规且内控重大弱点已修复 → 加；否则按K-5'重估
+    - trigger: K-8 新云连环违约
+      pct_of_target: 0
+      condition: 不加，持有部分按届时担保损失重算
 
 valuation_models:
   - name: scenario_3y_terminal
-    label: 3年情景终值(核心EPS×同向倍数,折现10%,扣治理3.5%)
-    bull_fair_value: [319, 319]
-    base_fair_value: [204, 204]
-    bear_fair_value: [58, 116]
+    label: 3年情景终值(FY30前瞻EPS×同向倍数,折现10%,扣治理5%)
+    bull_fair_value: [317, 317]
+    base_fair_value: [185, 185]
+    bear_fair_value: [47, 94]
   - name: probability_weighted
     label: 概率加权现值/4%门槛线
     bull_fair_value: [null, null]
-    base_fair_value: [176, 209]
+    base_fair_value: [154, 183]
     bear_fair_value: [null, null]
   - name: pe_flat_stress
-    label: PE持平压测(各情景11-15x,3年终值)
+    label: PE持平压测(倍数钉在今日7.2x×各情景终值EPS)
     bull_fair_value: [null, null]
-    base_fair_value: [229, 229]
+    base_fair_value: [111, 111]
     bear_fair_value: [null, null]
+  - name: flip_multiple
+    label: 翻转点(期望年化回到4%所需的统一终值倍数)
+    bull_fair_value: [null, null]
+    base_fair_value: [8.7, 8.7]
+    bear_fair_value: [11.6, 11.6]
+    note: 8.7x=按我当前加权终值EPS$16.22；11.6x=终值EPS再降25%的情形
 
 kill_criteria:
   - id: capex_guidance_cut
-    description: (v1.2原文)任一超大厂下调2026/2027 AI capex指引或明确AI回报未达预期——微软CY26 $175B→$170B按原文已触发(当时空仓无可执行),v2修订为capex_cut_demand
+    description: (v1.2原文)任一超大厂下调2026/2027 AI capex指引或明确AI回报未达预期——微软CY26 $175B→$170B按原文已触发(当时空仓无可执行),由capex_cut_demand取代
     status: triggered_bear
     check_at: 2026-10
   - id: capex_cut_demand
     description: (K-1')任一超大厂以需求/回报为由下调capex指引,或四家合计2027 capex指引低于2026实际
-    status: pending
+    status: pending_elevated
     check_at: 2027-02
+    note: 截至2026-12-16无一家松口、Broadcom反向上调；但中信证券预警2026Q4财报可能主动下修2027指引→风险等级升至中高
   - id: revenue_backlog_miss
     description: 连续两季营收低于指引,或Q4 FY27营收指引<$115B(一致约$125B)
-    status: pending
+    status: cleared_bull
     check_at: 2026-11-17
+    note: Q3营收$115.8B超一致约6%；Q4指引$130B±3%远超$115B。营收腿明确打勾；但signpost的毛利腿(≥73%)未达→该signpost记"混合"
   - id: margin_share_break
     description: 毛利率连续两季<70%(非一次性)或数据中心份额跌破75%
-    status: pending
+    status: pending_watch
     check_at: 2027-Q1
+    note: Q3 74.9%未触发；Q4指引71-72%(trough,管理层称FY28回72-73%)。趋势性下滑已确立，距70%红线约1.5pt
   - id: core_pe_overvalued
     description: 核心前瞻PE>32x且无基本面改善→止盈
-    status: pending
+    status: far
     check_at: 2027-Q2
-  - id: governance_export_violation
-    description: 董事会/政府认定英伟达公司层面知情或协助违规转运,或黄仁勋在负面结论下离任
+    note: 现价FY28前瞻7.2x
+  - id: governance_ceo_departure
+    description: (K-5原文)董事会/政府认定英伟达公司层面知情或协助违规转运,或黄仁勋在负面结论下离任
+    status: triggered_then_reversed
+    check_at: 2027-Q1
+    note: 第二腿2026-11-12按原文触发(董事会认定行为不符合公司行为准则→辞职),2026-11-23董事会一致复职→规则未预期,记为"已触发+事件逆转",修订为governance_company_level；不得因此把治理折价调回
+  - id: governance_company_level
+    description: (K-5')公司层面被认定知情/协助转运；黄仁勋再次在负面结论下离任；或FY27 10-K仍未修复披露控制重大弱点(新增第三腿)
     status: pending
     check_at: 2027-Q1
+    note: 10-Q已认4项重大弱点+SEC/DOJ/商务部/多州调查+大陪审团传票+台湾交付潜在重大罚款未计提；无重述、无刑事指控
   - id: multiple_no_rerate
-    description: 到2027-05 FY28一致EPS兑现≥$15但前瞻PE仍<13x→倍数重估未发生,base倍数下修13x(年化约+3%)停止加仓
+    description: (K-6原文)到2027-05 FY28一致EPS兑现≥$15但前瞻PE仍<13x→base倍数下修13x
+    status: triggered_early
+    check_at: 2026-12-15
+    note: 提前5个月触发：一致$16.5≥$15、前瞻PE 7.2x<13x→已在case v3执行base倍数16x→13x
+  - id: multiple_no_rerate_v2
+    description: (K-6'替代)到2027-09,FY28一致EPS<$14 或 前瞻PE仍<9x且共识继续下调→停止加仓,base倍数下修10x
     status: pending
-    check_at: 2027-05
+    check_at: 2027-09
   - id: capex_2028_flat
     description: 超大厂对2028年capex首次表态为持平或下降
     status: pending
     check_at: 2027-H2
+  - id: financing_reflexivity
+    description: (K-8新)再有≥2家具名新云暂停/取消>$200亿项目,或NVIDIA对担保/应收计提减值
+    status: watch_1_hit
+    check_at: 2027-Q1
+    note: Nscale已停西弗吉尼亚>$690亿工地(含$450亿Anthropic合同),计1家
+  - id: business_model_lease
+    description: (K-9新)出租收入占数据中心营收>15%,或出租资产折旧/残值假设被下调
+    status: pending
+    check_at: 2027-Q2
 
 signposts:
   - date: 2026-10
@@ -82,39 +126,50 @@ signposts:
     bull_signal: 合计上调+2027继续增加
     bear_signal: 任一家因需求/回报下调
     triggered: bull
-  - date: 2026-08
-    event: NVDA Q2 FY27财报
-    bull_signal: 毛利守72%+、指引上修
-    bear_signal: 毛利<70%、backlog降
-    triggered: bull
-  - date: 2026-09
-    event: Broadcom/AMD AI收入与MI450出货(命门②)
-    bull_signal: ASIC只吃增量
-    bear_signal: ASIC/MI450加速抢份额
-    triggered: bear
   - date: 2026-11-17
     event: NVDA Q3 FY27财报+Q4指引
     bull_signal: Q4营收指引≥$118B且毛利率≥73%
     bear_signal: Q4指引<$115B或毛利<72%
-    triggered: null
-  - date: 2027-Q1
-    event: 董事会独立调查结论/民主党国会听证
-    bull_signal: 未认定公司层面违规,黄留任
-    bear_signal: 认定公司层面知情/协助转运或黄离任
-    triggered: null
+    triggered: mixed
+    note: 营收腿✅($130B)、毛利腿❌(71-72%)→记混合，不记满分
+  - date: 2026-11-12
+    event: 黄仁勋辞职→11/23复职
+    bull_signal: 调查无公司层面问题、管理层稳定
+    bear_signal: 认定公司层面违规或CEO离任
+    triggered: bear_partial_reversal
+  - date: 2026-12-09
+    event: 延迟10-Q与内控披露
+    bull_signal: 无重述、内控可控
+    bear_signal: 重述/重大罚款/销售暂停
+    triggered: mixed
+    note: 无重述(偏多)/4项重大弱点+多机构调查+潜在重大罚款未计提(偏空)
+  - date: 2026-12-09
+    event: 新云融资（Nscale停工）
+    bull_signal: 融资顺利、开工正常
+    bear_signal: 停工/违约扩散
+    triggered: bear
+  - date: 2026-12
+    event: 卖方目标价与EPS下修
+    bull_signal: 共识稳定或上修
+    bear_signal: 连续下修
+    triggered: bear
   - date: 2027-02
     event: 超大厂2027 capex正式指引
     bull_signal: 合计较2026实际+20%以上
     bear_signal: 合计持平或下降
     triggered: null
+  - date: 2027-02
+    event: NVDA Q4 FY27财报+FY28正式指引
+    bull_signal: FY28增速指引≥+55%且Q1毛利≥72%
+    bear_signal: FY28指引<+45%或毛利<70%
+    triggered: null
   - date: 2027-H1
-    event: Rubin量产爬坡
-    bull_signal: 如期,史上最快爬坡兑现
-    bear_signal: 延迟/良率问题
+    event: 董事会调查结论/内控补救/FY27 10-K
+    bull_signal: 无公司层面认定且重大弱点已修复
+    bear_signal: 认定公司层面知情或内控未修复
     triggered: null
 
 cluster_tags: [ai-compute, semiconductor, us-megacap, gpu, ai-capex]
-
 chain_links:
   rings_present: [1, 2, 3, 4, 5, 6]
   r4_anchors_r2: true
@@ -122,25 +177,34 @@ chain_links:
   r5_has_kill_signpost: true
 honest_gaps:
   - ring: 2
-    kind: assumption-untested
-    note: 倍数重估(FY28前瞻10.9x→3年后16x)无英伟达自身高峰后先例,只有AVGO/TSM同业17.7x对照;PE持平压测年化仅+1.9%,结论吊在此梁
+    kind: data-stale
+    note: 同业实时倍数未刷新（yfinance 限流；AVGO/AMD/TSM 本地值分别陈至11/12、11/30、7/23）；本轮改用费半14x板块锚，个股锚缺失
   - ring: 2
     kind: assumption-untested
-    note: FY29-31近乎走平(+12%/+3%)的远端路径是判断非数据,超大厂未给2028指引
+    note: 全部edge来自倍数不再压缩（7.2x→13x，需+5.8turn）；PE持平压测年化-2.4%；翻转点8.7x
+  - ring: 2
+    kind: assumption-untested
+    note: 终值倍数13x的依据是费半14x+质量溢价；v2.1的16x已被市场否掉一半(K-6提前触发)
   - ring: 1
     kind: data-missing
-    note: 治理事件事实基础未定——$7.5B转运数字未经独立核实,董事会调查无时间表
+    note: 对AI数据中心伙伴$1,180亿担保的对手方明细未披露，无法判断集中度
   - ring: 1
     kind: data-missing
-    note: 超大厂capex融资可持续性缺逐家债务/现金流拆分;剔除NVDA自投客户后的干净需求仍未披露
+    note: 被认定「可能重大」的出口罚款公司自称无法估计区间、未计提；台湾交付审查结果未知
+  - ring: 1
+    kind: data-missing
+    note: 出租模式的会计处理未知（经营租赁？折旧年限？残值假设？）直接影响FY28 EPS
   - ring: 4
     kind: reflexivity-risk
-    note: WMBT-1(capex)与WMBT-4(FY28 EPS)同源不双计;NVDA对OpenAI($100B)/CoreWeave兜底已属准厂商融资,Lucent前提较v1.2成熟
+    note: 融资反身性已从"前提"变为"正在发生"（Nscale停工、$1,180亿表内担保、出租自持）；WMBT-1与WMBT-4仍同源不双计
+  - ring: 4
+    kind: data-missing
+    note: 新云逐家债务/现金流拆分缺失；Jefferies"2027年5-10%破产"是判断非数据
 market_implied:
   metric: fy28_forward_pe
-  value: 10.9
+  value: 7.2
 my_vs_market_delta:
   metric: terminal_forward_pe_3y
-  my_value: 16
-  delta: "+5.1x"
+  my_value: 13
+  delta: "+5.8x"
   direction: long

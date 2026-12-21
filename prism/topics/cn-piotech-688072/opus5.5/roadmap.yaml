@@ -1,0 +1,121 @@
+slug: cn-piotech-688072
+created: '2026-12-01'
+primer_scope: 薄膜沉积工艺地图（CVD/PECVD/SACVD/HDPCVD/FCVD/ALD/PVD 原理与适用层）、3D NAND 层数与 DRAM 微缩/4F² 对薄膜步数与价值量的放大机理、混合键合（W2W/D2W）原理与 HBM/CIS/Xtacking 应用、设备"订单→发货→验收→确认收入"链条与合同负债/发出商品、新品首台验证期毛利机理、WFE×国产化率×份额三层乘法、存储 capex 周期信号、归母 vs 扣非与公允价值收益扭曲、实体清单/零部件管制路径
+learning_track:
+  l3_debates:
+    - question: 毛利率 34.95%(2025)→41.65%(9M26)：是先进平台规模化后的结构性修复（管理层称"趋于平稳"），还是 2026 年验收批次偏成熟平台带来的阶段性好看？新平台（PF-300L、nX/kX 腔、键合）大批量验收时会不会再次拉低毛利？
+      source_hint: 2025 年报分产品毛利、2026 中报/三季报、业绩会纪要（2026-07-08、2026-10-08）、北方华创/中微毛利横比
+    - question: 合同负债在 Q3 开始回落、Q3 营收同比 +1.8%：是验收节奏错位（订单饱满，收入只是时间差），还是下游锁单意愿退潮（存储扩产高峰前移）？
+      source_hint: 三季报资产负债表（合同负债/存货/发出商品）、IR 纪要、长鑫/长存招标数据
+    - question: 卖方目标价分布极宽（最低 213、均值 569、华泰 925）——分歧来自 2027 年收入（118 vs 134 亿）、利润口径（归母含公允价值 vs 扣非），还是倍数（60x vs 85x）？共识是否把公允价值收益当成了主业利润？
+      source_hint: 国泰海通/华泰/招商/广发/国元模型、同花顺 F10 一致预期
+    - question: 长鑫上市募资 579 亿之后，存储扩产是继续加速，还是 2027H2 起进入消化？DRAM/NAND 价格已处高位，存储厂在涨价周期顶部扩产的历史剧本是什么？
+      source_hint: 长鑫招股书募投与 capex、长存 IPO 申报材料、DRAM 合约价、2018/2022 存储下行镜鉴
+    - question: 无锡尚积并购（25 亿、增值率 ~290%、只对赌营收）+ 46 亿定增 + 18.2 亿配募 + 大基金减持：是平台化能力补全，还是在估值高位密集融资？对每股价值是增厚还是稀释？
+      source_hint: 重组报告书（注册稿）、定增募集说明书、大基金减持公告、回购公告
+  l4_hunting:
+    - question: 2026 年报扣非归母能否 ≥14 亿（隐含 Q4 扣非 ≥4.7 亿）？2027Q1 末合同负债能否回到 ≥52 亿？
+      addresses: [K1]
+      search_keywords: [拓荆科技 业绩快报, 拓荆科技 合同负债, 拓荆科技 扣非净利润]
+      source_hint: 2026 业绩快报（2027-02）、2026 年报、2027Q1 季报
+    - question: 2026Q4–2027Q2 单季毛利率能否全部 ≥41%？新平台批量验收是否再次压低毛利？
+      addresses: [K2]
+      search_keywords: [拓荆科技 毛利率, 拓荆科技 新品验证, PF-300L 量产]
+      source_hint: 季报、业绩会、IR 纪要
+    - question: 长鑫/长存 2027 年资本开支与设备招标是否 ≥2026 年？长江存储 IPO 何时上市？DRAM/NAND 合约价 2027H1 是否转跌 >15%？
+      addresses: [K3]
+      search_keywords: [长江存储 IPO 进展, 长鑫科技 资本开支 2027, DRAM 合约价 2027]
+      source_hint: 长存 IPO 审核进度、长鑫定期报告、TrendForce 价格
+    - question: ALD + 键合类收入 2027 年占比能否 ≥20%？是否获得 HBM/4F² DRAM 产线的混合键合批量订单？
+      addresses: [K4]
+      search_keywords: [拓荆科技 混合键合 订单, 拓荆科技 ALD 收入, 4F2 DRAM 设备]
+      source_hint: 年报分产品收入、公告、国泰海通 4F² 研报
+    - question: 卖方 2027E 扣非净利一致预期是 ≥25 亿还是 <20 亿？现价对应的核心 PE 与北方华创/中微/BESI 相比处于什么水位？
+      addresses: [K5]
+      search_keywords: [拓荆科技 盈利预测, 拓荆科技 目标价, 半导体设备 估值 PE]
+      source_hint: 同花顺 F10、卖方深度、可比公司估值
+material_priority:
+  tier1:
+    - title: 拓荆科技 2025 年年度报告（分产品收入/毛利、合同负债、存货/发出商品、交易性金融资产明细）
+      type: annual-report
+      ticker: SSE_688072
+      source: cninfo（已收）
+      why: financial-arc / biz-moat；命门1 分产品毛利
+      addresses: [K1, K2, K4]
+    - title: 拓荆科技 2026 Q3 三季度报告
+      type: quarterly-report
+      ticker: SSE_688072
+      source: cninfo（已收）
+      why: 扣非 vs 归母、合同负债回落、现金流
+      addresses: [K1, K2]
+    - title: 拓荆科技 2026 年半年度报告（H1 分产品、合同负债 51.31 亿、存货 88 亿）
+      type: semi-annual-report
+      ticker: SSE_688072
+      source: cninfo
+      why: 补命门1 时间序列；公允价值收益来源
+      addresses: [K1, K2, K4]
+    - title: 卖方一致预期 + 深度报告（国泰海通 4F²、华泰、招商、国元、F10）
+      type: sell-side-note
+      source: 已收（xueqiu / upchina / zc-baogao / wudaolu / 10jqka F10）
+      why: consensus / valuation-anchor（环②④）
+      addresses: [K5]
+    - title: 业绩说明会纪要（2026-07-08、2026-10-08）+ IR 活动记录表
+      type: data
+      source: 已收 cls/sohu 报道；IR 记录表原件待抓
+      why: 管理层对毛利/订单/验证周期的口径
+      addresses: [K1, K2, K4]
+  tier2:
+    - title: 拓荆科技 2022-2024 年年报（多年财务弧线、毛利率 51%→42% 下行过程）
+      type: annual-report
+      ticker: SSE_688072
+      source: cninfo
+      why: financial-arc 3-5 年；上一轮毛利下行的成因
+      addresses: [K2]
+    - title: 无锡尚积重组报告书（注册稿）+ 2025 定增募集说明书 + 回购/激励/大基金减持公告
+      type: data
+      source: 已收
+      why: mgmt-capital-alloc；摊薄股本
+      addresses: [K5]
+    - title: 长鑫科技招股书/上市后定期报告 capex + 长江存储 IPO 申报进度
+      type: industry-research
+      source: web
+      why: 命门2 存储 capex 持续性
+      addresses: [K3]
+    - title: 2026 限制性股票激励计划草案（摊销表、扣非考核目标）
+      type: data
+      source: 上交所公告
+      why: 股权激励摊销对 2027-28 核心利润的影响；扣非考核目标即管理层隐含指引
+      addresses: [K1, K5]
+  tier3:
+    - title: 混合键合行业深度（东兴 BESI、知乎键合深度）
+      type: industry-research
+      source: 已收
+      why: K4 期权定价
+      addresses: [K4]
+    - title: 薄膜沉积国产化率与份额（浙商 2022、伯恩斯坦口径、2026Q3 三家横比）
+      type: industry-research
+      source: 已收
+      why: valuation-percentile / biz-moat
+      addresses: [K4, K5]
+    - title: 北方华创 / 中微公司 2026 Q3 季报与估值（同业对照）
+      type: data
+      source: 可复用 cn-naura-002371 已收料
+      why: peer 毛利、订单与估值水位
+      addresses: [K2, K5]
+key_risks_to_monitor:
+  - 合同负债连续两季环比下滑
+  - 单季毛利率 <38%
+  - 长鑫/长存 capex 指引下修、DRAM 合约价转跌
+  - 美国零部件/子系统管制升级（射频电源、真空泵）
+  - 大基金/国投继续减持；配募发行价与定增摊薄
+  - 公允价值收益反转（所持金融资产回撤）
+analogies_to_study:
+  - case: Lam Research 2018-19 / 2022-23 存储 capex 下行（回撤 -45% / -56%）
+    logic: 存储敞口最大的薄膜/刻蚀设备商，存储厂在涨价周期顶部扩产后砍单
+    limits: 拓荆的增量还有国产替代份额提升对冲；美国设备商同期也受出口管制冲击
+  - case: 中微公司 2021-22（-65%）与拓荆 2023-24（-49%）A 股设备股估值压缩
+    logic: 国产替代高估值在增速换挡时戴维斯双杀
+    limits: 当时下游 capex 并未崩，主要是估值压缩，和存储周期下行的情形不同
+  - case: ASM International / BESI 的 ALD 与混合键合溢价估值
+    logic: 细分工艺龙头凭技术壁垒获得的估值溢价能否持续
+    limits: 拓荆尚未全球化，客户集中在国内

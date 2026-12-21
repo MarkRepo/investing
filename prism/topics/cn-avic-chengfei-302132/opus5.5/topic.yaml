@@ -1,0 +1,641 @@
+slug: cn-avic-chengfei-302132
+display_name: 中航成飞 AVIC Chengdu Aircraft (SZSE_302132)
+type: company
+created: '2026-11-30T17:13:14.403158+00:00'
+status: active
+stage: 05-critic-review
+canonical: true
+parent_topic: null
+monitoring_tier: dormant
+concepts: []
+scope:
+  geo: CN
+  question: 中航成飞(302132,成飞集团整体注入后的歼-10/歼-20主机厂)——赌买/卖/持有？先验赌注偏「持有、深回调才买」：核心命门是2026年营收-51%/净利-60%的交付塌陷究竟是型号换代(歼-20A/新一代机)+定价机制调整的一次性节奏，还是军机采购周期见顶后的常态；其次是歼-10CE军贸在2025年实战背书后能否落地成可计量订单并改善毛利。估值须用正常化交付年份EPS而非2026谷底或2024峰值，给目标价区间与介入纪律。
+  depth: deep
+  terminal: 买/卖/持有 + 期望收益(EV) + 目标价/介入纪律
+  ticker: SZSE_302132
+  market: SZSE
+  short_name: 中航成飞
+  search_terms:
+  - 中航成飞 业绩 交付
+  - 中航成飞 歼-10CE 军贸
+  - 中航成飞 一致预期 目标价
+  - 成飞 歼-20 产能
+outputs_state:
+  00_primer:
+    version: 1
+    last_updated: '2026-12-01T07:55:39.634030+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-01a2c0
+    - mat-042092
+    - mat-06e397
+    - mat-07606e
+    - mat-093e22
+    - mat-0a8923
+    - mat-0aeb9a
+    - mat-16b054
+    - mat-1a9747
+    - mat-1b78d6
+    - mat-20e849
+    - mat-22b08a
+    - mat-30ee69
+    - mat-3163ff
+    - mat-31d684
+    - mat-3645f3
+    - mat-38fd5d
+    - mat-396cb8
+    - mat-398cb5
+    - mat-3ada61
+    - mat-3bfb4a
+    - mat-445f4e
+    - mat-4686ca
+    - mat-522f17
+    - mat-526222
+    - mat-54bc5e
+    - mat-55e544
+    - mat-591268
+    - mat-5ede49
+    - mat-5f04a0
+    - mat-702fcd
+    - mat-708879
+    - mat-725ec3
+    - mat-72f3b7
+    - mat-731398
+    - mat-7645ca
+    - mat-802c69
+    - mat-85a7b3
+    - mat-8666da
+    - mat-879c54
+    - mat-8a68f1
+    - mat-8f9e69
+    - mat-934545
+    - mat-944463
+    - mat-9488f3
+    - mat-9a803f
+    - mat-9b2f61
+    - mat-9b54d2
+    - mat-a249fa
+    - mat-a2eece
+    - mat-a7349e
+    - mat-b5b9eb
+    - mat-b898da
+    - mat-b89e7d
+    - mat-bcf8c6
+    - mat-c74930
+    - mat-c9f69a
+    - mat-d82599
+    - mat-d9bf20
+    - mat-d9ed47
+    - mat-e1706b
+    - mat-e964e0
+    - mat-ef2c24
+    - mat-f10528
+    last_error: null
+    critic_passed: true
+  c_investment_case:
+    version: 3
+    last_updated: '2026-12-01T08:52:48.098419+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-01a2c0
+    - mat-042092
+    - mat-06e397
+    - mat-07606e
+    - mat-093e22
+    - mat-0a8923
+    - mat-0aeb9a
+    - mat-16b054
+    - mat-1a9747
+    - mat-1b78d6
+    - mat-20e849
+    - mat-22b08a
+    - mat-30ee69
+    - mat-3163ff
+    - mat-31d684
+    - mat-3645f3
+    - mat-38fd5d
+    - mat-396cb8
+    - mat-398cb5
+    - mat-3ada61
+    - mat-3bfb4a
+    - mat-445f4e
+    - mat-4686ca
+    - mat-522f17
+    - mat-526222
+    - mat-54bc5e
+    - mat-55e544
+    - mat-591268
+    - mat-5ede49
+    - mat-5f04a0
+    - mat-702fcd
+    - mat-708879
+    - mat-725ec3
+    - mat-72f3b7
+    - mat-731398
+    - mat-7645ca
+    - mat-802c69
+    - mat-85a7b3
+    - mat-8666da
+    - mat-879c54
+    - mat-8a68f1
+    - mat-8f9e69
+    - mat-934545
+    - mat-944463
+    - mat-9488f3
+    - mat-9a803f
+    - mat-9b2f61
+    - mat-9b54d2
+    - mat-a249fa
+    - mat-a2eece
+    - mat-a7349e
+    - mat-b5b9eb
+    - mat-b898da
+    - mat-b89e7d
+    - mat-bcf8c6
+    - mat-c74930
+    - mat-c9f69a
+    - mat-d82599
+    - mat-d9bf20
+    - mat-d9ed47
+    - mat-e1706b
+    - mat-e964e0
+    - mat-ef2c24
+    - mat-f10528
+    last_error: null
+  07_decision_kit:
+    version: 3
+    last_updated: '2026-12-01T08:52:48.134019+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-01a2c0
+    - mat-042092
+    - mat-06e397
+    - mat-07606e
+    - mat-093e22
+    - mat-0a8923
+    - mat-0aeb9a
+    - mat-16b054
+    - mat-1a9747
+    - mat-1b78d6
+    - mat-20e849
+    - mat-22b08a
+    - mat-30ee69
+    - mat-3163ff
+    - mat-31d684
+    - mat-3645f3
+    - mat-38fd5d
+    - mat-396cb8
+    - mat-398cb5
+    - mat-3ada61
+    - mat-3bfb4a
+    - mat-445f4e
+    - mat-4686ca
+    - mat-522f17
+    - mat-526222
+    - mat-54bc5e
+    - mat-55e544
+    - mat-591268
+    - mat-5ede49
+    - mat-5f04a0
+    - mat-702fcd
+    - mat-708879
+    - mat-725ec3
+    - mat-72f3b7
+    - mat-731398
+    - mat-7645ca
+    - mat-802c69
+    - mat-85a7b3
+    - mat-8666da
+    - mat-879c54
+    - mat-8a68f1
+    - mat-8f9e69
+    - mat-934545
+    - mat-944463
+    - mat-9488f3
+    - mat-9a803f
+    - mat-9b2f61
+    - mat-9b54d2
+    - mat-a249fa
+    - mat-a2eece
+    - mat-a7349e
+    - mat-b5b9eb
+    - mat-b898da
+    - mat-b89e7d
+    - mat-bcf8c6
+    - mat-c74930
+    - mat-c9f69a
+    - mat-d82599
+    - mat-d9bf20
+    - mat-d9ed47
+    - mat-e1706b
+    - mat-e964e0
+    - mat-ef2c24
+    - mat-f10528
+    last_error: null
+  08_living_feed:
+    version: 1
+    last_updated: '2026-12-01T03:15:04.452111+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids: null
+    last_error: null
+  05-critic-review:
+    version: 1
+    last_updated: '2026-12-01T03:15:04.468093+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids: null
+    last_error: null
+parent_materials: []
+next_actions:
+- 'critic 标 stale: c_investment_case, 07_decision_kit'
+- 主 agent 即将在本对话续跑 04（见 workflow 05 Step 7.5）
+- critic 评审：第二轮：致命一击（配套链存货）被数据否定、时点错位上限约21%；须修转多触发后按似然重分配（K-early 5/45/50 买入线约63元）、W1措辞、补中间档与价差双向
+user_todos:
+- task: 下载中航成飞 2025 年报 + 2026 三季报/半年报全文(合同资产/存货/合同负债/分产品/国外收入)
+  priority: P0
+  info_tier: public
+  addresses:
+  - K1
+  - K2
+  - K3
+  source_hint: fetch_report_prism SZSE_302132
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-093e22
+  - mat-8a68f1
+  - mat-d9ed47
+  last_fetch_note: 年报+半年报+三季报
+- task: 中航成飞 近180天临时公告分诊(关联交易预计/金融服务协议/业绩说明会/军贸/重大合同)
+  priority: P0
+  info_tier: public
+  addresses:
+  - K1
+  - K3
+  source_hint: list_announcements_cn
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-5ede49
+  - mat-725ec3
+  - mat-c74930
+  last_fetch_note: 180天16条标题分诊,选3条(金融服务协议/权益分派/董事会决议),其余为程序治理件
+- task: 卖方一致预期与目标价分布(2026-10后各券商对中航成飞2026-28E净利下修)
+  priority: P0
+  info_tier: half_public
+  addresses:
+  - K4
+  source_hint: 同花顺F10/东财研报/dfcfw pdf
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-042092
+  - mat-8f5621
+  - mat-9fdedc
+  - mat-a78e2e
+  - mat-efe267
+  - mat-feafa8
+  last_fetch_note: 00 eager-fetch adapter 搜索入库(片段级,01 深化)
+- task: 军品定价机制改革(目标价格+激励约束)对主机厂审价结算与收入确认影响
+  priority: P0
+  info_tier: half_public
+  addresses:
+  - K1
+  - K2
+  source_hint: 卖方军工策略深度/政策解读
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-934545
+  - mat-9b2f61
+  - mat-9b54d2
+  - mat-a7349e
+  last_fetch_note: 00 eager-fetch adapter 搜索入库(片段级,01 深化)
+- task: 中国军贸结算机制:J-10CE出口经中航技/保利总包,主机厂分成与毛利(巴基斯坦J-10CE历史映射)
+  priority: P1
+  info_tier: hard
+  addresses:
+  - K3
+  source_hint: 卖方军贸深度/长江证券2026-11-23深度
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-38fd5d
+  - mat-526222
+  - mat-72f3b7
+  last_fetch_note: 00 eager-fetch adapter 搜索入库(片段级,01 深化)
+- task: J-10CE印尼/孟加拉/埃及/乌兹别克合同与交付最新进展(官方口径)
+  priority: P1
+  info_tier: public
+  addresses:
+  - K3
+  source_hint: 路透/Janes/官方声明
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-2f2dee
+  - mat-44f74d
+  - mat-526222
+  - mat-54bc5e
+  - mat-aabc56
+  - mat-cfe8de
+  last_fetch_note: 00 eager-fetch adapter 搜索入库(片段级,01 深化)
+- task: 同业主机厂对标:中航沈飞/中航西飞/洪都 2026前三季度业绩与PE历史分位
+  priority: P1
+  info_tier: public
+  addresses:
+  - K4
+  - K2
+  source_hint: financial_data/market_data + 季报
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-2ec720
+  - mat-604d68
+  - mat-a2eece
+  - mat-a4d4dd
+  - mat-ec6c62
+  - mat-f8ccfb
+  last_fetch_note: 00 eager-fetch adapter 搜索入库(片段级,01 深化)
+- task: 镜鉴:主机厂收入断档先例(沈飞2019-20/西飞/2023-24军工反腐订单延迟)后的股价路径
+  priority: P1
+  info_tier: half_public
+  addresses:
+  - K2
+  - K4
+  source_hint: 历史研报/新闻
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-55e544
+  - mat-a249fa
+  - mat-c9f69a
+  last_fetch_note: 00 eager-fetch adapter 搜索入库(片段级,01 深化)
+- task: 管理层与资本配置:分红政策/重组股份锁定解禁时点/航空工业集团增减持/金融服务协议
+  priority: P1
+  info_tier: public
+  addresses:
+  - K4
+  source_hint: 重组报告书/公告
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-1b78d6
+  - mat-5ede49
+  - mat-69e0fa
+  - mat-712bb3
+  - mat-725ec3
+  last_fetch_note: 00 eager-fetch adapter 搜索入库(片段级,01 深化)
+- task: 十五五装备采购节奏与新一代机(歼-36)归属进展
+  priority: P2
+  info_tier: half_public
+  addresses:
+  - K5
+  - K2
+  source_hint: 卖方军工年度策略/官方媒体
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-0f933c
+  - mat-1e2a95
+  - mat-31d684
+  - mat-589bbd
+  - mat-8f9e69
+  last_fetch_note: 00 eager-fetch adapter 搜索入库(片段级,01 深化)
+- task: 重组报告书(注册稿)+相关方承诺+持续督导意见：成飞2022-24备考财务与股份锁定期
+  priority: P0
+  info_tier: public
+  addresses:
+  - K1
+  - K4
+  source_hint: cninfo 300114 ring:mgmt-capital-alloc,financial-arc
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-16b054
+  - mat-9a803f
+  - mat-f10528
+  last_fetch_note: cninfo 300114 三份
+- task: 2026年度日常关联交易预计全文(集团内采购/销售/财务公司授信)——命门1与军贸代理指标
+  priority: P0
+  info_tier: public
+  addresses:
+  - K1
+  - K3
+  source_hint: 公告2026-013/2026-030 ring:financial-arc
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-3645f3
+  - mat-4686ca
+  - mat-712bb3
+  - mat-725ec3
+  last_fetch_note: dfcfw pdf + 8月调整公告
+- task: 2025年度业绩说明会投资者关系活动记录表全文(2026-04-30)
+  priority: P1
+  info_tier: public
+  addresses:
+  - K1
+  - K2
+  - K3
+  source_hint: cninfo 投资者关系 / 同花顺公告 ring:mgmt-capital-alloc
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 2
+  disposition: undecided
+  covered_by:
+  - mat-731398
+  last_fetch_note: 原生WebSearch→compass PDF 全文
+- task: 资料提取完成：64 份全部处理完毕（findings 已落盘、索引已重建）
+  priority: P1
+  info_tier: public
+  addresses: []
+  source_hint: ''
+  status: done
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+- task: roadmap 需补 K6：thesis v1 升版后 K6 在 L4-hunting + tier-material 中未闭环
+  priority: P1
+  info_tier: public
+  addresses:
+  - K6
+  source_hint: auto-generated by set_thesis reverse-check (v1)
+  status: pending
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+- task: 决策链合成完成：00_primer v1 + c_investment_case v1 + 07_decision_kit + thesis_v1
+    + decomposition_v1
+  priority: P1
+  info_tier: public
+  addresses: []
+  source_hint: ''
+  status: done
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+suggested_drilldowns:
+- question: 十五五装备结构：无人化/体系化是否挤占有人歼击机批产，2026-2028 歼-20/歼-10 采购量相对十四五的方向
+  rationale: 命门1与Base营收650亿的核心未知；无一手资料，Bear/Base分水岭
+  source: critic_weak_k
+  related:
+  - K2
+  - K6
+  priority: P0
+  status: open
+  suggested_at: '2026-12-01T02:55:11.123792+00:00'
+- question: 管理层任期与业绩记录、激励机制，及2024年后审价价差91.9亿的处理（2025年报其他应付款附注）
+  rationale: chain-critic 终局证据强度：管理层仅定性有据、竞争壁垒缺量价数据
+  source: critic_weak_k
+  related:
+  - K1
+  - K4
+  priority: P0
+  status: open
+  suggested_at: '2026-12-01T02:55:11.123792+00:00'
+- question: 业绩承诺期（2025-2027?）与2027承诺收入数，2026补偿股数测算
+  rationale: 补偿上限13.8%，实际粗算约2.6%，口径未确认
+  source: critic_weak_k
+  related:
+  - K1
+  priority: P1
+  status: open
+  suggested_at: '2026-12-01T02:55:11.123792+00:00'
+monitoring:
+  enabled: false
+  cadence: daily
+critic:
+  verdict: request-rewrite
+  summary: 第二轮：致命一击（配套链存货）被数据否定、时点错位上限约21%；须修转多触发后按似然重分配（K-early 5/45/50 买入线约63元）、W1措辞、补中间档与价差双向
+  at: '2026-12-01T08:27:45.953092+00:00'
+  thesis_version: 1
+  next_stage: 04-synthesizing
+decomposition:
+  current_version: 1
+  last_updated: '2026-12-01T02:55:10.706377+00:00'
+  history:
+  - version: 0
+    stage_set_at: 00-research-pending
+    set_at: '2026-11-30T17:19:45.946025+00:00'
+    summary: 命门1=营收塌陷是审价时点错位还是单价/型号台阶下移(低); 命门2=J-10CE军贸落到成飞报表的分成与毛利(uncertain); 命门3=十五五歼击机采购总量(中-低)
+    convergence_status: open
+  - version: 1
+    stage_set_at: 04-synthesizing
+    set_at: '2026-12-01T02:55:10.706389+00:00'
+    summary: 命门1改写为"新批次合同/定价未落地 vs 十五五批产台阶"（观测改用在产品+关联采购预算+同业对照，置信中低偏台阶）；新增命门2新五年合同与预付时点；军贸降为命门3只影响Bull
+    convergence_status: open
+    changelog: 改写命门1观测口径(时段法下合同资产=已确认未收款,凭mat-093e22/d9ed47)；新增命门2(凭mat-9a803f合同负债周期)；降级军贸(凭mat-9a803f/093e22/0aeb9a)；primer目标新增#5科目辨析、#12估值口径；无震荡；待05
+      critic
+thesis:
+  current_version: 1
+  last_updated: '2026-12-01T02:55:10.251294+00:00'
+  history:
+  - version: 0
+    stage_set_at: 01-roadmap-pending
+    set_at: '2026-11-30T17:19:45.939425+00:00'
+    summary: 持有不追,≤55元买入框(强度5/10):赌9M26营收-51%是审价/验收错位非需求见顶,但62元已含回补+军贸;Bear36/Base66/Bull99,EV≈67年化~4%压线
+    prescan_status: partial
+    prescan_failure_reason: prescan 校准率 92%（12/13，含 0 条已覆盖跳过），低于满分但高于失败阈值 50%
+  - version: 1
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-12-01T02:55:10.251305+00:00'
+    summary: 不买；持有者55元以上减仓。62元隐含2028净利44-48亿（高于历史峰值34亿），我判Base 29亿；EV 49.4元（年化约-11%）。建仓40-45/标准≤40（均需未触发K-bear，触发则≤33）。强度6/10
+stage_history:
+- stage: 01-roadmap-pending
+  entered_at: '2026-11-30T17:19:45.949438+00:00'
+  exited_at: '2026-11-30T17:34:46.390150+00:00'
+  gap_snapshot:
+    uncovered_ks:
+    - K1
+    - K2
+    - K3
+    - K4
+    - K5
+    uncovered_ring_inputs:
+    - biz-moat-unit-econ
+    - mgmt-capital-alloc
+    - consensus
+    - bull-bear
+    - historical-mirror
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 03-extracting
+  entered_at: '2026-11-30T17:34:46.390150+00:00'
+  exited_at: '2026-11-30T18:07:45.780809+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 04-synthesizing
+  entered_at: '2026-11-30T18:07:45.780809+00:00'
+  exited_at: '2026-12-01T02:55:10.289990+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 01-roadmap-reopen
+  entered_at: '2026-12-01T02:55:10.289990+00:00'
+  exited_at: '2026-12-01T02:55:11.207440+00:00'
+  gap_snapshot:
+    uncovered_ks:
+    - K6
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-12-01T02:55:11.207440+00:00'
+  exited_at: '2026-12-01T07:55:39.751048+00:00'
+  gap_snapshot:
+    uncovered_ks:
+    - K6
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-12-01T07:55:39.751048+00:00'
+  exited_at: '2026-12-01T08:52:54.419640+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-12-01T08:52:54.419640+00:00'
+  exited_at: null
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0

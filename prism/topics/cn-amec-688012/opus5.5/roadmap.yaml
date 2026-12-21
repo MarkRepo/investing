@@ -1,0 +1,156 @@
+slug: cn-amec-688012
+created: '2026-12-01'
+primer_scope: primer 覆盖：等离子体刻蚀原理(CCP/ICP/高深宽比/高选择比)、3D NAND/DRAM/HBM 对刻蚀步骤数的放大、 WFE
+  品类结构与国产化率梯度、设备商订单→付运→验收→收入链条与合同负债/存货领先性、 中微产品线(刻蚀/薄膜/MOCVD/CMP/量检测)与竞争者对照、美国管制工具箱(实体清单/1260H/50%规则)、
+  设备股周期估值(前瞻PE 与 EPS 同向压缩)
+learning_track:
+  l3_debates:
+  - question: Q3 营收 +17%、合同负债 -26%、OCF 转负，是一次性收入确认延迟（花旗/JPM 说法）还是订单质量/付款条件恶化？
+    source_hint: 2026 三季报附注(合同负债/存货发出商品)、业绩会、花旗峰会纪要；对照北方华创/拓荆同期合同负债
+  - question: 经常性利润口径怎么算——研发资本化比重 20.7%→33.7% 后，2027E 真实利润是一致预期 51.6 亿还是野村 27 亿？
+    source_hint: 2025 年报/2026 半年报 研发投入与开发支出附注；野村/Qihan 口径
+  - question: 北方华创 CCP 进入介质刻蚀后，中微在长存/长鑫新一期招标中的份额与价格是否被侵蚀？中微 ICP 50% 占比是否反过来打北方华创主场？
+    source_hint: 招标网中标统计、北方华创年报/调研纪要、cn-naura 主题料
+  - question: 中国 WFE 2027-28 是继续 +30% 还是 2026 见顶？存储扩产是 HBM 短缺驱动的持续周期还是价格周期的一次性冲高？
+    source_hint: Bernstein/华西/SEMI 预测、长鑫/长存扩产期次、cn-cxmt 主题料(DRAM 价格拐点)
+  - question: 薄膜（2026 占比 6-7%）+CMP 能否 3-5 年做到刻蚀的 60-70%？与拓荆/北方华创正面竞争下毛利率能否高于刻蚀？
+    source_hint: 花旗纪要、业绩会、拓荆科技年报对照
+  l4_hunting:
+  - question: 2026 全年营收能否 ≥160 亿（Q4 ≥57 亿）、2026 新签订单增速能否兑现 +50% 指引、合同负债能否回到 30 亿+？
+    addresses:
+    - K1
+    search_keywords:
+    - 中微公司 新签订单
+    - 中微公司 业绩快报 2026
+    - 中微公司 合同负债
+    source_hint: 2027-01/02 业绩快报、2027-03 年报
+  - question: 2026Q4/2027Q1 毛利率是否守住 40%？北方华创 CCP 中标份额？
+    addresses:
+    - K2
+    search_keywords:
+    - 北方华创 CCP 中标
+    - 刻蚀设备 价格战
+    - 中微公司 毛利率
+    source_hint: 季报 + 招标统计
+  - question: 2027 中国大陆 WFE 预测是否被下修？长存/长鑫扩产是否推迟？
+    addresses:
+    - K3
+    search_keywords:
+    - 中国大陆 半导体设备 2027 预测
+    - 长鑫 扩产 2027
+    - 长江存储 三期 设备
+    source_hint: SEMI/Bernstein/TrendForce
+  - question: 薄膜+CMP 收入占比与研发资本化比重走向？
+    addresses:
+    - K4
+    search_keywords:
+    - 中微公司 薄膜沉积 收入
+    - 中微公司 研发资本化
+    - 中微众硅 CMP 订单
+    source_hint: 年报、业绩会
+  - question: 美国是否把管制扩到刻蚀机关键零部件或把中微列入实体清单？
+    addresses:
+    - K5
+    search_keywords:
+    - 实体清单 半导体设备 中国 2027
+    - 射频电源 出口管制
+    - BIS 50% 关联规则
+    source_hint: Federal Register / 律所解读
+  - question: 经常性口径 2027E 一致预期与目标价下调趋势？
+    addresses:
+    - K6
+    search_keywords:
+    - 中微公司 目标价 下调
+    - 中微公司 盈利预测 2027
+    - 中微公司 经常性利润
+    source_hint: 卖方报告
+material_priority:
+  tier1:
+  - title: 中微公司 2025 年年度报告
+    type: annual-report
+    ticker: SSE_688012
+    source: cninfo（已下载 mat-bb40d1）
+    why: 收入拆分/订单/研发资本化/投资组合 — K1 K4 K6
+    addresses:
+    - K1
+    - K4
+    - K6
+  - title: 中微公司 2026 年半年报 + 2026 Q3 季报
+    type: quarterly-report
+    ticker: SSE_688012
+    source: cninfo（已下载 mat-1976bd / mat-3e12ab）
+    why: 合同负债/存货/OCF 序列 — K1 K6
+    addresses:
+    - K1
+    - K6
+  - title: 卖方与独立研究（华泰/中金/东吴/国金/JPM/花旗/Bernstein/Qihan）
+    type: sell-side-note
+    source: 已入库
+    why: consensus + 经常性口径 + 订单指引 — K1 K6
+    addresses:
+    - K1
+    - K6
+  - title: 中微公司 2023、2024 年年度报告（多年订单/毛利率/研发资本化弧线）
+    type: annual-report
+    ticker: SSE_688012
+    source: cninfo fetch_many
+    why: financial-arc + 新签订单历史，检验"预收领先收入"关系 — K1 K4
+    addresses:
+    - K1
+    - K4
+  tier2:
+  - title: 北方华创 CCP 中标/份额与长存采购份额
+    type: industry-research
+    source: 已入库 mat-df335d / mat-0e5061
+    why: K2
+    addresses:
+    - K2
+  - title: 中国 WFE 2027-28 预测（Bernstein/华西）+ 长鑫/长存扩产期次
+    type: industry-research
+    source: 已入库 mat-e19b49 / mat-c879e1；补 2027 扩产期次
+    why: K3
+    addresses:
+    - K3
+  - title: 拓荆科技 2026 Q3 季报（薄膜竞品 + 中微持股变化）
+    type: quarterly-report
+    ticker: SSE_688072
+    source: cninfo
+    why: K4 竞争对照 + 中微投资组合（拓荆前十大股东）
+    addresses:
+    - K4
+  - title: 历史镜鉴：Lam Research 2001/2009 存储 capex 崩塌期收入与利润弹性
+    type: industry-research
+    source: web
+    why: historical-mirror — 存储暴露 60% 的刻蚀厂下行深度 — K3 K6
+    addresses:
+    - K3
+    - K6
+  - title: 美国出口管制与关键零部件（BIS 规则、零部件禁运线索）
+    type: policy
+    source: 已入库 mat-43a126 / mat-c879e1
+    why: K5
+    addresses:
+    - K5
+  tier3:
+  - title: 中微 2021-2023 股价/PE 回撤复盘
+    type: data
+    source: 已入库 mat-b70da8 / mat-9b6245
+    why: historical-mirror
+    addresses:
+    - K6
+key_risks_to_monitor:
+- 2026 业绩快报 Q4 营收 <57 亿
+- 合同负债连续低于 23 亿
+- 毛利率连续两季 <38%
+- 中微列入实体清单 / 关键零部件禁运
+- 研发资本化比重 >35%
+analogies_to_study:
+- name: Lam Research 2008-09（存储 capex 崩塌）
+  logic: 存储敞口高的刻蚀龙头，存储厂砍 capex 时收入跌幅远超 WFE 平均
+  limits: 中微有国产替代份额提升对冲，周期下行时国内仍逆周期扩产（2022-23 中微仍增长）
+- name: 中微/北方华创 2021-2023（估值消化）
+  logic: 业绩仍增长但 PE 从 100x+ 压到 50x，股价腰斩
+  limits: 当时无存储扩产大周期，AI/HBM 需求不同
+- name: 北方华创 vs 中微 份额互侵（2025-）
+  logic: 国产双源成熟后转比价
+  limits: 仍处于国产化率上升期，总量扩张掩盖份额损失

@@ -1,0 +1,109 @@
+# roadmap.yaml — 研究路线图 (workflow 01)
+slug: cn-insta360-688775
+created: '2026-12-01'
+primer_scope: 全景/运动/拇指/云台相机的技术原理与品类边界；消费影像 BOM 与存储成本传导；IDC 份额口径；影石渠道结构；控股孵化+少数股东回购义务会计；存货跌价逻辑；337 vs 国内专利诉讼程序；GoPro 兴衰机理
+learning_track:
+  l3_debates:
+    - question: 毛利率 52%→33.7% 的下滑里，存储涨价、价格战、品类结构（Luna/无人机/拇指相机低毛利）、渠道（线下）各占几个点？管理层称"剔除芯片定制与战略投入后利润同比提升"是否成立？
+      source_hint: 2026 半年报分产品毛利 + 业绩会纪要 + 券商拆分
+    - question: 大疆入场后影石全景份额反升至 72.5%，是护城河证明还是靠降价换来的？价格弹性与 ASP 轨迹如何？
+      source_hint: IDC 季度报告 + 电商价格追踪 + 沙利文/久谦口径
+    - question: 影翎无人机/Luna 云台/麦克风等新品类，是"摄影机器人"平台期权，还是重演 GoPro Karma？管理层有无止损线？
+      source_hint: 业绩会、刘靖康内部信、GoPro 2016-18 10-K
+    - question: 71.5 亿存货（大量存储锁价）在 NAND 2027Q2 起下行时，是成本护城河还是减值雷？
+      source_hint: 三季报存货结构 + 减值公告 + TrendForce
+    - question: 手机厂（OPPO 扶摇 / vivo Pocket）+ 大疆供应链排他，会不会让影石在云台/拇指相机上永久做老二、利润率天花板压到 10% 以下？
+      source_hint: 科技媒体 + 供应链报道
+  l4_hunting:
+    - question: 2026Q4/2027Q1 单季毛利率能否回到 ≥40%？存储下行与 12 月涨价同时作用的净效应？
+      addresses: [K1]
+      search_keywords: [影石 毛利率 修复, 影石 涨价 Luna X6, 存储 降价 消费电子 2027]
+      source_hint: 2026 年报(2027-03 披露)、业绩预告(2027-01)
+    - question: 深圳影翎 2026 全年亏损规模、少数股东回购义务余额是否继续膨胀？
+      addresses: [K2]
+      search_keywords: [影翎 亏损, 影石 回购义务 少数股东, 影翎 融资]
+      source_hint: 2026 年报附注、工商变更
+    - question: IDC 2026Q3 全景相机份额是否守住 70%？大疆深圳中院专利案是否判决/禁令？
+      addresses: [K3]
+      search_keywords: [IDC 2026Q3 全景相机, 大疆 影石 判决, 影石 份额 第三季度]
+      source_hint: IDC 新闻稿(约 2026-12)、裁判文书
+    - question: 存货跌价、经营现金流转正时点、科创债发行利率与再融资需求
+      addresses: [K4]
+      search_keywords: [影石 科创债 发行 利率, 影石 存货 减值, 影石 经营现金流]
+      source_hint: 上交所债券公告、年报
+    - question: 一致预期 2027E 归母是否继续下修？现价隐含的 2028E 利润 vs 券商分布
+      addresses: [K5]
+      search_keywords: [影石创新 盈利预测 2027, 影石创新 目标价 下调, 影石 研报 三季报点评]
+      source_hint: 东财/同花顺研报中心、dfcfw pdf
+material_priority:
+  tier1:
+    - title: 影石创新 2025 年报 + 2026 半年报 + 2026 三季报
+      type: annual-report
+      ticker: SSE_688775
+      source: cninfo（已入库 mat-eb1750/mat-99531e/mat-b71a01）
+      why: 分产品/分地区毛利、存货结构、影翎子公司、回购义务
+      addresses: [K1, K2, K4]
+    - title: ≥3 家券商 2026Q3 后点评研报（2026-2028E 与目标价）
+      type: sell-side-note
+      source: dfcfw / 东财研报中心 / 新浪研报
+      why: 环② 一致预期锚、反推现价隐含利润
+      addresses: [K5]
+    - title: IDC 2026Q2/Q3 全球手持智能相机跟踪
+      type: data
+      source: IDC 新闻稿转载
+      why: 护城河/份额
+      addresses: [K3]
+    - title: TrendForce NAND 2027 合约价预测
+      type: data
+      source: trendforce.com（已入库）
+      why: 毛利率修复的成本侧
+      addresses: [K1, K4]
+  tier2:
+    - title: 三季报业绩说明会 / 2026-11 投资者关系记录表
+      type: data
+      source: 上证路演中心 / cninfo / e 互动
+      why: 管理层对毛利率、涨价、影翎的口径
+      addresses: [K1, K2]
+    - title: 影石招股书（注册稿）——历史毛利、渠道、外协、股权结构
+      type: prospectus
+      ticker: SSE_688775
+      source: sse.com.cn
+      why: 财务弧线前段 + 治理
+      addresses: [K2]
+    - title: 科创债募集说明书（20 亿）
+      type: policy
+      source: 上交所债券
+      why: 资金用途、风险披露（点名大疆诉讼）、偿债测算
+      addresses: [K4, K3]
+    - title: 大疆/影石专利诉讼进展
+      type: policy
+      source: 媒体/裁判文书
+      why: 禁令风险
+      addresses: [K3]
+  tier3:
+    - title: GoPro 2015-2018 10-K（Karma、毛利崩盘）
+      type: industry-research
+      source: SEC EDGAR / 复盘文章（已入库 2 篇）
+      why: 历史镜鉴
+      addresses: [K2, K3]
+    - title: 手机厂云台相机入局报道
+      type: web-article
+      source: 科技媒体（已入库）
+      why: 竞争格局
+      addresses: [K3]
+key_risks_to_monitor:
+  - 单季毛利率 <36% 持续
+  - 存货跌价计提 >5 亿
+  - 定增/可转债公告
+  - 大疆专利案禁令
+  - 全景份额 <60%
+analogies_to_study:
+  - name: GoPro 2015-2018（美国 · 运动相机 · 上市巅峰后单品类天花板 + Karma 无人机失败 + 毛利崩）
+    logic: 单品类龙头、新品类无人机、遭遇 DJI、价格战、库存
+    limit: GoPro 无存储周期冲击；影石份额仍在升、海外渠道更强、研发更强
+  - name: 小米/传音式"份额换利润"阶段（中国消费电子 · 2015-2016 小米毛利/增长双杀）
+    logic: 高增长下毛利塌、库存与现金流承压、估值从成长股切到周期股
+    limit: 影石品类更利基、全景护城河强于手机
+  - name: 大疆对小蚁/零度/Yuneec 的品类绞杀（2015-2018 消费无人机）
+    logic: 大疆凭规模+供应链排他清场挑战者
+    limit: 这次是大疆进攻影石主场（全景），影石有先发和软件生态

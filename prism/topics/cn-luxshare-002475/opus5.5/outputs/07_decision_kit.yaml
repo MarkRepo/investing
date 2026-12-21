@@ -1,0 +1,124 @@
+slug: cn-luxshare-002475
+variant: opus5.5
+topic_type: company
+display_name: 立讯精密 Luxshare (SZSE:002475)
+ticker: SZSE_002475
+generated: "2026-12-01T23:59:00+08:00"
+data_freshness: "2026-12-01"
+
+buy_box:
+  strong_buy_max: 36
+  accumulate_min: 36
+  accumulate_max: 44
+  hold_min: 44
+  hold_max: 47.6
+  current_price: 50.03
+  price_as_of: "2026-12-01"
+  current_zone: above_hold
+
+position_framework:
+  position_tier: 试探
+  sizing_rationale: "v2(05 critic后):现价EV 47.6元(年化≈-2.5%),门槛44元,不建仓;体内经营按经济口径(剔汇兑/对冲错配)为停滞+4%;edge依赖市场对体外iPhone权益法分成打折(约1/3经常性利润,不分现金),立臻数据缺失→仅试探档,进入≤44且K1/K2未触发才首仓"
+  initial_max_pct: null
+  full_max_pct: 5
+  add_ladder_prices: [36, 40, 44]
+  max_cluster_pct: 15
+
+valuation_models:
+  - name: scenario_2028e_ttm_pe
+    label: 情景×2028E归母×TTM退出PE(归母一视同仁)
+    bull_fair_value: [80, 95]
+    base_fair_value: [42, 47]
+    bear_fair_value: [24, 29]
+  - name: sotp_three_profit_streams
+    label: 三入口SOTP(经济体内经营/权益法/真非经常,质量折价;v2衍生品/理财收益挪回体内)
+    bull_fair_value: [77, 86]
+    base_fair_value: [38, 43]
+    bear_fair_value: [21, 25]
+  - name: consensus_forward_pe
+    label: 卖方2027E一致预期×同业前瞻13-14x
+    bull_fair_value: [55, 62]
+    base_fair_value: [48, 52]
+    bear_fair_value: [40, 45]
+
+kill_criteria:
+  - id: k1_fy2026_below_guidance
+    description: 2026年报归母<190.9亿或扣非<155亿→从Base挪10%到Bear,EV约-2.0元
+    status: pending
+    check_at: "2027-04"
+  - id: k2_fy2026_cfo_below_50
+    description: 2026全年经营现金流<50亿(Q4未回正)→Base全部按SOTP定价,42.5→40.5元
+    status: pending
+    check_at: "2027-04"
+  - id: k3_equity_income_or_lizhen_agreement
+    description: 权益法2027H1同比下降或立臻协议/关联交易变更→权益法倍数下调(Bear 8x→6x约-1.4元,Base-B 10x→6x约-3.9元);协议变更则按尾部重估Bear≈17.9元
+    status: pending
+    check_at: "2027-08"
+  - id: k4_comm_dc_margin_below_15
+    description: 通讯及数据中心2026毛利率<15%或2027H1收入增速<25%→从Bull挪10%到Base,EV约-4.6元
+    status: pending
+    check_at: "2027-08"
+  - id: k5_consensus_2027e_below_250
+    description: 卖方2027E一致预期下修到<250亿→重算全部情景
+    status: pending
+    check_at: "2027-05"
+  - id: upgrade_quality_confirm
+    description: 升档(Bear达不到)——2027Q1经济体内经营(扣非−权益法+税后衍生品/理财)同比≥15%且2026全年CFO≥80亿(Q4需≥144亿≈2025Q4)→Bear 25%→15%,Base全按归母245亿×16x=50.7元,EV 54.8,门槛≈50.7元
+    status: pending
+    check_at: "2027-04"
+
+signposts:
+  - date: "2027-01"
+    event: 苹果FQ1财报+立讯年度快报(若有)
+    bull_signal: iPhone收入+10%以上;快报归母≥197亿
+    bear_signal: iPhone收入下滑;快报≤190.9亿
+    triggered: null
+  - date: "2027-04"
+    event: 2026年报+2027Q1季报/预告
+    bull_signal: CFO≥80亿、Q1经济体内同比≥15%
+    bear_signal: CFO<50亿、经济体内负增长
+    triggered: null
+  - date: "2027-06"
+    event: iPhone 20排产报道
+    bull_signal: Pro/Pro Max立讯系份额≥60%
+    bear_signal: 份额<50%或印度承接Pro机型
+    triggered: null
+  - date: "2027-08"
+    event: 2027半年报
+    bull_signal: 通讯及数据中心毛利率≥18%、北美液冷量产
+    bear_signal: 毛利率<15%、北美液冷延期
+    triggered: null
+  - date: "2027-Q4"
+    event: 337-TA-1526初裁(时间为估计)
+    bull_signal: 不侵权或和解
+    bear_signal: 侵权+排除令
+    triggered: null
+
+cluster_tags: [apple-supply-chain, ai-compute-interconnect, cn-ems, auto-wiring]
+
+chain_links:
+  rings_present: [1, 2, 3, 4, 5, 6]
+  r4_anchors_r2: true
+  r6_takes_r4_ev: true
+  r5_has_kill_signpost: true
+honest_gaps:
+  - ring: 1
+    kind: data-missing
+    note: 立臻(体外iPhone组装)利润与分配协议现状未披露,权益法收益中立臻占比未知
+  - ring: 1
+    kind: data-missing
+    note: Leoni单独收入与损益从未披露
+  - ring: 4
+    kind: data-missing
+    note: 2027 iPhone 20组装份额无公开排产数据
+  - ring: 2
+    kind: training-estimate
+    note: 经济体内=扣非−权益法+税后(衍生品+理财)收益的推算口径(税后系数0.707;2025 9M基数±3亿);A/B定价各50%为判断非实证,门槛价随权重在41.7-45.9元间移动
+market_implied:
+  metric: implied_2028e_net_profit_bn_at_15x
+  value: 265
+my_vs_market_delta:
+  metric: implied_2028e_net_profit_bn_at_15x
+  my_value: 230
+  delta: "-13%(利润);有效倍数15x→约14.3x(A/B各半)"
+  direction: short

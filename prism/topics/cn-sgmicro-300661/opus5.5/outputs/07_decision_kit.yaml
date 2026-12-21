@@ -1,0 +1,154 @@
+slug: cn-sgmicro-300661
+variant: opus5.5
+topic_type: company
+display_name: 圣邦股份 (300661 / 03661.HK, 模拟芯片)
+ticker: SZSE_300661
+generated: "2026-12-02T01:40:00+08:00"
+data_freshness: 2026-Q3
+data_freshness_basis: findings_mat-1059ca（2026 三季报）+ 三季报后券商预测 mat-2f30db + 调研下游拆分 mat-1bca19 + market_data 2026-12-01 收盘
+
+buy_box:
+  strong_buy_max: 66
+  accumulate_min: 66
+  accumulate_max: 77
+  hold_min: 77
+  hold_max: 91
+  current_price: 82.45
+  price_as_of: "2026-12-01"
+  current_zone: hold
+
+position_framework:
+  position_tier: 试探
+  sizing_rationale: 两台发动机(涨价替代+AI网络与计算)支撑增长但拐点时点无法判定、资本配置扣分；EV年化+0.8%低于4%门槛且对退出倍数敏感(翻转点约38.3x)；价格只决定试探仓，升标准须2027Q3三信号齐(Q3收入环比≥Q2+周转Q2/Q3连续≤180天+网络与计算Q3同比≥40%且Q3毛利率≥51%)且价≤93；跌破71无新季报先按左尾框62
+  initial_max_pct: 1.5
+  full_max_pct: 5
+  add_ladder_prices: [66, 71, 77]
+  max_cluster_pct: 15
+
+valuation_models:
+  - name: reverse_pe_scenario_24m
+    label: 情景终值(24个月,TTM退出,(归母-利息1亿)×PE÷7.15亿股+净现金59亿;Base区间=33-37x,Bear不含Deep¥45)
+    bull_fair_value: [119, 133]
+    base_fair_value: [83, 92]
+    bear_fair_value: [49, 57]
+  - name: normalized_pe
+    label: 正常化PE(75亿×16.5%×40x,含净现金65亿,7.15亿股)
+    bull_fair_value: [94, 104]
+    base_fair_value: [69, 77]
+    bear_fair_value: [45, 53]
+  - name: peer_cross_section
+    label: 同业横截面(TI/ADI/MPS/思瑞浦TTM中位44x×TTM归母9.43亿扣利息+净现金)
+    bull_fair_value: [70, 78]
+    base_fair_value: [57, 65]
+    bear_fair_value: [47, 53]
+
+kill_criteria:
+  - id: k1_gross_margin_floor
+    description: 单季CAS毛利率<49.5%(2023地板)→Base转Bear，左尾EV约67、框约62(仅看空侧；看多统一走升档闸门)
+    status: pending
+    check_at: "2027-04"
+  - id: k2_cycle_slope_inventory
+    description: 2027Q1收入同比<+20%或存货连续两季增速>收入且周转>230天→周期见顶；左尾EV约67、框约62；看多统一走2027Q3升档闸门
+    status: pending
+    check_at: "2027-04"
+  - id: k3_antidumping_ruling
+    description: 对美模拟芯片反倾销终裁税率≥20%→Bull+5pct、Bear-5pct(EV+3.7)；终止或<10%→期权归零
+    status: pending
+    check_at: "2027-03-13"
+  - id: k4_consensus_2027e
+    description: 年报后2027E一致预期上修≥17.8亿(我的Bull)→Bull+5pct(EV约85.7、框约79，看多侧区分不了Bear前段，不构成升档)；下修<14亿→Bear+5pct(EV约82.0、框约76)
+    status: pending
+    check_at: "2027-05"
+  - id: k5_capital_allocation
+    description: 申矽凌之外12个月新增商誉>5亿、或申矽凌2027归母<3000万、或一致行动人/高管减持≥1%→Base退出倍数-5x
+    status: pending
+    check_at: "2027-10"
+  - id: k6_ai_engine
+    description: 网络与计算连续两季环比下滑且累计≤-10%、或2027H1任一季同比<+25%、或光模块龙头连续两次/单次≥10%下修资本开支订单→AI发动机见顶，Bull-10pct、Bear+10pct，EV约76、框约71
+    status: pending
+    check_at: "2027-04"
+  - id: k_mult_exit_multiple
+    description: Base退出倍数锚=TI/ADI TTM PE均值，当前35.6x(未触发)；2027-05≥42x→Base退出改40x(EV约92、框约85)；≤28x→Base改30x(EV约75、框约70)
+    status: pending
+    check_at: "2027-05"
+
+signposts:
+  - date: "2026-12"
+    event: H股基石锁定期届满(推断,未核原文)
+    bull_signal: 长线机构不减持
+    bear_signal: H股放量下跌拖累A/H
+    triggered: null
+  - date: "2027-01"
+    event: TI 2026Q4财报+2027Q1指引；美国云厂商2027资本开支指引
+    bull_signal: 指引环比增长；资本开支继续上修
+    bear_signal: 指引下滑；资本开支持平或下修(K6预警)
+    triggered: null
+  - date: "2027-01"
+    event: 圣邦2026年业绩预告
+    bull_signal: 归母≥10.8亿(三季报后共识)
+    bear_signal: 归母<10亿
+    triggered: null
+  - date: "2027-03-13"
+    event: 对美模拟芯片反倾销终裁最晚期限(按条例推算)
+    bull_signal: 税率≥20%
+    bear_signal: 终止或<10%
+    triggered: null
+  - date: "2027-04"
+    event: 2026年报(产销量/分产品毛利/存货减值)
+    bull_signal: 销量增速>库存颗数增速、信号链毛利率回升
+    bear_signal: 库存颗数增速>销量、存货减值>2亿
+    triggered: null
+  - date: "2027-04"
+    event: 2027Q1季报+调研下游拆分
+    bull_signal: 收入>+35%、网络与计算>+50%(仅确认,低基数,不构成升档)
+    bear_signal: 收入<+20%(K2)、毛利率<49.5%(K1)、网络与计算<+25%(K6)
+    triggered: null
+  - date: "2027-05"
+    event: TI/ADI TTM PE均值(K-mult,当前35.6x)
+    bull_signal: ≥42x
+    bear_signal: ≤28x
+    triggered: null
+  - date: "2027-05-23"
+    event: 钰泰25%转让给艾为作价确定期限(6个月)
+    bull_signal: 作价溢价于账面3.29亿
+    bear_signal: 折价或解约
+    triggered: null
+  - date: "2027-08"
+    event: 2027半年报
+    bull_signal: 周转≤180天(升档信号②第一季)
+    bear_signal: 周转>230天
+    triggered: null
+  - date: "2027-10"
+    event: 2027Q3季报(升档闸门)
+    bull_signal: Q3收入环比≥Q2+周转连续两季≤180天+网络与计算Q3同比≥40%且Q3毛利率≥51%→升标准档(框约93)
+    bear_signal: Q3收入环比下滑或网络与计算连续两季环比下滑(K6)
+    triggered: null
+
+cluster_tags: [cn-semiconductor, analog-ic, domestic-substitution, semi-cycle, a-h-dual-listing, ai-datacenter-optical]
+
+chain_links:
+  rings_present: [1, 2, 3, 4, 5, 6]
+  r4_anchors_r2: true
+  r6_takes_r4_ev: true
+  r5_has_kill_signpost: true
+honest_gaps:
+  - ring: 1
+    kind: data-missing
+    note: 下游拆分仅公司调研口径(非审计)；网络与计算的客户结构与毛利率未披露
+  - ring: 2
+    kind: training-estimate
+    note: 历史TTM PE区间按前复权股价×近似股本粗算
+  - ring: 4
+    kind: training-estimate
+    note: 分下游2027-28情景增速为本研究假设；退出倍数35x距翻转点约38.3x仅约3倍
+  - ring: 5
+    kind: data-missing
+    note: 反倾销初裁/延期公告原文未检索到；H股基石锁定期届满日期为推断
+market_implied:
+  metric: np_2028e_breakeven_bn_cny_35x
+  value: 16.0
+my_vs_market_delta:
+  metric: np_2028e_breakeven_bn_cny_35x
+  my_value: 17.0
+  delta: "+6%(vs 4%门槛17.4亿为-2%)"
+  direction: long

@@ -1,0 +1,148 @@
+slug: cn-insta360-688775
+variant: opus5.5
+topic_type: company
+display_name: 影石创新
+ticker: SSE_688775
+generated: 2026-12-02T18:20:00+08:00
+data_freshness: 2026-12-02
+
+buy_box:
+  strong_buy_max: 75
+  accumulate_min: 75
+  accumulate_max: 80
+  hold_min: 80
+  hold_max: 105
+  current_price: 117.03
+  price_as_of: 2026-12-01
+  current_zone: above_hold
+
+position_framework:
+  position_tier: 试探
+  sizing_rationale: 毛利率命门(K1)待26Q4/27Q1两季同比验证、影翎回购条款不透明、管理层配置纪律中低且拒绝量化毛利拆分；2027-04年报前26Q4单季毛利率不可判定，此前仅≤80元试探(坏消息分布E87元)；年报后若最近一季单季毛利率≥该季base下沿(26Q4≥31.5/27Q1≥40.7/27Q2≥37.8/27Q3≥35.2)且K2/K4未触发且无Luna禁令，上限上移至≤100元(26Q4/27Q1/27Q3腿，后验E≈109-112；27Q2腿≤95)；K1↑后≤130元可升标准档、>130减持规则失效(1月预告隐含26Q4≥37.4%可暂行≤115)；K1↓后仅≤50元
+  initial_max_pct: null
+  full_max_pct: 4
+  add_ladder_prices: [80, 75]
+  max_cluster_pct: null
+
+valuation_models:
+  - name: normalized_pe_reverse
+    label: 正常化利润×TTM PE（2028E经济归母，实际税率~7%，24个月价值；五档另含卖方一致123元）
+    bull_fair_value: [195, 225]
+    base_fair_value: [92, 112]
+    bear_fair_value: [45, 54]
+  - name: core_plus_option
+    label: 基本盘+影翎期权拆解（期权成功概率30%，参考10亿美元融资打折）
+    bull_fair_value: [240, 270]
+    base_fair_value: [115, 135]
+    bear_fair_value: [40, 48]
+  - name: peer_ps_cross_section
+    label: 同业PS横截面（安克1.82x/石头1.59x TTM锚，2028E营收，24个月价值）
+    bull_fair_value: [138, 158]
+    base_fair_value: [85, 97]
+    bear_fair_value: [41, 49]
+
+kill_criteria:
+  - id: k1_up_gm_yoy_beat
+    description: 2026Q4单季毛利率≥36%（同比≥-1.5pp）或2027Q1≥44%（base上沿+噪声到不了，见case环⑤同比路径表）→按同一σ=1.5pp噪声模型后验概率36/39/25/0/0、E≈149元（卖方一致按国信路径则≈140元），买入上限取稳健值≤130元，可升标准档；1月预告隐含Q4归母>2.3亿(≈26Q4≥37.4%)可暂行≤115元
+    status: pending
+    check_at: 2027-04
+  - id: k1_down_gm_structural
+    description: 2026Q4单季毛利率<31%或2027Q1<40%（base下沿到不了）→熊情景确认，后验概率0/1.5/17/64/17、E≈55.6元；停止试探直至某季回到该季base下沿以上，期间仅≤50元且K2/K4未触发可考虑
+    status: pending
+    check_at: 2027-04
+  - id: k1_confirm_not_bear_path
+    description: 26Q4已披露且最近一季单季毛利率≥该季base下沿(26Q4≥31.5/27Q1≥40.7/27Q2≥37.8/27Q3≥35.2)→条件后验E≈109-112元，买入上限由80上移至≤100元（27Q2腿区分力弱，≤95元）；2027-04年报前不可判定
+    status: pending
+    check_at: 2027-04
+  - id: k2_yingling_black_hole
+    description: 影翎趋势未止亏——2027H1推算亏损(少数股东损益÷外部持股比例)≥2026H1，或股权回购义务余额>25亿，或降价融资/回购被触发→判黑洞，模型B期权归零按A计价（原"2026年亏损>6亿"会被已发生的~7亿自动触发，已改）
+    status: pending
+    check_at: 2027-08
+  - id: k3_moat_break
+    description: IDC任一季全景出货份额<60%，或法院对Luna系列发出禁令→护城河失效、bull与卖方一致情景作废
+    status: pending
+    check_at: 2027-06
+  - id: k4_refinancing
+    description: 2026全年存货跌价>5亿、或2027H1经营现金流仍为负、或公告定增/可转债→再融资命门触发，转tail定价（26元），任何价不买
+    status: pending
+    check_at: 2027-08
+  - id: k5_consensus_reset
+    description: 2027E一致归母下修至<6亿而股价仍>100元→估值未出清，维持不碰
+    status: pending
+    check_at: 2027-04
+
+signposts:
+  - date: 2026-12
+    event: IDC 2026Q3全球手持智能相机份额报告
+    bull_signal: 影石全景份额≥70%
+    bear_signal: 全景份额<65%
+    triggered: null
+  - date: 2027-01
+    event: 2026年度业绩预告（科创板1月底前）
+    bull_signal: 隐含Q4报表归母>2.3亿（≈26Q4毛利率≥37.4%，K1↑暂行）
+    bear_signal: Q4归母为负（≈<32.3%）
+    triggered: null
+  - date: 2027-Q1
+    event: 20亿科创债首期发行利率
+    bull_signal: 票面≤3.0%
+    bear_signal: 票面≥4.5%或发行失败
+    triggered: null
+  - date: 2027-04
+    event: vivo Pocket/OPPO扶摇云台相机发布定价
+    bull_signal: 定价≥3500元避开价格战
+    bear_signal: 定价<2500元云台价格战
+    triggered: null
+  - date: 2027-04
+    event: 2026年报+2027Q1季报
+    bull_signal: 26Q4毛利率≥36%或27Q1≥44%；跌价<3亿
+    bear_signal: 26Q4<31%或27Q1<40%；跌价>5亿；回购义务>25亿
+    triggered: null
+  - date: 2027-04
+    event: 2026年报分产品收入与毛利（base校准点：结构延续1.5pp）
+    bull_signal: 全景/主机毛利稳住且新品类毛利与全景差距<5pp或占比不升→base上调至~43%
+    bear_signal: 新品类(Luna/无人机/Ace/GO)收入占比上升且毛利低于全景10pp以上→坐实结构延续
+    triggered: null
+  - date: 2027-Q2
+    event: TrendForce NAND合约价
+    bull_signal: 环比-5%以上
+    bear_signal: 继续上涨
+    triggered: null
+  - date: 2027-08
+    event: 2027中报影翎亏损趋势
+    bull_signal: 推算影翎亏损同比收窄≥30%
+    bear_signal: 不收窄或回购义务>25亿
+    triggered: null
+  - date: 2027
+    event: 深圳中院大疆诉Luna案一审
+    bull_signal: 驳回
+    bear_signal: 禁令
+    triggered: null
+
+cluster_tags: [consumer-electronics, cn-export-brand, memory-cost-squeeze, dji-competition]
+
+chain_links:
+  rings_present: [1, 2, 3, 4, 5, 6]
+  r4_anchors_r2: true
+  r6_takes_r4_ev: true
+  r5_has_kill_signpost: true
+honest_gaps:
+  - ring: 1
+    kind: data-missing
+    note: 影翎股权回购权触发条件/利率/期限条款原文未取得（年报/中报附注均未披露；仅H1回购利息0.20亿推算年化~4-8%）
+  - ring: 4
+    kind: data-missing
+    note: 瑞银原文未得——"SoC/DSP/DRAM推高BOM 9%、毛利-4pp"与"存储占BOM 5%→20%(≈-7.7pp)"两口径冲突，周期部分只能给4-8pp区间；2026分产品毛利率待年报
+  - ring: 2
+    kind: training-estimate
+    note: 关税/汇率对毛利各0~-1pp为训练知识估算；影翎期权成功概率30%为判断非实证；base毛利率41.5%中约1.5pp来自'2027-28品类/渠道结构延续'判断（锚2024年-3.75pp），占毛利率edge(2.0pp)约四分之三；去掉则base≈43.3%≈市场
+  - ring: 5
+    kind: data-missing
+    note: IDC 2026Q3份额未发布；摩根大通"大疆360份额~35%"与久谦"2025Q3影石49%"口径不明
+market_implied:
+  metric: implied_2028_net_income_cny_bn
+  value: 20.3
+my_vs_market_delta:
+  metric: implied_2028_net_income_cny_bn
+  my_value: 16.3
+  delta: "-20%"
+  direction: short

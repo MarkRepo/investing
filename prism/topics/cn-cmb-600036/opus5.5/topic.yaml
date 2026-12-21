@@ -1,0 +1,463 @@
+slug: cn-cmb-600036
+display_name: 招商银行 China Merchants Bank (600036.SH / 3968.HK)
+type: company
+created: '2026-11-30T17:12:12.562595+00:00'
+status: active
+stage: done
+canonical: true
+parent_topic: null
+monitoring_tier: dormant
+concepts: []
+scope:
+  geo: CN
+  question: 招商银行（A+H，deep，含A/H选择）：赌买/卖/持有——命门在NIM何时见底与股息率能否撑起类债配置价值、大财富管理(AUM/中收)能否随资本市场回暖重回增长恢复估值溢价、零售信贷/按揭/对公地产尾部风险是否还有暴露；目标价区间与A股vs
+    H股哪边更划算
+  depth: deep
+  terminal: 买/卖/持有 + 期望收益(EV) + 目标价/介入纪律
+  ticker: SSE_600036
+  market: SSE
+  extra_tickers:
+  - HKEX_03968
+  extra_markets:
+  - HKEX
+  short_name: 招商银行
+  search_terms:
+  - 招商银行 净息差
+  - 招商银行 财富管理 AUM
+  - 招商银行 资产质量
+  - 招商银行 分红 股息率
+outputs_state:
+  00_primer:
+    version: 1
+    last_updated: '2026-12-01T01:39:51.997453+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-003ca9
+    - mat-16e301
+    - mat-1a0047
+    - mat-32deb4
+    - mat-36ac69
+    - mat-374f1e
+    - mat-40af62
+    - mat-5cedb2
+    - mat-6568b1
+    - mat-71856b
+    - mat-7fb7a2
+    - mat-83d6d8
+    - mat-870d4c
+    - mat-88104f
+    - mat-8cb42e
+    - mat-91da5d
+    - mat-96ca87
+    - mat-b584e0
+    - mat-b7285c
+    - mat-ba29ac
+    - mat-e90703
+    - mat-ea90be
+    - mat-efeeaa
+    - mat-f13d70
+    last_error: null
+    critic_passed: true
+  c_investment_case:
+    version: 3
+    last_updated: '2026-12-01T08:29:15.827468+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-003ca9
+    - mat-16e301
+    - mat-1a0047
+    - mat-32deb4
+    - mat-36ac69
+    - mat-374f1e
+    - mat-38d163
+    - mat-40af62
+    - mat-5cedb2
+    - mat-6568b1
+    - mat-71856b
+    - mat-7fb7a2
+    - mat-83d6d8
+    - mat-870d4c
+    - mat-88104f
+    - mat-8cb42e
+    - mat-91da5d
+    - mat-96ca87
+    - mat-b7285c
+    - mat-ba29ac
+    - mat-c2850f
+    - mat-e43755
+    - mat-ea90be
+    - mat-f11b54
+    - mat-f13d70
+    last_error: null
+  07_decision_kit:
+    version: 3
+    last_updated: '2026-12-01T08:29:15.854851+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-003ca9
+    - mat-32deb4
+    - mat-40af62
+    - mat-6568b1
+    - mat-71856b
+    - mat-870d4c
+    - mat-c2850f
+    - mat-ea90be
+    - mat-f11b54
+    last_error: null
+  08_living_feed:
+    version: 1
+    last_updated: '2026-12-01T02:24:19.629076+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids: null
+    last_error: null
+parent_materials: []
+next_actions:
+- 进入 06 日常监控：价格跌破 39.4 元或 2027-03 下旬年报发布时，深挖对公贷款质量（K7）并按年报重算 PB/ROE 比率锚
+user_todos:
+- task: 下载招商银行 2025 年年报（A 股）
+  priority: P0
+  info_tier: public
+  addresses:
+  - K1
+  - K4
+  - K5
+  source_hint: fetch_report_prism SSE_600036 annual 2025
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-40af62
+  last_fetch_note: cninfo 2025 年报
+- task: 下载招商银行 2026 年半年报 + 2026 年三季报
+  priority: P0
+  info_tier: public
+  addresses:
+  - K1
+  - K3
+  - K4
+  source_hint: fetch_report_prism SSE_600036 quarterly 2026
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-32deb4
+  - mat-ea90be
+  last_fetch_note: cninfo 半年报+三季报
+- task: 招商银行 2026 三季度业绩交流会录音整理全文（管理层对 NIM/零售风险/分红表述）
+  priority: P0
+  info_tier: public
+  addresses:
+  - K1
+  - K2
+  - K4
+  source_hint: s3gw.cmbimg.com cmbir 20261102 PDF
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-870d4c
+  last_fetch_note: 招行 IR PDF→fitz
+- task: 卖方一致预期：招商银行 2026E/2027E/2028E EPS、BVPS、ROE、目标价（多家券商）
+  priority: P0
+  info_tier: half_public
+  addresses:
+  - K5
+  source_hint: 同花顺F10盈利预测 / 东财研报 pdf.dfcfw.com
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-38d163
+  - mat-6568b1
+  last_fetch_note: 同花顺F10 19家机构 + 华兴H股TP
+- task: 招商银行 A/H 股 PB 历史分位 + 同业（国有大行/宁波/兴业/平安）PB-ROE 对照
+  priority: P1
+  info_tier: public
+  addresses:
+  - K5
+  - K6
+  source_hint: market_data + 雪球/理杏仁
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-003ca9
+  - mat-b584e0
+  - mat-df7a4e
+  - mat-fc251a
+  last_fetch_note: adapter 4 份(eniu历史PB/招行溢价松动等)
+- task: 管理层与资本配置史：王小青履历、近 10 年分红率/DPS 序列、核心一级资本充足率序列
+  priority: P1
+  info_tier: half_public
+  addresses:
+  - K2
+  source_hint: 年报 + 人事公告 + 新闻
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-16e301
+  - mat-1a0047
+  - mat-40af62
+  - mat-71856b
+  - mat-7fb7a2
+  last_fetch_note: 年报+王小青/市值管理小组报道
+- task: 历史镜鉴：日本银行业低利率期 ROE/PB 压缩 + 招行 2014-2016 PB 0.8x 修复路径
+  priority: P1
+  info_tier: hard
+  addresses:
+  - K5
+  source_hint: 研报/学术/历史复盘文章
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-96ca87
+  - mat-ba29ac
+  - mat-f13d70
+  last_fetch_note: 国信日本银行估值复盘(2026-11)+日本低利率银行业(2024)+2017估值修复
+- task: 零售信贷分品类不良与生成率时间序列（信用卡/消费贷/小微/按揭），含业绩会表述
+  priority: P1
+  info_tier: public
+  addresses:
+  - K4
+  source_hint: 中报/三季报 + 券商点评
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-32deb4
+  - mat-ea90be
+  - mat-f3ac8c
+  last_fetch_note: 半年报+三季报+中报分析
+- task: 招商银行 H 股南向持股比例 + 险资举牌持股详情（平安等）
+  priority: P2
+  info_tier: public
+  addresses:
+  - K6
+  - K2
+  source_hint: 港交所披露易 / 新闻
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-03ff4c
+  - mat-497ef8
+  - mat-83d6d8
+  - mat-a4988d
+  - mat-b9cc61
+  - mat-e90703
+  last_fetch_note: 平安人寿持招行H股20%(3.66%总股本)等
+- task: roadmap 需补 K7：thesis v2 升版后 K7 在 L4-hunting + tier-material 中未闭环
+  priority: P1
+  info_tier: public
+  addresses:
+  - K7
+  source_hint: auto-generated by set_thesis reverse-check (v2)
+  status: pending
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+- task: 触发式深挖对公贷款质量（K7）：A 股跌破 39.4 元或 2026 年报发布（2027-03 下旬）时执行「深挖 cn-cmb-600036 的对公贷款质量」
+  priority: P1
+  info_tier: public
+  addresses:
+  - K7
+  source_hint: ''
+  status: pending
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+suggested_drilldowns:
+- question: 招行对公扩张的质量：2026 年新增对公贷款与房地产贷款（经营性物业贷/REITs 并购贷）分行业结构与新发放定价，对公不良生成 Q3 单季约
+    21 亿是一次性还是趋势？
+  rationale: 候选命门4，仅有总量数据；对公可能是下一轮坏账来源
+  source: critic_weak_k
+  related:
+  - K4
+  - K5
+  priority: P0
+  status: open
+  suggested_at: '2026-12-01T01:53:47.131387+00:00'
+- question: 一致预期的 BVPS / ROE / DPS 与 A 股目标价汇总（逐家研报核对 EPS 是否扣永续债利息）
+  rationale: 环②隐含 ROE 靠净利一致预期自行推算；退出 PB 缺硬锚
+  source: critic_weak_k
+  related:
+  - K5
+  priority: P1
+  status: open
+  suggested_at: '2026-12-01T01:53:47.131387+00:00'
+- question: 招行 PB 对红利资金/10Y 国债收益率的敏感度：2023-26 年 PB 与 10Y、险资持仓变化的关系
+  rationale: 05 致命一击：EV 安全边际仅 0.076x PB，PB 由资金驱动的部分无量化
+  source: critic_weak_k
+  related:
+  - K5
+  priority: P1
+  status: open
+  suggested_at: '2026-12-01T02:24:19.632854+00:00'
+- question: 招行对公分行业不良生成与2026年新增房地产贷款结构（经营性物业贷/并购贷/开发贷）
+  rationale: K7 0 专项材料；05 第二轮指出 K-CORP 阈值无依据、分母效应压低地产不良率
+  source: critic_weak_k
+  related:
+  - K7
+  priority: P0
+  status: open
+  suggested_at: '2026-12-01T03:18:54.174197+00:00'
+monitoring:
+  enabled: false
+  cadence: daily
+critic:
+  verdict: request-rewrite
+  summary: v2 退出PB锚偏多：PB/ROE比率(2023-26均0.063)重锚Base 0.82→0.77，EV年化5.8%→3.4%(折中4.65%)，现价落在4%规则线附近；闸门押可平滑的信用成本；Base/Bear宜40/35
+  at: '2026-12-01T03:18:54.166261+00:00'
+  thesis_version: 2
+  next_stage: 04-synthesizing
+decomposition:
+  current_version: 3
+  last_updated: '2026-12-01T08:29:16.287731+00:00'
+  history:
+  - version: 0
+    stage_set_at: 00-research-pending
+    set_at: '2026-11-30T17:21:00.318598+00:00'
+    summary: 命门1=ROE稳态12-13%还是滑向10%(低); 命门2=零售坏账周期2027见顶与否(低); 命门3=分红率35%+与DPS不降(中)
+    convergence_status: open
+  - version: 1
+    stage_set_at: 04-synthesizing
+    set_at: '2026-12-01T01:52:32.151064+00:00'
+    summary: 命门1=ROE是否跌破11%稳态(中); 命门2=零售坏账2027见顶(低); 命门3=分红35%(高); 候选命门4=对公补位质量(uncertain)
+    convergence_status: open
+    changelog: 命门1重述(COE口径统一后无ROE分歧,凭critic+mat-6568b1)/命门3升信心(mat-32deb4,mat-40af62)/新增候选命门4(mat-ea90be)/primer目标+3条；无震荡
+  - version: 2
+    stage_set_at: 04-synthesizing
+    set_at: '2026-12-01T02:42:59.402186+00:00'
+    summary: 新增命门0退出PB(安全边际0.03x)；命门2补按揭关注率1.99%；候选命门4挂K-CORP
+    convergence_status: open
+    changelog: 05-critic request-rewrite：退出PB升头号命门；K-RETAIL加按揭关注率；K-CORP新增
+  - version: 3
+    stage_set_at: 04-synthesizing
+    set_at: '2026-12-01T08:29:16.287744+00:00'
+    summary: 命门0重述为PB/ROE比率锚(现价0.067 vs 均值0.063)；命门2观测改为不良生成率/关注率增速；命门4对公仍uncertain(P0
+      drilldown)
+    convergence_status: open
+    changelog: 05第二轮：退出PB比率法、Base/Bear 40/35、门槛换难平滑指标、K-CORP滚动+余额
+thesis:
+  current_version: 3
+  last_updated: '2026-12-01T08:29:15.867715+00:00'
+  history:
+  - version: 0
+    stage_set_at: 01-roadmap-pending
+    set_at: '2026-11-30T17:19:04.397599+00:00'
+    summary: 温和看多(6/10)：ROE13%/PB0.9x/股息率4.7%的类债权益，ROE守12%+分红率≥35%则A股年化7-11%跑赢现金；买A不买H(H溢价4%+20%红利税)；24月框
+      Bear35/Base48-50/Bull58-60元
+    prescan_status: full
+  - version: 1
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-12-01T01:52:32.130570+00:00'
+    summary: 温和看多6/10·收息交易非错误定价：A股41.99元24月EV约+18%(年化8.7%)跑赢现金，来自4.9%股息+8%账面增长；COE12%下市场隐含长期ROE约11%与我一致；买A不买H；框≤38强买/38-46建仓/46-49.6持有
+  - version: 2
+    stage_set_at: 04-synthesizing
+    set_at: '2026-12-01T02:42:59.059128+00:00'
+    summary: 弱看多5/10·试探档·收息交易：EV+11.9%(年化5.8%)，EV全由退出PB决定，加权0.784x距盈亏平衡0.757x仅0.03x；框≤36强买/36-40标准/40-43.4试探/43.4-47持有；买A不买H
+  - version: 3
+    stage_set_at: 04-synthesizing
+    set_at: '2026-12-01T08:29:15.867724+00:00'
+    summary: 中性4/10·现价持有观望：退出PB=2028E ROE×PB/ROE比率0.063，EV+1.4%(年化0.7%)<4%；比率0.060-0.067下−1.4%~3.6%；框≤33强买/33-36.5标准/36.5-39.4试探/39.4-42.6持有/>42.6减；门槛看不良生成率与关注率增速；买A不买H
+stage_history:
+- stage: 01-roadmap-pending
+  entered_at: '2026-11-30T17:21:00.332074+00:00'
+  exited_at: '2026-11-30T17:32:54.192997+00:00'
+  gap_snapshot:
+    uncovered_ks:
+    - K1
+    - K2
+    - K3
+    - K4
+    - K5
+    - K6
+    uncovered_ring_inputs:
+    - biz-moat-unit-econ
+    - mgmt-capital-alloc
+    - consensus
+    - bull-bear
+    - historical-mirror
+    autofetch_debt: 9
+    empty_pending_decision: 0
+- stage: 03-extracting
+  entered_at: '2026-11-30T17:32:54.192997+00:00'
+  exited_at: '2026-12-01T01:53:47.156136+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-12-01T01:53:47.156136+00:00'
+  exited_at: '2026-12-01T02:42:59.096235+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 01-roadmap-reopen
+  entered_at: '2026-12-01T02:42:59.096235+00:00'
+  exited_at: '2026-12-01T02:43:15.096084+00:00'
+  gap_snapshot:
+    uncovered_ks:
+    - K7
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-12-01T02:43:15.096084+00:00'
+  exited_at: '2026-12-01T08:29:15.906616+00:00'
+  gap_snapshot:
+    uncovered_ks:
+    - K7
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 01-roadmap-reopen
+  entered_at: '2026-12-01T08:29:15.906616+00:00'
+  exited_at: '2026-12-01T08:29:16.303096+00:00'
+  gap_snapshot:
+    uncovered_ks:
+    - K7
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-12-01T08:29:16.303096+00:00'
+  exited_at: '2026-12-01T08:52:33.886607+00:00'
+  gap_snapshot:
+    uncovered_ks:
+    - K7
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: done
+  entered_at: '2026-12-01T08:52:33.886607+00:00'
+  exited_at: null
+  gap_snapshot:
+    uncovered_ks:
+    - K7
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+prescan_log:
+- round_at: '2026-11-30T17:32:54.153872+00:00'
+  status: partial
+  triggered_by: 01-prescan
+  failure_reason: adapter providers all_exhausted；K2 走 tavily 补；K1/3/4/5/6 由 00 prescan(同日)+三季报/业绩会/一致预期覆盖

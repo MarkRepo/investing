@@ -1,0 +1,102 @@
+# roadmap.yaml — 研究路线图 (由 workflow 01 生成)
+slug: cn-avic-chengfei-302132
+created: '2026-12-01'
+primer_scope: "primer 该覆盖：中国军机研制生产体制（所/厂/集团/军方）、军品定价与收入确认链、成飞型号谱系（歼-10/歼-20/新一代机/无人机/民机部段）、主机厂价值链与薄利原因、军贸组织方式、国防预算→装备采购→主机厂订单传导、营运资本季节性"
+learning_track:
+  l3_debates:
+    - question: "9M26 营收 -51% 是审价/验收时点错位（合同资产+82亿佐证），还是批产单价下调/型号切换的收入台阶下移（三大主机厂同步下滑佐证）？"
+      source_hint: "三季报全文合同资产/存货附注；国海 2026-10-31 三季报点评；沈飞/西飞三季报口径对照"
+    - question: "军品'目标价格+激励约束'定价改革在 2026 年是否落到歼击机新批次，导致单价下修+审价拖延？"
+      source_hint: "卖方军工定价改革专题；主机厂业绩说明会纪要"
+    - question: "J-10CE 军贸利润有多少落到中航成飞报表？外贸公司总包下主机厂毛利是否高于内需？"
+      source_hint: "长江 2026-11-23 深度；巴基斯坦 J-10CE 时期成飞国外收入；中航沈飞 FC-31/洪都 L-15 出口映射"
+    - question: "一致预期从 2026E 47.6 亿（国金 2025-10）腊斩到 25.6 亿（长江 2026-11），是否已到底？62 元的 TTM 77x 隐含了多少回补？"
+      source_hint: "同花顺/东财一致预期；各券商三季报后点评"
+    - question: "经营现金流 9M26 约 -131 亿、负债率 79%：营运资本占用是否会迫使再融资或压制分红？"
+      source_hint: "三季报现金流量表；金融服务框架协议（财务公司存贷款）"
+  l4_hunting:
+    - question: "2026 年 Q4 单季净利能否 ≥13 亿（全年 ≥22 亿），且年末合同资产回落？"
+      addresses: [K1]
+      search_keywords: [中航成飞 四季度 交付, 中航成飞 2026 业绩预告, 中航成飞 合同资产]
+      source_hint: "2027-01 业绩预告/快报；Q4 交付新闻"
+    - question: "2027 H1 营收能否 ≥200 亿，证伪/证实'一次性节奏'？"
+      addresses: [K2]
+      search_keywords: [中航成飞 2027 交付, 航空装备 十五五 订单, 主机厂 交付 恢复]
+      source_hint: "2027 中报；配套厂（中航光电/航发动力）订单与合同负债"
+    - question: "军贸能否以公司口径可计量化（合同公告/国外收入 ≥40 亿/印尼首批交付确认）？"
+      addresses: [K3]
+      search_keywords: [歼-10CE 孟加拉 合同, 歼-10CE 印尼 交付, 中航成飞 军贸 收入]
+      source_hint: "孟加拉 2026-11-06 批准 20 架 21.3 亿美元；印尼 2027-04 首批"
+    - question: "卖方 2027E 一致净利是否跌破 30 亿？目标价分布？"
+      addresses: [K4]
+      search_keywords: [中航成飞 盈利预测, 中航成飞 目标价, 中航成飞 评级]
+      source_hint: "长江/国海/国金/银河/华创等研报"
+    - question: "新一代机批产归属成飞还是沈飞？"
+      addresses: [K5]
+      search_keywords: [歼-36 成飞 批产, 六代机 原型机, 新一代战斗机 成飞 沈飞]
+      source_hint: "官方媒体/航展；本轮只观测"
+material_priority:
+  tier1:
+    - title: "中航成飞 2025 年报 + 2026 半年报 + 2026 三季报"
+      type: annual-report
+      ticker: SZSE_302132
+      source: cninfo
+      why: "已入库（mat-093e22/d9ed47/8a68f1）；收入/合同资产/国外收入/分产品"
+      addresses: [K1, K2, K3]
+    - title: "中航电测 2024 年重大资产重组报告书（成飞集团 2022-2024 历史财务、定价机制、关联交易、锁定期）"
+      type: prospectus
+      source: cninfo 300114 公告
+      why: "唯一能看到成飞重组前三年财务弧与锁定承诺；mgmt-capital-alloc + financial-arc"
+      addresses: [K1, K4]
+    - title: "长江证券 2026-11-23 中航成飞深度（军贸+型号）"
+      type: sell-side-note
+      source: dfcfw / 财经转载
+      why: "最新深度，含 2026-28E 预测与军贸测算（命门2）"
+      addresses: [K3, K4]
+    - title: "卖方三季报后点评与一致预期分布（国海 2026-10-31 等）"
+      type: sell-side-note
+      source: dfcfw / 东财研报
+      why: "consensus 环②；K4"
+      addresses: [K4, K1]
+  tier2:
+    - title: "军品定价改革（目标价格+激励约束）与审价对主机厂收入确认的影响"
+      type: industry-research
+      source: 卖方军工专题
+      why: "命门1机理"
+      addresses: [K1, K2]
+    - title: "J-10CE 孟加拉/印尼合同与交付官方报道"
+      type: data
+      source: 官方/路透/Global Times
+      why: "命门2，K3"
+      addresses: [K3]
+    - title: "中航沈飞/中航西飞 2026 三季报口径与同业 PE 分位"
+      type: data
+      source: 季报/market_data
+      why: "命门1 同业对照 + 估值锚"
+      addresses: [K2, K4]
+  tier3:
+    - title: "镜鉴：中航沈飞 2019-20 交付波动、2023-24 军工反腐期订单延迟后的股价路径"
+      type: industry-research
+      source: 历史研报
+      why: "historical-mirror 环⑤"
+      addresses: [K2, K4]
+    - title: "十五五装备规划与新一代机进展"
+      type: policy
+      source: 卖方年度策略/官方媒体
+      why: "命门3，K5"
+      addresses: [K5, K2]
+key_risks_to_monitor:
+  - "Q4'26 交付不回补 → 2026 全年净利 <18 亿"
+  - "一致预期继续下修 / 板块风险偏好（11-18 板块性 -10%）"
+  - "经营现金流持续为负 → 再融资"
+  - "航空工业集团重组股份解禁（推测 2028-01）"
+analogies_to_study:
+  - name: "中航沈飞 2019-2020 均衡生产与交付波动"
+    logic: "主机厂交付节奏变化引起收入断档后恢复"
+    limits: "当时是收入增长期调整，非周期换挡"
+  - name: "2023-2024 军工反腐期订单延迟"
+    logic: "需求未变、合同签订/审价延后导致板块业绩塌陷"
+    limits: "当时影响配套厂为主，主机厂收入相对稳"
+  - name: "军贸题材股兑现后估值回落（印巴事件后 2025-05 → 2026）"
+    logic: "事件溢价→业绩不跟→杀估值，中航成飞从 89.5 跌至 51.8"
+    limits: "现在有孟加拉/印尼实际合同"

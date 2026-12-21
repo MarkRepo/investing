@@ -1,0 +1,1609 @@
+slug: cn-amec-688012
+variant: opus5.5
+updated: '2026-12-01T13:36:02.264298+00:00'
+materials:
+- id: mat-54228c
+  filename: 2026-11-30_中微公司-688012-2026年三季报点评-前三季度业绩同比高增.md
+  source_type: web-search
+  added: '2026-11-30T17:18:47.346262+00:00'
+  processed: true
+  notes: query='中微公司 2026年三季报 营收 净利润 毛利率' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K6
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 深度研报 中微公司 2027E 2028E 扣非净利润 盈利预测 目标价
+    url: https://pdf.dfcfw.com/pdf/H3_AP202611031831367346_1.pdf
+    domain: pdf.dfcfw.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:35:35.508321+00:00'
+    stale_at: '2026-12-30T17:35:35.508321+00:00'
+    expire_at: '2027-02-28T17:35:35.508321+00:00'
+    triggered_by: 00-deep-fetch
+    prev_queries:
+    - 中微公司 2026年三季报 营收 净利润 毛利率
+  rings:
+  - consensus
+- id: mat-56970d
+  filename: 2026-11-30_中微公司-688012-公司公告-中微公司-2026年第三季度报告.md
+  source_type: web-search
+  added: '2026-11-30T17:18:47.354671+00:00'
+  processed: false
+  notes: query='中微公司 2026年三季报 营收 净利润 毛利率' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中微公司 2026年三季报 营收 净利润 毛利率
+    url: https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=688012&id=12682260
+    domain: vip.stock.finance.sina.com.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:18:47.353483+00:00'
+    stale_at: '2026-12-30T17:18:47.353483+00:00'
+    expire_at: '2027-02-28T17:18:47.353483+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-0e5d7f
+  filename: 2026-11-30_中微公司-688012-2026年三季报简析-营收净利润同比双双增长-应收账款上升---股票.md
+  source_type: web-search
+  added: '2026-11-30T17:18:47.364299+00:00'
+  processed: false
+  notes: query='中微公司 2026年三季报 营收 净利润 毛利率' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中微公司 2026年三季报 营收 净利润 毛利率
+    url: http://stock.stockstar.com/RB2026110100001360.shtml
+    domain: stock.stockstar.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:18:47.362862+00:00'
+    stale_at: '2026-12-30T17:18:47.362862+00:00'
+    expire_at: '2027-02-28T17:18:47.362862+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-af98b4
+  filename: 2026-11-30_中微公司发布2026-三季报-前三季度营收首破百亿-扣非利润稳健增长.md
+  source_type: web-search
+  added: '2026-11-30T17:18:47.374637+00:00'
+  processed: false
+  notes: query='中微公司 2026年三季报 营收 净利润 毛利率' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中微公司 2026年三季报 营收 净利润 毛利率
+    url: https://www.eet-china.com/mp/a536617.html
+    domain: eet-china.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:18:47.372421+00:00'
+    stale_at: '2026-12-30T17:18:47.372421+00:00'
+    expire_at: '2027-02-28T17:18:47.372421+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-0f5071
+  filename: 2026-11-30_中微公司2026年第三季度报告--semi大半导体产业网.md
+  source_type: web-search
+  added: '2026-11-30T17:18:47.386685+00:00'
+  processed: false
+  notes: query='中微公司 2026年三季报 营收 净利润 毛利率' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中微公司 2026年三季报 营收 净利润 毛利率
+    url: https://www.semi.org.cn/site/semi/article/25764751893c42dea96483bd71eedcff.html
+    domain: semi.org.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:18:47.384109+00:00'
+    stale_at: '2026-12-30T17:18:47.384109+00:00'
+    expire_at: '2027-02-28T17:18:47.384109+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-e627d6
+  filename: 2026-11-30_中微公司-688012-ch.md
+  source_type: web-search
+  added: '2026-11-30T17:18:47.399456+00:00'
+  processed: false
+  notes: query='中微公司 2025年年报 营收 新签订单 刻蚀 薄膜' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中微公司 2025年年报 营收 新签订单 刻蚀 薄膜
+    url: https://pdf.dfcfw.com/pdf/H3_AP202604021820977260_1.pdf
+    domain: pdf.dfcfw.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:18:47.396683+00:00'
+    stale_at: '2026-12-30T17:18:47.396683+00:00'
+    expire_at: '2027-02-28T17:18:47.396683+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-4a2f98
+  filename: 2026-11-30_中微公司2025年业绩亮眼-刻蚀设备收入大增.md
+  source_type: web-search
+  added: '2026-11-30T17:18:47.413206+00:00'
+  processed: false
+  notes: query='中微公司 2025年年报 营收 新签订单 刻蚀 薄膜' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中微公司 2025年年报 营收 新签订单 刻蚀 薄膜
+    url: https://finance.sina.com.cn/tech/roll/2026-01-26/doc-inhiqxex9334040.shtml
+    domain: finance.sina.com.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:18:47.410041+00:00'
+    stale_at: '2026-12-30T17:18:47.410041+00:00'
+    expire_at: '2027-02-28T17:18:47.410041+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-997b14
+  filename: 2026-11-30_688012-248-00--6-00--2-36-中微公司.md
+  source_type: web-search
+  added: '2026-11-30T17:18:47.428421+00:00'
+  processed: false
+  notes: query='中微公司 股价 市值 市盈率 2026年11月' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中微公司 股价 市值 市盈率 2026年11月
+    url: https://www.msn.com/zh-cn/money/watchlist?id=bwm6fr&tab=peopleAlsoWatch&ocid=winpstoreapp
+    domain: msn.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:18:47.424463+00:00'
+    stale_at: '2026-12-30T17:18:47.424463+00:00'
+    expire_at: '2027-02-28T17:18:47.424463+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-4b82e6
+  filename: 2026-11-30_https-www-stcn-com-article-detail-4088702-html.md
+  source_type: web-search
+  added: '2026-11-30T17:18:47.443185+00:00'
+  processed: false
+  notes: query='中微公司 股价 市值 市盈率 2026年11月' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中微公司 股价 市值 市盈率 2026年11月
+    url: https://www.stcn.com/article/detail/4088702.html
+    domain: stcn.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:18:47.439281+00:00'
+    stale_at: '2026-12-30T17:18:47.439281+00:00'
+    expire_at: '2027-02-28T17:18:47.439281+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-29eb8b
+  filename: 2026-11-30_中微公司配募获大基金三期支持战略收购杭州众硅圆满收官.md
+  source_type: web-search
+  added: '2026-11-30T17:18:47.460906+00:00'
+  processed: false
+  notes: query='中微公司 收购 杭州众硅 CMP 进展' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中微公司 收购 杭州众硅 CMP 进展
+    url: https://cn.chinadaily.com.cn/a/202606/25/WS6a3ce7c3a310d709c2fba1ee.html
+    domain: cn.chinadaily.com.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:18:47.456617+00:00'
+    stale_at: '2026-12-30T17:18:47.456617+00:00'
+    expire_at: '2027-02-28T17:18:47.456617+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-f4caa2
+  filename: 2026-11-30_收购杭州众硅-中微公司迈出-平台化-关键一步---腾讯云.md
+  source_type: web-search
+  added: '2026-11-30T17:18:47.477432+00:00'
+  processed: false
+  notes: query='中微公司 收购 杭州众硅 CMP 进展' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中微公司 收购 杭州众硅 CMP 进展
+    url: https://developer.cloud.tencent.com/article/2642885
+    domain: developer.cloud.tencent.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:18:47.472870+00:00'
+    stale_at: '2026-12-30T17:18:47.472870+00:00'
+    expire_at: '2027-02-28T17:18:47.472870+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-068e4f
+  filename: 2026-11-30_净利暴增300-中微公司半年报炸裂-35亿扩产-收购cmp-国产刻蚀龙头加速跑.md
+  source_type: web-search
+  added: '2026-11-30T17:18:47.494709+00:00'
+  processed: false
+  notes: query='中微公司 收购 杭州众硅 CMP 进展' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中微公司 收购 杭州众硅 CMP 进展
+    url: https://www.eet-china.com/mp/a533318.html
+    domain: eet-china.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:18:47.489987+00:00'
+    stale_at: '2026-12-30T17:18:47.489987+00:00'
+    expire_at: '2027-02-28T17:18:47.489987+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-c0ef01
+  filename: 2026-11-30_中微公司收购杭州众硅完成交割加速补短板一年近25亿投向研发.md
+  source_type: web-search
+  added: '2026-11-30T17:18:47.514450+00:00'
+  processed: false
+  notes: query='中微公司 收购 杭州众硅 CMP 进展' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中微公司 收购 杭州众硅 CMP 进展
+    url: https://finance.sina.com.cn/roll/2026-06-01/doc-inhzwcks5498094.shtml
+    domain: finance.sina.com.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:18:47.509182+00:00'
+    stale_at: '2026-12-30T17:18:47.509182+00:00'
+    expire_at: '2027-02-28T17:18:47.509182+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-9beac9
+  filename: 2026-11-30_补强湿法工艺-中微15亿并购落子-半导体设备龙头再布棋局.md
+  source_type: web-search
+  added: '2026-11-30T17:18:47.533005+00:00'
+  processed: false
+  notes: query='中微公司 收购 杭州众硅 CMP 进展' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中微公司 收购 杭州众硅 CMP 进展
+    url: https://www.21jingji.com/article/20260331/herald/ebf0fe19ef0b1ae209749a6f74dd9208.html
+    domain: 21jingji.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:18:47.527738+00:00'
+    stale_at: '2026-12-30T17:18:47.527738+00:00'
+    expire_at: '2027-02-28T17:18:47.527738+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-411b39
+  filename: 2026-11-30_中微公司战略收购杭州众硅圆满收官配套募资获大基金三期支持.md
+  source_type: web-search
+  added: '2026-11-30T17:18:47.553563+00:00'
+  processed: false
+  notes: query='中微公司 收购 杭州众硅 CMP 进展' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中微公司 收购 杭州众硅 CMP 进展
+    url: https://www.cnstock.com/commonDetail/734918
+    domain: cnstock.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:18:47.547562+00:00'
+    stale_at: '2026-12-30T17:18:47.547562+00:00'
+    expire_at: '2027-02-28T17:18:47.547562+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-f7dc86
+  filename: 2026-11-30_美国国防部已将中微公司-idg资本从cmc清单中移除.md
+  source_type: web-search
+  added: '2026-11-30T17:18:47.576803+00:00'
+  processed: false
+  notes: query='中微公司 1260H 清单 诉讼 结果' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K5
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中微公司 1260H 清单 诉讼 结果
+    url: https://www.cls.cn/detail/1892469
+    domain: cls.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:18:47.570215+00:00'
+    stale_at: '2026-12-30T17:18:47.570215+00:00'
+    expire_at: '2027-02-28T17:18:47.570215+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - bull-bear
+- id: mat-a8fd0e
+  filename: 2026-11-30_中微半导体起诉美国国防部案件概述.md
+  source_type: web-search
+  added: '2026-11-30T17:18:47.600037+00:00'
+  processed: false
+  notes: query='中微公司 1260H 清单 诉讼 结果' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中微公司 1260H 清单 诉讼 结果
+    url: https://www.tclegal.cn/content-detail/?id=1869192617200279553&type=0
+    domain: tclegal.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:18:47.592574+00:00'
+    stale_at: '2026-12-30T17:18:47.592574+00:00'
+    expire_at: '2027-02-28T17:18:47.592574+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-8c9224
+  filename: 2026-11-30_关于中国企业采用诉讼方式移除涉军清单的分析.md
+  source_type: web-search
+  added: '2026-11-30T17:18:47.624004+00:00'
+  processed: false
+  notes: query='中微公司 1260H 清单 诉讼 结果' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中微公司 1260H 清单 诉讼 结果
+    url: https://www.junhe.com/legal-updates/2529
+    domain: junhe.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:18:47.616907+00:00'
+    stale_at: '2026-12-30T17:18:47.616907+00:00'
+    expire_at: '2027-02-28T17:18:47.616907+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-d5784a
+  filename: 2026-11-30_回应-中微公司针对被美国国防部列入清单发声.md
+  source_type: web-search
+  added: '2026-11-30T17:18:47.649059+00:00'
+  processed: false
+  notes: query='中微公司 1260H 清单 诉讼 结果' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中微公司 1260H 清单 诉讼 结果
+    url: https://www.eet-china.com/mp/a290408.html
+    domain: eet-china.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:18:47.641485+00:00'
+    stale_at: '2026-12-30T17:18:47.641485+00:00'
+    expire_at: '2027-02-28T17:18:47.641485+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-8ad593
+  filename: 2026-11-30_中微公司上半年归母净利增长3倍刻蚀设备新品取得重复订单临港二期项目拟投建---qq-news.md
+  source_type: web-search
+  added: '2026-11-30T17:18:47.676203+00:00'
+  processed: false
+  notes: query='中微公司 薄膜沉积 LPCVD ALD 新品 订单 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中微公司 薄膜沉积 LPCVD ALD 新品 订单 2026
+    url: https://news.qq.com/rain/a/20260819A0BRLH00
+    domain: news.qq.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:18:47.668541+00:00'
+    stale_at: '2026-12-30T17:18:47.668541+00:00'
+    expire_at: '2027-02-28T17:18:47.668541+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-d0bca6
+  filename: 2026-11-30_全球出货突破500个反应台-中微公司先进薄膜设备成为新增长点.md
+  source_type: web-search
+  added: '2026-11-30T17:18:47.702131+00:00'
+  processed: false
+  notes: query='中微公司 薄膜沉积 LPCVD ALD 新品 订单 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K4
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中微公司 薄膜沉积 LPCVD ALD 新品 订单 2026
+    url: https://cn.chinadaily.com.cn/a/202608/26/WS6a8e860ae4b09a165c786159.html
+    domain: cn.chinadaily.com.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:18:47.693796+00:00'
+    stale_at: '2026-12-30T17:18:47.693796+00:00'
+    expire_at: '2027-02-28T17:18:47.693796+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - biz-moat-unit-econ
+- id: mat-488c89
+  filename: 2026-11-30_中微公司将发布刻蚀-薄膜-mocvd等多款高端设备.md
+  source_type: web-search
+  added: '2026-11-30T17:18:47.730449+00:00'
+  processed: false
+  notes: query='中微公司 薄膜沉积 LPCVD ALD 新品 订单 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中微公司 薄膜沉积 LPCVD ALD 新品 订单 2026
+    url: https://es.tradingview.com/news/gelonghui:607947cd5e3f9:0/
+    domain: es.tradingview.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:18:47.721402+00:00'
+    stale_at: '2026-12-30T17:18:47.721402+00:00'
+    expire_at: '2027-02-28T17:18:47.721402+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-3ac3d2
+  filename: 2026-11-30_伯恩斯坦-中国半导体设备竞争格局-北方华创-中微-拓荆三条核心主线.md
+  source_type: web-search
+  added: '2026-11-30T17:18:47.761288+00:00'
+  processed: false
+  notes: query='北方华创 CCP 刻蚀 中微公司 竞争 份额 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 北方华创 CCP 刻蚀 中微公司 竞争 份额 2026
+    url: https://caifuhao.eastmoney.com/news/20260603213905537228320
+    domain: caifuhao.eastmoney.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:18:47.752346+00:00'
+    stale_at: '2026-12-30T17:18:47.752346+00:00'
+    expire_at: '2027-02-28T17:18:47.752346+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-8d10db
+  filename: 2026-11-30_投资逻辑重点看好中微公司-北方华创.md
+  source_type: web-search
+  added: '2026-11-30T17:18:47.791887+00:00'
+  processed: false
+  notes: query='北方华创 CCP 刻蚀 中微公司 竞争 份额 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 北方华创 CCP 刻蚀 中微公司 竞争 份额 2026
+    url: https://pdf.dfcfw.com/pdf/H3_AP202401021615913745_1.pdf
+    domain: pdf.dfcfw.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:18:47.782000+00:00'
+    stale_at: '2026-12-30T17:18:47.782000+00:00'
+    expire_at: '2027-02-28T17:18:47.782000+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-dc2471
+  filename: 2026-11-30_国产头部半导体设备厂领跑-记者实探中微公司六大新品.md
+  source_type: web-search
+  added: '2026-11-30T17:18:47.825583+00:00'
+  processed: false
+  notes: query='北方华创 CCP 刻蚀 中微公司 竞争 份额 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 北方华创 CCP 刻蚀 中微公司 竞争 份额 2026
+    url: https://www.cls.cn/detail/2137492
+    domain: cls.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:18:47.814187+00:00'
+    stale_at: '2026-12-30T17:18:47.814187+00:00'
+    expire_at: '2027-02-28T17:18:47.814187+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-13a528
+  filename: 2026-11-30_长江存储-长鑫存储采购超50亿美元-国产设备哪些环节已过半.md
+  source_type: web-search
+  added: '2026-11-30T17:18:47.863270+00:00'
+  processed: false
+  notes: query='长江存储 长鑫存储 2026 扩产 刻蚀设备 招标 中微' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 长江存储 长鑫存储 2026 扩产 刻蚀设备 招标 中微
+    url: https://view.inews.qq.com/a/20261104A08RN700?uid%5B0%5D=100061292662&uid%5B1%5D=100061292662
+    domain: view.inews.qq.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:18:47.852002+00:00'
+    stale_at: '2026-12-30T17:18:47.852002+00:00'
+    expire_at: '2027-02-28T17:18:47.852002+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-a13f7e
+  filename: 2026-11-30_长鑫长江存储扩产设备采购超200亿-国产设备商谁能分到最大蛋糕.md
+  source_type: web-search
+  added: '2026-11-30T17:18:47.898875+00:00'
+  processed: false
+  notes: query='长江存储 长鑫存储 2026 扩产 刻蚀设备 招标 中微' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 长江存储 长鑫存储 2026 扩产 刻蚀设备 招标 中微
+    url: https://finance.ifeng.com/c/8uOLEemgNkq
+    domain: finance.ifeng.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:18:47.887579+00:00'
+    stale_at: '2026-12-30T17:18:47.887579+00:00'
+    expire_at: '2027-02-28T17:18:47.887579+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-35851e
+  filename: 2026-11-30_三重需求叠加-国产半导体设备企业迎来-黄金大年.md
+  source_type: web-search
+  added: '2026-11-30T17:18:47.935793+00:00'
+  processed: false
+  notes: query='长江存储 长鑫存储 2026 扩产 刻蚀设备 招标 中微' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 长江存储 长鑫存储 2026 扩产 刻蚀设备 招标 中微
+    url: https://wap.lnrbxmt.com/news_details.html?id=556948
+    domain: wap.lnrbxmt.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:18:47.923791+00:00'
+    stale_at: '2026-12-30T17:18:47.923791+00:00'
+    expire_at: '2027-02-28T17:18:47.923791+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-e8efbe
+  filename: 2026-11-30_半导体设备etf易方达-159558-标的指数盘中拉升涨超6-长鑫存储二季度开启扩产招标.md
+  source_type: web-search
+  added: '2026-11-30T17:18:47.973038+00:00'
+  processed: false
+  notes: query='长江存储 长鑫存储 2026 扩产 刻蚀设备 招标 中微' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 长江存储 长鑫存储 2026 扩产 刻蚀设备 招标 中微
+    url: https://fund.stockstar.com/SS2026051500016787.shtml
+    domain: fund.stockstar.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:18:47.961053+00:00'
+    stale_at: '2026-12-30T17:18:47.961053+00:00'
+    expire_at: '2027-02-28T17:18:47.961053+00:00'
+    triggered_by: 00-prescan-baseline
+- id: mat-2af40a
+  filename: 2026-11-30_尹志尧减持中微公司约14万股.md
+  source_type: web-search
+  added: '2026-11-30T17:18:48.013584+00:00'
+  processed: false
+  notes: query='中微公司 减持 股东 尹志尧 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K6
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中微公司 减持 股东 尹志尧 2026
+    url: https://finance.sina.com.cn/roll/2026-09-14/doc-iniruxus9387959.shtml
+    domain: finance.sina.com.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:18:48.000772+00:00'
+    stale_at: '2026-12-30T17:18:48.000772+00:00'
+    expire_at: '2027-02-28T17:18:48.000772+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - mgmt-capital-alloc
+- id: mat-d79a20
+  filename: 2026-11-30_中微公司大股东及董事长尹志尧拟减持引发关注---维科号.md
+  source_type: web-search
+  added: '2026-11-30T17:18:48.051803+00:00'
+  processed: false
+  notes: query='中微公司 减持 股东 尹志尧 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K6
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中微公司 减持 股东 尹志尧 2026
+    url: https://mp.ofweek.com/finance/a456714370617
+    domain: mp.ofweek.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:18:48.039448+00:00'
+    stale_at: '2026-12-30T17:18:48.039448+00:00'
+    expire_at: '2027-02-28T17:18:48.039448+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - mgmt-capital-alloc
+- id: mat-4abacd
+  filename: 2026-11-30_中微公司7名高管拟减持计划落地-6人完成减持-82岁董事长套现5300万元.md
+  source_type: web-search
+  added: '2026-11-30T17:18:48.090228+00:00'
+  processed: false
+  notes: query='中微公司 减持 股东 尹志尧 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K6
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中微公司 减持 股东 尹志尧 2026
+    url: https://m.21jingji.com/article/20260913/herald/f9ca528b40c3ee41b479780244b1bd39.html
+    domain: m.21jingji.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:18:48.077265+00:00'
+    stale_at: '2026-12-30T17:18:48.077265+00:00'
+    expire_at: '2027-02-28T17:18:48.077265+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - mgmt-capital-alloc
+- id: mat-e63587
+  filename: 2026-11-30_中微公司公告-重要股东拟减持.md
+  source_type: web-search
+  added: '2026-11-30T17:18:48.130830+00:00'
+  processed: false
+  notes: query='中微公司 减持 股东 尹志尧 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K6
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中微公司 减持 股东 尹志尧 2026
+    url: https://finance.sina.com.cn/stock/s/2026-05-22/doc-inhyuwea8221893.shtml
+    domain: finance.sina.com.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:18:48.116732+00:00'
+    stale_at: '2026-12-30T17:18:48.116732+00:00'
+    expire_at: '2027-02-28T17:18:48.116732+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - mgmt-capital-alloc
+- id: mat-6cb9a7
+  filename: 2026-11-30_中微公司-7名董事及高管合计减持31万股减持计划实施完毕.md
+  source_type: web-search
+  added: '2026-11-30T17:18:48.170753+00:00'
+  processed: false
+  notes: query='中微公司 减持 股东 尹志尧 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K6
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中微公司 减持 股东 尹志尧 2026
+    url: https://www.sohu.com/a/1074938184_122014422
+    domain: sohu.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:18:48.157585+00:00'
+    stale_at: '2026-12-30T17:18:48.157585+00:00'
+    expire_at: '2027-02-28T17:18:48.157585+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - mgmt-capital-alloc
+- id: mat-d606cb
+  filename: 2026-11-30_中微公司-688012-peg估值---知了财报网-26家机构平均-2026e-27e-28e-净利.md
+  source_type: web-search
+  added: '2026-11-30T17:22:43.160821+00:00'
+  processed: false
+  notes: query='中微公司 一致预期 目标价 2026 2027 盈利预测'
+  mineru_state: not_needed
+  addresses:
+  - K6
+  - scope
+  confidence: 0.8
+  search_meta:
+    query: 中微公司 一致预期 目标价 2026 2027 盈利预测
+    url: https://www.zhiliaocaibao.com/gz_peg/688012_%E4%B8%AD%E5%BE%AE%E5%85%AC%E5%8F%B8_9
+    domain: zhiliaocaibao.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:22:43.145342+00:00'
+    stale_at: '2026-12-30T17:22:43.145342+00:00'
+    expire_at: '2027-02-28T17:22:43.145342+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - consensus
+  - valuation-percentile
+- id: mat-9a01de
+  filename: 2026-11-30_国金证券-中微公司-公司盈利大幅增加-平台化设备布局加速落地-260803.md
+  source_type: web-search
+  added: '2026-11-30T17:22:43.205211+00:00'
+  processed: false
+  notes: query='中微公司 一致预期 目标价 2026 2027 盈利预测'
+  mineru_state: not_needed
+  addresses:
+  - K6
+  - scope
+  confidence: 0.8
+  search_meta:
+    query: 中微公司 一致预期 目标价 2026 2027 盈利预测
+    url: https://www.sgpjbg.com.cn/baogao/1285634.html
+    domain: sgpjbg.com.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:22:43.190570+00:00'
+    stale_at: '2026-12-30T17:22:43.190570+00:00'
+    expire_at: '2027-02-28T17:22:43.190570+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - consensus
+- id: mat-e19b49
+  filename: 2026-11-30_伯恩斯坦-hbm短缺撬动dram扩产-中国半导体设备的订单兑现拐点-中微tp-660.md
+  source_type: web-search
+  added: '2026-11-30T17:22:43.248800+00:00'
+  processed: false
+  notes: query='中微公司 一致预期 目标价 2026 2027 盈利预测'
+  mineru_state: not_needed
+  addresses:
+  - K3
+  - K6
+  - scope
+  confidence: 0.8
+  search_meta:
+    query: 中微公司 一致预期 目标价 2026 2027 盈利预测
+    url: https://zhuanlan.zhihu.com/p/2109016006517703658
+    domain: zhuanlan.zhihu.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:22:43.234396+00:00'
+    stale_at: '2026-12-30T17:22:43.234396+00:00'
+    expire_at: '2027-02-28T17:22:43.234396+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - bull-bear
+  - consensus
+- id: mat-1edfe0
+  filename: 2026-11-30_中微公司研报雷达-一致目标价中位数425元-9家机构-近180天17家看好.md
+  source_type: web-search
+  added: '2026-11-30T17:22:43.292949+00:00'
+  processed: false
+  notes: query='中微公司 一致预期 目标价 2026 2027 盈利预测'
+  mineru_state: not_needed
+  addresses:
+  - K6
+  - scope
+  confidence: 0.8
+  search_meta:
+    query: 中微公司 一致预期 目标价 2026 2027 盈利预测
+    url: https://zc-baogao.com/report.html?id=29660
+    domain: zc-baogao.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:22:43.277914+00:00'
+    stale_at: '2026-12-30T17:22:43.277914+00:00'
+    expire_at: '2027-02-28T17:22:43.277914+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - consensus
+- id: mat-41369f
+  filename: 2026-11-30_最高269元-股-中微公司首月耗资逾3亿元实施回购-11-30-股价286-02-市值2739-62.md
+  source_type: web-search
+  added: '2026-11-30T17:22:43.341053+00:00'
+  processed: false
+  notes: query='中微公司 一致预期 目标价 2026 2027 盈利预测'
+  mineru_state: not_needed
+  addresses:
+  - K6
+  - scope
+  confidence: 0.8
+  search_meta:
+    query: 中微公司 一致预期 目标价 2026 2027 盈利预测
+    url: https://m.sohu.com/a/1108504002_115362
+    domain: m.sohu.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:22:43.324660+00:00'
+    stale_at: '2026-12-30T17:22:43.324660+00:00'
+    expire_at: '2027-02-28T17:22:43.324660+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - mgmt-capital-alloc
+- id: mat-e400af
+  filename: 2026-11-30_中微公司-2026-年前三季度归母净利润-41-34-亿元---it之家.md
+  source_type: web-search
+  added: '2026-11-30T17:22:43.392870+00:00'
+  processed: false
+  notes: query='中微公司 2026年三季报 营收 净利润 毛利率'
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - scope
+  confidence: 0.8
+  search_meta:
+    query: 中微公司 2026年三季报 营收 净利润 毛利率
+    url: https://www.ithome.com/1/020/162.htm
+    domain: ithome.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:22:43.376479+00:00'
+    stale_at: '2026-12-30T17:22:43.376479+00:00'
+    expire_at: '2027-02-28T17:22:43.376479+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - financial-arc
+- id: mat-572bc3
+  filename: 2026-11-30_中微公司前三季度归母净利润同比增长241-31--经济参考网.md
+  source_type: web-search
+  added: '2026-11-30T17:22:43.442020+00:00'
+  processed: false
+  notes: query='中微公司 2026年三季报 营收 净利润 毛利率'
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - scope
+  confidence: 0.8
+  search_meta:
+    query: 中微公司 2026年三季报 营收 净利润 毛利率
+    url: http://www.jjckb.cn/20261030/beffa7e76b554d08a000a29ef6071552/c.html
+    domain: jjckb.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:22:43.425233+00:00'
+    stale_at: '2026-12-30T17:22:43.425233+00:00'
+    expire_at: '2027-02-28T17:22:43.425233+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - financial-arc
+- id: mat-87bd06
+  filename: 2026-11-30_直击中微公司业绩会-大客户扩产需求旺盛-将持续提升设备交付能力---财联社.md
+  source_type: web-search
+  added: '2026-11-30T17:22:43.489494+00:00'
+  processed: false
+  notes: query='中微公司 2026年三季报 营收 净利润 毛利率'
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K4
+  - scope
+  confidence: 0.8
+  search_meta:
+    query: 中微公司 2026年三季报 营收 净利润 毛利率
+    url: https://www.cls.cn/detail/2535701
+    domain: cls.cn
+    domain_tier: whitelist
+    searched_at: '2026-11-30T17:22:43.470942+00:00'
+    stale_at: '2026-12-30T17:22:43.470942+00:00'
+    expire_at: '2027-02-28T17:22:43.470942+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - bull-bear
+- id: mat-43a126
+  filename: 2026-11-30_2026年中美贸易争端大事记---清华五道口cifer.md
+  source_type: web-search
+  added: '2026-11-30T17:22:43.544018+00:00'
+  processed: false
+  notes: query='中微公司 1260H 清单 诉讼 结果'
+  mineru_state: not_needed
+  addresses:
+  - K5
+  - scope
+  confidence: 0.8
+  search_meta:
+    query: 中微公司 1260H 清单 诉讼 结果
+    url: https://cifer.pbcsf.tsinghua.edu.cn/info/1136/3737.htm
+    domain: cifer.pbcsf.tsinghua.edu.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:22:43.526401+00:00'
+    stale_at: '2026-12-30T17:22:43.526401+00:00'
+    expire_at: '2027-02-28T17:22:43.526401+00:00'
+    triggered_by: 00-prescan-baseline
+  rings:
+  - bull-bear
+- id: mat-4fe7a2
+  filename: 2026-11-30_重要突破-中微公司全球首台高选择性刻蚀设备顺利付运---财富号.md
+  source_type: web-search
+  added: '2026-11-30T17:26:29.911059+00:00'
+  processed: false
+  notes: query='中微公司 刻蚀 薄膜 新品 放量 3D NAND DRAM' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中微公司 刻蚀 薄膜 新品 放量 3D NAND DRAM
+    url: https://caifuhao.eastmoney.com/news/20261022220804486315060
+    domain: caifuhao.eastmoney.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:26:29.894711+00:00'
+    stale_at: '2026-12-30T17:26:29.894711+00:00'
+    expire_at: '2027-02-28T17:26:29.894711+00:00'
+    triggered_by: 00-prescan
+- id: mat-fb4f31
+  filename: 2026-11-30_国产半导体设备业两笔并购-同日官宣.md
+  source_type: web-search
+  added: '2026-11-30T17:26:29.966611+00:00'
+  processed: false
+  notes: query='中微公司 定增 配套募资 大基金三期 临港 产能' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中微公司 定增 配套募资 大基金三期 临港 产能
+    url: https://www.sohu.com/a/1089958178_121123883
+    domain: sohu.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:26:29.948020+00:00'
+    stale_at: '2026-12-30T17:26:29.948020+00:00'
+    expire_at: '2027-02-28T17:26:29.948020+00:00'
+    triggered_by: 00-prescan
+- id: mat-b21bd7
+  filename: 2026-11-30_中微公司拟不超3500万元向青禾晶元增资加码先进封装键合设备赛道布局.md
+  source_type: web-search
+  added: '2026-11-30T17:26:30.018658+00:00'
+  processed: false
+  notes: query='中微公司 定增 配套募资 大基金三期 临港 产能' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - scope
+  confidence: 0.7
+  search_meta:
+    query: 中微公司 定增 配套募资 大基金三期 临港 产能
+    url: https://www.chinastarmarket.cn/detail/2503842
+    domain: chinastarmarket.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:26:30.000767+00:00'
+    stale_at: '2026-12-30T17:26:30.000767+00:00'
+    expire_at: '2027-02-28T17:26:30.000767+00:00'
+    triggered_by: 00-prescan
+- id: mat-d75fb9
+  filename: 2026-11-30_中微半导体设备-上海-股份有限公司-关于以集中竞价交易方式回购股份的回购报告书.md
+  source_type: web-search
+  added: '2026-11-30T17:26:39.129810+00:00'
+  processed: false
+  notes: query='中微公司 688012 公告 回购 股权激励 2026年11月'
+  mineru_state: not_needed
+  addresses:
+  - K6
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 中微公司 688012 公告 回购 股权激励 2026年11月
+    url: https://finance.sina.com.cn/jjxw/2026-11-06/doc-inixtxmk5591145.shtml
+    domain: finance.sina.com.cn
+    domain_tier: whitelist
+    searched_at: '2026-11-30T17:26:39.111250+00:00'
+    stale_at: '2026-12-30T17:26:39.111250+00:00'
+    expire_at: '2027-02-28T17:26:39.111250+00:00'
+    triggered_by: 00-prescan
+  rings:
+  - mgmt-capital-alloc
+- id: mat-d158d2
+  filename: 2026-11-30_中微公司-拟斥资4亿至5亿元回购公司股份-上海证券报.md
+  source_type: web-search
+  added: '2026-11-30T17:26:39.177738+00:00'
+  processed: false
+  notes: query='中微公司 688012 公告 回购 股权激励 2026年11月'
+  mineru_state: not_needed
+  addresses:
+  - K6
+  - scope
+  confidence: 0.9
+  search_meta:
+    query: 中微公司 688012 公告 回购 股权激励 2026年11月
+    url: https://www.cnstock.com/commonDetail/824729
+    domain: cnstock.com
+    domain_tier: whitelist
+    searched_at: '2026-11-30T17:26:39.159671+00:00'
+    stale_at: '2026-12-30T17:26:39.159671+00:00'
+    expire_at: '2027-02-28T17:26:39.159671+00:00'
+    triggered_by: 00-prescan
+  rings:
+  - mgmt-capital-alloc
+- id: mat-bb40d1
+  filename: 2025_688012_annual_2026-03-30_中微公司.PDF
+  source_type: annual-report
+  added: '2026-11-30T17:30:44.493775+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — 中微公司
+  mineru_state: not_needed
+  rings:
+  - biz-moat-unit-econ
+  - financial-arc
+  - mgmt-capital-alloc
+  addresses:
+  - K1
+  - K4
+  - K6
+- id: mat-1976bd
+  filename: 2026_688012_semi_2026-08-19_中微公司.PDF
+  source_type: quarterly-report
+  added: '2026-11-30T17:30:44.989042+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — 中微公司
+  mineru_state: not_needed
+  rings:
+  - biz-moat-unit-econ
+  - financial-arc
+  addresses:
+  - K1
+  - K4
+  - K6
+- id: mat-3e12ab
+  filename: 2026_688012_quarterly_2026-10-30_中微公司.PDF
+  source_type: quarterly-report
+  added: '2026-11-30T17:30:45.437632+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — 中微公司
+  mineru_state: not_needed
+  rings:
+  - financial-arc
+  addresses:
+  - K1
+  - K6
+- id: mat-fc5f8f
+  filename: 2026-11-13_688012_announce_kzz_2027年度“提质增效重回报”2.0行动方案.PDF
+  source_type: announcement
+  added: '2026-11-30T17:31:00.009169+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — 中微公司
+  mineru_state: not_needed
+  rings:
+  - financial-arc
+  - mgmt-capital-alloc
+  addresses:
+  - K6
+- id: mat-937b8b
+  filename: 2026-11-12_688012_announce_kzz_关于回购股份事项前十大股东和前十大无限售条件股东持股信息的公告.PDF
+  source_type: announcement
+  added: '2026-11-30T17:31:00.176537+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — 中微公司
+  mineru_state: not_needed
+  rings:
+  - financial-arc
+  - mgmt-capital-alloc
+  addresses:
+  - K6
+- id: mat-44ef02
+  filename: 2026-10-29_688012_announce_kzz_关于收到公司董事长提议回购公司股份的提示性公告.PDF
+  source_type: announcement
+  added: '2026-11-30T17:31:00.347017+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — 中微公司
+  mineru_state: not_needed
+  rings:
+  - financial-arc
+  - mgmt-capital-alloc
+  addresses:
+  - K6
+- id: mat-0ec3ff
+  filename: 2026-10-12_688012_announce_kzz_关于公司对外投资暨关联交易的公告.PDF
+  source_type: announcement
+  added: '2026-11-30T17:31:00.533946+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — 中微公司
+  mineru_state: not_needed
+  rings:
+  - financial-arc
+  - mgmt-capital-alloc
+  addresses:
+  - K4
+- id: mat-6d935a
+  filename: 2026-09-11_688012_announce_kzz_董事、高级管理人员减持股份结果公告.PDF
+  source_type: announcement
+  added: '2026-11-30T17:31:00.783890+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — 中微公司
+  mineru_state: not_needed
+  rings:
+  - financial-arc
+  - mgmt-capital-alloc
+  addresses:
+  - K6
+- id: mat-7f0489
+  filename: 2026-09-09_688012_announce_kzz_关于持股5%以上股东权益变动触及1%刻度暨减持股份结果公告.PDF
+  source_type: announcement
+  added: '2026-11-30T17:31:00.967608+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — 中微公司
+  mineru_state: not_needed
+  rings:
+  - financial-arc
+  - mgmt-capital-alloc
+  addresses:
+  - K6
+- id: mat-d2430b
+  filename: 2026-08-19_688012_announce_kzz_关于对外投资的公告.PDF
+  source_type: announcement
+  added: '2026-11-30T17:31:01.232036+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — 中微公司
+  mineru_state: not_needed
+  rings:
+  - financial-arc
+  - mgmt-capital-alloc
+  addresses:
+  - K4
+- id: mat-c2a897
+  filename: 2026-08-03_688012_announce_yjygjxz_2026年半年度业绩预告的自愿性披露公告.PDF
+  source_type: announcement
+  added: '2026-11-30T17:31:01.439571+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — 中微公司
+  mineru_state: not_needed
+  rings:
+  - financial-arc
+  addresses:
+  - K1
+  - K6
+- id: mat-cb19d5
+  filename: 2026-07-06_688012_announce_zf_关于发行股份及支付现金购买资产并募集配套资金之募集配套资金向特定对象发行股票的发.PDF
+  source_type: announcement
+  added: '2026-11-30T17:31:01.639411+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — 中微公司
+  mineru_state: not_needed
+  rings:
+  - financial-arc
+  - mgmt-capital-alloc
+  addresses:
+  - K6
+- id: mat-0485cc
+  filename: 2026-11-30_华泰证券-中微公司高端刻蚀设备公司平台化进展顺利-tp-401-96.md
+  source_type: web-search
+  added: '2026-11-30T17:35:35.249886+00:00'
+  processed: true
+  notes: query='深度研报 中微公司 2027E 2028E 扣非净利润 盈利预测 目标价'
+  mineru_state: not_needed
+  addresses:
+  - K4
+  - K6
+  confidence: 0.8
+  search_meta:
+    query: 深度研报 中微公司 2027E 2028E 扣非净利润 盈利预测 目标价
+    url: https://zx.upchina.com/report/details/7001351921
+    domain: zx.upchina.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:35:35.229799+00:00'
+    stale_at: '2026-12-30T17:35:35.229799+00:00'
+    expire_at: '2027-02-28T17:35:35.229799+00:00'
+    triggered_by: 00-deep-fetch
+  rings:
+  - consensus
+- id: mat-35c263
+  filename: 2026-11-30_qihan-独立研究-中微公司深度研究-刻蚀龙头的平台化-估值已提前兑现.md
+  source_type: web-search
+  added: '2026-11-30T17:35:35.311023+00:00'
+  processed: true
+  notes: query='深度研报 中微公司 2027E 2028E 扣非净利润 盈利预测 目标价'
+  mineru_state: not_needed
+  addresses:
+  - K2
+  - K4
+  - K6
+  confidence: 0.8
+  search_meta:
+    query: 深度研报 中微公司 2027E 2028E 扣非净利润 盈利预测 目标价
+    url: https://qihan.ai/docs/reports/688012-amec-deep-research_2026-10-09.pdf
+    domain: qihan.ai
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:35:35.290604+00:00'
+    stale_at: '2026-12-30T17:35:35.290604+00:00'
+    expire_at: '2027-02-28T17:35:35.290604+00:00'
+    triggered_by: 00-deep-fetch
+  rings:
+  - bull-bear
+  - consensus
+  - valuation-percentile
+- id: mat-104d17
+  filename: 2026-11-30_中金-中微公司业绩符合预期-新品研发与量产同步加速-tp-331.md
+  source_type: web-search
+  added: '2026-11-30T17:35:35.373549+00:00'
+  processed: true
+  notes: query='深度研报 中微公司 2027E 2028E 扣非净利润 盈利预测 目标价'
+  mineru_state: not_needed
+  addresses:
+  - K6
+  confidence: 0.8
+  search_meta:
+    query: 深度研报 中微公司 2027E 2028E 扣非净利润 盈利预测 目标价
+    url: https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/lastest/rptid/847447980139/index.phtml
+    domain: stock.finance.sina.com.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:35:35.352637+00:00'
+    stale_at: '2026-12-30T17:35:35.352637+00:00'
+    expire_at: '2027-02-28T17:35:35.352637+00:00'
+    triggered_by: 00-deep-fetch
+  rings:
+  - consensus
+- id: mat-7e00d4
+  filename: 2026-11-30_摩根大通-存储扩产与薄膜沉积设备放量驱动中微公司盈利加速-tp-360.md
+  source_type: web-search
+  added: '2026-11-30T17:35:35.437801+00:00'
+  processed: true
+  notes: query='深度研报 中微公司 2027E 2028E 扣非净利润 盈利预测 目标价'
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K6
+  confidence: 0.8
+  search_meta:
+    query: 深度研报 中微公司 2027E 2028E 扣非净利润 盈利预测 目标价
+    url: https://www.xueqiu.com/6449131893/418181062
+    domain: xueqiu.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:35:35.416086+00:00'
+    stale_at: '2026-12-30T17:35:35.416086+00:00'
+    expire_at: '2027-02-28T17:35:35.416086+00:00'
+    triggered_by: 00-deep-fetch
+  rings:
+  - bull-bear
+  - consensus
+- id: mat-f185fd
+  filename: 2026-11-30_花旗-中微公司-收入确认延迟并非问题-2026-中国峰会.md
+  source_type: web-search
+  added: '2026-11-30T17:35:35.576186+00:00'
+  processed: true
+  notes: query='深度研报 中微公司 2027E 2028E 扣非净利润 盈利预测 目标价'
+  mineru_state: not_needed
+  addresses:
+  - K1
+  - K4
+  - K6
+  confidence: 0.8
+  search_meta:
+    query: 深度研报 中微公司 2027E 2028E 扣非净利润 盈利预测 目标价
+    url: https://www.yanxiangreport.com/report/VFQ7VT8LEA53XMO5
+    domain: yanxiangreport.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:35:35.554119+00:00'
+    stale_at: '2026-12-30T17:35:35.554119+00:00'
+    expire_at: '2027-02-28T17:35:35.554119+00:00'
+    triggered_by: 00-deep-fetch
+  rings:
+  - bull-bear
+  - consensus
+- id: mat-df335d
+  filename: 2026-11-30_北方华创-兆易创新-长鑫科技-长江存储关联关系全图谱.md
+  source_type: web-search
+  added: '2026-11-30T17:35:35.645094+00:00'
+  processed: true
+  notes: query='北方华创 CCP 介质刻蚀 中标 长江存储 长鑫 份额 中微 竞争'
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.8
+  search_meta:
+    query: 北方华创 CCP 介质刻蚀 中标 长江存储 长鑫 份额 中微 竞争
+    url: https://stock.zvz.im/posts/2026-04-21-naura-gigadevice-cxmt-ymtc-relationship-deep-dive
+    domain: stock.zvz.im
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:35:35.623338+00:00'
+    stale_at: '2026-12-30T17:35:35.623338+00:00'
+    expire_at: '2027-02-28T17:35:35.623338+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-0e5061
+  filename: 2026-11-30_一天吃透一个行业184-长江存储概念股梳理.md
+  source_type: web-search
+  added: '2026-11-30T17:35:35.710935+00:00'
+  processed: true
+  notes: query='北方华创 CCP 介质刻蚀 中标 长江存储 长鑫 份额 中微 竞争'
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.8
+  search_meta:
+    query: 北方华创 CCP 介质刻蚀 中标 长江存储 长鑫 份额 中微 竞争
+    url: https://finance.sina.com.cn/wm/2026-05-20/doc-inhyneyz2058744.shtml
+    domain: finance.sina.com.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:35:35.688738+00:00'
+    stale_at: '2026-12-30T17:35:35.688738+00:00'
+    expire_at: '2027-02-28T17:35:35.688738+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-61b19b
+  filename: 2026-11-30_35-的临界点-中国半导体设备国产化到了哪一步.md
+  source_type: web-search
+  added: '2026-11-30T17:35:35.777744+00:00'
+  processed: true
+  notes: query='北方华创 CCP 介质刻蚀 中标 长江存储 长鑫 份额 中微 竞争'
+  mineru_state: not_needed
+  addresses:
+  - K2
+  confidence: 0.8
+  search_meta:
+    query: 北方华创 CCP 介质刻蚀 中标 长江存储 长鑫 份额 中微 竞争
+    url: https://weibo.com/ttarticle/x/m/geoshow/id/2309405343801299828775
+    domain: weibo.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:35:35.755337+00:00'
+    stale_at: '2026-12-30T17:35:35.755337+00:00'
+    expire_at: '2027-02-28T17:35:35.755337+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-b70da8
+  filename: 2026-11-30_中微公司-688012-历史市盈率---亿牛网.md
+  source_type: web-search
+  added: '2026-11-30T17:35:35.850703+00:00'
+  processed: true
+  notes: query='中微公司 历史市盈率 估值分位 2022年 半导体设备 下跌 回撤 复盘'
+  mineru_state: not_needed
+  addresses:
+  - K3
+  - K6
+  confidence: 0.8
+  search_meta:
+    query: 中微公司 历史市盈率 估值分位 2022年 半导体设备 下跌 回撤 复盘
+    url: https://eniu.com/gu/sh688012
+    domain: eniu.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:35:35.827843+00:00'
+    stale_at: '2026-12-30T17:35:35.827843+00:00'
+    expire_at: '2027-02-28T17:35:35.827843+00:00'
+    triggered_by: 00-deep-fetch
+  rings:
+  - historical-mirror
+  - valuation-percentile
+- id: mat-9b6245
+  filename: 2026-11-30_牛风说-中国半导体刻蚀设备龙头中微公司股价复盘.md
+  source_type: web-search
+  added: '2026-11-30T17:35:35.922461+00:00'
+  processed: true
+  notes: query='中微公司 历史市盈率 估值分位 2022年 半导体设备 下跌 回撤 复盘'
+  mineru_state: not_needed
+  addresses:
+  - K3
+  - K6
+  confidence: 0.8
+  search_meta:
+    query: 中微公司 历史市盈率 估值分位 2022年 半导体设备 下跌 回撤 复盘
+    url: https://xueqiu.com/4760835306/392437029
+    domain: xueqiu.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:35:35.898139+00:00'
+    stale_at: '2026-12-30T17:35:35.898139+00:00'
+    expire_at: '2027-02-28T17:35:35.898139+00:00'
+    triggered_by: 00-deep-fetch
+  rings:
+  - historical-mirror
+- id: mat-c879e1
+  filename: 2026-11-30_半导体设备去日化-刻蚀-清洗-cmp-零部件-国产名单.md
+  source_type: web-search
+  added: '2026-11-30T17:36:04.081962+00:00'
+  processed: true
+  notes: query='半导体设备 零部件 出口管制 射频电源 静电卡盘 中国刻蚀设备厂商 交期 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K5
+  confidence: 0.75
+  search_meta:
+    query: 半导体设备 零部件 出口管制 射频电源 静电卡盘 中国刻蚀设备厂商 交期 2026
+    url: https://caifuhao.eastmoney.com/news/20261028212303944881730
+    domain: caifuhao.eastmoney.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:36:04.057087+00:00'
+    stale_at: '2026-12-30T17:36:04.057087+00:00'
+    expire_at: '2027-02-28T17:36:04.057087+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-b14538
+  filename: 2026-11-30_半导体展调研实录-零部件迎来大航海时代.md
+  source_type: web-search
+  added: '2026-11-30T17:36:04.154092+00:00'
+  processed: true
+  notes: query='半导体设备 零部件 出口管制 射频电源 静电卡盘 中国刻蚀设备厂商 交期 2026' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K5
+  confidence: 0.7
+  search_meta:
+    query: 半导体设备 零部件 出口管制 射频电源 静电卡盘 中国刻蚀设备厂商 交期 2026
+    url: https://caifuhao.eastmoney.com/news/20261116153437159285160
+    domain: caifuhao.eastmoney.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:36:04.129406+00:00'
+    stale_at: '2026-12-30T17:36:04.129406+00:00'
+    expire_at: '2027-02-28T17:36:04.129406+00:00'
+    triggered_by: 00-deep-fetch
+- id: mat-869986
+  filename: 2023_688012_annual_2024-03-18_中微公司.PDF
+  source_type: annual-report
+  added: '2026-11-30T17:45:25.517674+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — 中微公司
+  mineru_state: not_needed
+  rings:
+  - biz-moat-unit-econ
+  - financial-arc
+  - mgmt-capital-alloc
+  addresses:
+  - K1
+  - K4
+- id: mat-f803ab
+  filename: 2024_688012_annual_2025-04-17_中微公司.PDF
+  source_type: annual-report
+  added: '2026-11-30T17:45:26.433370+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — 中微公司
+  mineru_state: not_needed
+  rings:
+  - biz-moat-unit-econ
+  - financial-arc
+  - mgmt-capital-alloc
+  addresses:
+  - K1
+  - K4
+- id: mat-160655
+  filename: 2026_688072_quarterly_2026-10-28_拓荆科技.PDF
+  source_type: quarterly-report
+  added: '2026-11-30T17:45:26.850642+00:00'
+  processed: true
+  notes: Auto-downloaded from cninfo — 拓荆科技
+  mineru_state: not_needed
+  rings:
+  - bull-bear
+  - financial-arc
+  addresses:
+  - K2
+  - K4
+- id: mat-e6fcab
+  filename: 2026-11-30_lrcx-10-k-filings-complete-history-analystlens.md
+  source_type: web-search
+  added: '2026-11-30T17:47:11.629348+00:00'
+  processed: true
+  notes: query='Lam Research fiscal 2009 revenue decline memory capex collapse 2001
+    downturn'
+  mineru_state: not_needed
+  addresses:
+  - K3
+  - K6
+  rings:
+  - historical-mirror
+  confidence: 0.8
+  search_meta:
+    query: Lam Research fiscal 2009 revenue decline memory capex collapse 2001 downturn
+    url: https://www.analystlens.com/stocks/lrcx/10k
+    domain: analystlens.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:47:11.603855+00:00'
+    stale_at: '2026-12-30T17:47:11.603855+00:00'
+    expire_at: '2027-02-28T17:47:11.603855+00:00'
+    triggered_by: 01-deep-fetch
+- id: mat-9c6672
+  filename: 2026-11-30_reuters-lam-research-cuts-q2-revenue-view-dec-2008.md
+  source_type: web-search
+  added: '2026-11-30T17:47:11.706402+00:00'
+  processed: true
+  notes: query='Lam Research fiscal 2009 revenue decline memory capex collapse 2001
+    downturn'
+  mineru_state: not_needed
+  addresses:
+  - K3
+  - K6
+  rings:
+  - historical-mirror
+  confidence: 0.8
+  search_meta:
+    query: Lam Research fiscal 2009 revenue decline memory capex collapse 2001 downturn
+    url: https://www.reuters.com/article/business/media-telecom/lam-research-cuts-q2-revenue-view-idUSBNG376887
+    domain: reuters.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:47:11.680647+00:00'
+    stale_at: '2026-12-30T17:47:11.680647+00:00'
+    expire_at: '2027-02-28T17:47:11.680647+00:00'
+    triggered_by: 01-deep-fetch
+- id: mat-57217e
+  filename: 2026-11-30_lam-research-deep-dive-synthosresearch.md
+  source_type: web-search
+  added: '2026-11-30T17:47:11.786008+00:00'
+  processed: true
+  notes: query='Lam Research fiscal 2009 revenue decline memory capex collapse 2001
+    downturn'
+  mineru_state: not_needed
+  addresses:
+  - K3
+  - K6
+  rings:
+  - historical-mirror
+  confidence: 0.8
+  search_meta:
+    query: Lam Research fiscal 2009 revenue decline memory capex collapse 2001 downturn
+    url: https://www.synthosresearch.com/deep-dive-lrcx
+    domain: synthosresearch.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:47:11.759235+00:00'
+    stale_at: '2026-12-30T17:47:11.759235+00:00'
+    expire_at: '2027-02-28T17:47:11.759235+00:00'
+    triggered_by: 01-deep-fetch
+- id: mat-5c49a9
+  filename: 2026-11-30_中国芯片的七块拼图---36氪.md
+  source_type: web-search
+  added: '2026-11-30T17:47:11.871833+00:00'
+  processed: true
+  notes: query='长鑫存储 长江存储 2027年 扩产 新厂 设备招标 期次 进度'
+  mineru_state: not_needed
+  addresses:
+  - K3
+  confidence: 0.8
+  search_meta:
+    query: 长鑫存储 长江存储 2027年 扩产 新厂 设备招标 期次 进度
+    url: https://m.36kr.com/p/4052653540709250
+    domain: m.36kr.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:47:11.844563+00:00'
+    stale_at: '2026-12-30T17:47:11.844563+00:00'
+    expire_at: '2027-02-28T17:47:11.844563+00:00'
+    triggered_by: 01-deep-fetch
+- id: mat-21c717
+  filename: 2026-11-30_半导体设备-零部件交期拉长至一年-国产替代从备份转为主供.md
+  source_type: web-search
+  added: '2026-11-30T17:47:11.951082+00:00'
+  processed: true
+  notes: query='长鑫存储 长江存储 2027年 扩产 新厂 设备招标 期次 进度'
+  mineru_state: not_needed
+  addresses:
+  - K3
+  confidence: 0.8
+  search_meta:
+    query: 长鑫存储 长江存储 2027年 扩产 新厂 设备招标 期次 进度
+    url: https://caifuhao.eastmoney.com/news/20261003133429213546070
+    domain: caifuhao.eastmoney.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:47:11.924554+00:00'
+    stale_at: '2026-12-30T17:47:11.924554+00:00'
+    expire_at: '2027-02-28T17:47:11.924554+00:00'
+    triggered_by: 01-deep-fetch
+- id: mat-69a8f2
+  filename: 2026-11-30_三巨头集体停产ddr4-长鑫剑指4f-架构.md
+  source_type: web-search
+  added: '2026-11-30T17:47:12.030226+00:00'
+  processed: true
+  notes: query='长鑫存储 长江存储 2027年 扩产 新厂 设备招标 期次 进度'
+  mineru_state: not_needed
+  addresses:
+  - K3
+  confidence: 0.8
+  search_meta:
+    query: 长鑫存储 长江存储 2027年 扩产 新厂 设备招标 期次 进度
+    url: https://zhuanlan.zhihu.com/p/2095540310239663492
+    domain: zhuanlan.zhihu.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:47:12.003212+00:00'
+    stale_at: '2026-12-30T17:47:12.003212+00:00'
+    expire_at: '2027-02-28T17:47:12.003212+00:00'
+    triggered_by: 01-deep-fetch
+- id: mat-a41a7f
+  filename: 2026-11-30_重磅-板块集体拉升-网易.md
+  source_type: web-search
+  added: '2026-11-30T17:47:12.111823+00:00'
+  processed: true
+  notes: query='长鑫存储 长江存储 2027年 扩产 新厂 设备招标 期次 进度'
+  mineru_state: not_needed
+  addresses:
+  - K3
+  confidence: 0.8
+  search_meta:
+    query: 长鑫存储 长江存储 2027年 扩产 新厂 设备招标 期次 进度
+    url: https://c.m.163.com/news/a/LCO7511O05198ETO.html
+    domain: c.m.163.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-11-30T17:47:12.084508+00:00'
+    stale_at: '2026-12-30T17:47:12.084508+00:00'
+    expire_at: '2027-02-28T17:47:12.084508+00:00'
+    triggered_by: 01-deep-fetch
+- id: mat-2a6ff5
+  filename: 2026-12-01_introducing-cchp-actively-managed-exposure-to-chin.md
+  source_type: web-search
+  added: '2026-12-01T13:36:02.077926+00:00'
+  processed: true
+  notes: query='SEMI forecast China mainland semiconductor equipment spending 2027
+    2028' | 待用户确认
+  mineru_state: not_needed
+  addresses:
+  - K3
+  confidence: 0.75
+  search_meta:
+    query: SEMI forecast China mainland semiconductor equipment spending 2027 2028
+    url: https://www.globalxetfs.com/articles/product-research/introducing-cchp-actively-managed-exposure-to-chinas-semiconductor-supply-chain
+    domain: globalxetfs.com
+    domain_tier: llm-judged-official
+    searched_at: '2026-12-01T13:36:02.049197+00:00'
+    stale_at: '2026-12-31T13:36:02.049197+00:00'
+    expire_at: '2027-03-01T13:36:02.049197+00:00'
+    triggered_by: 05-critic
+- id: mat-e67e3c
+  filename: 2026-12-01_神州股份科创板ipo过会-拟募资21-83亿元-中微公司为股东兼大客户.md
+  source_type: web-search
+  added: '2026-12-01T13:36:02.217370+00:00'
+  processed: true
+  notes: query='神州股份 射频电源 中微公司 国产化 科创板 过会'
+  mineru_state: not_needed
+  addresses:
+  - K5
+  confidence: 0.85
+  search_meta:
+    query: 神州股份 射频电源 中微公司 国产化 科创板 过会
+    url: https://www.cls.cn/detail/2535765
+    domain: cls.cn
+    domain_tier: llm-judged-official
+    searched_at: '2026-12-01T13:36:02.187992+00:00'
+    stale_at: '2026-12-31T13:36:02.187992+00:00'
+    expire_at: '2027-03-01T13:36:02.187992+00:00'
+    triggered_by: 05-critic

@@ -64,8 +64,8 @@ outputs_state:
     last_error: null
     critic_passed: true
   c_investment_case:
-    version: 3
-    last_updated: '2026-11-09T15:57:56.200031+00:00'
+    version: 4
+    last_updated: '2026-12-17T13:06:42.724213+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
@@ -159,8 +159,8 @@ outputs_state:
     - mat-fd317b
     last_error: null
   07_decision_kit:
-    version: 3
-    last_updated: '2026-11-09T15:57:56.233797+00:00'
+    version: 4
+    last_updated: '2026-12-17T13:06:42.740213+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
@@ -254,16 +254,19 @@ outputs_state:
     - mat-fd317b
     last_error: null
   08_living_feed:
-    version: 5
-    last_updated: '2026-11-09T15:57:56.391376+00:00'
+    version: 6
+    last_updated: '2026-12-17T13:06:42.755846+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids: null
     last_error: null
 parent_materials: []
 next_actions:
-- 说「prism 推进 us-moderna-mrna」回到 02-gather-materials，先跑 web-search prescan
-- critic 评审：第3轮:方向稳健(押做多反方按其全部输入仍得内在-50%);修正内在EV重复计概率、交易概率对齐逐瘤种、条件价值随黑色素瘤同步;单线承重=各瘤种成功条件价值仅训练知识估算→P0深挖
+- v4 已写(2026-12-17):case v4 / 07_decision_kit v4 / thesis_v4 / decomposition_v4 /
+  living_feed v6 / macro_stamp v5
+- 待跑 05-critic 第4轮(专查去锚定四件套与膀胱中期'无HR只给中档'是否过宽/过窄)
+- '关键观察: 12/31前BLA提交公告; 1/11 JPM; 2027-02 Q4财报与2027正式指引'
+- 'P0 深挖: 各瘤种成功条件价值(翻转点显示它直接决定收盘价强/弱)'
 user_todos:
 - task: INTerpath-001 P3 完整数据/ESMO 2026 摘要（RFS+DMFS 的 HR/CI/亚组/安全性）
   priority: P0
@@ -569,8 +572,8 @@ critic:
   thesis_version: 3
   next_stage: 02-gather-materials
 decomposition:
-  current_version: 3
-  last_updated: '2026-11-09T15:57:56.283532+00:00'
+  current_version: 4
+  last_updated: '2026-12-17T13:06:42.830683+00:00'
   history:
   - version: 0
     stage_set_at: 00-research-pending
@@ -596,9 +599,16 @@ decomposition:
     convergence_status: capped
     changelog: 原K1结项(凭mat-a55c21/6f12e3/805556)转监管上市;命门1概率NSCLC+5pt、RCC/膀胱+5pt(凭mat-6f12e3,mat-466056为上限约束);条件价值随黑色素瘤同步NSCLC
       $150→170亿、中间瘤种$50→55亿(第3轮反方一致性);呼吸道证据转好(mat-780e03);条件价值子问题三轮未解→capped踢07;无震荡
+  - version: 4
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-12-17T13:06:42.830701+00:00'
+    summary: '命门1 跨癌种成功面: 膀胱35%→55%(中期口头阳性,无HR,中档)、RCC→40%、NSCLC→58%、其它→22%、平台$35→37;命门2
+      实得经济不变;新增成本框架观察项(Analyst Day 2027现金成本~$40亿);呼吸道再转好(CHMP)'
+    convergence_status: capped
+    changelog: 膀胱中期按中档上调(凭mat-b95f14/c5d7b3);呼吸道CHMP上调(凭mat-db775b/c2e9a8);平台mRNA-2808(凭mat-255961);新增cost_framework_2027;无震荡
 thesis:
-  current_version: 3
-  last_updated: '2026-11-09T15:57:56.250337+00:00'
+  current_version: 4
+  last_updated: '2026-12-17T13:06:42.771968+00:00'
   history:
   - version: 0
     stage_set_at: 01-roadmap-pending
@@ -619,6 +629,12 @@ thesis:
     set_at: '2026-11-09T15:57:56.250344+00:00'
     summary: 卖出/减持(3/10)不做空:SOTP $29/$85/$164、右尾$223,现价$254.19高于右尾14%;隐含跨癌种期权$864亿≈INT峰值年销$270-380亿;内在E
       -67%(Base vs 现价),交易E -5%~+8%;剩余仓位减到底仓押读出右尾
+  - version: 4
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-12-17T13:06:42.771975+00:00'
+    summary: 卖出/减持(3/10)不做空:v4吸收膀胱中期(INTerpath-005 P2达到扩展标准,无HR)+CHMP mFLUSIVA+Analyst
+      Day成本框架;SOTP $28/$90/$166、右尾$225;收盘$220.83≈全成+条件价值×2$224(刀尖),盘前~$309在强制减仓区(高于右尾37%);隐含跨癌种期权$729亿(收盘)/$1,086亿(盘前);内在E
+      -59%(收盘)/-71%(盘前),交易E +32%(收盘)/-6%(盘前);收盘附近不主动减,>$225逢强减到剩底仓押RCC/NSCLC读出
 stage_history:
 - stage: 01-roadmap-pending
   entered_at: '2026-08-25T15:32:45.858738+00:00'

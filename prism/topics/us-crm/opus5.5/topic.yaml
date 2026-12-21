@@ -3,7 +3,7 @@ display_name: Salesforce (CRM, NYSE)
 type: company
 created: '2026-09-23T13:30:00.358617+00:00'
 status: active
-stage: 05-critic-review
+stage: done
 canonical: true
 parent_topic: null
 monitoring_tier: dormant
@@ -78,8 +78,8 @@ outputs_state:
     last_error: null
     critic_passed: true
   c_investment_case:
-    version: 2
-    last_updated: '2026-11-24T15:01:45.646001+00:00'
+    version: 3
+    last_updated: '2026-12-03T13:02:51.620117+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
@@ -124,6 +124,7 @@ outputs_state:
     - mat-bf7804
     - mat-c7fbd8
     - mat-c858db
+    - mat-c8fbac
     - mat-ca2be7
     - mat-d4d38a
     - mat-d50570
@@ -140,8 +141,8 @@ outputs_state:
     - mat-fbd264
     last_error: null
   07_decision_kit:
-    version: 2
-    last_updated: '2026-11-24T15:01:45.666215+00:00'
+    version: 3
+    last_updated: '2026-12-03T13:02:51.635961+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
@@ -186,6 +187,7 @@ outputs_state:
     - mat-bf7804
     - mat-c7fbd8
     - mat-c858db
+    - mat-c8fbac
     - mat-ca2be7
     - mat-d4d38a
     - mat-d50570
@@ -201,12 +203,28 @@ outputs_state:
     - mat-f9f92e
     - mat-fbd264
     last_error: null
+  08_living_feed:
+    version: 1
+    last_updated: '2026-12-03T11:40:25.487436+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids: null
+    last_error: null
+  05-critic-review:
+    version: 3
+    last_updated: '2026-12-03T13:02:51.651689+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids: null
+    last_error: null
 parent_materials: []
 next_actions:
-- 2026-12-02 盘后 Q3 FY27：有机≥8%且ARR口径未扩→加到3%；7-8%黄灯不加；<7%或ARR口径再扩→清仓（capital_discipline已触发，第二项kill即清仓）
-- Q3 同时核实：ASR最终结算均价/股数、Fin并表口径、毛利率同比、Braze/Cresta对FY28的说法 → 据此更新 case v3
-- 说「评审 us-crm」走正式 05 对抗式重审（v2 已过独立 chain-critic：pass-with-fixes）
-- 2027-02 FY28指引过 fy28_guide_weak 闸→加到满仓4%；持续盯 capital_discipline_2（至2027-10：>$3B并购/净杠杆>2.5x/S&P再降级→清仓）
+- 12-03 开盘清仓 1.5%（规则执行；不挂等反弹限价单）
+- Q3 10-Q（12月上旬）：核 MD&A 是否含同口径 Agentforce ARR（若含→撤销 arr_scope_expand）；核并购贡献收入→定有机是
+  7.5% 还是 8.1%
+- Q3 10-Q：核 FY28 FCF 桥算所需一手项（利息费用、现金余额、Braze/Cresta 对价口径）
+- 2027-02 末 Q4/FY28 指引：重新入场第一道门（有机≥7.5%、FY28 有机≥8%/FCF≥+10%/OM≥34%、披露恢复）
+- 2027-05 末 Q1 FY28：仍不恢复披露 → 移出观察名单
 user_todos:
 - task: 下载 Salesforce FY26 10-K（截至2026-01-31）
   priority: P0
@@ -563,10 +581,37 @@ suggested_drilldowns:
   priority: P1
   status: open
   suggested_at: '2026-09-24T14:00:26.190141+00:00'
+- question: FY28 FCF 一手计算：Braze+Cresta 交割后现金占用/机会成本/整合稀释的完整桥
+  rationale: critic H3 强攻击：Q3 FCF 已 −33%（$25B ASR 利息），Braze $5.66B + Cresta 约 $2.7B
+    现金支出在 FY28 Q1 交割，年化机会成本约 $370M（按 4.4% 短端收益）+ 整合期稀释，FY28 FCF ≥+10% 的重新入场门槛大概率触不到
+  source: critic_weak_k
+  related:
+  - K1
+  - H7
+  priority: P0
+  status: open
+  suggested_at: '2026-12-03T11:40:54.444584+00:00'
+- question: 各情景退出 P/E 的独立催化剂：Base 17x 需要什么条件（ARR 恢复披露+有机稳定≥9%+10Y 回落？），Severe 10x
+    什么情形停留
+  rationale: critic H1 强攻击：Base $308 对应 FY29E EPS 约 $18，隐含退出倍数约 17x，须较当前 11x 扩张超 50%，但
+    case 未列催化剂——$258 是倒推目标而非正推
+  source: critic_weak_k
+  related:
+  - K4
+  priority: P0
+  status: open
+  suggested_at: '2026-12-03T11:40:54.444584+00:00'
 monitoring:
   enabled: false
   cadence: daily
-critic: null
+critic:
+  verdict: request-rewrite
+  summary: 两处承重缺口：①FY28 FCF 未一手算 Braze+Cresta 经济负担（约$370-520M/年）；②各情景退出 P/E 隐含约17x
+    无独立催化剂。重写范围：c_investment_case §2.6+§4.2+§5.3 FCF 注 + 07_decision_kit honest_gaps。不升
+    thesis_v4。
+  at: '2026-12-03T11:40:35.146615+00:00'
+  thesis_version: 3
+  next_stage: 04-synthesizing
 decomposition:
   current_version: 1
   last_updated: '2026-09-24T14:00:26.183662+00:00'
@@ -585,8 +630,8 @@ decomposition:
       FY28 EPS锚17.5→16.0；加primer目标13有机/并购/汇率拆分(凭mat-be8deb/mat-129398)；未砍；第二收料1轮；对照全历史无震荡；待05
       critic定收敛
 thesis:
-  current_version: 2
-  last_updated: '2026-11-24T15:01:45.682715+00:00'
+  current_version: 3
+  last_updated: '2026-12-03T03:29:04.210556+00:00'
   history:
   - version: 0
     stage_set_at: 01-roadmap-pending
@@ -602,6 +647,10 @@ thesis:
     stage_set_at: 05-critic-review
     set_at: '2026-11-24T15:01:45.682720+00:00'
     summary: 可建仓(标准档)6/10：锚$185.46，24个月EV约+43%(年化约20%，约一半来自倍数回归)；capital_discipline已触发→满仓4%、再触发任一kill即清仓；事件分批1.5%→3%(Q3有机≥8%)→4%(FY28指引过闸)
+  - version: 3
+    stage_set_at: 05-critic-review
+    set_at: '2026-12-03T03:29:04.210687+00:00'
+    summary: 清仓/观察 3/10(规则态)：Q3有机约7.9%再加速，但Agentforce ARR停披露→arr_scope_expand触发，叠加capital_discipline按预设清仓；模型账24个月$258、盘后$172年化约23%不豁免；2027-02恢复披露+FY28过闸再议
 stage_history:
 - stage: 01-roadmap-pending
   entered_at: '2026-09-23T13:40:40.561659+00:00'
@@ -639,6 +688,14 @@ stage_history:
     empty_pending_decision: 0
 - stage: 05-critic-review
   entered_at: '2026-09-24T14:00:39.266313+00:00'
+  exited_at: '2026-12-03T13:02:36.170152+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: done
+  entered_at: '2026-12-03T13:02:36.170152+00:00'
   exited_at: null
   gap_snapshot:
     uncovered_ks: []

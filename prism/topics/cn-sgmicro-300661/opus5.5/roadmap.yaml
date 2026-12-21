@@ -1,0 +1,110 @@
+slug: cn-sgmicro-300661
+created: '2026-12-01'
+primer_scope: 模拟IC商业模式(多料号/长生命周期/工艺不敏感)、信号链vs电源两条线、模拟周期机理(渠道库存/交期/双重下单)、国产替代分层(消费→工业→车规→AI服务器电源)、Fabless+BCD代工、A+H结构、反倾销流程
+learning_track:
+  l3_debates:
+  - question: 本轮毛利率 51.8% 的扩张是海外削供/涨价带来的临时溢价，还是工业车规料号结构上移带来的可持续定价权？
+    source_hint: 年报分产品毛利率 + IR 纪要 + ADI/TI 涨价函时间线
+  - question: 2026 年 +54% 营收里渠道补库/双重下单占多少？存货与周转天数是否同步膨胀？
+    source_hint: 三季报存货/合同负债 + TI 渠道库存口径 + 富昌交期
+  - question: 市场共识 2027E 净利 ~15.5 亿（+55%）是否线性外推了涨价周期？卖方模型的毛利率/增速假设是什么？
+    source_hint: 卖方深度(2026-11-02 报告) + 同花顺/东财一致预期家数与修正轨迹
+  - question: 高溢价并购（申矽凌 >300%、麦歌恩商誉 5 亿）与出售钰泰股权，反映的资本配置是在买增长还是在补料号短板？H 股破发与南向净减持是否在为治理打折？
+    source_hint: 并购公告 + H 股招股书风险因素 + 南向持股数据
+  - question: 反倾销若征税，TI/ADI 在华份额让出多少给国产？还是被欧日厂商（Infineon/ST/Renesas）吃掉？
+    source_hint: 商务部公告 + 历史反倾销（如光纤/卤化丁基橡胶）份额迁移复盘
+  l4_hunting:
+  - question: 2026Q4/2027Q1 单季毛利率会跌破 49.5% 还是升破 53%？
+    addresses: [K1]
+    search_keywords: [圣邦股份 毛利率, 模拟芯片 涨价 国产, 圣邦 价格战]
+    source_hint: 季报 + IR 纪要 + 同行毛利率
+  - question: 2027Q1 营收同比增速会低于 20%（周期见顶）还是维持 35%+？
+    addresses: [K2]
+    search_keywords: [模拟芯片 交期 2027, TI 指引 2027, 圣邦 订单 景气]
+    source_hint: TI/ADI 季度指引 + 渠道交期
+  - question: 商务部对美模拟芯片反倾销终裁时间与税率？
+    addresses: [K3]
+    search_keywords: [模拟芯片 反倾销 裁定, 商务部 模拟芯片 延期]
+    source_hint: mofcom 贸易救济局
+  - question: 2027E 一致预期会上修至 ≥16 亿还是下修至 <13 亿？当前卖方目标价分布？
+    addresses: [K4]
+    search_keywords: [圣邦股份 目标价, 圣邦 盈利预测 上调, 圣邦股份 研报 评级]
+    source_hint: 卖方报告 + F10 盈利预测
+  - question: 未来 12 个月新增并购商誉是否 >10 亿 / 重要股东是否减持？
+    addresses: [K5]
+    search_keywords: [圣邦股份 收购, 圣邦股份 减持, 圣邦 商誉]
+    source_hint: cninfo 公告
+material_priority:
+  tier1:
+  - title: 圣邦股份 2025 年年度报告
+    type: annual-report
+    ticker: SZSE_300661
+    source: cninfo
+    why: 业务拆分/毛利率/存货减值/商誉/激励（已收 00）
+    addresses: [K1, K2, K5]
+  - title: 圣邦股份 2026 年三季报 + 半年报
+    type: quarterly-report
+    ticker: SZSE_300661
+    source: cninfo
+    why: 当前利润率与存货趋势（已收 00）
+    addresses: [K1, K2]
+  - title: 圣邦 H 股招股书（2026-06）
+    type: prospectus
+    ticker: HKEX_03661
+    source: hkexnews
+    why: 下游应用拆分/客户集中度/毛利率口径/风险因素
+    addresses: [K1, K2, K5]
+  - title: 卖方一致预期与深度报告（2026-28E）
+    type: sell-side-note
+    source: pdf.dfcfw / 同花顺 F10
+    why: consensus 锚（A 合同 hard）
+    addresses: [K4]
+  tier2:
+  - title: 圣邦 2021-2024 年报（多年财务弧线 + 2021→2023 镜鉴）
+    type: annual-report
+    ticker: SZSE_300661
+    source: cninfo fetch_many
+    why: historical-mirror（A 合同 hard）+ financial-arc
+    addresses: [K2, K4]
+  - title: 圣邦 H 股 2026 中期报告
+    type: semi-annual-report
+    ticker: HKEX_03661
+    source: hkexnews
+    why: IFRS 口径分部/下游披露，可能比 A 股半年报更细
+    addresses: [K1, K2]
+  - title: ADI/TI 涨价函与交期、TI 2026Q3 业绩会
+    type: industry-research
+    source: 财经媒体/IR
+    why: 周期位置
+    addresses: [K1, K2]
+  - title: 国内模拟 peer 与 TI/ADI/MPS 估值对比 + 圣邦历史 PE 区间
+    type: data
+    source: market_data / eniu / 理杏仁
+    why: valuation-percentile
+    addresses: [K4]
+  tier3:
+  - title: 反倾销调查进展与历史案例税率
+    type: policy
+    source: mofcom
+    why: K3 催化
+    addresses: [K3]
+  - title: 思瑞浦 2022-2024 毛利率崩塌复盘
+    type: industry-research
+    source: 财经媒体/卖方
+    why: 价格战镜鉴
+    addresses: [K1]
+key_risks_to_monitor:
+- 海外厂商恢复供应/降价导致国产一供回落
+- 渠道补库结束后的 2027H2 去库
+- 高溢价并购商誉减值
+- H 股解禁与南向减持
+analogies_to_study:
+- name: 圣邦自身 2021-2023（模拟景气顶→消费去库，股价回撤 50%+）
+  logic: 同一公司、同一周期机理，最直接的 EPS×PE 双杀镜鉴
+  limit: 当年消费占比高，本轮泛工业 70%
+- name: 思瑞浦 2022-2024（通信/工业料号单一客户依赖→毛利率与净利崩塌）
+  logic: 国产模拟价格战与客户集中的下行剧本
+  limit: 思瑞浦客户集中度远高于圣邦
+- name: TI/ADI 2022-2024 去库周期
+  logic: 全球模拟周期从缺货涨价到去库降价的时间尺度（约 6-8 个季度）
+  limit: 海外龙头有自有产能与长约，国产 fabless 弹性更大

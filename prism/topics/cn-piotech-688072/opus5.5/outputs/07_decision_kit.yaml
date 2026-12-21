@@ -1,0 +1,153 @@
+slug: cn-piotech-688072
+variant: opus5.5
+topic_type: company
+display_name: 拓荆科技
+ticker: SSE_688072
+generated: "2026-12-02T02:30:00+08:00"
+data_freshness: 2026-Q3
+data_freshness_basis: mat-17a280（2026 三季报）+ mat-50cf3a（重组报告书 2026-11-20）+ 2026-12-01 收盘行情
+
+buy_box:
+  strong_buy_max: 335
+  accumulate_min: 335
+  accumulate_max: 410
+  hold_min: 410
+  hold_max: 480
+  current_price: 587.4
+  price_as_of: "2026-12-01"
+  current_zone: above_hold
+
+position_framework:
+  position_tier: 试探
+  sizing_rationale: 现价EV 445（25/55/20，v2按05 critic因中国两存capex与全球价格脱钩下调Bear；2028E核心净利×TTM倍数，摊薄3.006亿股+非经营17元）较现价-24%、年化-13%，远低于4%门槛；新签订单不披露、存储集中度>70%，信息不完备只给试探档。≤410且K1-bear/K3未触发才建仓；K1-bear或K3主信号触发则改用35/50/15（EV≈400），框下移到≤370。上修路径（K1-bull+两存2027capex≥2026+卖方2027E扣非≥25亿）全亮→Base营收165亿、EV≈508、框≤470
+  initial_max_pct: null
+  full_max_pct: 5
+  add_ladder_prices: [335, 370, 410]
+  max_cluster_pct: 15
+
+valuation_models:
+  - name: scenario_core_pe_2028_ttm
+    label: 情景×2028E核心净利(报表扣非)×2028年末TTM PE（35/45/55x）+非经营17元
+    bull_fair_value: [790, 860]
+    base_fair_value: [405, 455]
+    bear_fair_value: [160, 195]
+  - name: peer_forward_pe_2027
+    label: 同业前瞻PE（2027E扣非加回股份支付约27.5亿×30/39/50x，锚北方华创2027E归母105.8亿≈39x，同花顺2026-11-30）
+    bull_fair_value: [474, 533]
+    base_fair_value: [355, 395]
+    bear_fair_value: [247, 291]
+  - name: ev_sales_cross_section
+    label: EV/S横截面（2027E营收×8/12.5/15.5x前瞻，锚尚积评估2026-06-30可比TTM EV/S 10.9/15.5/17.7×0.7）
+    bull_fair_value: [690, 740]
+    base_fair_value: [495, 540]
+    bear_fair_value: [295, 335]
+
+kill_criteria:
+  - id: k1_bear_contract_liab
+    description: 2026年报或2027Q1合同负债<43.6亿（2026H1 51.31亿-15%）且存货/合同负债>2.2x（Q3为2.08x）→Bear 25%→35%（35/50/15，EV≈400），买入框改为≤370，暂停加仓；Base下Q4集中验收同时消耗合同负债与发出商品、付款条款变化只降合同负债不堆存货，比值都不升，故以比值区分情景
+    status: pending
+    check_at: "2027-04"
+  - id: k1_bull_core_and_cl
+    description: 2026年报扣非（报表口径，已扣股份支付）≥16亿（Bear下Q4持平约14.9亿达不到）且2027Q1合同负债≥50亿→20/55/25（EV≈477），买入框放宽到≤440；仍低于现价，不追；并检查上修路径三条件
+    status: pending
+    check_at: "2027-04"
+  - id: k2_gross_margin_below_38
+    description: 2026Q4-2027Q2任一季度毛利率<38%（Q3为42.47%）→Base核心净利率19.0%→17%，Base每股429→386
+    status: pending
+    check_at: "2027-08"
+  - id: k3_storage_cycle
+    description: v2重设——主信号：长鑫/长存2027资本开支指引同比-20%以上，或两存2027设备招标量同比-30%以上，或长存IPO在2027年内撤回→Bear 25%→35%，暂停所有加仓档；辅信号TrendForce DRAM 2027Q2/Q3环比≤0、NAND≤-10%只在主信号同向时加权、不单独触发（2023年长鑫逆全球周期扩产，全球价格不决定两存capex）
+    status: pending
+    check_at: "2027-04"
+  - id: k3_reverse_upgrade_path
+    description: 上修路径——K1-bull亮灯+两存2027资本开支指引≥2026（或长存2027H1上市）+卖方2027E报表扣非一致预期≥25亿三条同时成立→Base 2028营收145→165亿（核心净利约31.4亿，Base约486），概率20/55/25，EV≈508，买入框≤470
+    status: pending
+    check_at: "2027-04"
+  - id: k4_new_products
+    description: 2027年报ALD+键合占营收≥20%（2025约6.7%）或公告HBM/4F²产线混合键合批量订单→Bull 20%→25%；至2027年中键合收入仍<3亿→Bull 20%→15%
+    status: pending
+    check_at: "2027-08"
+  - id: k5_consensus_core
+    description: 卖方2027E报表扣非一致预期≥25亿（本研究Base约17亿，激励摊销高峰年）→重审Base利润率与45x退出倍数；<20亿→维持
+    status: pending
+    check_at: "2027-04"
+  - id: k_vat_credit_renewal
+    description: 增值税加计抵减15%（财税〔2023〕17号）2027-12-31到期；续期→Base约+14元/股，不续期→Base约-14元/股
+    status: pending
+    check_at: "2027-12"
+  - id: k_exit_multiple
+    description: 2028年前A股设备龙头PE(TTM)中位<40x→Base退出倍数45x→38x，Base每股429→365，全表重算
+    status: pending
+    check_at: "2027-12"
+
+signposts:
+  - date: "2026-12"
+    event: 尚积配套募资18.2亿发行定价；第二轮回购（2-3亿）实施
+    bull_signal: 配募发行价≥500元
+    bear_signal: 发行价贴近438元底价或认购不足
+    triggered: null
+  - date: "2027-02"
+    event: 2026年业绩快报
+    bull_signal: 扣非≥16亿且营收≥84.7亿（激励目标值）
+    bear_signal: 扣非<12亿或营收<80.8亿（激励触发值）
+    triggered: null
+  - date: "2027-02"
+    event: TrendForce 2027Q1-Q2存储合约价季度预测（此后5月、8月滚动）
+    bull_signal: DRAM 2027Q2环比仍≥+5%，NAND跌幅≤5%
+    bear_signal: DRAM环比≤0或NAND≤-10%（K3辅信号，仅在两存capex主信号同向时加权）
+    triggered: null
+  - date: "2027-04"
+    event: 2026年报+2027Q1季报（合同负债、毛利率、股份支付明细、增值权冲回、参股股权明细、是否披露新签订单）
+    bull_signal: 合同负债≥50亿、Q1毛利率≥41%、披露新签订单同比增长
+    bear_signal: 合同负债<43.6亿且存货/合同负债>2.2x（K1-bear）、毛利率<38%（K2）
+    triggered: null
+  - date: "2027-06"
+    event: 长江存储科创板IPO（拟募330亿，最早2027Q1）
+    bull_signal: 2027H1内完成发行，募投扩产规模不减
+    bear_signal: 2027年内撤回，或再次推迟且募资缩水（K3主信号）
+    triggered: null
+  - date: "2027-04"
+    event: 长鑫2026年报（资本开支、在建工程、2027指引）与两存设备招标统计（K3主信号）
+    bull_signal: 两存2027资本开支指引≥2026
+    bear_signal: 指引同比-20%以上或招标量同比-30%以上
+    triggered: null
+  - date: "2027-12"
+    event: 增值税加计抵减政策到期/续期；PF-300L与Pleione客户验证结果
+    bull_signal: 政策续期；PF-300L/Pleione通过验证并获批量订单
+    bear_signal: 政策到期不续；新平台批量验收伴随大额质保与存货跌价
+    triggered: null
+
+cluster_tags: [china-semi-equipment, china-localization, ai-memory-capex, us-export-controls]
+
+chain_links:
+  rings_present: [1, 2, 3, 4, 5, 6]
+  r4_anchors_r2: true
+  r6_takes_r4_ev: true
+  r5_has_kill_signpost: true
+honest_gaps:
+  - ring: 3
+    kind: data-missing
+    note: 2026年起不披露在手/新签订单金额，"前三季度订单翻倍"仅为野村二手口径，W1/W3只能用合同负债与存货交叉推断
+  - ring: 1
+    kind: data-missing
+    note: 年报/半年报不披露分产品毛利率，命门1只能用综合毛利率与质保/跌价间接推断；键合收入确认主体未披露
+  - ring: 2
+    kind: data-missing
+    note: 参股股权（恒运昌、长鑫科技等）未逐项披露市值，已确认2026H1参股长鑫但比例与成本未披露（mat-9596bc），非经营资产17元/股为账面打折估算，可能低估（敏感性30-50元）
+  - ring: 5
+    kind: data-missing
+    note: 卖方2027E扣非一致预期仍缺，仅国泰海通归母EPS 9.34/11.35/15.96（mat-877aa0）；两存2027资本开支指引尚无
+  - ring: 2
+    kind: training-estimate
+    note: 2027-28年费用率、股份支付存量计划摊销、实际税率8%、增值税加计抵减2028年约2亿及50%续期概率均为本研究估算
+  - ring: 4
+    kind: training-estimate
+    note: 退出倍数35/45/55x与情景概率25/55/20为判断性取值（v2 Bear 30→25依据长鑫2023-24逆周期capex，媒体转述招股书口径），翻转点需Base约775元，敏感性见case环④
+market_implied:
+  metric: implied_2028_core_np_bn
+  value: 38.1
+my_vs_market_delta:
+  metric: implied_2028_core_np_bn
+  my_value: 27.5
+  delta: "-28%"
+  direction: short

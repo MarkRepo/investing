@@ -1,0 +1,500 @@
+slug: cn-smic-688981
+display_name: 中芯国际 SMIC (688981.SH)
+type: company
+created: '2026-11-30T17:12:51.068853+00:00'
+status: active
+stage: done
+canonical: true
+parent_topic: null
+monitoring_tier: dormant
+concepts: []
+scope:
+  geo: CN
+  question: 中芯国际A股(688981)，deep，决策锚A股不做AH套利。赌注：A股估值已充分定价国产替代与先进制程溢价，偏持有/逢高减；命门=先进制程(7/5nm)产能放量能否抵消巨额capex折旧对毛利率与ROE的压制；目标价区间待prescan校准
+  depth: deep
+  terminal: 买/卖/持有 + 期望收益(EV) + 目标价/介入纪律
+  ticker: SSE_688981
+  market: SSE
+  extra_tickers:
+  - HKEX_00981
+  extra_markets:
+  - HKEX
+  short_name: 中芯国际
+  search_terms:
+  - 中芯国际
+  - 中芯国际 先进制程
+  - 中芯国际 毛利率 指引
+  - 中芯国际 资本开支
+outputs_state:
+  00_primer:
+    version: 1
+    last_updated: '2026-12-01T02:22:34.156778+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-03f37b
+    - mat-1193ab
+    - mat-1cc33d
+    - mat-4d5ebe
+    - mat-8a643b
+    - mat-98642d
+    - mat-99adac
+    - mat-a73e35
+    - mat-ac5d24
+    - mat-aeb168
+    - mat-c6b540
+    - mat-c93557
+    last_error: null
+    critic_passed: true
+  c_investment_case:
+    version: 3
+    last_updated: '2026-12-01T08:55:29.739163+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-03f37b
+    - mat-1193ab
+    - mat-1cc33d
+    - mat-4d5ebe
+    - mat-8a643b
+    - mat-98642d
+    - mat-99adac
+    - mat-a73e35
+    - mat-ac5d24
+    - mat-aeb168
+    - mat-c6b540
+    - mat-c93557
+    last_error: null
+  07_decision_kit:
+    version: 3
+    last_updated: '2026-12-01T08:55:29.766436+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-03f37b
+    - mat-1193ab
+    - mat-1cc33d
+    - mat-4d5ebe
+    - mat-8a643b
+    - mat-98642d
+    - mat-99adac
+    - mat-a73e35
+    - mat-ac5d24
+    - mat-aeb168
+    - mat-c6b540
+    - mat-c93557
+    last_error: null
+  08_living_feed:
+    version: 2
+    last_updated: '2026-12-01T08:26:51.800058+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids: null
+    last_error: null
+parent_materials: []
+next_actions:
+- 已由用户手动标记完成（v3 未经第三轮 05 复评，用户豁免）；进入 06 日常监控：2027-02 业绩会指引、2027-06 解禁、2027-08 半年报毛利率状态、A/H
+  PB 组合
+user_todos:
+- task: 下载中芯国际 2025 年报 + 2026 三季报（A 股 CAS 口径）
+  priority: P0
+  info_tier: public
+  addresses:
+  - K1
+  - K2
+  source_hint: cninfo / fetch_report_prism SSE_688981
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-03f37b
+  - mat-aeb168
+  - mat-c6b540
+  last_fetch_note: cninfo 年报232页+Q3季报+半年报
+- task: 收集卖方 A 股口径一致预期 2026-2028 EPS 与目标价分布（Q3 点评后）
+  priority: P0
+  info_tier: half_public
+  addresses:
+  - K5
+  source_hint: 同花顺F10盈利预测 / dfcfw 研报PDF / 新浪研报
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-0c61f0
+  - mat-289a66
+  last_fetch_note: 同花顺F10：12家机构 EPS 26/27/28=1.02/1.33/1.64，BVPS 20.5/21.8/23.4；华泰A目标180、东方175.93
+- task: 2026Q3 业绩说明会纪要：2027 capex、折旧、毛利率、涨价与先进制程表态
+  priority: P0
+  info_tier: public
+  addresses:
+  - K1
+  - K2
+  - K3
+  source_hint: 投资者关系活动记录表 / winterresearch / 雪球纪要
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-48a159
+  - mat-4d25ef
+  - mat-4e20bd
+  - mat-510c2a
+  - mat-7f2c1c
+  - mat-d0a721
+  last_fetch_note: 上交所 e互动 IR 记录表全文(11-13)+媒体实录
+- task: 美国 BIS 2026-11 新规与台积电暂停中国客户16nm以下订单对中芯的影响 + 对中芯设备维护/零部件管制现状
+  priority: P0
+  info_tier: public
+  addresses:
+  - K4
+  - K3
+  source_hint: eet-china / 财新 / BIS 原文
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-11616b
+  - mat-3c4786
+  - mat-3ee181
+  - mat-4e3ec8
+  - mat-66c168
+  last_fetch_note: eet-china/doofinancial/esmchina/rfi 多源
+- task: 中芯先进制程(N+2/N+3)产能、良率、华为昇腾与国产AI芯片2027投片估算
+  priority: P1
+  info_tier: hard
+  addresses:
+  - K3
+  source_hint: 卖方深度 / TechInsights / 彭博
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-1193ab
+  - mat-1a4726
+  - mat-2a0f6f
+  - mat-3c60d4
+  - mat-a17765
+  - mat-ea4c28
+  last_fetch_note: tmtpost 产能饥饿游戏+知乎；公司口径无，hard 仍偏薄
+- task: A 股 PB 历史分位与 AH 溢价 2020-2026 走势
+  priority: P1
+  info_tier: public
+  addresses:
+  - K5
+  source_hint: 理杏仁 / market_data / yfinance
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-2a7223
+  - mat-dee418
+  - mat-df9796
+  last_fetch_note: 东财估值页+AH溢价文章；PB分位待 01 用 market_data 补算
+- task: 管理层与资本配置史：历年 capex、融资(科创板IPO/定增)、中芯北方并购对价、分红政策
+  priority: P1
+  info_tier: public
+  addresses:
+  - K5
+  source_hint: 年报 / 重组报告书
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-98642d
+  - mat-a73e35
+  - mat-aeb168
+  - mat-c93557
+  last_fetch_note: 年报(capex/分红政策/融资)+提质增效重回报评估+北方重组公告
+- task: 历史镜鉴：2021-2023 扩产+行业下行时毛利率与 A 股估值崩塌过程
+  priority: P1
+  info_tier: public
+  addresses:
+  - K1
+  source_hint: 年报 / 历史研报 / 新闻
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-356a45
+  - mat-462917
+  - mat-5908ec
+  - mat-c0fb89
+  - mat-cd7b0a
+  last_fetch_note: 2023 净利腰斩/毛利率跌破20% 多源
+- task: 中芯北方交易新增 5.47 亿股解禁时间与大股东(大基金)减持公告
+  priority: P2
+  info_tier: public
+  addresses:
+  - K5
+  source_hint: cninfo 公告 / category_gqbd_szsh
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-98642d
+  - mat-c6b540
+  - mat-c93557
+  last_fetch_note: 上市公告书：547,182,073股@74.20元，锁定12个月→约2027-06-24解禁；大基金二期Q3减持856万股见Q3季报
+- task: 计算 A/H 溢价序列(2020-2026)与 A 股归母 PB 历史分位
+  priority: P0
+  info_tier: public
+  addresses:
+  - K5
+  source_hint: yfinance + 同花顺 BVPS；ring valuation-percentile
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-1cc33d
+  last_fetch_note: yfinance+东财F10 计算
+- task: 全球代工 peer PB-ROE 对照（台积电/联电/格芯/华虹）
+  priority: P1
+  info_tier: public
+  addresses:
+  - K5
+  source_hint: yfinance；ring valuation-percentile
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-1cc33d
+  last_fetch_note: yfinance+东财F10 计算
+- task: 国内成熟制程 2027 新增产能（华虹/晶合/粤芯/中芯）与过剩风险
+  priority: P1
+  info_tier: half_public
+  addresses:
+  - K2
+  source_hint: 卖方行业报告/SEMI；ring bull-bear
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-298a37
+  - mat-4d5ebe
+  - mat-8a643b
+  - mat-c9113f
+  - mat-e1d40c
+  last_fetch_note: 国金华虹深度全文+laoyaoba 全文+大摩
+- task: 镜鉴：中国面板/光伏国家队扩产导致价格崩盘复盘
+  priority: P2
+  info_tier: public
+  addresses:
+  - K2
+  source_hint: ring historical-mirror
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 2
+  disposition: undecided
+  covered_by:
+  - mat-a9fd72
+  - mat-ac5d24
+  - mat-e0389d
+  last_fetch_note: 面板反周期/价格周期复盘
+- task: 镜鉴：联电/格芯放弃先进制程后的估值与 ROE 轨迹
+  priority: P2
+  info_tier: public
+  addresses:
+  - K5
+  source_hint: ring historical-mirror
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 2
+  disposition: undecided
+  covered_by:
+  - mat-7d6c09
+  - mat-99adac
+  - mat-f2b292
+  last_fetch_note: 联电2018转型复盘
+- task: 核实 2026-11-27 中芯 A/H 单日 +15% 的催化事件
+  priority: P1
+  info_tier: public
+  addresses:
+  - K3
+  - K5
+  source_hint: 财联社/证券时报
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-5e0917
+  - mat-c96473
+  - mat-e9b9c7
+  last_fetch_note: 国常会首提国家队→全市场科技 beta（创业板+11.6%），非公司特定
+- task: 资料提取完成：112 份全部处理完毕
+  priority: P1
+  info_tier: public
+  addresses: []
+  source_hint: ''
+  status: done
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+- task: 决策链合成完成：00_primer v1 + c_investment_case v1 + 07_decision_kit + thesis_v1
+  priority: P1
+  info_tier: public
+  addresses: []
+  source_hint: ''
+  status: done
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+- task: 05评审request-rewrite已执行：c_investment_case v2 + 07_decision_kit + thesis_v2
+  priority: P1
+  info_tier: public
+  addresses: []
+  source_hint: ''
+  status: done
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+suggested_drilldowns:
+- question: 中芯先进制程(N+2/N+3)真实月产能、良率、收入占比与毛利率；台积电16nm禁令转单规模
+  rationale: chain-critic判竞争壁垒维度为定性/data-missing，W3与Bull权重依赖它
+  source: critic_weak_k
+  related:
+  - K3
+  priority: P1
+  status: open
+  suggested_at: '2026-12-01T02:22:34.623518+00:00'
+- question: H股PB与A/H溢价的联合分布（2020-2026季度），A股终点PB应如何从两者推导
+  rationale: 05反方致命一击：H股PB被冻结在低点
+  source: critic_weak_k
+  related:
+  - K5
+  priority: P0
+  status: open
+  suggested_at: '2026-12-01T02:36:38.159458+00:00'
+monitoring:
+  enabled: false
+  cadence: daily
+critic:
+  verdict: request-rewrite
+  summary: v2 Bear 把毛利率失败与体制断裂(PB3.5x)捆绑，2025年毛利率21.6%时PB仍约5x；拆Bear后EV约128-134、框约118-123，方向(不新买)不变
+  at: '2026-12-01T08:26:51.783075+00:00'
+  thesis_version: 2
+  next_stage: 04-synthesizing
+decomposition:
+  current_version: 1
+  last_updated: '2026-12-01T02:22:34.252275+00:00'
+  history:
+  - version: 0
+    stage_set_at: 00-research-pending
+    set_at: '2026-11-30T17:21:08.957773+00:00'
+    summary: 命门1=2027-28涨价+结构能否跑赢折旧台阶(中); 命门2=先进制程真实产能与经济性(低); 命门3=A股PB/AH溢价是否均值回归(低)
+    convergence_status: open
+  - version: 1
+    stage_set_at: 04-synthesizing
+    set_at: '2026-12-01T02:22:34.252290+00:00'
+    summary: 命门重排：①A股估值体制(H股PB×A/H)②2027折旧高峰下毛利率≥25%③先进制程经济性(数据缺失)
+    convergence_status: open
+    changelog: 重排:估值体制升首位(凭mat-1cc33d)；置信度低→中；primer新增目标8归母vs少数股东+扣非(凭mat-aeb168/c6b540)；未砍；无需第二收料趟；待05
+      critic
+thesis:
+  current_version: 3
+  last_updated: '2026-12-01T08:55:29.779324+00:00'
+  history:
+  - version: 0
+    stage_set_at: 01-roadmap-pending
+    set_at: '2026-11-30T17:20:21.234423+00:00'
+    summary: 中性偏空(4/10)：基本面兑现(2026收入≈120亿美元/Q3毛利率29.9%)，但A股¥135-139≈115x 2026E PE/4.4x
+      PB/3倍H股，v0 EV≈¥129低于年化4%门槛；买入框≤¥118
+    prescan_status: full
+  - version: 0
+    stage_set_at: 01-roadmap-pending
+    set_at: '2026-11-30T17:27:25.098111+00:00'
+    summary: 中性偏空(4/10)：基本面兑现(2026收入≈120亿美元/Q3毛利率29.9%)，但A股¥134≈101x 2027E PE/6.5x归母PB/3倍H股，v0
+      EV≈¥121低于年化4%门槛；买入框≤¥112
+    prescan_status: full
+  - version: 1
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-12-01T02:22:34.227078+00:00'
+    summary: 中性偏空4/10：A股¥135.68要求2028末PB≈7.3x(>90分位)+5年EPS CAGR≈33%；EV¥118.1(-13%,年化-6.4%)；K1/K2未恶化≤¥108建仓，恶化≤¥98，≤¥88强买
+  - version: 2
+    stage_set_at: 05-critic-review
+    set_at: '2026-12-01T03:15:41.485433+00:00'
+    summary: 轻度中性偏空4.5/10：A股PB6.72x处新体制上端(均值≈6.0x)；EV¥124.2(-8.4%,年化-4.1%)；状态未知≤¥114建仓；2027-08按毛利率切换框¥142/119/82；持有者≥¥140分批减
+  - version: 3
+    stage_set_at: 05-critic-review
+    set_at: '2026-12-01T08:55:29.779330+00:00'
+    summary: 轻度中性偏空4.5/10：Bear拆为Bear-A(PB4.7x)/Bear-B(体制断裂3.5x,13%独立)；EV¥128.0(年化-2.8%)；≤¥118建仓；2027-08按毛利率切框¥135/125/98；≥¥145减
+stage_history:
+- stage: 01-roadmap-pending
+  entered_at: '2026-11-30T17:21:08.971099+00:00'
+  exited_at: '2026-11-30T17:51:12.134937+00:00'
+  gap_snapshot:
+    uncovered_ks:
+    - K1
+    - K2
+    - K3
+    - K4
+    - K5
+    uncovered_ring_inputs:
+    - biz-moat-unit-econ
+    - mgmt-capital-alloc
+    - consensus
+    - bull-bear
+    - historical-mirror
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 03-extracting
+  entered_at: '2026-11-30T17:51:12.134937+00:00'
+  exited_at: '2026-12-01T01:44:09.442004+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 04-synthesizing
+  entered_at: '2026-12-01T01:44:09.442004+00:00'
+  exited_at: '2026-12-01T02:22:34.692322+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-12-01T02:22:34.692322+00:00'
+  exited_at: '2026-12-01T03:15:41.531689+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-12-01T03:15:41.531689+00:00'
+  exited_at: '2026-12-01T08:56:00.166929+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-12-01T08:56:00.166929+00:00'
+  exited_at: '2026-12-01T11:40:29.107313+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: done
+  entered_at: '2026-12-01T11:40:29.107313+00:00'
+  exited_at: null
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0

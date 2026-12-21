@@ -1,0 +1,170 @@
+slug: cn-cxmt-688825
+variant: opus5.5
+topic_type: company
+display_name: 长鑫科技 CXMT (SSE_688825)
+ticker: SSE_688825
+generated: '2026-12-01T08:51:20+00:00'
+data_freshness: '2026-11-30'
+buy_box:
+  strong_buy_max: 18
+  accumulate_min: null
+  accumulate_max: null
+  hold_min: 18
+  hold_max: 35.1
+  current_price: 39.82
+  price_as_of: '2026-11-30'
+  current_zone: above_hold
+position_framework:
+  position_tier: 试探
+  sizing_rationale: 强周期且价格拐点uncertain，叠加2027-07解禁32.8%与实体清单两条左尾，310亿不明现金流未判定；v2贝叶斯(σ=情景价±20%)条件成交下约19元以上单靠跌价跑不赢现金，唯一预设买点≤18元(≈bear价值18.5、条件价值19.8)；基本面闸门(TrendForce上修2028且2Q27合约价≥+5%)打开时重算情景而非预设价位
+  initial_max_pct: 2
+  full_max_pct: 4
+  add_ladder_prices:
+  - 15
+  max_cluster_pct: 10
+valuation_models:
+- name: bvps_cycle_pb
+  label: 2028年底每股净资产×周期位置PB（主模型；base 2.9x锚中芯A下行期PB中位）
+  bull_fair_value:
+  - 63
+  - 80
+  base_fair_value:
+  - 28
+  - 35
+  bear_fair_value:
+  - 16
+  - 21
+- name: normalized_eps_end_path_cost
+  label: 同表路径末(2029)量本+正常化价格($5/$6/$8 per GB)归母EPS×15x+2028末归母净现金约6-8元/股（交叉校验）
+  bull_fair_value:
+  - 35
+  - 42
+  base_fair_value:
+  - 22
+  - 28
+  bear_fair_value:
+  - 13
+  - 17
+- name: sellside_forward_pe
+  label: 卖方远期PE/PB法（仅理解共识，对应本框架bull）
+  bull_fair_value:
+  - 65
+  - 131
+  base_fair_value:
+  - 65
+  - 78
+  bear_fair_value:
+  - null
+  - null
+kill_criteria:
+- id: k1_trendforce_2q27_contract
+  description: TrendForce上修2028为走平或缺口且2Q27常规DRAM合约价环比≥+5%→bull升至约40%、触发重算情景
+  status: pending
+  check_at: '2027-03-31'
+- id: k2_cxmt_1q27_margin
+  description: 长鑫1Q27毛利率≥88%且营收环比≥+10%→偏多；毛利率<80%或营收环比转负→加强偏空
+  status: pending
+  check_at: '2027-04-30'
+- id: k3_minority_restructure
+  description: 少数股权重组按公告对价测算归母EPS增厚：增厚≥15%→偏多（如高PB A股换子公司股权）；增厚<5%或现金收购对价>8x子公司PE→偏空（v2修正v1'≤2x账面/发股=空'方向错误）；偏多触发时改按归母EPS×倍数重估(PB法会因溢价冲减资本公积而低估)
+  status: pending
+  check_at: '2027-06-30'
+- id: k4_entity_list
+  description: BIS将长鑫列入实体清单→偏空，bull下调至15%
+  status: pending
+  check_at: '2027-03-31'
+- id: k5_peer_rerate
+  description: SK海力士前瞻PE回到6x以上（市场放弃周期顶判断）→偏多
+  status: pending
+  check_at: '2027-06-30'
+- id: k1b_spot_ddr5
+  description: DDR5 16Gb颗粒现货4周累计跌>10%→偏空，bear提前
+  status: pending
+  check_at: '2027-03-31'
+signposts:
+- date: 2026-12
+  event: 美国NDAA/BIS窗口
+  bull_signal: 未列入实体清单
+  bear_signal: 列入或扩大设备维护限制
+  triggered: null
+- date: '2026-12-31'
+  event: TrendForce定1Q27合约价
+  bull_signal: ≥+8%
+  bear_signal: <+3%
+  triggered: null
+- date: 2027-01
+  event: 长鑫2026年业绩预告
+  bull_signal: Q4归母≥560亿
+  bear_signal: Q4归母<500亿或少数股东占比>40%
+  triggered: null
+- date: '2027-01-27'
+  event: 15.2亿股解禁+激励/注销回购可实施
+  bull_signal: 回购积极实施
+  bear_signal: 解禁后放量下跌
+  triggered: null
+- date: '2027-01-28'
+  event: SK海力士年报
+  bull_signal: 4Q位出货环比中20%、2027指引不降
+  bear_signal: 下修
+  triggered: null
+- date: 2027-03
+  event: TrendForce 2Q27合约价
+  bull_signal: 环比≥+5%
+  bear_signal: 环比≤0
+  triggered: null
+- date: 2027-04
+  event: 长鑫1Q27季报
+  bull_signal: 毛利率≥88%、营收环比≥+10%
+  bear_signal: 毛利率<80%或营收环比转负
+  triggered: null
+- date: '2027-07-27'
+  event: 222.8亿股（32.8%）解禁
+  bull_signal: 无大额减持预披露
+  bear_signal: 财务股东披露减持
+  triggered: null
+cluster_tags:
+- memory-cycle
+- china-semis
+- ai-hardware
+- sti-board-ipo
+chain_links:
+  rings_present:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  r4_anchors_r2: true
+  r6_takes_r4_ev: true
+  r5_has_kill_signpost: true
+honest_gaps:
+- ring: 4
+  kind: training-estimate
+  note: 2028跌幅已核实仅-19%(mat-946281)；bear -50%靠历史同级+未核实社媒转引(Jeff Pu)；2029再跌25-30%为估计
+- ring: 2
+  kind: judgment
+  note: 正常化中枢$6/GB为判断(v3主承重、单线)；市场隐含约$7.8-9.2/GB(扣净现金)；净现金6-8元/股为粗估
+- ring: 1
+  kind: data-missing
+  note: 分fab产能与归属主体（决定未来少数股东比例）未披露
+- ring: 5
+  kind: data-missing
+  note: Q3约310亿其他经营性流入与其他非流动负债+309亿的性质未判定
+- ring: 2
+  kind: data-missing
+  note: 海力士/三星实时行情接口取不到；A股下行期PB实证仅3家且未配ROE
+- ring: 6
+  kind: training-estimate
+  note: 条件成交用的一年股价分布(21/32/60, σ=±20%)为判断
+- ring: 2
+  kind: judgment
+  note: base退出PB 2.9x介于正常化ROE 11.5%→2.0x与2029路径ROE 21.6%→4.1x之间，为判断
+market_implied:
+  metric: implied_normalized_dram_usd_per_gb
+  value: 8.5
+my_vs_market_delta:
+  metric: implied_normalized_dram_usd_per_gb
+  my_value: 6.0
+  delta: -30%（市场隐含7.8-9.2，扣净现金约7元/股、正常化PE15-18x；正常化利润差1.6-2.0倍）
+  direction: short

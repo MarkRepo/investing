@@ -3,102 +3,113 @@ variant: opus5.5
 topic_type: company
 display_name: Salesforce (CRM, NYSE)
 ticker: US_CRM
-generated: 2026-11-24T00:00:00+00:00
-version: 2
-critic: chain-critic 2026-11-24 pass-with-fixes（已据此修正锚价/概率/并购拖累/kill规则/第2批门槛）
-data_freshness: 2026-11-23
-data_freshness_basis: yfinance 2026-11-23 收盘(11/24盘中不作锚) + mat-f2042d（v1 后事件/街口/宏观快照）+ Q2 FY27 10-Q (mat-8934df / mat-be8deb)
+generated: 2026-12-03T12:10:00+00:00
+version: 3
+critic: 05-critic（2026-12-03，独立反方 subagent）verdict=request-rewrite → 已按 v3.1 修订（FY28 FCF 一手桥、退出倍数催化剂、Anthropic 锁定期折价）；kill 判定与清仓结论不变
+data_freshness: 2026-12-02
+data_freshness_basis: yfinance 2026-12-02 收盘 $192.37（财报前；盘后 $171.8 仅作执行参考）+ Q3 FY27 8-K 新闻稿与电话会（mat-c8fbac）+ Q2 FY27 10-Q 利息费用（单季 $473M）+ v2 底稿（mat-f2042d、10-Q mat-8934df / mat-be8deb）
 
 buy_box:
-  strong_buy_max: 173
-  accumulate_min: 173
-  accumulate_max: 201
-  hold_min: 201
-  hold_max: 266
-  current_price: 185.46
-  price_as_of: 2026-11-23
-  current_zone: accumulate
+  strong_buy_max: 154
+  accumulate_min: 154
+  accumulate_max: 181
+  hold_min: 181
+  hold_max: 253
+  current_price: 192.37
+  price_as_of: 2026-12-02
+  current_zone: hold
+  note: 两项 kill 已触发（capital_discipline 10-20 + arr_scope_expand 12-02）→ 已清仓/观察；本框仅作 6.4 重新入场条件满足后的参照。v3.1 框 = 模型框（锚 $253：强力 ≤$164 / 可建仓 $164-191）再减 $10 规则偏移。收盘 $192.37 已落在模型可建仓上沿 $191 之上，即"模型也不给建仓"
 
 position_framework:
-  position_tier: 标准
-  sizing_rationale: 24个月概率加权EV约+43%(年化约20%；不计组合约17%)，约一半来自倍数回归(倍数停在核心10.75x时年化约7%)；kill capital_discipline已触发→满仓5%降4%，且按v1规则再触发任一kill即清仓 → 按事件分批：现价1.5%；Q3有机≥8%且ARR口径未扩→3%；FY28指引过闸(或Q3过闸后股价≤173)→4%；Q3有机7-8%黄灯不加、<7%清仓；已按v1阶梯建仓者减至≤3%、Q3前不加
-  initial_max_pct: 1.5
-  full_max_pct: 4
+  position_tier: 试探
+  sizing_rationale: 规则态清仓——capital_discipline 已触发后再触发 arr_scope_expand（Q3 停披露 Agentforce 单项 ARR、AWU 扩入 Fin/Qualified），按 v1/v2 预设"任两项即清仓"；模型账盘后 $172 年化约 21% 但超额收益 100% 靠倍数回归（倍数零扩张时年化约 0.1%，低于现金 4.2%），且仪表失效使倍数回归最依赖的证据被收走。规则覆盖模型。重新入场须恢复 AI ARR 同口径披露（或官方有机增速+AI 收入单列）+ Q4 有机≥7.5% + FY28 指引过闸（FCF ≥+10% 大概率过不了，不得因算不到而下调门槛），首仓≤1.5%、满仓≤3%
+  initial_max_pct: 0
+  full_max_pct: 0
   add_ladder_prices: []
-  add_ladder_events: [2026-12-02 Q3有机≥8% → 3%, 2027-02 FY28指引过闸 → 4%]
+  add_ladder_events: [2027-02 Q4/FY28 指引满足 6.4 全部重新入场条件 → 首仓 1.5%（满仓上限 3%）]
   max_cluster_pct: 12
 
 valuation_models:
   - name: reverse_pe_dcf
-    label: 逆向PE-DCF(FY28经常性EPS 16.0起、4年退出、r=10.2%、不含组合；现价隐含FY28-32 EPS CAGR约2.6%@终值15x / 8.5%@12x)
-    bull_fair_value: [301, 335]
-    base_fair_value: [226, 252]
-    bear_fair_value: [163, 182]
+    label: 逆向PE-DCF(FY28经常性EPS 15.4起、4年退出、r=10.2%、不含组合；收盘 $192 核心11.4x / 盘后 $172 核心10.0x)
+    bull_fair_value: [289, 323]
+    base_fair_value: [218, 242]
+    bear_fair_value: [157, 176]
   - name: sbc_adjusted_fcf_perpetuity
-    label: 扣SBC后FCF永续+税后战略投资(FY28股东FCF约11.8B含Braze/Cresta拖累；组合税后约12.4B即$15.5/股，Anthropic按ANT 11/23收盘$87.64扣IPO稀释重估；r/g 9.7%/4%、10.2%/3%、10.7%/2%；约8.05亿股)
-    bull_fair_value: [283, 283]
-    base_fair_value: [225, 225]
-    bear_fair_value: [187, 187]
+    label: 扣SBC后FCF永续+税后战略投资(FY28股东FCF约11.0B，已扣Braze/Cresta融资负担约0.4B与整合0.1B；组合有效值$15.0/股，Anthropic按12/2收盘$111.78打15%不确定/锁定期折价；r/g 9.7%/4%、10.2%/3%、10.7%/2%；约8.05亿股)
+    bull_fair_value: [267, 267]
+    base_fair_value: [213, 213]
+    bear_fair_value: [178, 178]
   - name: peer_cross_section
-    label: 同业横截面(同业远期P/E中位约12.7x，增速折价/FCF质量溢价 → 12-14x × FY28 EPS 16.0；不含组合；相对估值随板块漂移)
-    bull_fair_value: [320, 320]
-    base_fair_value: [192, 224]
-    bear_fair_value: [160, 160]
+    label: 同业横截面(12-14x × FY28 EPS 15.4，不含组合；相对估值随板块漂移)
+    bull_fair_value: [308, 308]
+    base_fair_value: [184, 216]
+    bear_fair_value: [154, 154]
 
 kill_criteria:
   - id: organic_reaccel_fail
-    description: Q3 FY27有机营收增速(剔除Informatica/Fin/Contentful)<7%，或Q4 FY27<7.5% → 单项降为减持、目标约220；因capital_discipline已触发，叠加即清仓
+    description: Q3 FY27有机营收增速(剔除Informatica/Fin/Contentful)<7%，或Q4 FY27<7.5% → 叠加即清仓（v3后为重新入场否决项）
     status: pending
-    check_at: 2026-12
+    check_at: 2027-02
+    note: Q3 未触发——有机约7.9%（区间7.5-8.1%，Fin/Contentful 收入为估算，待10-Q）；Q4 指引隐含有机CC约7%
   - id: core_apps_below_6
-    description: Agentforce Apps固定汇率增速连续两季<6% → 单项即卖出(席位压缩已压过agent变现)、买入框作废
+    description: Agentforce Apps固定汇率增速连续两季<6% → 卖出
     status: pending
     check_at: 2027-05
+    note: Q3 头条CC+9%，剔并购约7.8%
   - id: fy28_guide_weak
-    description: FY28指引有机营收<8%，或FCF增速<10%，或non-GAAP营业利润率<34% → 单项降至试探档、目标200-220；叠加capital_discipline即清仓
+    description: FY28指引有机营收<8%，或FCF增速<10%，或non-GAAP营业利润率<34%（v3后为重新入场否决项）
     status: pending
     check_at: 2027-02
   - id: arr_scope_expand
-    description: 再次扩大AI ARR口径(如Fin/Cresta AI ARR并入Agentforce ARR不单列)或停止披露Agentforce单项ARR → 单项Bull降至10%、框下移15美元；叠加capital_discipline即清仓
-    status: pending
-    check_at: 2026-12
+    description: 再次扩大AI ARR口径，或停止披露Agentforce单项ARR → Bull降至10%、框下移15美元；叠加capital_discipline即清仓
+    status: triggered_bear
+    triggered_at: 2026-12-02
+    trigger_evidence: Q3 FY27 新闻稿与电话会均未给 Agentforce ARR（Q1 $1.2B、Q2 >$1.5B 均披露）；AWU 本季纳入 Fin/Qualified 并重述上季；Fin 100% 按用量确认且本季首次并表
+    action_taken: 第二项 kill → 清仓（12-03 开盘执行）；Bull 10%；规则框 = v2 框 −15
+    check_at: 2027-02
+    clear_condition: 恢复 Agentforce 单项 ARR 并给同口径可比值，或改披露官方有机增速 + AI 收入单列；若 Q3 10-Q MD&A 仍含同口径 ARR 则撤销判定
   - id: capital_discipline
     description: 12个月内再宣布>5B美元并购，或在有机<8%时再做举债回购 → 强度降2档、买入框整体下移约15美元
-    status: triggered
+    status: triggered_bear
     triggered_at: 2026-10-20
-    trigger_evidence: Braze EV $5.66B 全现金(8-K 2026-10-20)；另 Cresta 约$2.7B(报道值)；S&P 2026-11-04 降级 A+→A
-    action_taken: 强度-2(计入v2的6/10)；满仓上限5%→4%；复算框(强力≤173/可建仓173-201)低于机械-15框(≤175/175-205)，取复算框；此后任一kill触发即清仓(v1'任两项→清仓')
-    check_at: 2027-09
+    trigger_evidence: Braze EV $5.66B 全现金(8-K 2026-10-20)；另 Cresta 约$2.7B、Listen Labs 约$2B(报道值)；S&P 2026-11-04 降级 A+→A
+    action_taken: 强度-2；满仓上限5%→4%；之后任一kill触发即清仓（已于12-02执行）
+    check_at: 2027-10
   - id: capital_discipline_2
-    description: capital_discipline触发后12个月内(至2027-10)再宣布>3B美元并购，或净债务/EBITDA超过2.5x(S&P阈值)，或S&P再降级 → 属第二项kill，清仓
+    description: 至2027-10再宣布>3B美元并购，或净债务/EBITDA超过2.5x，或S&P再降级 → 清仓（v3后为重新入场否决项）
     status: pending
     check_at: 2027-10
+    note: 10-20后 Cresta ~$2.7B、Rune ~$375M、Loops 未披露，均在$3B线下
   - id: gross_margin_step_down
-    description: 毛利率连续两季同比下降≥150bp → 命门4触发，Base FY30利润率假设36%降至34%(Base EPS约20.4→19.2)；叠加即清仓
+    description: 毛利率连续两季同比下降≥150bp → Base OM降至34%；叠加即清仓
     status: pending
     check_at: 2027-02
+    note: Q2 −1.4pt、Q3 −0.2pt（订阅 −0.75pt），未触发
 
 signposts:
   - date: 2026-10
     event: 25B美元ASR最终结算
     bull_signal: 结算均价≤185、追加交付≥30M股
     bear_signal: 均价>200、追加<20M股或需补偿
-    triggered: null
-    note: 截至2026-11-24无单独公告，预计随Q3(12-02)披露
+    triggered: bull
+    note: Q3 披露累计1.33亿股（追加约3,000万），隐含均价约$188，中性偏多
   - date: 2026-12-02
-    event: Q3 FY27财报(Fin首次并表、有机再加速第一道裁决、ASR结算披露)
+    event: Q3 FY27财报
     bull_signal: 有机营收≥8%、有机cRPO≥11%、Agentforce单项ARR同口径披露、ASR均价≤190
     bear_signal: 有机<7%、Agentforce Apps<7%、ARR口径再变、毛利率同比再降≥150bp
-    triggered: null
+    triggered: bear
+    note: 混合——有机约7.9%、ASR $188、毛利率−0.2pt 偏多；ARR停披露(kill)、Q4 cRPO指引+9%(CC+10%)、Q4营收/EPS指引低于一致 偏空；盘后−10.7%
   - date: 2026-12
     event: Fed议息(预期加息)
     bull_signal: 10Y回落至4.5%以下
     bear_signal: 10Y回到5.3%峰值以上
     triggered: null
+    note: 12/2 10Y 5.08%
   - date: 2027-02
-    event: Q4 FY27 + FY28全年指引(首次计入Anthropic市价)
-    bull_signal: FY28有机≥9%、FCF≥+12%、non-GAAP OM≥35%
-    bear_signal: 有机<8%、FCF<+10%
+    event: Q4 FY27 + FY28全年指引（重新入场第一道门）
+    bull_signal: 恢复Agentforce同口径ARR；Q4有机≥8%；FY28有机≥8%、FCF≥+10%、OM≥34%
+    bear_signal: 继续不披露AI ARR；Q4有机<7.5%；FY28有机<8%
     triggered: null
   - date: 2027-Q1
     event: Braze/Cresta交割 + Anthropic锁定期解禁窗口
@@ -106,9 +117,9 @@ signposts:
     bear_signal: 交割后再宣布>3B美元并购
     triggered: null
   - date: 2027-05
-    event: Q1 FY28(Informatica满一年进基数后首季)
-    bull_signal: 头条增速≥9%(含Braze)且有机≥8%
-    bear_signal: 头条<8%
+    event: Q1 FY28（观察名单到期检查）
+    bull_signal: 头条≥9%(含Braze)且有机≥8%，AI ARR恢复披露
+    bear_signal: 仍不披露AI ARR/有机增速 → 移出观察名单
     triggered: null
   - date: 2027-09
     event: Dreamforce/投资者日
@@ -126,24 +137,37 @@ chain_links:
 honest_gaps:
   - ring: 1
     kind: data-missing
-    note: 公司不披露席位数与NRR，席位净效应命门只能用Agentforce Apps增速/流失率间接推断
-  - ring: 2
-    kind: data-missing
-    note: FY29+一致预期EPS/FCF明细缺失，用MarketScreener营收×EBIT利润率自建EPS桥(mat-e404ed)，FY30+为外推；有机cRPO无官方数字
-  - ring: 2
-    kind: data-missing
-    note: ASR最终结算均价与股数未公告(预计12-02披露)，股数沿用v1假设FY27末约8.0亿；Cresta价格仅为媒体报道值约2.7B
+    note: 公司不披露席位数与NRR；Q3 起 Agentforce ARR 也停披露，AI 增量只剩公司挑选的定性/增速指标
   - ring: 2
     kind: estimate
-    note: Anthropic持股按7-31账面5.1B×(ANT 11/23收盘/Series H隐含价，扣IPO稀释)≈1.56重估至约7.9B，假设7-31账面按Series H($965B)计量，未经一手核实
+    note: Q3 有机增速约7.9%依赖 Fin/Contentful 季内收入估算（WF 约$600M ARR × 约1.85个月 ≈ $70-130M），待 Q3 10-Q 核实
+  - ring: 2
+    kind: data-missing
+    note: FY28 一致预期尚未按 Q3 更新；v3 自估 FY28 经常性 EPS 15.7（FX −0.15、Q4 指引口径 −0.15）；FY29+ 为外推
+  - ring: 2
+    kind: estimate
+    note: Anthropic 持股按 12/2 收盘 $111.78 重估（7-31 账面按 Series H 计量的假设未经一手核实），ANT 一周波动 ±40%
+  - ring: 2
+    kind: estimate
+    note: FY28 FCF 桥算（v3.1）为估算：Braze 官方口径"以现金支付"、Cresta 条款未披露（$2.7B 为报道值）、整合成本参照 Fin 单季重组 $94M；得 $15.6-15.9B（+4-6%），与 fy28_guide_weak 的 ≥+10% 门槛相差约 $0.6-0.9B，待 FY28 指引与 10-Q 核实
+  - ring: 2
+    kind: estimate
+    note: Anthropic 组合按 12/2 收盘 $111.78 重估后打 15% 不确定/锁定期折价取有效值 $15.0/股（v3 为全额 $17.5）；锁定期约至 2027-05，$111.78 为私募公允价值估计而非市场价，一周内从 $79.6 到 $111.8
+  - ring: 4
+    kind: judgment
+    note: 各情景退出 P/E 的独立催化剂为判断而非一手证据。Base 15x（对 FY30E）= 15.8x（对 FY29E），较今日 11.4x（FY28E）需扩张约 42%；四项催化剂（披露恢复／有机≥9%两季／净债务≤2.0x／10Y≤4.5%）中三项不在公司控制内，一项刚被 Q3 否决 —— 这是锚价偏乐观的主要来源
+  - ring: 2
+    kind: estimate
+    note: Listen Labs（约$2B）、Cresta（约$2.7B）、Rune（约$375M）价格均为报道值
   - ring: 5
     kind: training-estimate
-    note: Oracle 2014-19/2019-22股价与倍数、Siebel与Salesforce 2021-22峰谷幅度、IPO锁定期180天惯例为训练知识
+    note: Oracle/Siebel/Salesforce 2021-22 峰谷幅度、IPO 锁定期惯例为训练知识
 market_implied:
-  metric: implied_eps_cagr_fy28_fy32_at_13.2x_terminal
-  value: 5.9
+  metric: core_fy28_pe_ex_portfolio
+  value: 11.4
+  note: 收盘 $192.37 口径 =（$192.37 − 账面组合 $17.5）÷ FY28E 经常性 EPS $15.4 = 11.4x；盘后 $171.8 口径 10.0x。市场隐含口径用账面组合不打折，本研究估值用有效值 $15.0
 my_vs_market_delta:
-  metric: implied_eps_cagr_fy28_fy32_at_13.2x_terminal
-  my_value: 7.4
-  delta: "+1.5pct (同期FY28-32口径；按我的概率加权终值13.2x现价隐含EPS年复合约5.9%，我判7.4%；按我的增长现价隐含终值约12.5x vs 我13.2x → 增长与倍数同向偏多；约一半EV来自倍数回归，倍数不回归时年化约7%)"
-  direction: long
+  metric: exit_pe_fy29e
+  my_value: 13.2
+  delta: "模型账概率加权终值 $253 → 对 FY29E EPS 约 $18.1 约 13.2x（扣组合有效值）；今日 11.4x 是 FY28E 前瞻口径，两者已对齐，隐含扩张约 16%。注意单看 Base 情景是 15.8x，扩张约 42%，概率加权被 Bear/Severe 摊薄。v3 原文 13.3 vs 11.1 未对齐前瞻口径，v3.1 已修正。delta 不用于仓位决策（规则账覆盖）"
+  direction: neutral

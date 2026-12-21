@@ -1,0 +1,142 @@
+slug: cn-naura-002371
+variant: opus5.5
+topic_type: company
+display_name: 北方华创
+ticker: SZSE_002371
+generated: "2026-12-02T01:00:00+08:00"
+data_freshness: 2026-Q3
+data_freshness_basis: mat-a8b804（2026 三季报）+ mat-464467（同花顺一致预期 2026-11-30）
+
+buy_box:
+  strong_buy_max: 450
+  accumulate_min: 450
+  accumulate_max: 535
+  hold_min: 535
+  hold_max: 700
+  current_price: 580.12
+  price_as_of: "2026-11-30"
+  current_zone: hold
+
+position_framework:
+  position_tier: 试探
+  sizing_rationale: 中性EV年化3.2%不过4%门槛(中性线571/稳健线537，基准倍数40x，翻转点~41x)；≤535且滚动四季毛利率≥38%、K-demand未触发才试探；快报只作信息，2027-04三条同时满足(26Q4单季毛利≥37.2%、27Q1单季≥42%、Q1营收≥+20%)才升档→20/50/30，中性线606/稳健线571
+  initial_max_pct: null
+  full_max_pct: 5
+  add_ladder_prices: [450, 490, 535]
+  max_cluster_pct: 15
+
+valuation_models:
+  - name: reverse_pe_dcf_2028
+    label: 反向PE-DCF（2028年末，2028归母×退出PE TTM）
+    bull_fair_value: [960, 1030]
+    base_fair_value: [595, 640]
+    bear_fair_value: [235, 270]
+  - name: peer_cross_section
+    label: 同业横截面（TTM EPS 7.94×50/60/70x）
+    bull_fair_value: [535, 580]
+    base_fair_value: [460, 495]
+    bear_fair_value: [380, 415]
+  - name: ps_terminal_margin
+    label: P/S×终局利润率（2027E营收×3.6/6.4/8.5x，PS=退出PE×净利率）
+    bull_fair_value: [740, 790]
+    base_fair_value: [480, 530]
+    bear_fair_value: [225, 255]
+
+kill_criteria:
+  - id: k_margin_below_37
+    description: 滚动四季毛利率<37%(现38.8%)，或2026Q4单季<35%(较25Q4的37.2%再降>2pct)，或任一非Q4季度<37%→权重45/45/10(加权490)，买入框重写:≤452试探、≤366强力买入(Q4天然低2-3pct，不用Q4单季<37%防误触发)
+    status: pending
+    check_at: "2027-04"
+  - id: k_growth_q1_below_10
+    description: 2027Q1单季营收同比<10%且仍归因物料→基准2027增速25%→15%重算
+    status: pending
+    check_at: "2027-04"
+  - id: k_wc_inventory_vs_contract_liab
+    description: 2026年报存货同比>+15%且合同负债下降→视为订单走弱，暂停加仓
+    status: pending
+    check_at: "2027-04"
+  - id: k_controls_fdpr_match
+    description: BIS把实体清单FDPR扩至设备子系统/零部件或MATCH入NDAA限DUV→双向重估：公司证实物料紧张属受管进口件→熊+5pp；仅卡海外龙头对华出货/维修→国产份额加速，牛+5pp；同时发生按交付端优先
+    status: pending
+    check_at: "2026-12"
+  - id: k_exit_multiple_w6
+    description: 2028年前一致预期2029E增速<15%或A股设备龙头PE(TTM)中位<40x→基准退出倍数40x→36x(加权589,4%线543,稳健~509)，全表重算；结论翻转点在基准~41x(≥42x则现价过门槛)
+    status: pending
+    check_at: "2027-12"
+  - id: k_consensus_cut_10
+    description: 2027Q2前一致预期2027E归母(现105.8亿)下修>10%→基牛情景×0.9(加权564)，稳健建仓线~490
+    status: pending
+    check_at: "2027-06"
+  - id: k_demand_leading
+    description: 领先需求端kill(月度)：长鑫/长存/中芯任一下调capex或扩产推迟，或2027中国WFE预测下修<$45B，或DRAM合约价连续2季下跌→暂停所有加仓档，熊+5pp(中性30/50/20加权583；稳健35/50/15线~503)；恢复须下一季报滚动毛利率≥38%且营收≥+10%
+    status: pending
+    check_at: "2026-12"  # 月度滚动检查
+  - id: k_cash_auditor
+    description: 2026年报OCF剔除应付拉长后为负，且天健收紧存货跌价或研发资本化口径→熊+5pp，重算全部动作线
+    status: pending
+    check_at: "2027-04"
+
+signposts:
+  - date: "2026-12"
+    event: FY27 NDAA终审文本（MATCH法案是否纳入）
+    bull_signal: 未纳入或不含DUV限制
+    bear_signal: 纳入并限制DUV出口/维修
+    triggered: null
+  - date: "2026-12-14"
+    event: 临时股东会审议换所（大信→天健）
+    bull_signal: 平稳通过
+    bear_signal: 换所后会计口径收紧引发一次性调整预期
+    triggered: null
+  - date: "2027-02"
+    event: 2026年业绩快报（只作信息不升档：快报无毛利率，基准+补确认也可达160亿）
+    bull_signal: Q4营收≥160亿且Q4归母≥12亿→加分，等2027-04毛利率确认
+    bear_signal: Q4营收<140亿(<+16%)或Q4归母<6亿(季节性回吐重演)→K-growth预警
+    triggered: null
+  - date: "2027-04"
+    event: 2026年报+2027Q1季报
+    bull_signal: 升档(三条同时)：26Q4单季毛利率≥37.2%、27Q1单季≥42%、Q1营收≥+20%→20/50/30，中性线606/稳健线571；合同负债≥70亿
+    bear_signal: 滚动四季毛利率<37%、存货增速>合同负债增速、Q1营收<+10%、OCF剔除应付拉长为负(K-cash)
+    triggered: null
+  - date: "2027-06"
+    event: （2027-06前）长鑫/长存IPO募投扩产计划与一致预期修正
+    bull_signal: 扩产上修、2027E一致预期上修
+    bear_signal: 扩产推迟、2027E下修>10%
+    triggered: null
+
+cluster_tags: [china-semi-equipment, china-localization, ai-memory-capex, us-export-controls]
+
+chain_links:
+  rings_present: [1, 2, 3, 4, 5, 6]
+  r4_anchors_r2: true
+  r6_takes_r4_ev: true
+  r5_has_kill_signpost: true
+honest_gaps:
+  - ring: 1
+    kind: data-missing
+    note: 公司不披露刻蚀/薄膜/炉管等分品类毛利率，命门1只能用地区毛利、子公司净利率、同业对比间接推断
+  - ring: 3
+    kind: data-missing
+    note: 在手/新签订单绝对额未披露（"820亿在手"仅二手转述），W2只能用合同负债与管理层定性口径
+  - ring: 1
+    kind: data-missing
+    note: 存货中发出商品金额未拆分(年报附注亦无该科目，已直读PDF核实)；股份支付已从附注补齐
+  - ring: 2
+    kind: training-estimate
+    note: WACC 9-10%为训练知识量级；2026E归母~64亿(Q4按季节性~10亿)为判断
+  - ring: 2
+    kind: training-estimate
+    note: EV仅用模型A(唯一给2028年末情景分布者)；模型F/H'折回今天基准455-505方向一致但未入EV
+  - ring: 5
+    kind: data-missing
+    note: 2026Q3"个别品类物料紧张"具体品类及是否涉美国管制未披露
+  - ring: 4
+    kind: training-estimate
+    note: 基准退出倍数两轮反方各执一端(多头≥45x、空头≤38x)，取中点40x；翻转点~41x，≥42x则现价过4%门槛，见case敏感性表与W6
+market_implied:
+  metric: np_2028e_bn_cny
+  value: 147.7
+my_vs_market_delta:
+  metric: np_2028e_bn_cny
+  my_value: 112
+  delta: "-24.2%（我的退出倍数40x vs 价格隐含46x，差-6x）"
+  direction: short

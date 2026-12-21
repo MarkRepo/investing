@@ -1,0 +1,135 @@
+slug: cn-cmb-600036
+created: '2026-12-01'
+primer_scope: 商业银行盈利拆解(NIM/中收/信用成本/成本)、资产质量指标链、PB-ROE 估值、资本监管与分红约束、招行零售/财富管理模式史、A/H
+  双重上市与红利税
+learning_track:
+  l3_debates:
+  - question: 息差是"阶段性企稳"还是"见底"？活期占比高在低利率末段是优势还是劣势（存款成本 0.95% 降无可降 vs 资产端继续重定价）？
+    source_hint: 三季度业绩会纪要 + 国信/中泰银行三季报综述
+  - question: 零售不良（信用卡→消费贷→小微→按揭关注）是接力暴露还是 2027 见顶？拨备 389% 是"反哺弹药"还是"未来要用的过冬粮"？
+    source_hint: 半年报/三季报分品类数据 + 业绩会管理层表述
+  - question: 招行估值溢价消失（PB≈大行、ROE 被宁波反超）是周期性还是结构性？"确定性溢价"能否在新行长任内修复？
+    source_hint: 招行溢价松动 / 王小青估值修复报道 + PB 历史分位
+  - question: 银行股是"类债"还是"顺周期"？险资 OCI 配置与高股息逻辑能撑多高的 PB（日本银行 PB<1 长达 20 年的镜鉴）？
+    source_hint: 国信日本银行估值复盘(2026-11) + 险资举牌报道
+  l4_hunting:
+  - question: 2026Q4/2027Q1 单季 NIM 是否守住 1.75%（市场隐含已企稳）？
+    addresses:
+    - K1
+    search_keywords:
+    - 招商银行 净息差 四季度
+    - 招行 息差 2027 展望
+    - 银行 存款成本 重定价
+    source_hint: 2026 年报(2027-03) + 业绩会
+  - question: 2026 年度分红率是否 ≥35%、DPS ≥2.016，中期分红是否延续？
+    addresses:
+    - K2
+    search_keywords:
+    - 招商银行 中期分红 2026
+    - 招行 分红率 35%
+    source_hint: 2026 中期分红公告(预计 2026-12/2027-01)
+  - question: 财富管理手续费全年增速能否保持 ≥8%（Q3 单季净手续费仅 +0.85%，是否减速）？
+    addresses:
+    - K3
+    search_keywords:
+    - 招商银行 财富管理 手续费 增速
+    - 招行 AUM 2026
+    - 代销基金 收入 银行
+    source_hint: 三季报 + 业绩会
+  - question: 零售不良生成率能否在 2026 全年 ≤1.2%、信用卡不良 ≤2.2%？
+    addresses:
+    - K4
+    search_keywords:
+    - 招商银行 信用卡 不良率
+    - 招行 零售 不良生成率
+    - 消费贷 不良 2026
+    source_hint: 半年报/三季报 + 卖方点评
+  - question: 现价 PB 0.9x 隐含的稳态 ROE 是多少？一致预期 2027 ROE 是否 <12%？
+    addresses:
+    - K5
+    search_keywords:
+    - 招商银行 ROE 预测 2027
+    - 招行 目标价 市净率
+    - 招商银行 估值 分位
+    source_hint: 同花顺 F10 一致预期 + 券商深度
+  - question: H 股相对 A 股价差（当前 H 溢价 ~4%）何时会折价到 ≥20%？
+    addresses:
+    - K6
+    search_keywords:
+    - 招商银行 AH 溢价
+    - 招行 H股 南向 持股
+    source_hint: 港交所 + 南向数据
+material_priority:
+  tier1:
+  - title: 招商银行 2025 年年报
+    type: annual-report
+    ticker: SSE_600036
+    source: cninfo（已入库）
+    why: 全年财务弧线、分红、资本、管理层表述
+    addresses:
+    - K1
+    - K2
+    - K4
+    - K5
+  - title: 招商银行 2026 半年报 + 三季报
+    type: annual-report
+    ticker: SSE_600036
+    source: cninfo（已入库）
+    why: 最新 NIM/不良/中收分项
+    addresses:
+    - K1
+    - K3
+    - K4
+  - title: 2026Q3 业绩交流会录音整理
+    type: announcement
+    source: 招行 IR（已入库）
+    why: 管理层对 NIM/零售风险/分红的口径
+    addresses:
+    - K1
+    - K2
+    - K3
+    - K4
+  - title: 卖方一致预期（19 家）
+    type: data
+    source: 同花顺 F10（已入库）
+    why: 环② 反推基准
+    addresses:
+    - K5
+  tier2:
+  - title: 日本银行估值复盘（国信 2026-11）/ 日本低利率银行业（2024）/ 2017 银行估值修复
+    type: industry-research
+    source: dfcfw（已入库）
+    why: 环⑤ 历史镜鉴
+    addresses:
+    - K5
+  - title: PB 历史分位 + 同业对照
+    type: data
+    source: eniu / 新闻（已入库）
+    why: 环② 估值水位
+    addresses:
+    - K5
+    - K6
+  tier3:
+  - title: 平安人寿举牌/南向持股
+    type: data
+    source: 新闻（已入库）
+    why: K6 + 资金面
+    addresses:
+    - K6
+    - K2
+key_risks_to_monitor:
+- 单季 NIM 跌破 1.75%
+- 信用卡不良率 >2.2% / 零售不良生成率 >1.2%
+- 分红率 <35% 或中期分红取消
+- 对公房地产贷款余额转增后的新增不良
+- 罚单/合规事件（信用卡中心处罚）
+analogies_to_study:
+- name: 日本银行业 2000-2020（零利率下 PB 长期 <1x，2022 后随加息与 ROE 改善重估）
+  logic: 低利率+息差压缩+不良出清后的估值演变路径
+  limits: 日本银行 ROE 长期 <5%，招行 13%；中国未处于通缩出清尾声；分红文化不同
+- name: 招商银行 2014-2016（PB 跌至 ~0.8x，2017 年随零售溢价重估至 1.5x+）
+  logic: 同一家公司在资产质量担忧下的估值底与修复触发器
+  limits: 当时利率与息差水平远高于今天，修复靠零售 ROE 提升，今天 ROE 是下行通道
+- name: 美国富国银行 2016 后（优质零售银行溢价因合规事件与增长停滞消失）
+  logic: 零售之王溢价收敛 + 合规事件
+  limits: 富国是资产上限监管的特殊冲击

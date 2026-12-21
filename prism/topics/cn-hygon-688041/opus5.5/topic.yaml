@@ -1,0 +1,713 @@
+slug: cn-hygon-688041
+display_name: 海光信息 (688041, x86 CPU + DCU)
+type: company
+created: '2026-11-30T17:12:55.825235+00:00'
+status: active
+stage: done
+canonical: false
+parent_topic: cn-domestic-ai-chip
+monitoring_tier: dormant
+concepts: []
+scope:
+  geo: CN
+  question: 海光信息，deep，A股单票（CPU+DCU 双主业，不含一级/曙光并表情景）。赌注：DCU 放量+CPU 信创托底能否让盈利增速消化高估值？核心命门=DCU
+    出货斜率与毛利率能否同时守住、生态迁移在推理侧是否真可持续抢份额；押注当前偏持有/等回撤，目标给 EV 与年化≥4%的介入价框
+  depth: deep
+  terminal: 买/卖/持有 + 期望收益(EV) + 目标价/介入纪律
+  ticker: SSE_688041
+  market: SSE
+  short_name: 海光信息
+  search_terms:
+  - 海光信息
+  - 海光 DCU
+  - 深算
+  - '688041'
+outputs_state:
+  00_primer:
+    version: 1
+    last_updated: '2026-12-01T08:00:33.278638+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-011061
+    - mat-087448
+    - mat-0da6e6
+    - mat-14d1a7
+    - mat-1d8aa5
+    - mat-229b4b
+    - mat-24c27e
+    - mat-3c4e72
+    - mat-456080
+    - mat-457587
+    - mat-4fd1a7
+    - mat-52f772
+    - mat-5964a4
+    - mat-5b0c14
+    - mat-5e5313
+    - mat-63c480
+    - mat-662fab
+    - mat-71cc0b
+    - mat-728f23
+    - mat-7b79f5
+    - mat-8ba5d0
+    - mat-8bf0f2
+    - mat-8e06b8
+    - mat-97d8ae
+    - mat-a07da3
+    - mat-a878ce
+    - mat-aaccf6
+    - mat-ac6e0c
+    - mat-aca116
+    - mat-aca461
+    - mat-b090ac
+    - mat-b3487a
+    - mat-b8ed1a
+    - mat-bcd8c0
+    - mat-c2555e
+    - mat-c790e1
+    - mat-c8ed11
+    - mat-d071c6
+    - mat-d49d9e
+    - mat-d4f00e
+    - mat-d57ae3
+    - mat-d7f7e0
+    - mat-d85d68
+    - mat-e35f1f
+    - mat-e41c28
+    - mat-eb506a
+    - mat-f169ea
+    - mat-f6016f
+    - mat-f7b931
+    - mat-f9a06d
+    - mat-fe4058
+    last_error: null
+    critic_passed: true
+  c_investment_case:
+    version: 2
+    last_updated: '2026-12-01T08:28:04.006028+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-011061
+    - mat-087448
+    - mat-0da6e6
+    - mat-14d1a7
+    - mat-1d8aa5
+    - mat-229b4b
+    - mat-24c27e
+    - mat-3c4e72
+    - mat-456080
+    - mat-457587
+    - mat-4fd1a7
+    - mat-52f772
+    - mat-5964a4
+    - mat-5b0c14
+    - mat-5e5313
+    - mat-63c480
+    - mat-662fab
+    - mat-71cc0b
+    - mat-728f23
+    - mat-7b79f5
+    - mat-8ba5d0
+    - mat-8bf0f2
+    - mat-8e06b8
+    - mat-97d8ae
+    - mat-a07da3
+    - mat-a878ce
+    - mat-aaccf6
+    - mat-ac6e0c
+    - mat-aca116
+    - mat-aca461
+    - mat-b090ac
+    - mat-b3487a
+    - mat-b8ed1a
+    - mat-bcd8c0
+    - mat-c2555e
+    - mat-c790e1
+    - mat-c8ed11
+    - mat-d071c6
+    - mat-d49d9e
+    - mat-d4f00e
+    - mat-d57ae3
+    - mat-d7f7e0
+    - mat-d85d68
+    - mat-e35f1f
+    - mat-e41c28
+    - mat-eb506a
+    - mat-f169ea
+    - mat-f6016f
+    - mat-f7b931
+    - mat-f9a06d
+    - mat-fe4058
+    last_error: null
+  07_decision_kit:
+    version: 2
+    last_updated: '2026-12-01T08:28:04.023735+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-011061
+    - mat-087448
+    - mat-0da6e6
+    - mat-14d1a7
+    - mat-1d8aa5
+    - mat-229b4b
+    - mat-24c27e
+    - mat-3c4e72
+    - mat-456080
+    - mat-457587
+    - mat-4fd1a7
+    - mat-52f772
+    - mat-5964a4
+    - mat-5b0c14
+    - mat-5e5313
+    - mat-63c480
+    - mat-662fab
+    - mat-71cc0b
+    - mat-728f23
+    - mat-7b79f5
+    - mat-8ba5d0
+    - mat-8bf0f2
+    - mat-8e06b8
+    - mat-97d8ae
+    - mat-a07da3
+    - mat-a878ce
+    - mat-aaccf6
+    - mat-ac6e0c
+    - mat-aca116
+    - mat-aca461
+    - mat-b090ac
+    - mat-b3487a
+    - mat-b8ed1a
+    - mat-bcd8c0
+    - mat-c2555e
+    - mat-c790e1
+    - mat-c8ed11
+    - mat-d071c6
+    - mat-d49d9e
+    - mat-d4f00e
+    - mat-d57ae3
+    - mat-d7f7e0
+    - mat-d85d68
+    - mat-e35f1f
+    - mat-e41c28
+    - mat-eb506a
+    - mat-f169ea
+    - mat-f6016f
+    - mat-f7b931
+    - mat-f9a06d
+    - mat-fe4058
+    last_error: null
+  08_living_feed:
+    version: 2
+    last_updated: '2026-12-01T08:28:04.080263+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-011061
+    - mat-087448
+    - mat-0da6e6
+    - mat-14d1a7
+    - mat-1d8aa5
+    - mat-229b4b
+    - mat-24c27e
+    - mat-3c4e72
+    - mat-456080
+    - mat-457587
+    - mat-4fd1a7
+    - mat-52f772
+    - mat-5964a4
+    - mat-5b0c14
+    - mat-5e5313
+    - mat-63c480
+    - mat-662fab
+    - mat-71cc0b
+    - mat-728f23
+    - mat-7b79f5
+    - mat-8ba5d0
+    - mat-8bf0f2
+    - mat-8e06b8
+    - mat-97d8ae
+    - mat-a07da3
+    - mat-a878ce
+    - mat-aaccf6
+    - mat-ac6e0c
+    - mat-aca116
+    - mat-aca461
+    - mat-b090ac
+    - mat-b3487a
+    - mat-b8ed1a
+    - mat-bcd8c0
+    - mat-c2555e
+    - mat-c790e1
+    - mat-c8ed11
+    - mat-d071c6
+    - mat-d49d9e
+    - mat-d4f00e
+    - mat-d57ae3
+    - mat-d7f7e0
+    - mat-d85d68
+    - mat-e35f1f
+    - mat-e41c28
+    - mat-eb506a
+    - mat-f169ea
+    - mat-f6016f
+    - mat-f7b931
+    - mat-f9a06d
+    - mat-fe4058
+    last_error: null
+parent_materials:
+- parent_slug: cn-domestic-ai-chip
+  parent_variant: opus4.8
+  mat_id: mat-8a777d
+  addresses:
+  - K1
+  - K4
+  note: 券商：DCU加速出货 双芯差异化
+- parent_slug: cn-domestic-ai-chip
+  parent_variant: opus4.8
+  mat_id: mat-a65091
+  addresses:
+  - K6
+  note: 吸并回顾与展望
+- parent_slug: cn-domestic-ai-chip
+  parent_variant: opus4.8
+  mat_id: mat-590858
+  addresses:
+  - K6
+  note: 终止吸并 软整合
+- parent_slug: cn-domestic-ai-chip
+  parent_variant: opus4.8
+  mat_id: mat-79b32f
+  addresses:
+  - K5
+  note: 伯恩斯坦 海光280 27E 80xPE
+- parent_slug: cn-domestic-ai-chip
+  parent_variant: opus4.8
+  mat_id: mat-ffc81b
+  addresses:
+  - K2
+  note: 国产AI芯片产能饥饿游戏 华为43/寒武11
+- parent_slug: cn-domestic-ai-chip
+  parent_variant: opus4.8
+  mat_id: mat-bcc9db
+  addresses:
+  - K2
+  note: 中芯7nm N+2 产能 长鑫HBM3
+- parent_slug: cn-domestic-ai-chip
+  parent_variant: opus4.8
+  mat_id: mat-dc8ac3
+  addresses:
+  - K4
+  note: 国产五强出货/路线
+next_actions:
+- 研究主题已闭环，下一步「监控 cn-hygon-688041」启动 06-daily-monitor
+- thesis_v1 已通过 critic-review
+- critic 评审：两轮独立反方（押多）：算术无误；首轮修 C 档营收口径与倍数翻转点（约84x），复评修 K-mult 不可观测→K-mult-lead、加利润率×倍数联合敏感性与备货判别器
+  K-inv；承重充分性=够，维持观望
+user_todos:
+- task: 海光信息 2025 年报 + 2026 三季报全文（CPU/DCU 拆分、前五大客户、关联交易、季度毛利/现金流/合同负债）
+  priority: P0
+  info_tier: public
+  addresses:
+  - K1
+  - K3
+  - K6
+  source_hint: fetch_report_prism SSE_688041 annual 2025 / quarterly 2026
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-24c27e
+  - mat-8ba5d0
+  - mat-eb506a
+  last_fetch_note: 年报+半年报+三季报 PDF
+- task: 海光信息近 180 天关键公告（回购方案/进展、减持、业绩预告、股权激励、重大合同）
+  priority: P0
+  info_tier: public
+  addresses:
+  - K5
+  - K6
+  source_hint: list_announcements_cn + category_gqbd_szsh
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-087448
+  - mat-1d8aa5
+  - mat-71cc0b
+  - mat-728f23
+  - mat-97d8ae
+  - mat-aca461
+  - mat-d57ae3
+  - mat-d7f7e0
+  - mat-e41c28
+  last_fetch_note: 9 份公告
+- task: 海光 2026/2027/2028E 一致预期净利与目标价（同花顺/东财 F10、券商盈利预测表）
+  priority: P0
+  info_tier: half_public
+  addresses:
+  - K5
+  source_hint: serper/tavily 搜 F10 盈利预测；dfcfw 研报 PDF
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-011061
+  - mat-aaccf6
+  - mat-c790e1
+  - mat-f6016f
+  - mat-fe4058
+  last_fetch_note: F10 22家一致预期+5份券商点评
+- task: 券商深度研报（2026H2）：DCU 出货量/单价/毛利拆分与深算四号节奏
+  priority: P0
+  info_tier: half_public
+  addresses:
+  - K1
+  - K4
+  - K5
+  source_hint: pdf.dfcfw.com 海光信息 深度 2026
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-aaccf6
+  - mat-c790e1
+  - mat-f7b931
+  - mat-fe4058
+  last_fetch_note: 三季报点评含供给约束/毛利；DCU出货量拆分仍缺(2025约8.3万颗二手)，03/01 再补深度
+- task: BIS 2026-11 临时最终规则对海光的代工影响：DCU/CPU 工艺节点与代工厂（中芯 vs 台积电/三星）、HBM 来源
+  priority: P0
+  info_tier: hard
+  addresses:
+  - K2
+  source_hint: BIS 规则原文 + 海光互动易/业绩会答复 + 产业链调研转载
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-2ef985
+  - mat-828e08
+  - mat-8697c1
+  - mat-e35f1f
+  last_fetch_note: 官方未点名代工厂；中芯为核心伙伴(二手)；hard 项剩余缺口留 01
+- task: 海光 DCU 在互联网/运营商/智算集采中的中标与份额（2026）
+  priority: P1
+  info_tier: half_public
+  addresses:
+  - K4
+  source_hint: 运营商集采结果公示、智算中心招标
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-a07da3
+  - mat-aca116
+  - mat-b3487a
+  - mat-f7b931
+  last_fetch_note: 运营商集采名单+IDC 2026H1 份额 3%
+- task: DTK/HIP 迁移成本一手材料（开发者实测、迁移案例）
+  priority: P1
+  info_tier: public
+  addresses:
+  - K4
+  source_hint: 光合组织、开发者博客、知乎实测
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-14d1a7
+  - mat-3c4e72
+  - mat-d071c6
+  last_fetch_note: 3 份开发者实测
+- task: 历史 PE 区间与同业估值（寒武纪、中科曙光、昇腾链、英伟达）
+  priority: P1
+  info_tier: public
+  addresses:
+  - K5
+  source_hint: market_data + financial_data
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 2
+  disposition: undecided
+  covered_by:
+  - mat-011061
+  - mat-c2555e
+  - mat-f6016f
+  last_fetch_note: 自算 mat-c2555e
+- task: 管理层与资本配置史：历军/沙超群履历、吸并始末、历年分红回购、股权激励条款
+  priority: P1
+  info_tier: public
+  addresses:
+  - K6
+  source_hint: 年报治理章节 + 吸并终止说明会纪要
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-7e8a83
+  - mat-8589e6
+  - mat-933cfd
+  - mat-97d8ae
+  - mat-a878ce
+  - mat-aca461
+  - mat-b090ac
+  - mat-d175a6
+  - mat-d7f7e0
+  - mat-d85d68
+  - mat-f2adb5
+  last_fetch_note: 激励考核目标+吸并始末+回购+减持
+- task: 历史镜鉴：国产替代高估值芯片股估值回归先例（寒武纪 2021-22、海思 2020 制裁冲击）
+  priority: P2
+  info_tier: public
+  addresses:
+  - K2
+  - K5
+  source_hint: web 回顾文章
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 2
+  disposition: undecided
+  covered_by:
+  - mat-b8ed1a
+  - mat-d4f00e
+  - mat-f9a06d
+  last_fetch_note: 补海思2020
+- task: 海光 2022-2024 年报 + 招股书（多年财务弧线、AMD 授权与代工外协/供应商集中度）
+  priority: P1
+  info_tier: public
+  addresses:
+  - K1
+  - K2
+  - K3
+  source_hint: cninfo fetch
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-0da6e6
+  - mat-229b4b
+  - mat-662fab
+  - mat-7b79f5
+  last_fetch_note: cninfo 4 份
+- task: 同业财报：寒武纪 + 中科曙光 2026 三季报
+  priority: P1
+  info_tier: public
+  addresses:
+  - K4
+  - K6
+  source_hint: cninfo fetch
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-457587
+  - mat-8bf0f2
+  last_fetch_note: cninfo
+- task: DCU 收入拆分口径分歧核实（2025 DCU 约 45 亿 vs 华兴/Wind 2026E 约 18 亿）
+  priority: P0
+  info_tier: hard
+  addresses:
+  - K1
+  - K4
+  source_hint: 券商深度 + 业绩会纪要；03 抽取时对照
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-5964a4
+  - mat-8e06b8
+  - mat-ac6e0c
+  - mat-c8ed11
+  last_fetch_note: 找到两种口径，03 对照核实；公司从未披露分部
+- task: AMD 授权/专利费与代工厂（三星 vs 中芯）一手证据
+  priority: P0
+  info_tier: hard
+  addresses:
+  - K2
+  source_hint: 招股书 + AMD 10-K THATIC 披露
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-0da6e6
+  - mat-456080
+  - mat-5b0c14
+  - mat-d49d9e
+  last_fetch_note: 代工厂仍未经公司确认（三星/中芯两说），招股书待 03 抽
+- task: 运营商 AI 超节点/服务器集采中海光份额
+  priority: P1
+  info_tier: half_public
+  addresses:
+  - K4
+  source_hint: 运营商采购网 + 媒体
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-5e5313
+  - mat-b3487a
+  - mat-bcd8c0
+  - mat-f169ea
+  last_fetch_note: 华为系72.5%；电信服务器海光C86 29.3%
+- task: 资料提取完成：51 份可处理资料全部抽取完毕
+  priority: P1
+  info_tier: public
+  addresses: []
+  source_hint: ''
+  status: done
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+- task: 决策链合成完成：00_primer v1 + c_investment_case v1 + 07_decision_kit + thesis_v1，待
+    05 评审
+  priority: P1
+  info_tier: public
+  addresses: []
+  source_hint: ''
+  status: done
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+suggested_drilldowns:
+- question: 海光主力CPU/DCU的晶圆代工厂、工艺节点与HBM来源（BIS新规下的出货风险）
+  rationale: W3/M3 唯一无一手证据的命门；公司从不披露
+  source: critic_weak_k
+  related:
+  - K2
+  priority: P0
+  status: open
+  suggested_at: '2026-12-01T02:38:00.719846+00:00'
+- question: DCU收入口径核实：卖方(华兴/Wind 2026E~18亿)原文定义 vs 自媒体2025~45亿
+  rationale: 决定AI溢价与毛利结构(M2)，两口径差2.5倍以上
+  source: critic_weak_k
+  related:
+  - K1
+  - K4
+  priority: P1
+  status: open
+  suggested_at: '2026-12-01T02:38:00.719846+00:00'
+- question: 公司A/公司G身份核实（曙光2025年报关联方名单、AMD 10-K licensing）
+  rationale: 关联集中与授权成本的定性依据目前为推断
+  source: critic_weak_k
+  related:
+  - K6
+  - K2
+  priority: P1
+  status: open
+  suggested_at: '2026-12-01T02:38:00.719846+00:00'
+monitoring:
+  enabled: false
+  cadence: daily
+critic:
+  verdict: approve
+  summary: 两轮独立反方（押多）：算术无误；首轮修 C 档营收口径与倍数翻转点（约84x），复评修 K-mult 不可观测→K-mult-lead、加利润率×倍数联合敏感性与备货判别器
+    K-inv；承重充分性=够，维持观望
+  at: '2026-12-01T08:28:04.050470+00:00'
+  thesis_version: 1
+  next_stage: done
+decomposition:
+  current_version: 1
+  last_updated: '2026-12-01T02:38:00.310197+00:00'
+  history:
+  - version: 0
+    stage_set_at: 00-research-pending
+    set_at: '2026-11-30T17:22:32.064793+00:00'
+    summary: M1=DCU放量下单位利润能否守住(低); M2=代工+HBM供给是否封顶2027增速(uncertain); M3=合同负债清零/现金流-24亿是备货还是需求转弱(中)
+    convergence_status: open
+  - version: 1
+    stage_set_at: 04-synthesizing
+    set_at: '2026-12-01T02:38:00.310209+00:00'
+    summary: M1增长质量与持续性(关联方+Q4,中)/M2单位利润毛利率(中低)/M3供给与现金转化(uncertain)
+    convergence_status: converged
+    changelog: 加M1增长质量(凭mat-24c27e/eb506a/7b79f5/662fab/d57ae3)；原M1 DCU单位利润降为M2(Q3毛利回升mat-8ba5d0+2022先例)；原M2代工与M3现金合并为新M3(mat-fe4058/aaccf6)；primer目标加"DCU黑箱"、利润表特殊项3→6；无复活无震荡；待05
+      critic定稿；05 两轮独立反方后 approve（2026-12-01），命门不变 → converged
+thesis:
+  current_version: 1
+  last_updated: '2026-12-01T02:37:59.861124+00:00'
+  history:
+  - version: 0
+    stage_set_at: 01-roadmap-pending
+    set_at: '2026-11-30T17:21:43.409915+00:00'
+    summary: 偏空观望(4.0)：真盈利但量增利不增(毛利三连降/经营现金流-24亿/合同负债清零)+BIS代工新规；现价~4300亿≈2026E 120x/2027E
+      85x，介入框初判125-140元
+    prescan_status: full
+  - version: 1
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-12-01T02:37:59.861134+00:00'
+    summary: 偏空观望(4.5/10)：真盈利+x86护城河，但现价199.70隐含2028归母~82亿(65x/4%门槛)vs我66亿；增长集中关联方(~63%)、Q4爆发与历史相反；四情景EV约-8%。强买≤145，可建仓145-160(试探)，观望160-230
+stage_history:
+- stage: 01-roadmap-pending
+  entered_at: '2026-11-30T17:22:32.074989+00:00'
+  exited_at: '2026-11-30T17:39:16.419815+00:00'
+  gap_snapshot:
+    uncovered_ks:
+    - K1
+    - K2
+    - K3
+    - K4
+    - K5
+    - K6
+    uncovered_ring_inputs:
+    - biz-moat-unit-econ
+    - mgmt-capital-alloc
+    - consensus
+    - bull-bear
+    - historical-mirror
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 03-extracting
+  entered_at: '2026-11-30T17:39:16.419815+00:00'
+  exited_at: '2026-12-01T01:38:20.757258+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 04-synthesizing
+  entered_at: '2026-12-01T01:38:20.757258+00:00'
+  exited_at: '2026-12-01T02:37:59.915912+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 01-roadmap-reopen
+  entered_at: '2026-12-01T02:37:59.915912+00:00'
+  exited_at: '2026-12-01T02:38:00.845003+00:00'
+  gap_snapshot:
+    uncovered_ks:
+    - K100
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-12-01T02:38:00.845003+00:00'
+  exited_at: '2026-12-01T08:00:40.762590+00:00'
+  gap_snapshot:
+    uncovered_ks:
+    - K100
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-12-01T08:00:40.762590+00:00'
+  exited_at: null
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0

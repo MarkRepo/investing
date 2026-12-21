@@ -95,6 +95,7 @@ if marker:
 
 - `marker` 非空 → **Step 2 独立反方输入包必须显式注入这条破位**："daily-monitor 已确认
   {reason}，按该 bear/kill 已兑现为前提攻击 thesis，证据见 mat_ids / 锚点 `{evidence_anchor}`"。
+  - 若该 proposal 的 `kind == 'price'`（价格落入旧买入框）→ **价格破位只是新价格，不是新事实**。注入语改为："旧买入框曾被现价破位，但旧框是 {旧 data_freshness} 时点的估算——先按 `_case_chain.md` §1.5 去锚定四件套复算框，再攻作者有没有让新价格反过来改参数/改框"。
 - 那批证据已 `triggered_by='06-daily-monitor'` 注册进 web_search 库并 addressed 到该
   signpost/kill，**Step 0 的 `gap_detector` 已经数得到**（不再是 living_feed 里的散文）。
   顺手 grep manifest 里 `triggered_by: 06-daily-monitor` 的材料读其 finding。
@@ -167,6 +168,7 @@ prompt 模板（按 topic 填空；**先判 case 方向，{对手方向}=空头/
 ## 攻击方向
 - 作者看多 → 用空方最强逻辑反驳；作者看空 → 用多方最强逻辑反驳；作者判分化/中性 → 攻"分化判断本身不成立（其实有明确赢家或全是输家）"。
 - 只攻**承重假设**（命门 K#、定价锚、各环 hard 输入），不攻边角。
+- **价格锚定攻击（必做）**：查作者有没有「先看现价再立法」。① 现价有没有进②的模型参数（增速/倍数/利润/概率）？② 用「倍数取上一版那档」或「输入冻结、只换新价」重算，结论/动作是否翻转？③ 敏感性表有没有跨过动作门槛，门槛价（绝对价）离现价多远——<3% 即「刀尖」；④ 与上一版比，参数是否随价格同向移动？⑤ 四件套（二乘二归因 / `现价÷base` 序列 / 翻转点网格 / 冻结输入反事实）是否齐全。任一项坐实锚定 → 写进「致命一击候选」，且 Step 7 不得 `approve`。
 - 可用你自己的领域知识 + 上面的硬数据，但**不要默认作者框架成立**——质疑框架本身。
 - 严格只用拿到的材料 + 你的常识/领域知识，不要脑补不存在的数据。
 
@@ -205,9 +207,12 @@ prompt 模板（按 topic 填空；**先判 case 方向，{对手方向}=空头/
 | 证据充分性 | | |
 | 考虑反面观点 | | |
 | 隐含假设透明度 | | |
+| 去锚定（结论不随价漂） | | |
 | 整体 | | |
 
 > **「证据充分性」按承重 mandate 打**（见 Step 0）：不是数总条数，而是逐条承重结论（命门 K# + hard 输入）读内容判够不够。任一承重结论"单线承重 / 二手转引充数 / 过期"→ 该维度 ≤3，且必须在评语里点名是哪条、缺什么。
+>
+> **「去锚定」按 Step 2 锚定攻击打**：现价进了模型参数、四件套缺项、敏感性没跨过门槛、或参数随价格同向移动却未说明是同一事实驱动 → 该项 ≤3 并点名；坐实锚定 → 整体不得 ≥4、Step 7 verdict 不得 `approve`。
 
 ---
 
@@ -363,7 +368,7 @@ print(f"web-search 兜底：高/中/低 = {summary['n_high']}/{summary['n_mid']}
 
 | verdict | 何时选 | 后效 |
 |---|---|---|
-| `approve` | 评分 ≥4 / 反方反驳"中-弱" / 无重要遗漏 | stage → `done`，进入 06-daily-monitor |
+| `approve` | 评分 ≥4 / 反方反驳"中-弱" / 无重要遗漏 / **无锚定坐实**（§去锚定维度 ≥4 且四件套齐） | stage → `done`，进入 06-daily-monitor |
 | `request-rewrite` | 评分 ≥3 但部分 K# 论证薄弱 / 某 output（如 04 隐含预期）需重写（承重项为「单线承重」时**降级为 `request-more`**，见 Step 5.5/Step 0 横幅口径） | stage → `04-synthesizing`，调 `set_output_status` 把目标 output 标 `stale` |
 | `request-more` | 反方提出的关键证据当前 manifest 无覆盖 / 需要新一轮 web-search 或用户上传 | stage → `02-gather-materials`，调 `set_user_todos` 列出待补资料 |
 

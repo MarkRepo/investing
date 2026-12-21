@@ -1,0 +1,121 @@
+# roadmap.yaml — 研究路线图 (workflow 01)
+slug: cn-luxshare-002475
+variant: opus5.5
+created: 2026-12-01
+primer_scope: "EMS/ODM 商业模式与苹果供应链份额机制；立讯三大板块(消费电子/汽车/通信数据中心)与垂直一体化；AI 机柜铜光电热；线束行业经济学与 Leoni；A/H 双重上市；归母vs扣非与汇兑套保会计错配；营运资本周期"
+learning_track:
+  l3_debates:
+    - question: "卖方一致预期 2027E 归母 287-306 亿(+50%) vs 市场只给 13.6x——是卖方系统性高估，还是市场错杀？增量从哪来(Pro Max 份额全年化/AI/Leoni/汇兑回补)？"
+      source_hint: "国海/招商/国盛/中泰 2026-11 三季报点评全文的分部预测"
+    - question: "扣非增速持续落后归母(9M +8.7% vs +13.4%；2026 预告扣非 +9~17%)——非经常性收益是汇兑套保的会计错配(应加回)，还是真实利润质量问题？"
+      source_hint: "半年报/三季报非经常性损益明细；财务费用中的汇兑损失"
+    - question: "立讯在英伟达机柜里是安费诺之后的二供(价格接受者)，还是铜光电热全栈供应商？光进铜退(CPO)会不会在 Rubin/2028 侵蚀铜缆 TAM？"
+      source_hint: "山西/开源 铜连接深度；中泰 AI 通讯深度；英伟达 Rubin 架构资料"
+    - question: "苹果供应链迁往印度(2026 印度份额约 25%)对立讯是威胁还是中性(高端/折叠留在中国)？苹果是否在扶持塔塔挤压立讯？"
+      source_hint: "Counterpoint/DIGITIMES 产地份额；塔塔电子 Pro 机型份额"
+    - question: "经营现金流转负+短债 935 亿：是扩张期正常的营运资本占用，还是 EMS 议价下滑(付款条件恶化)的信号？"
+      source_hint: "现金流量表、应收/应付/存货周转天数 2023-2026"
+  l4_hunting:
+    - question: "2026 年报归母能否落在预告区间(190.9-199.2 亿)且 Q4 单季 ≥60 亿？2027Q1 预告增速是否 ≥15%？"
+      addresses: [K1]
+      search_keywords: [立讯精密 四季度 业绩, 立讯精密 2027一季度 预告, iPhone18 销量]
+      source_hint: "2027-01 年度快报/2027-04 年报+Q1 预告；苹果 FQ1 财报(2027-01)"
+    - question: "2026 全年扣非与经营现金流能否修复(扣非 ≥155 亿、CFO ≥100 亿)？短期借款是否回落？"
+      addresses: [K2]
+      search_keywords: [立讯精密 经营现金流, 立讯精密 短期借款, 立讯精密 汇兑损失]
+      source_hint: "2026 年报；季度现金流"
+    - question: "通信与数据中心 2026 全年收入能否 ≥360 亿、毛利率 ≥18%；液冷/1.6T 北美量产是否落地？"
+      addresses: [K3]
+      search_keywords: [立讯精密 液冷 北美, 立讯精密 1.6T 光模块, 立讯 高速铜缆 份额]
+      source_hint: "业绩说明会纪要；卖方 AI 通讯深度；英伟达供应链新闻"
+    - question: "卖方 2027E 一致预期在 2026 年报后是否下修到 <250 亿？H 股折价是否扩大到 >25%？"
+      addresses: [K4]
+      search_keywords: [立讯精密 盈利预测 下调, 立讯精密 目标价, 立讯精密 H股 折价]
+      source_hint: "同花顺 F10 盈利预测；港股研报"
+    - question: "Leoni 2026 年是否扭亏、汽车电子毛利率能否 ≥15%？"
+      addresses: [K5]
+      search_keywords: [立讯 莱尼 扭亏, Leoni 2026 results, 立讯精密 汽车电子 毛利率]
+      source_hint: "Leoni 年报/新闻稿；立讯分部披露"
+    - question: "体外立臻(iPhone 组装)的利润与分成协议现状：2026/2027H1 权益法联营收益是否持续增长、联营分红是否提升、协议是否变更？"
+      addresses: [K6]
+      search_keywords: [立讯精密 立臻 利润分配, 立讯精密 联营企业 投资收益, 立臻科技 昆山 净利润]
+      source_hint: "年报/半年报长期股权投资附注；招股书关连交易章节；关联交易公告；卖方拆分"
+material_priority:
+  tier1:
+    - title: "立讯精密 2025 年年度报告"
+      type: annual-report
+      ticker: SZSE_002475
+      source: cninfo
+      why: "财务弧线基准 + 分部 + 非经常性损益 + 客户集中度 + 长期股权投资/联营收益附注（K6 立臻）（已收 mat-1b664d）"
+      addresses: [K1, K2, K5, K6]
+    - title: "立讯精密 2026 半年报 + 2026 Q3 季报"
+      type: semi-annual-report
+      ticker: SZSE_002475
+      source: cninfo
+      why: "最新分部毛利、汇兑、现金流（已收）"
+      addresses: [K1, K2, K3]
+    - title: "立讯精密 H 股招股书（2026-06-30）"
+      type: prospectus
+      ticker: HKEX_02475
+      source: hkexnews
+      why: "最大客户占比、行业排名、风险因素、募资用途 + 与控股股东划界/关连交易（K6 立臻）（已收 mat-1cdf06）"
+      addresses: [K1, K3, K2, K6]
+    - title: "同花顺 F10 一致预期 + 卖方 2026-11 三季报点评全文（含分部预测）"
+      type: sell-side-note
+      source: "10jqka F10 / dfcfw PDF / 东财研报"
+      why: "consensus 环② 锚；拆 2027 +50% 增量来源（L3-1）"
+      addresses: [K4, K1]
+    - title: "AI 通讯深度研报（中泰/山西/开源）全文"
+      type: sell-side-note
+      source: "fxbaogao / dfcfw"
+      why: "命门 3：铜光电热竞争位置"
+      addresses: [K3]
+  tier2:
+    - title: "立讯精密 2023、2024 年年报（多年财务弧线 + 2022-23 份额危机复盘）"
+      type: annual-report
+      ticker: SZSE_002475
+      source: cninfo
+      why: "financial-arc 3-5Y；现金流/负债拐点对照"
+      addresses: [K2, K4]
+    - title: "历史镜鉴实证：2021-22 立讯股价腰斩复盘 + 鸿海/工业富联估值区间与重估路径"
+      type: industry-research
+      source: web
+      why: "环⑤ historical-mirror；Bear 12x 倍数锚"
+      addresses: [K4, K1]
+    - title: "苹果供应链产地迁移数据（印度/越南份额、塔塔 Pro 机型）"
+      type: data
+      source: "Counterpoint/DIGITIMES/郭明錤"
+      why: "L3-4"
+      addresses: [K1]
+    - title: "Leoni 财务与扭亏进展"
+      type: industry-research
+      source: "Leoni IR / 德国媒体"
+      why: "K5"
+      addresses: [K5]
+  tier3:
+    - title: "英伟达 Rubin/Kyber 机柜互连路线（铜 vs CPO）"
+      type: industry-research
+      source: web
+      why: "L3-3 光进铜退 TAM"
+      addresses: [K3]
+    - title: "Vicor 337 调查（337-TA-1526）进展"
+      type: policy
+      source: "USITC / 公司公告"
+      why: "AI 电源产品线法律风险"
+      addresses: [K3]
+key_risks_to_monitor:
+  - "苹果份额/排产变化（Pro Max 份额 <50%）"
+  - "管理层预告连续失准"
+  - "人民币升值 + 铜价上行对毛利"
+  - "短期借款与经营现金流"
+  - "美国关税/实体清单/337"
+analogies_to_study:
+  - name: "立讯 2021-22：iPhone 13 良率+声学下滑，股价 63.7→29.4 元（-54%）"
+    logic: "同一公司、同一客户集中度风险的上一轮剧本"
+    limits: "当时 AI/汽车业务占比 <15%，现约 28%"
+  - name: "鸿海精密：长期 10-13x PE 的 EMS 定价"
+    logic: "Bear 倍数锚：市场给纯组装商的估值天花板"
+    limits: "鸿海 AI 服务器占比更高，估值近年上移"
+  - name: "工业富联 2023-25：从果链代工到 AI 服务器的估值重构"
+    logic: "Bull 路径：第二曲线占利润 >40% 后倍数上移"
+    limits: "工业富联 AI 是整机 ODM，立讯偏组件"

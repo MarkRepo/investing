@@ -70,3 +70,4 @@ python3 -c "from prism.scripts.manifest import mark_processed; mark_processed('s
 3. **产出写入 `prism/topics/{slug}/outputs/{key}.md`**，然后调脚本更新状态
 4. **Web 自动反映最新状态** — 无需手动刷新配置
 5. **资料只在 topic 层**：用户手放进 `prism/topics/{slug}/inbox/`；脚本自动下载的年报/财报落 `prism/topics/{slug}/materials/`（已无全局 inbox）。`register_inbox_materials` **两个目录都扫**，`fetch_report_prism` 还会自登记 manifest——元数据登记后由 02/03 处理
+6. **去锚定（硬规则 · 对所有带价格的 topic 生效：company / industry / arena）**——任何「合成 / 重评 / 更新」：**先冻结信息输入（写死 `data_freshness` 截止日，只用该日前事实改参数）→ 独立复算估值与价位 → 最后才读现价**。现价只许出现在环④ EV 与环⑥ 档位，**不许进模型参数**（增速 / 倍数 / 利润 / 概率 / K#）。环② 必写「去锚定四件套」，缺一不得进入 05 评审：① 二乘二归因（只换现价 / 只换输入）② `现价 ÷ base` 比值时间序列 ③ 翻转点倍数网格（敏感性必跨过动作门槛）+ 门槛价写成绝对价（离现价 <3% 标「刀尖」）④ 冻结输入反事实（输入冻在上一版、只换新价的 EV）。上一版买入框/阶梯若被改，必须写明「改框理由：输入变了，不是价格变了」。细则见 `prism/workflows/04-synthesize/_case_chain.md` §1.5；05 评审专查、坐实锚定不得 `approve`。

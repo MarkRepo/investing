@@ -1,0 +1,120 @@
+slug: cn-hygon-688041
+variant: opus5.5
+created: '2026-12-01'
+primer_scope: x86 授权与信创、GPGPU/NPU/ASIC 三条路线、类 CUDA 迁移机制、先进制程+HBM 供给瓶颈与 BIS 规则、芯片公司的备货/合同负债/股份支付会计、海光-曙光股权与关联关系、国产算力需求方结构
+learning_track:
+  l3_debates:
+    - question: Q3 单季毛利率 58.7% 的回升是产品结构（高价值 DCU/新品）带来的可持续改善，还是供给受限时挑客户、挑订单的一次性现象？
+      source_hint: 三季报 + 业绩会纪要 + 伯恩斯坦/中信建投点评
+    - question: 合同负债从 20 亿降到约 0.1 亿、经营现金流 -24 亿：是"在手订单充足、交付确认后移"（管理层和卖方的说法），还是新订单的预付意愿在变弱？
+      source_hint: 2025 年报合同负债附注、Q4 业绩预告/2026 年报
+    - question: 一致预期隐含 2026 Q4 单季净利约 15 亿（2025 Q4 仅 5.8 亿）——Q4 集中交付是否真的有季节性先例？
+      source_hint: 2023-2025 年各季度利润表
+    - question: BIS 新规对海光是净利空还是相对利好？海光的代工在中芯（与昇腾/寒武纪争产能）还是有境外依赖？
+      source_hint: 招股书供应商章节、年报风险因素、产业链调研
+    - question: x86 授权来自 AMD——"架构授权纳入管制"是不是比制程更硬的尾部风险？
+      source_hint: THATIC 合资结构、授权条款、美方近年对 x86 授权的表态
+  l4_hunting:
+    - question: 海光 DCU 2026/2027 年出货量和单价是多少？DCU 占比上升对综合毛利率的弹性有多大？
+      addresses: [K1, K4]
+      search_keywords: [海光 DCU 出货量, 深算三号 单价, 海光 DCU 收入占比]
+      source_hint: 券商深度（华泰/中信建投/国海）、产业链调研
+    - question: 海光主力 DCU/CPU 的晶圆代工厂与工艺节点，以及 HBM 来源；新规下 2027 年供给能支撑多少增长？
+      addresses: [K2]
+      search_keywords: [海光 代工 中芯, 海光 HBM 来源, 深算四号 工艺]
+      source_hint: 招股书/年报供应商集中度、产业链报道
+    - question: 2026 年报的经营现金流、合同负债、存货减值会是什么样？Q4 收入能否兑现一致预期？
+      addresses: [K3]
+      search_keywords: [海光信息 2026年度业绩预告, 海光 合同负债, 海光 存货减值]
+      source_hint: 2027-01 业绩预告、2027-02 快报
+    - question: 海光 DCU 在运营商超节点集采、互联网大厂（腾讯/阿里）采购中的实际份额与中标结果
+      addresses: [K4]
+      search_keywords: [中国移动 超节点 中标 海光, 中国电信 智算 集采 中标, 腾讯 采购 深算三号]
+      source_hint: 运营商采购公示、媒体报道
+    - question: 现价对应的隐含增速，以及历史 PE 分位、同业倍数（寒武纪/中科曙光/英伟达/AMD）
+      addresses: [K5]
+      search_keywords: [海光信息 市盈率 历史分位, 寒武纪 2027E PE, 国产算力 估值 对比]
+      source_hint: market_data + financial_data + 卖方估值表
+    - question: 中科曙光/成都国资/员工平台 后续减持节奏，前五大客户与关联交易占比变化
+      addresses: [K6]
+      search_keywords: [中科曙光 减持 海光, 海光 前五大客户 占比, 海光 关联交易 曙光]
+      source_hint: 年报客户章节、减持公告
+material_priority:
+  tier1:
+    - title: 海光信息 2025 年年度报告（已收）
+      type: annual-report
+      ticker: SSE_688041
+      source: cninfo
+      why: 客户集中度、关联交易、合同负债附注、研发与股份支付（K1/K3/K6）
+      addresses: [K1, K3, K6]
+    - title: 海光信息 2026 年第三季度报告（已收）
+      type: quarterly-report
+      ticker: SSE_688041
+      source: cninfo
+      why: 最新季度 BS/CF（K3）
+      addresses: [K3]
+    - title: 海光 DCU 出货量/单价/毛利拆分的券商深度报告（2026H2）
+      type: sell-side-note
+      source: dfcfw 研报 PDF / 慧博转载
+      why: M1 命门置信度低，必须要量价拆分（K1/K4/K5）
+      addresses: [K1, K4, K5]
+    - title: 一致预期与目标价（同花顺 F10，已收）+ 伯恩斯坦/华泰估值框架
+      type: sell-side-note
+      source: 10jqka / echo
+      why: 环② 估值锚（K5）
+      addresses: [K5]
+    - title: 海光代工路径与 HBM 来源一手证据（招股书供应商章节 + 新规后产业链报道）
+      type: industry-research
+      source: 招股书 + web
+      why: M2 命门 uncertain（K2）
+      addresses: [K2]
+  tier2:
+    - title: 海光信息 2022-2024 年年报（多年财务弧线）
+      type: annual-report
+      ticker: SSE_688041
+      source: cninfo
+      why: financial-arc：季度毛利率、现金流、合同负债序列；Q4 季节性（K1/K3）
+      addresses: [K1, K3]
+    - title: 海光信息招股说明书（2022）
+      type: prospectus
+      ticker: SSE_688041
+      source: cninfo
+      why: AMD 授权结构、晶圆代工外协与供应商集中度（K2）
+      addresses: [K2]
+    - title: 寒武纪 2026 三季报 + 中科曙光 2026 三季报
+      type: quarterly-report
+      source: cninfo
+      why: 同业财务对比；曙光作为渠道/关联方的库存与采购（K4/K6）
+      addresses: [K4, K6]
+    - title: 运营商超节点集采中标结果
+      type: data
+      source: 中国移动/中国电信采购与招标网
+      why: K4 份额
+      addresses: [K4]
+  tier3:
+    - title: 历史镜鉴：华为海思 2020 年制裁冲击、寒武纪 2021-22 年估值回归
+      type: industry-research
+      source: web 回顾
+      why: historical-mirror（K2/K5）
+      addresses: [K2, K5]
+    - title: AMD-THATIC x86 授权结构与管制风险
+      type: industry-research
+      source: web
+      why: L3 尾部风险（K2）
+      addresses: [K2]
+key_risks_to_monitor:
+  - BIS 代工审批与 Approved IC Designer 名单
+  - 季度毛利率 <55%
+  - 合同负债未回升 / 经营现金流持续为负
+  - 大股东减持（曙光 27.96%、成都国资）
+  - H200 对华放行与国内采购指引
+analogies_to_study:
+  - name: 华为海思 2020（美国 FDPR 断代工）
+    logic: 设计公司被切断先进代工 → 出货断崖
+    limits: 海光已在实体清单多年、主要用国内代工；海思是手机 SoC 需要 5nm
+  - name: 寒武纪 2020-2022（上市即高估值 → -84%）
+    logic: 国产替代叙事 + 高 PS 估值在业绩不及预期时剧烈回归
+    limits: 海光有真实利润和 CPU 现金牛，寒武纪当时持续亏损
+  - name: 紫光国微/韦尔股份 2021-2022（国产芯片 PE 从 100x 到 30x）
+    logic: 盈利继续增长但估值压缩，股东回报靠戴维斯双杀后的修复
+    limits: 行业周期性更强（消费电子）

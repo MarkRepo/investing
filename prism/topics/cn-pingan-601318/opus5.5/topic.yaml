@@ -1,0 +1,543 @@
+slug: cn-pingan-601318
+display_name: 中国平安 Ping An (SSE_601318 / HKEX_02318)
+type: company
+created: '2026-11-30T17:12:15.869747+00:00'
+status: active
+stage: 05-critic-review
+canonical: true
+parent_topic: null
+monitoring_tier: dormant
+concepts: []
+scope:
+  geo: CN
+  question: 中国平安(601318/02318)是综合金融+寿险龙头——赌买/卖/持有？先验赌注偏「持有→低于内含价值深折价时买」：核心命门是寿险NBV能否在负债成本下行(预定利率下调)后持续正增长、利差损在长端利率~1.8%下不吞噬投资收益，以及地产/华夏敞口出清、陆金所/平安好医生等非寿险拖累是否见底；高股息(DPS连续增长)是底仓逻辑，P/EV<0.6x才有足够安全边际。给目标价区间与介入纪律。
+  depth: deep
+  terminal: 买/卖/持有 + 期望收益(EV) + 目标价/介入纪律
+  ticker: SSE_601318
+  market: SSE
+  extra_tickers:
+  - HKEX_02318
+  extra_markets:
+  - HKEX
+  short_name: 中国平安
+  search_terms:
+  - 中国平安 新业务价值 NBV
+  - 中国平安 内含价值 P/EV
+  - 中国平安 投资收益率 地产敞口
+  - 中国平安 一致预期 目标价
+outputs_state:
+  00_primer:
+    version: 2
+    last_updated: '2026-12-01T03:13:29.588375+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-00a39f
+    - mat-0933fb
+    - mat-0ecf00
+    - mat-10f83a
+    - mat-11b246
+    - mat-1e574b
+    - mat-1fb89d
+    - mat-308fc4
+    - mat-342e2a
+    - mat-40c461
+    - mat-43e18a
+    - mat-43f6fb
+    - mat-4607c6
+    - mat-4bbeaf
+    - mat-556403
+    - mat-6dab42
+    - mat-6e5fc6
+    - mat-721e87
+    - mat-752b6d
+    - mat-7c6e7b
+    - mat-966a95
+    - mat-97127a
+    - mat-98c44b
+    - mat-a862d1
+    - mat-a8dbaa
+    - mat-b3b551
+    - mat-b4a09a
+    - mat-bbc91c
+    - mat-cd330f
+    - mat-d2d1a7
+    - mat-d62d06
+    - mat-d9d3f8
+    - mat-db330e
+    - mat-ee88b8
+    - mat-ef7d60
+    - mat-f71f62
+    last_error: null
+    critic_passed: true
+  c_investment_case:
+    version: 2
+    last_updated: '2026-12-01T03:13:29.606126+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-00a39f
+    - mat-0933fb
+    - mat-0ecf00
+    - mat-10f83a
+    - mat-11b246
+    - mat-1e574b
+    - mat-1fb89d
+    - mat-308fc4
+    - mat-342e2a
+    - mat-40c461
+    - mat-43e18a
+    - mat-43f6fb
+    - mat-4607c6
+    - mat-4bbeaf
+    - mat-556403
+    - mat-6dab42
+    - mat-6e5fc6
+    - mat-721e87
+    - mat-752b6d
+    - mat-7c6e7b
+    - mat-966a95
+    - mat-97127a
+    - mat-98c44b
+    - mat-a862d1
+    - mat-a8dbaa
+    - mat-b3b551
+    - mat-b4a09a
+    - mat-bbc91c
+    - mat-cd330f
+    - mat-d2d1a7
+    - mat-d62d06
+    - mat-d9d3f8
+    - mat-db330e
+    - mat-ee88b8
+    - mat-ef7d60
+    - mat-f71f62
+    last_error: null
+  07_decision_kit:
+    version: 2
+    last_updated: '2026-12-01T03:13:29.622280+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-00a39f
+    - mat-0933fb
+    - mat-0ecf00
+    - mat-10f83a
+    - mat-11b246
+    - mat-1e574b
+    - mat-1fb89d
+    - mat-308fc4
+    - mat-342e2a
+    - mat-40c461
+    - mat-43e18a
+    - mat-43f6fb
+    - mat-4607c6
+    - mat-4bbeaf
+    - mat-556403
+    - mat-6dab42
+    - mat-6e5fc6
+    - mat-721e87
+    - mat-752b6d
+    - mat-7c6e7b
+    - mat-966a95
+    - mat-97127a
+    - mat-98c44b
+    - mat-a862d1
+    - mat-a8dbaa
+    - mat-b3b551
+    - mat-b4a09a
+    - mat-bbc91c
+    - mat-cd330f
+    - mat-d2d1a7
+    - mat-d62d06
+    - mat-d9d3f8
+    - mat-db330e
+    - mat-ee88b8
+    - mat-ef7d60
+    - mat-f71f62
+    last_error: null
+  08_living_feed:
+    version: 1
+    last_updated: '2026-12-01T02:40:01.356258+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids: null
+    last_error: null
+parent_materials: []
+next_actions:
+- case v2 已按 05 对抗评审重写(H 降试探档)；可说「评审 cn-pingan-601318」做 05 复评，或直接进入 06 监控
+- 2027-03 下旬 2026 年报出来后更新 case(NBV/EV假设/DPS)
+user_todos:
+- task: 下载中国平安 2025 年年报全文（含 EV 章节、EV 敏感性分析、分部报告、投资章节）
+  priority: P0
+  info_tier: public
+  addresses:
+  - K1
+  - K2
+  - K3
+  - K5
+  source_hint: cninfo SSE_601318 annual 2025
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-1e574b
+  last_fetch_note: cninfo 年报 PDF
+- task: 下载中国平安 2026 年半年报全文（EV/CSM/投资收益率/渠道 NBV）
+  priority: P0
+  info_tier: public
+  addresses:
+  - K1
+  - K2
+  - K5
+  source_hint: cninfo SSE_601318 semi 2026
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-342e2a
+  last_fetch_note: cninfo 中报 PDF
+- task: 下载中国平安 2026 年第三季度报告
+  priority: P0
+  info_tier: public
+  addresses:
+  - K1
+  - K3
+  - K4
+  source_hint: cninfo SSE_601318 Q3 2026
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-40c461
+  - mat-d62d06
+  last_fetch_note: cninfo 三季报+业绩PPT
+- task: 收集卖方一致预期与目标价：2026Q3 后券商深度/点评（NBV/OPAT/DPS/EV 预测，A 与 H 分开）
+  priority: P0
+  info_tier: half_public
+  addresses:
+  - K1
+  - K3
+  - K5
+  source_hint: dfcfw 研报 PDF / 同花顺 F10 盈利预测 / aastocks 大行目标价
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-2bde7b
+  - mat-6f1b82
+  - mat-7c6e7b
+  - mat-98c44b
+  - mat-cf01f9
+  - mat-d37a6d
+  last_fetch_note: F10 26家一致预期+开源点评+大行目标价
+- task: 中国平安 2026 三季度业绩会/投资者交流纪要：NBV 下滑原因、2027 开门红指引、分红政策表态
+  priority: P0
+  info_tier: half_public
+  addresses:
+  - K1
+  - K3
+  source_hint: 证券时报/财联社/21 世纪 业绩会报道
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-1fb89d
+  - mat-49b43c
+  - mat-a7222a
+  - mat-f336fc
+  - mat-f71f62
+  last_fetch_note: 财联社业绩会报道+公司解读
+- task: 寿险股估值历史：中国平安 A/H 股 P/EV 历史区间与同业(国寿/太保/新华/友邦)对比、AH 溢价历史
+  priority: P1
+  info_tier: half_public
+  addresses:
+  - K5
+  source_hint: 卖方行业深度报告 / 东财数据
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-0ecf00
+  - mat-308fc4
+  last_fetch_note: 部分覆盖：PE V历史分位需 01 用 market_data 自算
+- task: 历史失败镜鉴：日本 1990s 寿险利差损破产潮、台湾寿险低 P/EV 长期化案例分析
+  priority: P1
+  info_tier: public
+  addresses:
+  - K2
+  - K5
+  source_hint: 学术/监管研究报告、卖方专题
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-43f6fb
+  - mat-6e5fc6
+  - mat-752b6d
+  - mat-966a95
+  last_fetch_note: 中信证券明明+华尔街见闻+东财深度
+- task: 管理层资本配置史：华夏幸福、汇丰、陆金所、汽车之家出售、银行/同业 H 股举牌的回报复盘
+  priority: P1
+  info_tier: half_public
+  addresses:
+  - K4
+  source_hint: 财经媒体深度报道 / 卖方
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-00a39f
+  - mat-11b246
+  - mat-6dab42
+  - mat-ee88b8
+  last_fetch_note: 华夏幸福复盘+年报；汇丰/汽车之家复盘待 03 补
+- task: 监管文件：人身险预定利率动态调整机制、分红险演示利率上限 3.5% 通知
+  priority: P1
+  info_tier: public
+  addresses:
+  - K2
+  - K1
+  source_hint: 国家金融监督管理总局 / 保险行业协会
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-4607c6
+  - mat-4bbeaf
+  - mat-b4a09a
+  last_fetch_note: nfra 原文+新华社
+- task: 2026-2027 寿险行业开门红前瞻与银保渠道费用监管新规（含 NBV 行业增速预测）
+  priority: P1
+  info_tier: half_public
+  addresses:
+  - K1
+  source_hint: 卖方保险行业 2027 年度策略
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-0ecf00
+  - mat-255a3e
+  - mat-556403
+  - mat-97127a
+  - mat-a46be2
+  - mat-a862d1
+  - mat-d9d3f8
+  last_fetch_note: 中信建投/新浪 2027 策略+开门红报道
+- task: 平安银行与陆金所 2026Q3 资产质量：地产对公贷不良、陆金所 Q3 业绩
+  priority: P2
+  info_tier: public
+  addresses:
+  - K4
+  source_hint: 平安银行三季报 / 陆金所 Q3 业绩公告
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-0a0e0c
+  - mat-255a3e
+  - mat-2ca411
+  - mat-43e18a
+  - mat-5858ea
+  - mat-cb95b3
+  - mat-e1684a
+  - mat-e4beeb
+  last_fetch_note: 平安银行Q3报告PDF+陆控预警
+- task: historical-mirror 台湾寿险低利率时期利差损与低 P/EV 长期化复盘（国泰/富邦）
+  priority: P1
+  info_tier: public
+  addresses:
+  - K2
+  - K5
+  source_hint: ring=historical-mirror；卖方专题/学术
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-cd330f
+  last_fetch_note: 'WebSearch fallback: 广发亚太寿险/保险业风险观察/中信'
+- task: AH 溢价与港股通红利税：中国平安 H 股折价成因与南向持股变化
+  priority: P1
+  info_tier: public
+  addresses:
+  - K5
+  source_hint: ring=valuation-percentile；财经媒体/港股策略
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-721e87
+  last_fetch_note: WebSearch fallback + yfinance AH 序列自算
+- task: mgmt-capital-alloc 补：平安减持汇丰、出售汽车之家、陆金所特别股息换股的回报复盘
+  priority: P2
+  info_tier: public
+  addresses:
+  - K4
+  source_hint: ring=mgmt-capital-alloc
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-0933fb
+  - mat-10f83a
+  last_fetch_note: 观点网+蓝鲸
+- task: 资料提取完成：35/89 份已处理（35 份可处理料全部抽取）
+  priority: P1
+  info_tier: public
+  addresses: []
+  source_hint: ''
+  status: done
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+suggested_drilldowns:
+- question: 平安2026年NBV下滑是基数扰动还是结构性失速?按月度/渠道(代理人/银保/社区)/产品(分红险vs传统)拆分,并对照2027开门红实绩
+  rationale: 命门2,Q3单季-54%只有一个季度,决定Bear概率30%是否合理;case honest_gap data-missing
+  source: critic_weak_k
+  related:
+  - K1
+  priority: P0
+  status: open
+  suggested_at: '2026-12-01T01:52:15.400181+00:00'
+- question: 平安寿险存量负债成本/打平收益率的独立核算(管理层称2.5%),及EV对回报假设-100bp的非线性敏感性
+  rationale: 命门1的安全垫只有管理层宣传口径;隐含回报1.5-2.2%为线性外推
+  source: critic_weak_k
+  related:
+  - K2
+  priority: P0
+  status: open
+  suggested_at: '2026-12-01T01:52:15.400181+00:00'
+monitoring:
+  enabled: false
+  cadence: daily
+critic:
+  verdict: request-rewrite
+  summary: 反方击中左尾深度(Bear −14%→应−22~−30%)与AH溢价回落无据(陆股通方向错、红利税占~15pp);修订后H年化~7%、A~6%仍过4%线但H降试探档、分化收窄;重写c_investment_case+sidecar+thesis_v2
+  at: '2026-12-01T02:40:01.340442+00:00'
+  thesis_version: 1
+  next_stage: 04-synthesizing
+decomposition:
+  current_version: 2
+  last_updated: '2026-12-01T03:13:04.503528+00:00'
+  history:
+  - version: 0
+    stage_set_at: 00-research-pending
+    set_at: '2026-11-30T17:19:40.933955+00:00'
+    summary: 命门1=分红险转型后NBV量×margin能否站住(低); 命门2=10Y~1.8%下净投资收益≥3%+可分配现金流(中); 命门3=EV(4.0%回报假设)是否系统性高估(中低)
+    convergence_status: open
+  - version: 1
+    stage_set_at: 04-synthesizing
+    set_at: '2026-12-01T01:52:15.395151+00:00'
+    summary: 命门1 长期可实现回报(EV锚)/命门2 NBV基数vs结构/命门3 OPAT→DPS股息链
+    convergence_status: open
+    changelog: 重排:v0命门3(EV真伪)升命门1,凭mat-342e2a EV敏感性+价格反推;v0命门1(NBV)降命门2;拆分:v0命门2拆为长期回报(并入命门1)与股息链(新命门3);置信度
+      中低→中/低→中低/中→中高;primer目标无增删,#3/#8精修;待05确认,NBV结构为残留缺口
+  - version: 2
+    stage_set_at: 04-synthesizing
+    set_at: '2026-12-01T03:13:04.503538+00:00'
+    summary: 命门1 长期回报(中期3.0-3.25%/终局2.5-2.8%,风险溢价之争)/命门2 NBV基数vs结构/命门3 股息链(中)
+    convergence_status: converged
+    changelog: 05对抗评审后:命门不增删不重排;命门1拆中期/终局回报+改写为风险溢价之争,补mat-ef7d60负债成本独立测算;命门3中高→中;残留NBV结构与平安个体存量成本已挂suggested_drilldowns
+      P0
+thesis:
+  current_version: 2
+  last_updated: '2026-12-01T03:13:04.475410+00:00'
+  history:
+  - version: 0
+    stage_set_at: 01-roadmap-pending
+    set_at: '2026-11-30T17:18:29.488598+00:00'
+    summary: 分化：H股买入(P/EV~0.51x,股息率~6%)、A股持有(0.64x,AH溢价25%)；强度6/10。命门=NBV 2026回落(-13%)是高基数还是结构失速+净投资收益率守住2.5%打平线；Base
+      A 60-65元/H HK$60-65，Bear A 39/H HK$40
+    prescan_status: full
+  - version: 1
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-12-01T01:52:15.370684+00:00'
+    summary: H股买入(标准档)/A股持有;强度6/10信心中偏低。H价隐含长期回报约1.5-2.2%,我判3.0-3.25%;24个月E:H税后+23.4%(年化11.1%)、A+16.1%(7.8%)。H可建仓HK$50-61.5,A
+      49.0-59.9元;关键验证2027-03年报NBV/EV假设/DPS
+  - version: 2
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-12-01T03:13:04.475419+00:00'
+    summary: '[05后下调]H股试探档买入/A股持有;强度5/10信心中偏低。价里无大错:H隐含要求回报税后~7.9%略高于合理8.0-8.5%下沿,A公允;主赚税后~4.7%股息+EV~4%内生增长。24个月E:H+14.4%(年化7.0%)、A+12.3%(6.0%),对抗参数下跌破。H可建仓HK$46.7-57.1,A
+      47.4-57.9元'
+stage_history:
+- stage: 01-roadmap-pending
+  entered_at: '2026-11-30T17:19:40.941557+00:00'
+  exited_at: '2026-11-30T17:31:27.437631+00:00'
+  gap_snapshot:
+    uncovered_ks:
+    - K1
+    - K2
+    - K3
+    - K4
+    - K5
+    uncovered_ring_inputs:
+    - biz-moat-unit-econ
+    - mgmt-capital-alloc
+    - consensus
+    - bull-bear
+    - historical-mirror
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 03-extracting
+  entered_at: '2026-11-30T17:31:27.437631+00:00'
+  exited_at: '2026-11-30T18:00:37.840775+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 04-synthesizing
+  entered_at: '2026-11-30T18:00:37.840775+00:00'
+  exited_at: '2026-12-01T01:52:22.575379+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 04-post-synthesis
+  entered_at: '2026-12-01T01:52:22.575379+00:00'
+  exited_at: '2026-12-01T01:52:22.905994+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-12-01T01:52:22.905994+00:00'
+  exited_at: '2026-12-01T03:13:04.577401+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 04-post-synthesis
+  entered_at: '2026-12-01T03:13:04.577401+00:00'
+  exited_at: '2026-12-01T03:13:04.998158+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-12-01T03:13:04.998158+00:00'
+  exited_at: null
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0

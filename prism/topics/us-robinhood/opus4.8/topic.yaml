@@ -57,8 +57,8 @@ outputs_state:
     last_error: null
     critic_passed: true
   c_investment_case:
-    version: 9
-    last_updated: '2026-11-25T08:38:35.531150+00:00'
+    version: 10
+    last_updated: '2026-12-16T07:14:43.812846+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
@@ -71,8 +71,8 @@ outputs_state:
     - mat-ec8618
     last_error: null
   07_decision_kit:
-    version: 9
-    last_updated: '2026-11-25T08:38:35.572892+00:00'
+    version: 10
+    last_updated: '2026-12-16T07:14:43.827829+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
@@ -85,8 +85,8 @@ outputs_state:
     - mat-ec8618
     last_error: null
   08_living_feed:
-    version: 12
-    last_updated: '2026-11-25T08:38:35.598842+00:00'
+    version: 13
+    last_updated: '2026-12-16T07:14:43.842641+00:00'
     status: fresh
     data_freshness: null
     referenced_mat_ids:
@@ -100,12 +100,14 @@ outputs_state:
     last_error: null
 parent_materials: []
 next_actions:
-- Q4 财报(2027-02-08/16，决定性)：营收≥$1.55B→框升至$67.5/$72.7/$90.4(现价年化10.8%)；<$1.45B→降至$50.1/$54.0/$67.2(-4.5%)
-- 2027-01 街口前瞻修正：2027E下修至<$2.85 → 复合熊档概率上调、压缩档概率上调
-- 十一月运营数据(~12-11)：事件合约ADV≥190M 偏多 / 加密成交<$14B 偏空
-- 2026-12-09 FOMC：停止加息且VIX回落→压缩档概率下调(35%→25%)；50bp落地→上调
-- 2027-01 最高法院会议：是否受理新泽西 cert (No.26-299)
-- 现价$65.5：市价年化5.0%可建≤2%首仓；限价单需等$65.3以下。第一年预期仅+1.6%，钱在第二年
+- Q4 财报(2027-02-08 盘后,决定性):营收>=$1.55B→框升至$66.2/$71.3/$88.6(现价年化11.1%);<=$1.44B→降至$49.1/$52.9/$65.8(-4.3%);落在$1.45-1.55B(最可能,45%)→框不动
+- 同时看利润率:共识营收未动而2027E EPS砍3.6%,说明街口砍的是利润率;若Q4调整后EBITDA率<55%或费用落在指引上沿,按复合熊处理
+- NII 真正测试在 Q1 2027(对 Q1-26 的 $389M):Q4 估算 $415M vs Q4-25 $411M 约持平,若 Q1-27 同比转负则
+  nii_two_q_negative 触发
+- 事件合约 take rate:季度收入÷季度张数(Q3 约 $10.5M/十亿张),同比降>=25%→触发新增 kill
+- 2027-01 最高法院是否受理 NJ No.26-299 / HOOD No.26-338(截至 12-12 未排会,倾向拖到 2028)
+- 十二月运营数据(~2027-01-11):加密成交是否跌破 $12B / 事件合约 ADV 能否守住 200M / 融资余额是否回升至 $22B
+- 现价 $63.93:市价年化 5.1% 可建<=2%首仓;限价单等 $63.8 以下;按 Q4 三档加权只有 4.0%,别因「已跌 25%」加码
 user_todos:
 - task: 确认 PFOF / Order Competition Rule / Reg Best Execution 在 Atkins SEC 下的最新状态（撤回/搁置/仍在）
   priority: P0
@@ -152,6 +154,8 @@ user_todos:
   - mat-23e58a
   coverage_note: web-search mat-23e58a 命中 K# 但无事件锚；half_public 深料需事件锚或同 source_type
     材料才闭环（未 done）
+  archive_candidate: thesis v7 已移除该 K#（上版 K# 集合：['K1', 'K2', 'K3', 'K4', 'K5', 'K6',
+    'K7']，本版：[]）
 - task: 加密收入季度序列 + 占交易收入比 + 与 Coinbase(COIN) 同期加密营收对比
   priority: P0
   info_tier: public
@@ -179,6 +183,8 @@ user_todos:
   - mat-2c556e
   coverage_note: web-search mat-2c556e 命中 K# 但无事件锚；half_public 深料需事件锚或同 source_type
     材料才闭环（未 done）
+  archive_candidate: thesis v7 已移除该 K#（上版 K# 集合：['K1', 'K2', 'K3', 'K4', 'K5', 'K6',
+    'K7']，本版：[]）
 - task: 可比公司估值横比（HOOD vs SCHW/IBKR/COIN：PE/PS/ROE/ROIC/历史区间）+ 卖方目标价分布与模型假设
   priority: P0
   info_tier: half_public
@@ -204,6 +210,8 @@ user_todos:
   - mat-d76b19
   coverage_note: web-search mat-151402, mat-d76b19 命中 K# 但无事件锚；half_public 深料需事件锚或同
     source_type 材料才闭环（未 done）
+  archive_candidate: thesis v7 已移除该 K#（上版 K# 集合：['K1', 'K2', 'K3', 'K4', 'K5', 'K6',
+    'K7']，本版：[]）
 - task: 事件合约(预测市场)交易量序列 + CFTC 监管框架 + 单位经济(费率/Gold 折扣)
   priority: P1
   info_tier: half_public
@@ -221,6 +229,8 @@ user_todos:
   - mat-d8bca3
   coverage_note: web-search mat-398a4f, mat-d8bca3, mat-4df6b7, mat-d0d146 命中 K# 但无事件锚；half_public
     深料需事件锚或同 source_type 材料才闭环（未 done）
+  archive_candidate: thesis v7 已移除该 K#（上版 K# 集合：['K1', 'K2', 'K3', 'K4', 'K5', 'K6',
+    'K7']，本版：[]）
 - task: 管理层 track record + 资本配置史（回购$1.5B授权执行/13起并购回报/Tenev-Verma 激励治理）
   priority: P1
   info_tier: half_public
@@ -239,6 +249,8 @@ user_todos:
   - mat-d76b19
   coverage_note: web-search mat-151402, mat-d76b19 命中 K# 但无事件锚；half_public 深料需事件锚或同
     source_type 材料才闭环（未 done）
+  archive_candidate: thesis v7 已移除该 K#（上版 K# 集合：['K1', 'K2', 'K3', 'K4', 'K5', 'K6',
+    'K7']，本版：[]）
 - task: 历史失败镜鉴：HOOD 2021→2022($38→$7)、COIN 2021→2022 暴跌、嘉信2023现金sorting危机——高beta交易平台volume退潮双杀剧本
   priority: P1
   info_tier: public
@@ -291,8 +303,8 @@ critic:
   thesis_version: 6
   next_stage: done
 decomposition:
-  current_version: 6
-  last_updated: '2026-11-25T08:38:35.654950+00:00'
+  current_version: 7
+  last_updated: '2026-12-16T07:14:43.780676+00:00'
   history:
   - version: 0
     stage_set_at: 00-research-pending
@@ -336,9 +348,25 @@ decomposition:
     summary: 命门1=2028-10的TTM倍数档位(35/45/20，结论对压缩概率敏感)；命门2=Q4营收落点(拼算$1.40B vs 街口$1.546B)；命门3=事件合约单位经济与州级切割(数据缺失)。三轮评审收敛
     convergence_status: converged
     changelog: 命门1从"共识是否滞后"改写为"TTM倍数档位"(时点口径对齐后真正决定收益的是终点倍数)；命门2降为第二(仍决定性但通过情景概率作用)；命门3新增(事件合约单位经济+州级切割，凭2026-11判决与gap新增)；无历史命门复活、无震荡
+  - version: 7
+    stage_set_at: 04-synthesizing
+    set_at: '2026-12-16T07:14:31.748316+00:00'
+    summary: 命门1=2028-10的TTM倍数档位(35/45/20未动,Fed点数偏空与VIX回落偏多互抵);命门2=Q4利润率质量(NII减速的确认与否);命门3=事件合约take
+      rate不透明+州级切割
+    convergence_status: open
+    changelog: 'v6→v7: 三命门结构不变,仅置信度/表述更新——命门2由「Q4营收落点」改写为「Q4利润率质量」(因共识区间$1.44-1.62B显示营收二元性是伪命题,而NII减速才是真的);命门3新增take
+      rate维度;无历史命门复活、无重排、无震荡'
+  - version: 7
+    stage_set_at: 04-synthesizing
+    set_at: '2026-12-16T07:14:43.780687+00:00'
+    summary: 命门1=2028-10的TTM倍数档位(35/45/20未动,Fed点数偏空与VIX回落偏多互抵);命门2=Q4利润率质量(NII减速的确认与否);命门3=事件合约take
+      rate不透明+州级切割
+    convergence_status: open
+    changelog: 'v6→v7: 三命门结构不变,仅置信度/表述更新——命门2由「Q4营收落点」改写为「Q4利润率质量」(共识区间$1.44-1.62B显示营收二元性是伪命题,而NII减速才是真的);命门3新增take
+      rate维度;无历史命门复活、无重排、无震荡'
 thesis:
-  current_version: 6
-  last_updated: '2026-11-25T08:38:35.612676+00:00'
+  current_version: 7
+  last_updated: '2026-12-16T07:14:43.724550+00:00'
   history:
   - version: 0
     stage_set_at: 01-roadmap-pending
@@ -372,6 +400,16 @@ thesis:
     stage_set_at: 04-post-synthesis
     set_at: '2026-11-25T08:38:35.612695+00:00'
     summary: 中性偏多7/10(业务)+价格窄幅过门槛+可建2%首仓。倍数时点对齐后三档TTM(压缩20x35%/维持24x45%/扩张28x20%)，混合E$72.3、24个月EV+10.3%、市价年化5.0%(高门槛1pp)。框$60.6/$65.3/$81.2；第一年仅+1.6%钱在第二年；Q4(2027-02)是唯一开关：>=1.55B→框升$67.5/$72.7，<1.45B→$50.1/$54.0
+  - version: 7
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-12-16T07:14:31.693310+00:00'
+    summary: 中性偏多7/10(业务)+市价年化5.1%仍在门槛上,结论几乎未变。三周里股价-2.4%、共识EPS-3.6%近乎对冲;倍数概率不动,只改EPS。NII降级为平的(FY26
+      $1.58B/+4.6%),Q4「二元开关」纠正为三档加权(年化4.0%)。框$59.2/$63.8/$79.3
+  - version: 7
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-12-16T07:14:43.724698+00:00'
+    summary: 中性偏多7/10(业务)+市价年化5.1%仍在门槛上,结论几乎未变。三周里股价-2.4%、共识EPS-3.6%近乎对冲;倍数概率不动,只改EPS。NII降级为平的(FY26
+      $1.58B/+4.6%),Q4「二元开关」纠正为三档加权(年化4.0%)。框$59.2/$63.8/$79.3
 prescan_log:
 - round_at: '2026-06-04T06:27:45.326440+00:00'
   status: full

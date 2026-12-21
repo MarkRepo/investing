@@ -1,0 +1,134 @@
+# roadmap.yaml — 研究路线图 (由 workflow 01 生成)
+slug: cn-catl-300750
+created: '2026-12-01'
+primer_scope: 锂电池化学体系(LFP/三元/钠)与成本结构、动力vs储能商业模式、锂价→电池价联动机制、电池厂营运资本模式、CATL 海外三种模式(自建/合资/授权)、2026 消费税与出口退税新规、钠电/固态/换电的期权性质
+learning_track:
+  l3_debates:
+    - question: 2026Q3 毛利率 20.7% 是阶段性叠加（低价储能长协交付+消费税首月+高价锂库存），还是车企/储能客户系统性拿走定价权？多空分歧点在哪个口径（单Wh净利 vs 综合毛利率）？
+      source_hint: 三季报业绩说明会 + 卖方 Q3 点评（东吴/国信/华创/摩根大通）+ 雪球单Wh拆解
+    - question: 市场从"成长股20-30x"切到"周期股10-12x"，是对的吗？CATL 的份额/成本/资产负债表优势是否足以撑起高于韩系（LGES）与二线（中创新航/亿纬）的倍数？
+      source_hint: 大摩/高盛/摩根大通估值框架；全球电池同业 PE/EV-EBITDA
+    - question: 去宁化（理想/小米/小鹏扶二供或自研）对 CATL 的实际损失是高毛利国内乘用车，还是边缘车型？全球份额上升是否被低毛利的商用车/海外/储能拉动，量换质？
+      source_hint: 动力电池联盟分企业配套、SNE、车企供应商数据
+    - question: 1,448 亿存货 + 锂价从 20 万跌到 <9 万，Q4/年报减值规模与"利空出尽"的可能？锂价联动定价在下跌周期是保护还是伤害？
+      source_hint: Q3 季报资产减值、存货结构（年报附注口径）、卖方减值测算
+    - question: 创始股东持续高位减持 + 回购执行慢，是否预示内部人对盈利中枢的判断？
+      source_hint: 询价转让报告书、回购进展公告、黄世霖/裴振华减持报道
+  l4_hunting:
+    - question: 2026Q4/2027Q1 单季毛利率能否 ≥21% 止跌？市场 11-12x 2027E 隐含的毛利率中枢是多少？
+      addresses: [K1]
+      search_keywords: [宁德时代 四季度毛利率, 宁德时代 单瓦时盈利, 宁德时代 2027 盈利预测]
+      source_hint: 2026 年报（2027-03）、卖方季度前瞻
+    - question: 消费税(2%→4%)与出口退税归零的成本，2027 年长协里客户分担多少？是否加入锂价联动？
+      addresses: [K2]
+      search_keywords: [电池消费税 车企分担, 宁德时代 2027 长协 价格, 动力电池 涨价 消费税]
+      source_hint: 业绩说明会纪要、车企电池采购报道
+    - question: 国内装机份额（联盟口径）能否守住 42%+，全球（SNE）38%+？去宁化下一家是谁？
+      addresses: [K3]
+      search_keywords: [动力电池装车量 宁德时代 份额, SNE 全球动力电池 份额, 去宁化 车企 自研电池]
+      source_hint: 动力电池联盟月报、SNE 月报
+    - question: 2026 年报资产减值是否 >80 亿？2027Q1 存货能否降到 1,200 亿以下、经营现金流恢复正增长？
+      addresses: [K4]
+      search_keywords: [宁德时代 存货 减值, 宁德时代 经营现金流, 碳酸锂 价格 电池厂 库存]
+      source_hint: 季报/年报 + 碳酸锂期现价
+    - question: 储能单位利润（毛利率/单Wh）2027H1 能否回升到 22%/0.06 元以上？低价长协何时交付完？
+      addresses: [K5]
+      search_keywords: [宁德时代 储能 毛利率, 储能电芯 价格 2027, 储能 中标价 2026]
+      source_hint: 半年报分部、储能招标数据
+    - question: 一致预期 2027E 归母是 880-1,000 亿还是会下修到 <800 亿？卖方目标价分布与熊情景值多少？
+      addresses: [K6]
+      search_keywords: [宁德时代 目标价 下调, 宁德时代 2027年 净利润 预测, 宁德时代 估值 周期股]
+      source_hint: 三季报后卖方研报全文
+    - question: 欧盟是否对中国电池/储能新立案贸易救济？美国 1260H 是否扩到技术授权？匈牙利量产节奏？
+      addresses: [K7]
+      search_keywords: [CATL Hungary Debrecen production, EU battery anti-subsidy China, CATL Ford license 1260H]
+      source_hint: EU Official Journal、Reuters、Ford IR
+material_priority:
+  tier1:
+    - title: 宁德时代 2025 年报 + 2026 中报 + 2026 三季报（已入库）
+      type: annual-report
+      ticker: SZSE_300750
+      source: cninfo
+      why: 分部毛利/存货结构/减值/有息负债/分红史（K1 K4 K6）
+      addresses: [K1, K4, K6]
+    - title: 宁德时代 2026 Q1 季报
+      type: quarterly-report
+      ticker: SZSE_300750
+      source: cninfo
+      why: 单季毛利率序列起点 24.82%、合同负债、存货 Q1 起点（K1 K4）
+      addresses: [K1, K4]
+    - title: 三季报后卖方研报全文（东吴/国信/华创/中信/大摩/摩根大通）
+      type: sell-side-note
+      source: pdf.dfcfw.com / 刺猬投研 / 发现报告
+      why: 一致预期与目标价模型、分部毛利拆分（K6 K1）
+      addresses: [K6, K1]
+    - title: 动力电池联盟 10/11 月装车量分企业份额 + SNE 1-10 月全球份额
+      type: data
+      source: 动力电池联盟 / SNE Research 转载
+      why: 份额护城河（K3）
+      addresses: [K3]
+    - title: 电池消费税 2026 年第 20 号公告 + 出口退税公告原文
+      type: policy
+      source: 财政部/税务总局官网
+      why: 2027 成本冲击量化（K2）
+      addresses: [K2]
+  tier2:
+    - title: 宁德时代 2023 年报 + 2024 年报（历史镜鉴：上一轮锂价下行周期）
+      type: annual-report
+      ticker: SZSE_300750
+      source: cninfo
+      why: 2023-24 锂价暴跌期毛利率/减值/估值底部路径，喂环⑤镜鉴（K1 K6）
+      addresses: [K1, K6]
+    - title: 储能电芯价格/招标价与宁德储能分部利润
+      type: industry-research
+      source: 储能与电力市场 / CNESA / SMM
+      why: 储能第二曲线利润质量（K5）
+      addresses: [K5]
+    - title: 碳酸锂期现价格与电池厂存货减值测算
+      type: data
+      source: SMM / 上海钢联 / 卖方锂电周报
+      why: 减值敞口（K4）
+      addresses: [K4]
+    - title: 欧盟贸易救济 / 匈牙利投产 / 1260H 与福特授权
+      type: policy
+      source: EU OJ / Reuters / Ford
+      why: 海外溢价（K7）
+      addresses: [K7]
+    - title: 管理层与资本配置史（减持/回购/分红）
+      type: data
+      source: 公告 + 财经媒体
+      why: mgmt-capital-alloc 合同项（K6）
+      addresses: [K6]
+  tier3:
+    - title: 车企电芯供应商份额（理想/小米/问界/特斯拉中国）草根
+      type: data
+      source: 工信部目录 / 联盟配套数据
+      why: 去宁化幅度（K3）
+      addresses: [K3]
+    - title: 韩系电池（LGES/SK On/SDI）2023-25 利润率崩塌复盘；隆基"份额第一失定价权"剧本
+      type: industry-research
+      source: 公司财报 / 卖方复盘
+      why: historical-mirror 合同项（K1 K6）
+      addresses: [K1, K6]
+    - title: 钠电 Naxtra / 凝聚态 / 固态 / 换电公司口径进展
+      type: industry-research
+      source: 公司发布会 / 券商
+      why: primer 背景（期权，非命门）
+      addresses: [K3]
+key_risks_to_monitor:
+  - 单季毛利率 <19%
+  - 年报资产减值 >80 亿
+  - 国内装机份额 <40%
+  - 一致预期 2027E <800 亿
+  - 创始股东新一轮询价转让/大宗减持
+  - EU 新立案对中国电池贸易救济；1260H 扩到技术授权
+analogies_to_study:
+  - name: 宁德时代自身 2022Q4-2024 锂价下行周期（股价 ~690→~140）
+    logic: 同一公司在锂价崩跌+行业产能过剩下的毛利率与估值底部路径；当时毛利率反而上升
+    limits: 这次叠加消费税/退税新政与客户去宁化，且锂价是先暴涨后崩，库存位置不同
+  - name: 韩系电池 LGES/SK On/三星 SDI 2023-2025 利润率崩塌
+    logic: 份额被中国厂挤压+价格战+政策（IRA）依赖下单位盈利塌缩
+    limits: 韩系是份额输家，CATL 是份额赢家；资产负债表差异巨大
+  - name: 隆基绿能 2023-2025（光伏龙头份额第一但定价权丢失、全行业亏损）
+    logic: 制造业龙头在产能过剩期被同质化压价，估值从成长切到周期
+    limits: 光伏技术迭代（PERC→TOPCon）让龙头资产减值；电池技术代差与客户认证粘性更强

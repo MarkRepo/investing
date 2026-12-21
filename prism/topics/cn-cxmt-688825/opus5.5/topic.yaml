@@ -1,0 +1,609 @@
+slug: cn-cxmt-688825
+display_name: 长鑫科技 CXMT (SSE_688825)
+type: company
+created: '2026-11-30T17:11:23.399367+00:00'
+status: active
+stage: 05-critic-review
+canonical: true
+parent_topic: null
+monitoring_tier: dormant
+concepts: []
+scope:
+  geo: CN
+  question: 长鑫科技(688825)是中国唯一规模化DRAM厂，2026-07科创板上市，现市值约2.7万亿、PE(TTM)约19x——赌买/卖/持有？先验赌注偏「持有观望→偏卖」：核心命门是本轮AI驱动的DRAM超级周期利润能否在2027-28年产能扩张(含自身+三星/海力士/美光)与价格回落下守住，即19x是峰值盈利上的周期顶倍数还是国产替代+HBM/DDR5结构性成长的合理倍数；次命门是美国出口管制(设备/实体清单)对1βnm以下制程与HBM的封顶、解禁潮供给。给正常化EPS下的目标价区间与介入纪律。
+  depth: deep
+  terminal: 买/卖/持有 + 期望收益(EV) + 目标价/介入纪律
+  ticker: SSE_688825
+  market: SSE
+  short_name: 长鑫科技
+  search_terms:
+  - 长鑫科技 业绩 2026
+  - 长鑫科技 DRAM 产能 份额
+  - 长鑫科技 HBM 出口管制
+  - 长鑫科技 目标价 一致预期
+outputs_state:
+  00_primer:
+    version: 2
+    last_updated: '2026-12-01T07:59:37.520110+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-0d1df2
+    - mat-1eb5f4
+    - mat-21df3b
+    - mat-23004a
+    - mat-2bea71
+    - mat-393901
+    - mat-3abea7
+    - mat-43afe4
+    - mat-463a0b
+    - mat-520c4f
+    - mat-5edc12
+    - mat-63ebbe
+    - mat-6a1fab
+    - mat-74fff6
+    - mat-783b18
+    - mat-7ab1fe
+    - mat-86547b
+    - mat-894c8f
+    - mat-8e6521
+    - mat-a03641
+    - mat-bb350b
+    - mat-bc352c
+    - mat-c81509
+    - mat-c8e7b7
+    - mat-c9fc84
+    - mat-cee6f4
+    - mat-cefa3c
+    - mat-db212b
+    - mat-e576bc
+    - mat-f91506
+    - mat-fb8554
+    - mat-ffcdb7
+    last_error: null
+    critic_passed: true
+  c_investment_case:
+    version: 3
+    last_updated: '2026-12-01T08:51:32.675179+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-0280fc
+    - mat-0d1df2
+    - mat-104209
+    - mat-19cacf
+    - mat-1eb5f4
+    - mat-21df3b
+    - mat-23004a
+    - mat-2bea71
+    - mat-393901
+    - mat-3abea7
+    - mat-43afe4
+    - mat-463a0b
+    - mat-520c4f
+    - mat-5edc12
+    - mat-63ebbe
+    - mat-6a1fab
+    - mat-74fff6
+    - mat-783b18
+    - mat-7ab1fe
+    - mat-86547b
+    - mat-894c8f
+    - mat-8e6521
+    - mat-946281
+    - mat-a03641
+    - mat-bb350b
+    - mat-bc352c
+    - mat-c0692d
+    - mat-c81509
+    - mat-c8e7b7
+    - mat-c9fc84
+    - mat-cee6f4
+    - mat-cefa3c
+    - mat-db212b
+    - mat-e576bc
+    - mat-e5814c
+    - mat-f91506
+    - mat-f92d32
+    - mat-fb8554
+    - mat-ffcdb7
+    last_error: null
+  07_decision_kit:
+    version: 3
+    last_updated: '2026-12-01T08:51:32.690038+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-0280fc
+    - mat-0d1df2
+    - mat-104209
+    - mat-19cacf
+    - mat-1eb5f4
+    - mat-21df3b
+    - mat-23004a
+    - mat-2bea71
+    - mat-393901
+    - mat-3abea7
+    - mat-43afe4
+    - mat-463a0b
+    - mat-520c4f
+    - mat-5edc12
+    - mat-63ebbe
+    - mat-6a1fab
+    - mat-74fff6
+    - mat-783b18
+    - mat-7ab1fe
+    - mat-86547b
+    - mat-894c8f
+    - mat-8e6521
+    - mat-946281
+    - mat-a03641
+    - mat-bb350b
+    - mat-bc352c
+    - mat-c0692d
+    - mat-c81509
+    - mat-c8e7b7
+    - mat-c9fc84
+    - mat-cee6f4
+    - mat-cefa3c
+    - mat-db212b
+    - mat-e576bc
+    - mat-e5814c
+    - mat-f91506
+    - mat-f92d32
+    - mat-fb8554
+    - mat-ffcdb7
+    last_error: null
+  08_living_feed:
+    version: 4
+    last_updated: '2026-12-01T08:51:32.704977+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids: null
+    last_error: null
+parent_materials:
+- parent_slug: us-micron-mu
+  parent_variant: opus4.8
+  mat_id: mat-f3679c
+  addresses:
+  - K1
+  - K6
+  note: historical-mirror：美光2018→2019周期顶,股价-57%,见顶前瞻PE~4.5x
+- parent_slug: us-micron-mu
+  parent_variant: opus4.8
+  mat_id: mat-bc352c
+  addresses:
+  - K1
+  - K6
+  note: historical-mirror：美光2022下行细节,毛利率45%→-9%
+- parent_slug: us-micron-mu
+  parent_variant: opus4.8
+  mat_id: mat-3dbbd3
+  addresses:
+  - K1
+  - K2
+  note: 中国CSP削减采购拖慢2027收入——长鑫国产主场需求风险
+next_actions:
+- 可选：05 第三轮复评 v3（说「评审 cn-cxmt-688825」）
+- 07 深挖 P0：正常化DRAM中枢第三方来源；Q3 310亿现金流性质；分fab产能归属
+user_todos:
+- task: 下载长鑫科技招股说明书（注册稿）全文：产能分fab、产品结构、客户集中度、单位成本/折旧、子公司股权结构
+  priority: P0
+  info_tier: public
+  addresses:
+  - K2
+  - K3
+  source_hint: 上交所/巨潮 2026-07 招股书
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-8e6521
+  last_fetch_note: cninfo 招股书 2026-07-21
+- task: 下载长鑫科技2026年三季度报告原文（少数股东损益、子公司、毛利率）
+  priority: P0
+  info_tier: public
+  addresses:
+  - K2
+  - K3
+  source_hint: 巨潮 2026-10-30
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-74fff6
+  - mat-7ab1fe
+  last_fetch_note: cninfo 三季报+半年报
+- task: 下载长鑫科技首次公开发行股票科创板上市公告书（限售股/战略配售锁定期原文）
+  priority: P0
+  info_tier: public
+  addresses:
+  - K5
+  source_hint: 巨潮 2026-07-24
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-1eb5f4
+  last_fetch_note: cninfo 上市公告书 2026-07-24
+- task: 收集卖方一致预期与目标价模型：华创/野村/东北/华西等长鑫首次覆盖深度报告（2026E-2028E归母、毛利率、少数股东假设）
+  priority: P0
+  info_tier: half_public
+  addresses:
+  - K6
+  source_hint: 东财研报中心/慧博/dfcfw PDF
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-104209
+  - mat-4150ab
+  - mat-c41849
+  - mat-f34e9d
+  last_fetch_note: 00 eager-fetch 全文入库
+- task: TrendForce/DRAMeXchange 2027Q1 DRAM合约价预测与周度现货价跟踪（DDR5 16Gb、DDR4）
+  priority: P0
+  info_tier: half_public
+  addresses:
+  - K1
+  source_hint: trendforce.cn 新闻稿
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-9c6a53
+  - mat-a03641
+  last_fetch_note: 00 eager-fetch 全文入库
+- task: 花旗/美光FQ1 FY27电话会：2027-2028 DRAM供需比、三大厂位元供给增速与新厂时间表
+  priority: P0
+  info_tier: half_public
+  addresses:
+  - K1
+  - K5
+  source_hint: 美光IR 电话会纪要、媒体转述
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-a52e65
+  - mat-bd6714
+  - mat-c81509
+  - mat-fe3028
+  last_fetch_note: 00 eager-fetch 全文入库
+- task: 历史失败镜鉴：尔必达2012破产、2018-19与2022-23 DRAM下行中美光/海力士股价与PB回撤、台系DRAM洗牌
+  priority: P1
+  info_tier: public
+  addresses:
+  - K1
+  - K6
+  source_hint: 历史报道/美光历史财报
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 2
+  disposition: undecided
+  covered_by:
+  - mat-43afe4
+  last_fetch_note: 01 deep-fetch 全文入库(exa fetch)
+- task: 全球peer估值水位：美光/海力士/三星当前PE/PB与周期顶部历史PB
+  priority: P1
+  info_tier: public
+  addresses:
+  - K6
+  source_hint: market_data + us-micron-mu 亲属产出
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-e576bc
+  last_fetch_note: 00 eager-fetch 全文入库
+- task: 管理层与资本配置史：朱一明/管理团队背景、合肥产投历次增资、IPO募资用途、回购与子公司增资安排
+  priority: P1
+  info_tier: public
+  addresses:
+  - K3
+  source_hint: 招股书第四/五节 + 公告
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-0280fc
+  - mat-169d45
+  - mat-2bea71
+  - mat-51ac00
+  - mat-8e6521
+  last_fetch_note: 招股书+回购/超募/关联交易公告
+- task: 美国出口管制最新：BIS实体清单更新、1260H清单、荷兰/日本DUV维护限制对长鑫的影响（2026H2）
+  priority: P1
+  info_tier: public
+  addresses:
+  - K4
+  source_hint: Reuters/FT/BIS 联邦公报
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 2
+  disposition: undecided
+  covered_by:
+  - mat-f91506
+  last_fetch_note: 01 deep-fetch 全文入库(exa fetch)
+- task: 长鑫HBM3量产与华为昇腾验证进度、2027年产能分配
+  priority: P2
+  info_tier: hard
+  addresses:
+  - K4
+  - K2
+  source_hint: 产业链纪要/媒体
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 2
+  disposition: undecided
+  covered_by:
+  - mat-f91506
+  last_fetch_note: 01 deep-fetch 全文入库(exa fetch)
+- task: 中国CSP服务器DRAM采购动向+长鑫国内长协条款（字节70亿美元/腾讯200亿元/传音）
+  priority: P1
+  info_tier: half_public
+  addresses:
+  - K1
+  - K2
+  source_hint: ring bull-bear；TrendForce/媒体
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-21df3b
+  last_fetch_note: 01 deep-fetch 全文入库(exa fetch)
+- task: 长鑫子公司（长鑫新桥/长鑫集电）增资进度与权益比例
+  priority: P1
+  info_tier: public
+  addresses:
+  - K3
+  source_hint: ring financial-arc；招股书+公告+媒体
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-783b18
+  last_fetch_note: 01 deep-fetch 全文入库(exa fetch)
+- task: 三星/SK海力士3Q26电话会：DRAM位出货、2027 capex与扩产节奏
+  priority: P1
+  info_tier: public
+  addresses:
+  - K5
+  source_hint: ring bull-bear；web
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-86547b
+  last_fetch_note: 01 deep-fetch 全文入库(exa fetch)
+- task: 长鑫vs三大厂制程/成本差距（美光称领先2节点、4F²第六代）
+  priority: P2
+  info_tier: half_public
+  addresses:
+  - K2
+  - K4
+  source_hint: 命门2；web
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-21df3b
+  - mat-783b18
+  last_fetch_note: 01 deep-fetch 全文入库(exa fetch)
+- task: 历史镜鉴：中芯国际科创板上市后估值回撤与A/H溢价走势
+  priority: P2
+  info_tier: public
+  addresses:
+  - K6
+  source_hint: ring historical-mirror；web
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-43afe4
+  last_fetch_note: 01 deep-fetch 全文入库(exa fetch)
+- task: 资料提取中：54/55 份可抽资料已处理（剩西南证券 PDF 待 MinerU）
+  priority: P1
+  info_tier: public
+  addresses: []
+  source_hint: ''
+  status: done
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+- task: 资料提取完成：55 份可抽资料全部处理完毕
+  priority: P1
+  info_tier: public
+  addresses: []
+  source_hint: ''
+  status: done
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+- task: 04 决策链合成完成：00_primer + c_investment_case + 07_decision_kit + thesis_v1
+  priority: P1
+  info_tier: public
+  addresses: []
+  source_hint: ''
+  status: done
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+suggested_drilldowns:
+- question: Q3约310亿"收到其他与经营活动有关的现金"与其他非流动负债+309亿的性质：客户长协预付还是结构化主体外部注资？
+  rationale: 决定OCF质量与是否存在第三条归母外流通道
+  source: critic_weak_k
+  related:
+  - K3
+  - K2
+  priority: P0
+  status: open
+  suggested_at: '2026-12-01T02:54:57.532966+00:00'
+- question: 长鑫分fab产能(合肥两厂/北京/上海新厂)及归属主体与持股比例
+  rationale: 决定扩产后少数股东占比走向(K3)与归母利润路径
+  source: critic_weak_k
+  related:
+  - K3
+  - K5
+  priority: P0
+  status: open
+  suggested_at: '2026-12-01T02:54:57.532966+00:00'
+- question: 2028-29年DRAM价格跌幅的量化来源(TrendForce/花旗/美银模型)
+  rationale: base/bear跌幅目前为训练知识估算，是EV最大承重输入
+  source: critic_weak_k
+  related:
+  - K1
+  priority: P1
+  status: open
+  suggested_at: '2026-12-01T02:54:57.532966+00:00'
+- question: A股重资产半导体/存储在周期下行期的PB-ROE实证（中芯A、华虹、兆易、长江存储对标）→定退出PB区间
+  rationale: 05致命一击=退出倍数锚错；本轮只拉到3家PB区间未配ROE
+  source: critic_weak_k
+  related:
+  - K6
+  priority: P0
+  status: open
+  suggested_at: '2026-12-01T03:15:21.247565+00:00'
+- question: 2029年DRAM价格路径第三方量化来源（广发Jeff Pu原文、大摩/高盛2029预测）
+  rationale: 2028已有-19%~-50%区间，2029再-25%仍纯估算
+  source: critic_weak_k
+  related:
+  - K1
+  priority: P1
+  status: open
+  suggested_at: '2026-12-01T03:15:21.247565+00:00'
+- question: 正常化DRAM中枢($/GB)第三方来源：HBM挤出后通用DRAM长期均衡价(卖方中期模型/TrendForce长期展望)
+  rationale: 05复评：v2主承重$6/GB纯判断，市场隐含$7.8-9.2
+  source: critic_weak_k
+  related:
+  - K1
+  priority: P0
+  status: open
+  suggested_at: '2026-12-01T08:28:31.342842+00:00'
+- question: 核实广发Jeff Pu 2028 DRAM $16→$8/GB原文
+  rationale: bear -50%承重来源仅社媒转引
+  source: critic_weak_k
+  related:
+  - K1
+  priority: P1
+  status: open
+  suggested_at: '2026-12-01T08:28:31.342842+00:00'
+monitoring:
+  enabled: false
+  cadence: daily
+critic:
+  verdict: request-rewrite
+  summary: 复评v2：反推15x未扣净现金与主模型倍数不一致，一致化后市场隐含$7.8-9.2/GB(≈上轮峰值)vs我$6，利润差1.6-2x非2.2x；模型B漏净现金；PB-ROE交叉校验ROE填错。EV/买入框不变，强度5→4，窄幅重写
+  at: '2026-12-01T08:28:31.309718+00:00'
+  thesis_version: 2
+  next_stage: 04-synthesizing
+decomposition:
+  current_version: 1
+  last_updated: '2026-12-01T02:54:57.119864+00:00'
+  history:
+  - version: 0
+    stage_set_at: 00-research-pending
+    set_at: '2026-11-30T17:22:24.923483+00:00'
+    summary: 命门1=DRAM价格中枢/拐点时点(uncertain); 命门2=长鑫相对成本位+扩产兑现(低); 命门3=归母漏损+A股溢价持续性(中)
+    convergence_status: open
+  - version: 1
+    stage_set_at: 04-synthesizing
+    set_at: '2026-12-01T02:54:57.119877+00:00'
+    summary: 命门1价格拐点(uncertain)>命门3归母漏损与溢价(中高,升)>命门2成本位(中,降)
+    convergence_status: open
+    changelog: 重排命门3升第二(凭mat-7ab1fe穿透约15%、结构化主体负债;mat-fb8554卖方少数股东=0);命门2置信低→中杠杆降(凭mat-74fff6单位经济);primer目标新增#12读卖方表(mat-fb8554)、#13
+      PB/TBV与A股溢价(mat-e576bc/43afe4)、#5扩价格信号;无砍除;对照v0无震荡
+thesis:
+  current_version: 3
+  last_updated: '2026-12-01T08:51:32.719502+00:00'
+  history:
+  - version: 0
+    stage_set_at: 01-roadmap-pending
+    set_at: '2026-11-30T17:20:22.367850+00:00'
+    summary: 偏空(3/10)：39.82元=超级周期峰值利润(Q3毛利率89.5%)×不打折倍数(峰值年化归母12.4x,美光~5.6x)；合约价涨幅连续三季收窄+2027-28扩产+33%解禁；24月EV≈37元(-6%)跑不赢现金，≤25元或拐点消化后再看
+    prescan_status: full
+  - version: 1
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-12-01T02:54:57.092457+00:00'
+    summary: 偏空6/10：39.82元定价=DRAM紧缺持续至2029+归母峰值守住+约2倍美光溢价；利润率在上限、少数股东约39%且升、TrendForce两情景2027Q4-2028Q1转跌；两年EV约34.5元(年化-7%)，不买，31.9以上减持，唯一预设买点≤16元
+  - version: 2
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-12-01T07:59:37.546264+00:00'
+    summary: 偏空5/10：现价隐含DRAM正常化约$10.3/GB(上轮峰值1.3倍)，我判$6；A股下行期PB 2.9x后EV 37.9元、年化-2.4%跑不赢现金；不买，>35.1减持，≤18唯一买点
+  - version: 3
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-12-01T08:51:32.719508+00:00'
+    summary: 偏空4/10：现价隐含DRAM正常化约$7.8-9.2/GB(扣净现金，≥上轮峰值)，我判$6(单线判断)；EV 37.9元年化-2.4%跑不赢现金；不买，>35.1减持，≤18唯一买点
+stage_history:
+- stage: 01-roadmap-pending
+  entered_at: '2026-11-30T17:22:24.934222+00:00'
+  exited_at: '2026-11-30T18:02:25.272176+00:00'
+  gap_snapshot:
+    uncovered_ks:
+    - K1
+    - K2
+    - K3
+    - K4
+    - K5
+    - K6
+    uncovered_ring_inputs:
+    - biz-moat-unit-econ
+    - mgmt-capital-alloc
+    - consensus
+    - bull-bear
+    - historical-mirror
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 03-extracting
+  entered_at: '2026-11-30T18:02:25.272176+00:00'
+  exited_at: '2026-12-01T02:17:04.377770+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 04-synthesizing
+  entered_at: '2026-12-01T02:17:04.377770+00:00'
+  exited_at: '2026-12-01T02:54:57.598229+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 1
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-12-01T02:54:57.598229+00:00'
+  exited_at: '2026-12-01T08:00:00.551914+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-12-01T08:00:00.551914+00:00'
+  exited_at: '2026-12-01T08:51:32.748674+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-12-01T08:51:32.748674+00:00'
+  exited_at: null
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0

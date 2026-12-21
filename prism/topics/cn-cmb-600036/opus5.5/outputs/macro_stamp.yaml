@@ -1,0 +1,23 @@
+as_of_regime_version: 5
+regime_composite: 中国:低位续降、市场驱动的宽松(10Y 1.65%/DR007 1.39%/LPR 未动)×紧信用(社融7.1%/M1 7.2%/PMI
+  49.3)——股息估值锚有利、NIM与零售信用成本承压
+depends_on_states:
+- conclusion: rates_cn
+  state: 低位续降(10Y 1.65%,LPR 1Y3.0/5Y3.5未动)
+  role: load_bearing
+- conclusion: liquidity_cn
+  state: 宽货币×紧信用×PMI 49.3
+  role: load_bearing
+- conclusion: fx_cny
+  state: 人民币偏强6.67(H股港币计价换算)
+  role: confirming
+discount_rate:
+  risk_free: 中国10Y国债1.65%(v5)
+  applied_wacc: 0.09
+  rate_sensitivity: COE 9%±50bp → 稳态PB(ROE12%,g3%)约±0.05x(≈±6%)
+  source_input: global-macro-rates-liquidity v5 m_regime_read
+slug: cn-cmb-600036
+variant: opus5.5
+stamped_at: '2026-11-30T17:40:15.607038+00:00'
+stale: false
+stale_reason: null

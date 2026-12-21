@@ -1,0 +1,115 @@
+# roadmap.yaml — 研究路线图 (由 workflow 01 生成)
+slug: cn-pingan-601318
+created: '2026-12-01'
+primer_scope: "寿险三差盈利机理 / EV-NBV-CSM-OPAT 指标体系 / 预定利率与分红险机制 / 偿二代 / 平安集团架构与各子公司利润贡献 / 保险资金配置结构(FVTPL vs FVOCI) / AH 股差异 / 寿险股可观测信号"
+learning_track:
+  l3_debates:
+    - question: "2026 年 NBV 由 +11%(H1) 转 -13%(9M) 是高基数+银保费用新规的一次性扰动，还是分红险切换后需求弹性下降的结构性失速？市场共识(中信建投等)押 2027 转正，错在哪？"
+      source_hint: "三季报业绩会、卖方 2027 策略、开门红前瞻、行业 NBV 对比(国寿/太保/新华 9M NBV)"
+    - question: "净投资收益率 9M 非年化 2.5%(年化 ~3.3%) vs 存量打平 2.5% vs EV 假设 4.0%——利差安全垫有多厚？再投资收益率下行斜率是多少？"
+      source_hint: "年报投资章节、负债成本披露、卖方利差测算"
+    - question: "P/EV 0.5x 是错杀还是对 EV 假设的合理折价？若用 3.0-3.5% 投资回报重算 EV，每股 EV 剩多少？"
+      source_hint: "年报 EV 敏感性表、卖方 EV 调整测算、友邦/台湾寿险对标"
+    - question: "OPAT 增速 +8% 能否支撑 DPS 继续增长？若净利润 2026 全年 -12~-15%(一致预期 1,180 亿)，派息与偿付能力是否承压？"
+      source_hint: "年报分红政策、偿付能力报告、卖方 DPS 预测"
+    - question: "H 股相对 A 股 25% 折价是否会收敛？港股通 20% 红利税、外资减持、汇率如何影响 H 股期望收益？"
+      source_hint: "AH 溢价指数历史、南向资金持股变动、红利税政策"
+  l4_hunting:
+    - question: "2026 全年 NBV 降幅是否 >15%，2027Q1 开门红 NBV 能否转正？"
+      addresses: [K1]
+      search_keywords: [中国平安 开门红 2027, 平安 新业务价值 四季度, 寿险 NBV 2027 展望]
+      source_hint: "2027-01~04 开门红报道、2026 年报(2027-03)、2027Q1 报告"
+    - question: "净投资收益率年化是否跌破 3.0%？EV 长期投资回报假设 4.0% 会否下调？"
+      addresses: [K2]
+      search_keywords: [中国平安 净投资收益率, 内含价值 投资回报假设 下调, 10年期国债收益率 2026]
+      source_hint: "年报/中报投资章节、EV 报告、债市数据"
+    - question: "2026 全年 DPS 是否 ≥2.70 元，OPAT 全年增速是否 ≥3%？"
+      addresses: [K3]
+      search_keywords: [中国平安 分红 2026, 平安 营运利润 全年, 平安 股息 派息率]
+      source_hint: "2026 年报、管理层分红表态"
+    - question: "是否出现新的大额地产/信托/陆金所减值 >100 亿，平安银行不良率是否 >1.2%？"
+      addresses: [K4]
+      search_keywords: [中国平安 减值 地产, 陆金所 亏损 2026, 平安银行 不良率]
+      source_hint: "季报/年报减值披露、平安银行季报、陆金所季报"
+    - question: "2026 年报 EV 全年增速是否 <5%，CSM 是否负增长？"
+      addresses: [K5]
+      search_keywords: [中国平安 内含价值 增长, 平安 CSM 余额, 平安 EV 变动分析]
+      source_hint: "2026 年报 EV 章节(2027-03)"
+material_priority:
+  tier1:
+    - title: "中国平安 2025 年年度报告（EV 章节+敏感性+分部+投资）"
+      type: annual-report
+      ticker: SSE_601318
+      source: cninfo（已下载）
+      why: "EV 锚、敏感性、分部利润、资本配置披露 — 环①②④"
+      addresses: [K1, K2, K3, K5]
+    - title: "中国平安 2026 年半年度报告"
+      type: semi-annual-report
+      ticker: SSE_601318
+      source: cninfo（已下载）
+      why: "最新 EV/CSM、投资收益率、渠道 NBV"
+      addresses: [K1, K2, K5]
+    - title: "中国平安 2026 Q3 三季度报告 + 业绩演示"
+      type: quarterly-report
+      ticker: SSE_601318
+      source: cninfo 公告（已下载）
+      why: "NBV -13% 拐点、Q3 净利塌方"
+      addresses: [K1, K3, K4]
+    - title: "卖方一致预期 & 三季报点评（同花顺 F10 26 家 + 开源/中信建投）"
+      type: sell-side-note
+      source: "10jqka F10 / stockstar / qq 研报精选（已入库）"
+      why: "consensus — 环② 反推基准"
+      addresses: [K1, K3, K5]
+  tier2:
+    - title: "日本 1990s 寿险利差损镜鉴（中信证券明明 / 东财深度）"
+      type: industry-research
+      source: 已入库
+      why: "historical-mirror — 环⑤"
+      addresses: [K2, K5]
+    - title: "台湾寿险低利率时期利差损与低 P/EV 长期化复盘"
+      type: industry-research
+      source: "卖方专题 / 学术"
+      why: "historical-mirror 第二案例（更接近华人储蓄险市场）"
+      addresses: [K2, K5]
+    - title: "管理层资本配置史：华夏幸福 / 汇丰减持 / 汽车之家出售 / 陆金所特别股息"
+      type: industry-research
+      source: "财经深度报道"
+      why: "mgmt-capital-alloc — 环①"
+      addresses: [K4]
+    - title: "AH 溢价与港股通红利税：中国平安 H 股相对 A 股折价成因"
+      type: data
+      source: "财经媒体 / 卖方港股策略"
+      why: "环⑥ H vs A 选择"
+      addresses: [K5]
+    - title: "监管：人身险预定利率动态调整机制 + 分红险演示利率 3.5%"
+      type: policy
+      source: nfra（已入库）
+      why: "负债成本机制"
+      addresses: [K1, K2]
+  tier3:
+    - title: "2027 寿险开门红前瞻 / 保险业 2027 年度策略"
+      type: sell-side-note
+      source: 已入库
+      why: "K1 时间节点"
+      addresses: [K1]
+    - title: "平安银行 2026Q3 / 陆金所 Q3 预警"
+      type: data
+      source: 已入库
+      why: "K4 尾部"
+      addresses: [K4]
+key_risks_to_monitor:
+  - "NBV 连续负增长（2026 年报 / 2027Q1）"
+  - "10Y 国债跌破 1.6%、净投资收益率年化 <3%"
+  - "权益市场下跌导致净利润与偿付能力双压"
+  - "新增地产/信托减值"
+  - "EV 假设下调"
+analogies_to_study:
+  - name: "日本寿险 1990-2012 利差损危机"
+    logic: "利率长期下行 + 存量高预定利率保单 + 储蓄型产品主导"
+    limit: "中国已提前多次下调预定利率并建动态机制；平安存量打平收益率 2.5% 低于日本当年 5%+"
+  - name: "台湾寿险 2000s-2010s 低利率期"
+    logic: "华人储蓄险偏好、海外配置对冲、P/EV 长期 <1x"
+    limit: "台湾可大量配海外债，中国险资海外渠道受限"
+  - name: "平安 2008 富通投资巨亏 / 2020-21 华夏幸福"
+    logic: "管理层非主业大额投资判断失误"
+    limit: "现敞口已压降至 3.5%，举牌对象为国有大行/同业，风险性质不同"

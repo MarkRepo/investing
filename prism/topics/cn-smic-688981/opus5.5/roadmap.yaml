@@ -1,0 +1,60 @@
+# roadmap.yaml — 研究路线图 (workflow 01)
+slug: cn-smic-688981
+created: 2026-12-01
+primer_scope: "晶圆代工商业模式与折旧-利用率杠杆；先进 vs 成熟制程；DUV 多重曝光；出口管制层级；IFRS/CAS 双口径；AH 溢价；股东结构与解禁"
+learning_track:
+  l3_debates:
+    - question: "2027 折旧高峰下，涨价+结构升级能否维持毛利率 ≥25%？还是 2026Q3 的 29.9% 是利用率超满载的一次性峰值？"
+      source_hint: "Q3 IR 记录表(折旧占每美元收入比)、华泰/东方毛利率假设、2021-23 镜鉴"
+    - question: "成熟制程涨价周期能持续多久？国内（中芯+华虹+晶合+粤芯）2027 新增产能多少，会不会 2028 再次过剩？"
+      source_hint: "华虹/晶合扩产计划、SEMI 中国 fab 产能统计、卖方行业报告"
+    - question: "先进制程（N+2/N+3）是利润引擎还是战略任务？台积电 16nm 禁令转单规模多大？"
+      source_hint: "BIS 新规解读、国产 AI 芯片投片测算、TechInsights"
+    - question: "A 股 6.5x 归母 PB / 3 倍 H 股的溢价是结构性的还是可收敛的？卖方'H 股估值×AH 溢价'定价法是否循环论证？"
+      source_hint: "A/H 溢价序列、A 股 PB 历史、华泰目标价推导"
+    - question: "Q3 应收 +52%/存货 +11%/OCF 环比 -53% 是否预示客户提前备货、2027H1 需求透支？"
+      source_hint: "Q3 季报资产负债表、IR 问答 Q1/Q3"
+  l4_hunting:
+    - question: "2027Q1 毛利率指引与 2027 折旧增幅（2027-02 业绩会）"
+      addresses: [K1]
+      search_keywords: [中芯国际 2027 折旧, 中芯国际 毛利率指引, 中芯国际 一季度指引]
+      source_hint: "2027-02 Q4 业绩会；当前只能用卖方 2027 毛利率假设代理"
+    - question: "晶圆 ASP 环比是否转负 / 华虹晶合是否降价"
+      addresses: [K2]
+      search_keywords: [晶圆代工 涨价 2027, 华虹 晶合 代工价格, 成熟制程 产能过剩]
+      source_hint: "季报 ASP、行业媒体"
+    - question: "中芯先进制程产能/收入占比与台积电 16nm 禁令转单"
+      addresses: [K3]
+      search_keywords: [中芯国际 先进制程 产能, 台积电 16纳米 中国客户 转单, 昇腾 中芯 投片]
+      source_hint: "eet-china / 彭博 / 卖方深度"
+    - question: "美荷日对中芯设备/维护/零部件管制升级"
+      addresses: [K4]
+      search_keywords: [中芯国际 出口管制, 光刻机 维护 中国 限制, BIS 实体清单 晶圆厂]
+      source_hint: "BIS 公告、财新、路透"
+    - question: "A/H 溢价收敛、2027-06 北方新股解禁与大基金减持"
+      addresses: [K5]
+      search_keywords: [中芯国际 AH溢价, 中芯国际 解禁 减持, 大基金 减持 中芯]
+      source_hint: "yfinance A/H 序列、cninfo 股东减持公告"
+material_priority:
+  tier1:
+    - {title: "中芯国际 2025 年报 / 2026 半年报 / 2026 三季报", type: annual-report, ticker: SSE_688981, source: cninfo, why: "已收(mat-aeb168/c6b540/03f37b)；财务弧线+归母权益口径", addresses: [K1, K2]}
+    - {title: "卖方 A 股一致预期 2026-2028 EPS/BVPS/目标价", type: data, source: "同花顺 F10", why: "已收(mat-289a66)；环②反推基准", addresses: [K5]}
+    - {title: "2026Q3 业绩说明会 IR 记录表", type: manual-note, source: sns.sseinfo, why: "已收(mat-4e20bd)；毛利率/折旧/涨价管理层原话", addresses: [K1, K2]}
+    - {title: "A/H 溢价序列与 A 股归母 PB 历史分位（2020-2026）", type: data, source: "yfinance + 年报 BVPS", why: "命门3 低置信，环②④估值锚", addresses: [K5]}
+  tier2:
+    - {title: "台积电 BIS 16nm 新规与转单影响", type: policy, source: "eet-china/doofinancial", why: "已收(mat-11616b 等)", addresses: [K3, K4]}
+    - {title: "先进制程产能/良率/国产 AI 芯片投片测算", type: industry-research, source: "卖方/媒体", why: "命门2 uncertain", addresses: [K3]}
+    - {title: "全球代工 peer PB-ROE 对照（台积电/联电/格芯/华虹）", type: data, source: yfinance, why: "环② 估值水位", addresses: [K5]}
+    - {title: "国内成熟制程 2027 新增产能（华虹/晶合/粤芯/中芯）", type: industry-research, source: "卖方/SEMI", why: "K2 供给侧", addresses: [K2]}
+  tier3:
+    - {title: "镜鉴：中国面板/光伏'国家队扩产→价格崩'剧本", type: industry-research, source: web, why: "historical-mirror 成熟制程过剩路径", addresses: [K2]}
+    - {title: "镜鉴：联电/格芯退出先进制程后的估值重估", type: industry-research, source: web, why: "historical-mirror 成熟代工合理 PB", addresses: [K5]}
+key_risks_to_monitor:
+  - "2027-02 Q4 业绩会：2027 毛利率/折旧/capex 指引"
+  - "美荷日出口管制升级（DUV 维护/零部件）"
+  - "2027-06-24 北方交易 5.47 亿股解禁"
+  - "华虹/晶合降价或产能利用率下滑"
+analogies_to_study:
+  - {case: "中芯国际 2021-2023 扩产+下行", logic: "折旧台阶+需求回落→毛利率 38%→18%，A 股腰斩", limit: "当时无 AI 配套需求与转单"}
+  - {case: "中国面板/光伏国家队扩产", logic: "政策驱动扩产→全行业价格崩", limit: "代工有客户认证壁垒，价格弹性低于大宗面板"}
+  - {case: "联电/格芯 2018 放弃先进制程", logic: "成熟代工 ROE 稳定后 PB 1.5-3x", limit: "中芯享有国产替代战略稀缺性"}

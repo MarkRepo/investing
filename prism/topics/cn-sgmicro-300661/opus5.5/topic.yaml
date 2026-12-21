@@ -1,0 +1,614 @@
+slug: cn-sgmicro-300661
+display_name: 圣邦股份 (300661 / 03661.HK, 模拟芯片)
+type: company
+created: '2026-11-30T17:15:28.322511+00:00'
+status: active
+stage: 05-critic-review
+canonical: true
+parent_topic: null
+monitoring_tier: dormant
+concepts: []
+scope:
+  geo: CN
+  question: 圣邦股份，deep，A股单票（信号链+电源管理模拟IC，不含一级/并购标的单独估值）。赌注：国产模拟龙头能否在模拟周期复苏+国产替代（工业/汽车/AI服务器电源）中把收入增速与毛利率同时修复到消化高PE？核心命门=价格战下毛利率能否守住50%+、工业车规料号放量斜率；押注偏持有/等回撤，目标给EV与年化≥4%的介入价框
+  depth: deep
+  terminal: 买/卖/持有 + 期望收益(EV) + 目标价/介入纪律
+  ticker: SZSE_300661
+  market: SZSE
+  short_name: 圣邦股份
+  search_terms:
+  - 圣邦股份
+  - 圣邦微电子
+  - '300661'
+  - 国产模拟芯片
+  - '03661'
+  extra_tickers:
+  - HKEX_03661
+outputs_state:
+  00_primer:
+    version: 2
+    last_updated: '2026-12-01T14:22:51.700551+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-08f7e9
+    - mat-1059ca
+    - mat-150025
+    - mat-168d0a
+    - mat-183440
+    - mat-1bca19
+    - mat-262dd5
+    - mat-29fd4a
+    - mat-2c8e6e
+    - mat-2f242d
+    - mat-2f30db
+    - mat-306307
+    - mat-319a6d
+    - mat-3b4230
+    - mat-579696
+    - mat-5dd052
+    - mat-6973e4
+    - mat-744d47
+    - mat-7929f5
+    - mat-7c76bf
+    - mat-8561d3
+    - mat-8788ce
+    - mat-8b290a
+    - mat-91422f
+    - mat-931762
+    - mat-9ff298
+    - mat-a0ab49
+    - mat-a4f747
+    - mat-ad810b
+    - mat-b002ae
+    - mat-b47358
+    - mat-b7f339
+    - mat-bcd06f
+    - mat-bf912a
+    - mat-bfd5bb
+    - mat-c0aefe
+    - mat-c4eee6
+    - mat-cb6d0d
+    - mat-d5c1b1
+    - mat-d756b1
+    - mat-da49dd
+    - mat-f1962b
+    - mat-f756cc
+    - mat-facccc
+    - mat-fb5dcd
+    last_error: null
+    critic_passed: true
+  c_investment_case:
+    version: 2
+    last_updated: '2026-12-01T14:22:51.718052+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-08f7e9
+    - mat-1059ca
+    - mat-150025
+    - mat-168d0a
+    - mat-183440
+    - mat-1bca19
+    - mat-262dd5
+    - mat-29fd4a
+    - mat-2c8e6e
+    - mat-2f242d
+    - mat-2f30db
+    - mat-306307
+    - mat-319a6d
+    - mat-3b4230
+    - mat-579696
+    - mat-5dd052
+    - mat-6973e4
+    - mat-744d47
+    - mat-7929f5
+    - mat-7c76bf
+    - mat-8561d3
+    - mat-8788ce
+    - mat-8b290a
+    - mat-91422f
+    - mat-931762
+    - mat-9ff298
+    - mat-a0ab49
+    - mat-a4f747
+    - mat-ad810b
+    - mat-b002ae
+    - mat-b47358
+    - mat-b7f339
+    - mat-bcd06f
+    - mat-bf912a
+    - mat-bfd5bb
+    - mat-c0aefe
+    - mat-c4eee6
+    - mat-cb6d0d
+    - mat-d5c1b1
+    - mat-d756b1
+    - mat-da49dd
+    - mat-f1962b
+    - mat-f756cc
+    - mat-facccc
+    - mat-fb5dcd
+    last_error: null
+    critic_passed: true
+  07_decision_kit:
+    version: 2
+    last_updated: '2026-12-01T14:22:51.733998+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-08f7e9
+    - mat-1059ca
+    - mat-150025
+    - mat-168d0a
+    - mat-183440
+    - mat-1bca19
+    - mat-262dd5
+    - mat-29fd4a
+    - mat-2c8e6e
+    - mat-2f242d
+    - mat-2f30db
+    - mat-306307
+    - mat-319a6d
+    - mat-3b4230
+    - mat-579696
+    - mat-5dd052
+    - mat-6973e4
+    - mat-744d47
+    - mat-7929f5
+    - mat-7c76bf
+    - mat-8561d3
+    - mat-8788ce
+    - mat-8b290a
+    - mat-91422f
+    - mat-931762
+    - mat-9ff298
+    - mat-a0ab49
+    - mat-a4f747
+    - mat-ad810b
+    - mat-b002ae
+    - mat-b47358
+    - mat-b7f339
+    - mat-bcd06f
+    - mat-bf912a
+    - mat-bfd5bb
+    - mat-c0aefe
+    - mat-c4eee6
+    - mat-cb6d0d
+    - mat-d5c1b1
+    - mat-d756b1
+    - mat-da49dd
+    - mat-f1962b
+    - mat-f756cc
+    - mat-facccc
+    - mat-fb5dcd
+    last_error: null
+    critic_passed: true
+  08_living_feed:
+    version: 1
+    last_updated: '2026-12-01T13:34:30.861306+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids: null
+    last_error: null
+  05-critic-review:
+    version: 1
+    last_updated: '2026-12-01T13:34:30.872894+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids: null
+    last_error: null
+parent_materials: []
+next_actions:
+- 05 复评 c_investment_case v2（重点：升档闸门 2027Q3、K-mult 锚 TI/ADI 35.6x、AI 发动机建模）
+user_todos:
+- task: 下载圣邦股份 2025 年年报（业务拆分/毛利率/存货减值/商誉）
+  priority: P0
+  info_tier: public
+  addresses:
+  - K1
+  - K2
+  - K5
+  source_hint: cninfo / fetch_report_prism SZSE_300661
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-183440
+  last_fetch_note: 00 eager-fetch
+- task: 下载圣邦股份 2026 年三季报与半年报
+  priority: P0
+  info_tier: public
+  addresses:
+  - K1
+  - K2
+  source_hint: cninfo
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-1059ca
+  - mat-306307
+  last_fetch_note: 00 eager-fetch
+- task: 圣邦 H 股招股书（下游拆分/客户结构/毛利率口径/风险因素）
+  priority: P0
+  info_tier: public
+  addresses:
+  - K1
+  - K2
+  - K5
+  source_hint: hkexnews 03661 2026-06
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 2
+  disposition: undecided
+  covered_by:
+  - mat-262dd5
+  - mat-2f242d
+  - mat-7c76bf
+  - mat-931762
+  - mat-d5c1b1
+  - mat-d756b1
+  last_fetch_note: 01 R3 重试成功
+- task: 圣邦一致预期与卖方深度研报（2026-28E 净利/目标价，2-3 篇）
+  priority: P0
+  info_tier: half_public
+  addresses:
+  - K4
+  source_hint: 同花顺F10 worth / 东财 ProfitForecast / pdf.dfcfw.com
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-25d870
+  - mat-2c8e6e
+  - mat-8b290a
+  - mat-91422f
+  - mat-a0ab49
+  last_fetch_note: 00 eager-fetch
+- task: 圣邦 2026-11-02 投资者关系活动记录表（下游占比/Q4 指引/涨价）
+  priority: P0
+  info_tier: public
+  addresses:
+  - K1
+  - K2
+  source_hint: cninfo IR 纪要
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-1987e5
+  - mat-26fd25
+  - mat-c4e0bc
+  - mat-f1962b
+  last_fetch_note: 00 eager-fetch
+- task: 对美模拟芯片反倾销调查进展（延期/初裁/终裁公告）及历史反倾销税率案例
+  priority: P1
+  info_tier: public
+  addresses:
+  - K3
+  source_hint: mofcom.gov.cn 贸易救济
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-0e22c3
+  - mat-242baa
+  - mat-5c8421
+  - mat-ee9ba1
+  last_fetch_note: 00 eager-fetch
+- task: 海外模拟大厂涨价函/交期数据与 TI/ADI 2026Q3 业绩会纪要
+  priority: P1
+  info_tier: half_public
+  addresses:
+  - K1
+  - K2
+  source_hint: TI IR / 富昌交期报告
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-067616
+  - mat-31402f
+  - mat-319a6d
+  - mat-71b1ff
+  - mat-728f54
+  - mat-9ff298
+  - mat-bf912a
+  - mat-f756cc
+  last_fetch_note: 00 eager-fetch
+- task: 申矽凌收购公告/麦歌恩并表/钰泰交易始末与管理层减持股权激励记录
+  priority: P1
+  info_tier: public
+  addresses:
+  - K5
+  source_hint: cninfo 公告 category_gqbd_szsh
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-0783c4
+  - mat-08f7e9
+  - mat-448ec5
+  - mat-51bc60
+  - mat-a4f747
+  - mat-affcb3
+  - mat-b50691
+  - mat-cb6d0d
+  - mat-dcd73a
+  - mat-e47b1c
+  - mat-ef8143
+  last_fetch_note: 00 eager-fetch
+- task: 历史失败镜鉴：圣邦 2021 顶点→2023 谷底股价/EPS/PE 复盘 + 思瑞浦毛利率崩塌
+  priority: P1
+  info_tier: public
+  addresses:
+  - K2
+  - K4
+  source_hint: financial_data + 卖方复盘
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 2
+  disposition: undecided
+  covered_by:
+  - mat-150025
+  - mat-29fd4a
+  - mat-5dd052
+  - mat-6973e4
+  - mat-744d47
+  - mat-c0aefe
+  - mat-facccc
+  - mat-fb5dcd
+  last_fetch_note: 01 R3 重试成功
+- task: 国内模拟 peer 与 TI/ADI/MPS 估值对比 + 圣邦历史 PE 区间
+  priority: P1
+  info_tier: public
+  addresses:
+  - K4
+  source_hint: market_data / 理杏仁 / eniu
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 2
+  disposition: undecided
+  covered_by:
+  - mat-bcd06f
+  - mat-c4eee6
+  last_fetch_note: 01 R3 重试成功
+- task: 圣邦 2021-2024 年报（多年财务弧线）
+  priority: P1
+  info_tier: public
+  addresses:
+  - K2
+  - K4
+  source_hint: fetch_many cninfo; ring financial-arc
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-29fd4a
+  - mat-5dd052
+  - mat-6973e4
+  - mat-744d47
+  last_fetch_note: 01 eager-fetch
+- task: 圣邦 H 股 2026 中期报告（IFRS 分部）
+  priority: P1
+  info_tier: public
+  addresses:
+  - K1
+  - K2
+  source_hint: hkexnews; ring biz-moat-unit-econ
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-7929f5
+  last_fetch_note: 01 eager-fetch
+- task: 思瑞浦 2022-2024 毛利率崩塌复盘（价格战镜鉴）
+  priority: P2
+  info_tier: public
+  addresses:
+  - K1
+  source_hint: ring historical-mirror
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-3b4230
+  - mat-579696
+  - mat-8561d3
+  - mat-c4eee6
+  - mat-da49dd
+  last_fetch_note: 01 eager-fetch
+- task: 资料提取完成：39 份可处理资料全部抽取
+  priority: P1
+  info_tier: public
+  addresses: []
+  source_hint: ''
+  status: done
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+- task: 04合成完成：00_primer v1 + c_investment_case v1 + 07_decision_kit + thesis_v1，等待05评审
+  priority: P1
+  info_tier: public
+  addresses: []
+  source_hint: ''
+  status: done
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+- task: roadmap 需补 K6：thesis v2 升版后 K6 在 L4-hunting + tier-material 中未闭环
+  priority: P1
+  info_tier: public
+  addresses:
+  - K6
+  source_hint: auto-generated by set_thesis reverse-check (v2)
+  status: pending
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+suggested_drilldowns:
+- question: 获取≥3家卖方完整盈利预测(2026-28E收入/毛利率/净利率假设)与目标价分布
+  rationale: 环②④一致预期仅单一研报摘要(mat-8b290a)，核心分歧是2028净利率18.7% vs 价隐含20-21%
+  source: critic_weak_k
+  related:
+  - K4
+  priority: P0
+  status: open
+  suggested_at: '2026-12-01T12:25:43.179493+00:00'
+- question: 核实圣邦下游收入拆分(工业/汽车/网络计算/消费)与AI服务器电源/光模块收入
+  rationale: '"泛工业70%"无审计口径，决定周期弹性与Bear概率'
+  source: critic_weak_k
+  related:
+  - K1
+  - K2
+  priority: P0
+  status: open
+  suggested_at: '2026-12-01T12:25:43.179493+00:00'
+- question: 反倾销初裁/延期公告原文与TI/ADI对华供货美国原产比例
+  rationale: K3期权价值取决于税率与原产地覆盖面
+  source: critic_weak_k
+  related:
+  - K3
+  priority: P1
+  status: open
+  suggested_at: '2026-12-01T12:25:43.179493+00:00'
+- question: 网络与计算（光模块/服务器）单线收入、毛利率与客户集中度；AI 资本开支周期拐点信号
+  rationale: 05-critic 6.5 发现该线占 26%、+110%，v1 误判为零披露；Bear 路径只建了涨价周期
+  source: critic_weak_k
+  related:
+  - K2
+  - K6
+  priority: P0
+  status: open
+  suggested_at: '2026-12-01T13:34:31.260245+00:00'
+- question: A 股模拟同业在利润增速放缓期的 TTM 倍数历史（思瑞浦/圣邦 2019-2025）
+  rationale: 致命一击 = 退出倍数，翻转点约 42.5x，需要独立锚
+  source: critic_weak_k
+  related:
+  - K-mult
+  priority: P1
+  status: open
+  suggested_at: '2026-12-01T13:34:31.260245+00:00'
+monitoring:
+  enabled: false
+  cadence: daily
+critic:
+  verdict: request-rewrite
+  summary: 反方的倍数致命一击修正后不翻转（EV ¥77.9，翻转点约 42.5x），但模型 A 漏算现金、股本、升档概率三处口径错；6.5 补到三季报后一致预期（2028E
+    约 23.5 亿）和下游拆分（网络与计算 26%、+110%），需重写 case 并升 thesis_v2
+  at: '2026-12-01T13:34:30.844420+00:00'
+  thesis_version: 1
+  next_stage: 04-synthesizing
+decomposition:
+  current_version: 2
+  last_updated: '2026-12-01T14:22:27.622195+00:00'
+  history:
+  - version: 0
+    stage_set_at: 00-research-pending
+    set_at: '2026-11-30T17:21:06.274453+00:00'
+    summary: 命门1=毛利率扩张是结构定价权还是周期涨价红利(低); 命门2=2027高基数下收入斜率≥25%(低); 命门3=现价隐含路径与资本配置折价(中)
+    convergence_status: open
+  - version: 1
+    stage_set_at: 04-synthesizing
+    set_at: '2026-12-01T12:25:42.821112+00:00'
+    summary: 命门1定价权vs周期(中,倾向周期)/命门2 2027斜率与库存(低,先行指标改销量vs库存颗数)/命门3现价隐含路径+资本配置折价(中高)
+    convergence_status: open
+    changelog: 命门1置信低→中(凭mat-262dd5/306307/1059ca)；命门2先行指标重排(凭mat-744d47)；命门3升中高并删麦歌恩商誉5.04亿(凭mat-183440/7929f5证伪)；primer目标新增#12毛利率口径+单季vs累计；无砍后复活，无震荡；待05
+      critic定稿
+  - version: 2
+    stage_set_at: 04-synthesizing
+    set_at: '2026-12-01T14:22:27.622204+00:00'
+    summary: 命门1定价权vs周期(中,倾向周期,论据换为信号链毛利率)；命门2两台发动机拐点(低,新增K6)；命门3退出倍数(中,翻转点38.3x,K-mult)
+    convergence_status: open
+    changelog: 05-critic request-rewrite：一致预期更新、下游拆分、现金股本口径、升档闸门改2027Q3、K6/K-mult新增
+thesis:
+  current_version: 2
+  last_updated: '2026-12-01T14:22:27.196194+00:00'
+  history:
+  - version: 0
+    stage_set_at: 01-roadmap-pending
+    set_at: '2026-11-30T17:20:15.601431+00:00'
+    summary: 中性：模拟上行周期+国产二供转一供兑现中(Q3营收+74%/毛利51.8%)，但¥82≈2027E 36x已定价一致预期；v0 EV≈¥81，持有不追，≤¥72进买入框。强度5/10
+    prescan_status: full
+  - version: 1
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-12-01T12:25:42.797404+00:00'
+    summary: 中性(6/10)：2026利润翻倍主要来自周期涨价+经营杠杆而非已证定价权；¥82.45按35x退出要求2028归母16.4亿才不亏(4%门槛17.7亿)，Base
+      15.5亿，EV¥76.8年化-3.5%；现价不建仓，¥71以下且K1/K2未触发看空才试探
+  - version: 2
+    stage_set_at: 04-synthesizing
+    set_at: '2026-12-01T14:22:27.196348+00:00'
+    summary: 中性(6/10)：涨价替代+AI网络与计算两台发动机；¥82.45隐含2028归母16.0-17.4亿 vs Base 17.0亿；EV
+      ¥83.7年化+0.8%<4%，持有不追，¥77下试探
+stage_history:
+- stage: 01-roadmap-pending
+  entered_at: '2026-11-30T17:21:06.286175+00:00'
+  exited_at: '2026-11-30T17:34:34.561392+00:00'
+  gap_snapshot:
+    uncovered_ks:
+    - K1
+    - K2
+    - K3
+    - K4
+    - K5
+    uncovered_ring_inputs:
+    - biz-moat-unit-econ
+    - mgmt-capital-alloc
+    - consensus
+    - bull-bear
+    - historical-mirror
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 03-extracting
+  entered_at: '2026-11-30T17:34:34.561392+00:00'
+  exited_at: '2026-12-01T11:57:53.584413+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 04-synthesizing
+  entered_at: '2026-12-01T11:57:53.584413+00:00'
+  exited_at: '2026-12-01T12:25:43.259861+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-12-01T12:25:43.259861+00:00'
+  exited_at: '2026-12-01T14:22:27.241028+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 01-roadmap-reopen
+  entered_at: '2026-12-01T14:22:27.241028+00:00'
+  exited_at: '2026-12-01T14:22:27.778578+00:00'
+  gap_snapshot:
+    uncovered_ks:
+    - K6
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-12-01T14:22:27.778578+00:00'
+  exited_at: null
+  gap_snapshot:
+    uncovered_ks:
+    - K6
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0

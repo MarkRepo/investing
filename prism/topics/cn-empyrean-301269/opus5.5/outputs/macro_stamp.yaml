@@ -1,0 +1,18 @@
+as_of_regime_version: 5
+regime_composite: 借用 opus4.8 regime v5：中国宽货币×紧信用、国内利率低位续降(利好长久期成长股估值)；美国再紧缩只经风险偏好间接传导；人民币强对境外收入占比~10%影响小
+depends_on_states:
+- conclusion: rates_cn
+  state: 低位续降·市场驱动的宽松
+  role: load_bearing
+- conclusion: liquidity_cn
+  state: 宽货币×紧信用×制造业转收缩
+  role: confirming
+- conclusion: fragility
+  state: high
+  role: confirming
+discount_rate: null
+slug: cn-empyrean-301269
+variant: opus5.5
+stamped_at: '2026-12-01T11:43:02.156886+00:00'
+stale: false
+stale_reason: null

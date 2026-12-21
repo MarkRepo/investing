@@ -1,0 +1,176 @@
+slug: cn-zijin-601899
+variant: opus5.5
+created: '2026-12-01'
+primer_scope: 矿业利润公式(产量×(价−成本))与 C1/AISC/销售成本口径；铜精矿定价(LME×计价系数−TC/RC)；金价驱动(实际利率/美元/央行/ETF)；资源量→储量→产量；紫金矿山版图与权益比例；周期股估值(正常化EPS/P-NAV)；AH+分拆SOTP；资源民族主义工具箱
+learning_track:
+  l3_debates:
+  - question: 金价 $5,300→$3,660 是加息周期中的体制切换(类 2013)，还是央行购金托底下的高位整理？市场共识(卖方仍用 $4,500+
+      金价假设)错在哪？
+    source_hint: WGC GDT、投行金价 deck(高盛 2026-01 上调到 $4,978/5,585)、美联储路径
+  - question: 紫金 2028 年金 130-140 吨目标在联合黄金终止后，外延缺口多大？内生 vs 并购增量各占多少？
+    source_hint: 2026-2028 规划公告逐矿拆解、紫金黄金国际 2028 目标 70-75 吨、赤峰黄金产量
+  - question: 单位成本 +13-15%/年：权益金(随价回落) vs 品位/剥采比/人工(刚性)的结构？金价下跌时的利润弹性多大？
+    source_hint: 年报成本分析、半年报矿产金/铜销售成本拆分
+  - question: 后陈景河时代的资本纪律：在金价顶部大举并购 + 可转债融资，是延续'逆周期抄底'DNA 还是背离？
+    source_hint: 财联社/界面专访、并购公告对价/资源量、H股股东投票
+  - question: A 股矿业 EV/EBITDA 5.9x vs 海外金矿 6-8x、铜矿 9-11x 的折价是地缘/治理折价，还是错误定价？
+    source_hint: 同行估值表、紫金历史 PE/PB 分位
+  l4_hunting:
+  - question: 金价若在加息周期跌回 $3,000-3,200，紫金估值底在哪？2013-2015 金熊市中紫金 PB/PE 谷底多少？
+    addresses:
+    - K1
+    search_keywords:
+    - 紫金矿业 金价敏感性
+    - 黄金熊市 矿企估值
+    - 2027 金价预测
+    source_hint: 历史行情 + 2013/2015 年报 + 卖方敏感性
+  - question: 2026 年铜 120 万吨目标的缺口多大？2027 年指引能否 ≥128 万吨(卡莫阿已下修到 30-35 万吨)？
+    addresses:
+    - K2
+    search_keywords:
+    - 紫金矿业 2027 产量指引
+    - 巨龙铜矿 达产
+    - 卡莫阿 2027 指引
+    source_hint: 三季报产量、巨龙/塞尔维亚/朱诺进度
+  - question: 2026H2-2027H1 矿产金/铜单位成本是否破 350 元/克、3.2 万元/吨？
+    addresses:
+    - K3
+    search_keywords:
+    - 紫金矿业 单位成本
+    - 矿产金 销售成本
+    - 权益金 金价
+    source_hint: 半年报/三季报点评、卖方成本模型
+  - question: 并购对价/吨资源量与 ROIC：赤峰黄金、Akyem、RG、藏格在 $3,000 金价下是否仍创造价值？
+    addresses:
+    - K4
+    search_keywords:
+    - 紫金 并购 资源量 对价
+    - 赤峰黄金 收购 估值
+    - 紫金 可转债 稀释
+    source_hint: 并购公告 + 卖方专题
+  - question: 刚果金精矿出口禁令/马诺诺权益金、塞尔维亚、吉尔吉斯、苏里南政策对紫金产量的实际影响？
+    addresses:
+    - K5
+    search_keywords:
+    - 刚果金 精矿出口禁令 紫金
+    - 塞尔维亚 紫金 环保
+    - 吉尔吉斯 紫金 奥同克
+    source_hint: Reuters/Mining.com/公司公告
+  - question: 退出倍数：A 股会给紫金修复倍数吗？紫金 A/H 历史 PE/PB 分位与金铜周期位置的关系（10.3x 是低位还是中枢）？
+    addresses:
+    - K6
+    search_keywords:
+    - 紫金矿业 历史市盈率 分位
+    - 紫金矿业 PE band
+    - 金矿股 估值 周期位置
+    source_hint: yfinance/akshare 历史价 + 一致预期存档；同业倍数现采
+material_priority:
+  tier1:
+  - title: 紫金矿业 2025 年年度报告
+    type: annual-report
+    ticker: SSE_601899
+    source: cninfo（00 已抓 mat-5daf3e）
+    why: 分金属毛利/分矿山产量/成本/储量/并购清单；biz-moat-unit-econ + financial-arc
+    addresses:
+    - K2
+    - K3
+    - K4
+  - title: 紫金矿业 2026 半年报 + 2026 Q3 三季报
+    type: quarterly-report
+    ticker: SSE_601899
+    source: cninfo（00 已抓 mat-a01079 / mat-e8c3ae）
+    why: 产量进度、单位成本、少数股东
+    addresses:
+    - K2
+    - K3
+  - title: 卖方深度/三季报点评 PDF 全文（东吴 2026Q3 点评、高盛金价 deck）——一致预期、价格假设、敏感性
+    type: sell-side-note
+    source: pdf.dfcfw.com / aastocks
+    why: consensus（A 合同 hard）；环②反推基准
+    addresses:
+    - K1
+    - K2
+    rings:
+    - consensus
+  - title: 历史镜鉴数据：紫金 2010-2016 股价/PE/PB 序列 + 2013、2015 年报（减值与应对）
+    type: data
+    ticker: SSE_601899
+    source: yfinance + cninfo
+    why: historical-mirror（A 合同 hard）；熊情景估值底
+    addresses:
+    - K1
+    rings:
+    - historical-mirror
+  tier2:
+  - title: 紫金黄金国际(02259) 2026 中期报告
+    type: semi-annual-report
+    ticker: HKEX_02259
+    source: HKEXnews
+    why: SOTP：85% 子公司价值、AISC、2028 目标 70-75 吨
+    addresses:
+    - K2
+    - K4
+  - title: 并购逐项对价/资源量/产量表（2019-2026）
+    type: industry-research
+    source: web（界面/财联社/卖方专题）
+    why: mgmt-capital-alloc（A 合同 hard）；命门 2 增长质量
+    addresses:
+    - K4
+    rings:
+    - mgmt-capital-alloc
+  - title: Barrick/Newmont 2013 减值潮复盘（高位并购的下场）
+    type: industry-research
+    source: web
+    why: historical-mirror 第二镜
+    addresses:
+    - K1
+    - K4
+    rings:
+    - historical-mirror
+  - title: 2027 铜价展望（ICSG 供需平衡、投行铜价 deck）
+    type: industry-research
+    source: web
+    why: 铜占毛利 1/3，基情景 $11,500 假设需校准
+    addresses:
+    - K1
+    rings:
+    - bull-bear
+  - title: 资源民族主义：刚果金精矿出口禁令/权益金、塞尔维亚、马里、苏里南政策（00 已抓 mat-6c522b / mat-ff9c8f 等）
+    type: policy
+    source: web（caetp/shmet/alliedgold）
+    why: 地缘折价；K5 阈值监控
+    addresses:
+    - K5
+  - title: 同业估值表（yfinance，mat-e69d7c）+ 紫金 2010-2016 历史 PE/PB（mat-548765）；10 年前瞻 PE
+      分布待 07 深挖
+    type: data
+    source: yfinance + cninfo
+    why: 退出倍数锚（K6）
+    addresses:
+    - K6
+    rings:
+    - valuation-percentile
+    - peer-comparison-financials
+  tier3:
+  - title: WGC Gold Demand Trends Q3 2026（00 已抓 mat-6604ee）
+    type: industry-research
+    source: gold.org
+    why: 央行购金托底
+    addresses:
+    - K1
+key_risks_to_monitor:
+- 美联储 2026-12 FOMC 加息幅度；10Y 实际利率
+- COMEX 金月均 < $3,200（K1 阈值）
+- 2027-03 年报：2026 实际产量 + 2027 指引（K2）
+- 卡莫阿 2027-03 新 LOM
+- 刚果金精矿禁令豁免期(1 年)到期
+analogies_to_study:
+- name: 紫金矿业 2011-2015 金熊市
+  logic: 同一公司、同样金铜双核心、金价从顶部跌 45%；看 PB/PE 谷底与逆周期并购
+  limits: 当时规模小、铜占比低、无海外大矿；今天负债率与 ROE 更好
+- name: Barrick/Newmont 2011-2013 高位并购 → 减值潮
+  logic: 金价顶部大举并购(Barrick-Equinox 2011)，2013 年减值百亿美元、CEO 下台
+  limits: 紫金并购对价/资源量远低于当年 Barrick，且偏'问题矿盘活'
+- name: 铜 2008 崩盘/2011-2016 熊市（FCX 杠杆危机）
+  logic: 铜价 -60% 时高资本开支矿企的现金流压力
+  limits: 紫金负债率 51%，FCX 2015 年负债更高且押注油气

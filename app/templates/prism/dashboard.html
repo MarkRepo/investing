@@ -483,6 +483,109 @@
 })();
 </script>
 
+<script>
+// ── 决策清单：按市场筛选（美股 / A股 / 港股 / 全部；默认美股，选择记在 localStorage）──
+(function () {
+  var STORE_KEY = "prism-dash-market";
+  var DEFAULT_MARKET = "US";
+  var MARKETS = [
+    { id: "US", label: "美股" },
+    { id: "CN", label: "A股" },
+    { id: "HK", label: "港股" },
+    { id: "ALL", label: "全部" },
+  ];
+
+  // ticker 前缀 → 市场，与 prism/scripts/dashboard.py 的 _EXCHANGE_ALIAS 对齐；
+  // 无前缀全字母（GPCR / BRK.B）按美股处理。
+  var PREFIX = [
+    [/^(US|NYSE|NASDAQ|AMEX|NYSEAMERICAN|NYSEARCA|ARCA|OTC)_/i, "US"],
+    [/^(SSE|SZSE|SHSE|SH|SZ|BSE)_/i, "CN"],
+    [/^(HKEX|HK|SEHK)_/i, "HK"],
+  ];
+  var US_BARE = /^[A-Z][A-Z.\-]{0,6}$/;
+
+  function marketOfRow(row) {
+    var cell = row.cells && row.cells[0];
+    var text = cell ? (cell.textContent || "").trim() : "";
+    // 决策清单第一格格式：「公司名 (US_NVDA)」—— 取末尾括号里的 ticker
+    var m = text.match(/\(([^()]+)\)\s*$/);
+    var ticker = m ? m[1].trim() : "";
+    if (!ticker) return "";
+    for (var i = 0; i < PREFIX.length; i++) {
+      if (PREFIX[i][0].test(ticker)) return PREFIX[i][1];
+    }
+    return US_BARE.test(ticker) ? "US" : "";
+  }
+
+  function loadMarket() {
+    var saved = null;
+    try { saved = localStorage.getItem(STORE_KEY); } catch (e) {}
+    for (var i = 0; i < MARKETS.length; i++) {
+      if (MARKETS[i].id === saved) return saved;
+    }
+    return DEFAULT_MARKET;
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll(".dash-body table"), function (table) {
+    var ths = table.querySelectorAll("thead th");
+    var isDecision = false;
+    Array.prototype.forEach.call(ths, function (th) {
+      // 排序脚本会先把表头改成「距 Buy 区间 ↕」，这里必须用包含匹配
+      if (th.textContent.indexOf("距 Buy 区间") >= 0) isDecision = true;
+    });
+    var tbody = table.tBodies[0];
+    if (!isDecision || !tbody) return;
+
+    var rows = Array.prototype.slice.call(tbody.rows);
+    rows.forEach(function (r) { r.dataset.market = marketOfRow(r); });
+
+    var bar = document.createElement("div");
+    bar.className = "mkt-filter";
+    var btns = {};
+    MARKETS.forEach(function (mk) {
+      var n = mk.id === "ALL" ? rows.length : rows.filter(function (r) {
+        return r.dataset.market === mk.id;
+      }).length;
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "mkt-btn";
+      b.dataset.market = mk.id;
+      b.textContent = mk.label + " (" + n + ")";
+      b.addEventListener("click", function () { apply(mk.id); });
+      bar.appendChild(b);
+      btns[mk.id] = b;
+    });
+
+    var empty = document.createElement("div");
+    empty.className = "mkt-empty";
+    empty.textContent = "该市场当前没有公司。";
+    empty.hidden = true;
+
+    var scroll = (table.parentElement && table.parentElement.classList.contains("table-scroll"))
+      ? table.parentElement : table;
+    scroll.parentNode.insertBefore(bar, scroll);
+    scroll.parentNode.insertBefore(empty, scroll);
+
+    function apply(id) {
+      var visible = 0;
+      rows.forEach(function (r) {
+        var show = id === "ALL" || r.dataset.market === id;
+        r.classList.toggle("mkt-hidden", !show);
+        if (show) visible++;
+      });
+      MARKETS.forEach(function (mk) {
+        var on = mk.id === id;
+        btns[mk.id].classList.toggle("active", on);
+        btns[mk.id].setAttribute("aria-pressed", on ? "true" : "false");
+      });
+      empty.hidden = visible > 0;
+      try { localStorage.setItem(STORE_KEY, id); } catch (e) {}
+    }
+    apply(loadMarket());
+  });
+})();
+</script>
+
 <style>
   /* 侧栏：返回链 + tab 列表(监控总览也是其中一项)——纯导航 */
   .dash-rail { position: sticky; top: 50px; align-self: start; display: flex; flex-direction: column; gap: 0.55em; }
@@ -577,6 +680,16 @@
   .dash-body .sort-btn:hover { color: #2a5db0; }
   .dash-body .sort-btn:focus-visible { outline: 2px solid #2a5db0; outline-offset: 2px; }
   .dash-body .sort-ind { color: #999; font-size: 0.85em; }
+  /* 决策清单市场筛选栏（美股/A股/港股/全部） */
+  .mkt-filter { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; margin: 0.75em 0 0.3em; }
+  .mkt-btn {
+    padding: 0.25em 0.75em; font-size: 0.85em; cursor: pointer; border-radius: 999px;
+    border: 1px solid #d5dbe5; background: #f7f9fc; color: #445;
+  }
+  .mkt-btn:hover { border-color: #2a5db0; color: #2a5db0; }
+  .mkt-btn.active { background: #2a5db0; border-color: #2a5db0; color: #fff; font-weight: 600; }
+  .mkt-hidden { display: none !important; }
+  .mkt-empty { color: #888; font-size: 0.85em; margin: 0.4em 0; }
   .dash-body h2 { font-size: 1.05em; margin-top: 2em; border-bottom: 1px solid #e8e8e8; padding-bottom: 4px; }
   .dash-body h3 { font-size: 0.95em; margin-top: 1.5em; color: #222; }
   .dash-body blockquote { color: #666; border-left: 3px solid #ddd; margin: 0.5em 0; padding: 4px 12px; font-size: 0.88em; }

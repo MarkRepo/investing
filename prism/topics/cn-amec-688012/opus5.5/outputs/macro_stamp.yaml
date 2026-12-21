@@ -1,0 +1,18 @@
+as_of_regime_version: 5
+regime_composite: 中美背离加剧:美再紧缩(加息+实际利率2.6%)、中国宽货币×紧信用×制造业收缩;对中微=估值锚友好但风险偏好与回款不友好
+depends_on_states:
+- conclusion: rates_cn
+  state: 10Y 1.65% 宽货币续降
+  role: confirming
+- conclusion: liquidity_cn
+  state: 紧信用/社融M1续降/PMI49.3
+  role: load_bearing
+- conclusion: rates_us
+  state: 再紧缩(3.75-4.00%,实际2.63%)
+  role: confirming
+discount_rate: null
+slug: cn-amec-688012
+variant: opus5.5
+stamped_at: '2026-12-01T12:04:47.019909+00:00'
+stale: false
+stale_reason: null

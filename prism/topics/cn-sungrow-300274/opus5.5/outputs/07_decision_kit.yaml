@@ -1,0 +1,172 @@
+slug: cn-sungrow-300274
+variant: opus5.5
+topic_type: company
+display_name: 阳光电源
+ticker: SZSE_300274
+generated: '2026-12-01T16:29:04+08:00'
+data_freshness: 2026-Q3
+data_freshness_basis: mat-3d4b59 三季报 + mat-e6a706 三季报电话会 + 2026-11-30 收盘
+buy_box:
+  strong_buy_max: 58
+  accumulate_min: 58
+  accumulate_max: 70
+  hold_min: 70
+  hold_max: 86
+  current_price: 77.77
+  price_as_of: '2026-11-30'
+  current_zone: hold
+position_framework:
+  position_tier: 试探
+  sizing_rationale: 现价EV约-3.3%(至2027末约13个月,含分红75.2)低于年化4%门槛；2027-04前不成交(业绩预告只作否决)；之后须≤70元且2026Q4+2027Q1储能毛利收入加权均值≥23%、两单季均>20%、电芯<0.40、无kill；K1前总仓≤3%；K1(均值≥25%且27Q1单季≥23%且电芯≤0.37)达标升标准、满仓5%、可建仓上限约80
+  initial_max_pct: 2
+  full_max_pct: 5
+  add_ladder_prices:
+  - 58
+  - 64
+  - 70
+  max_cluster_pct: 12
+valuation_models:
+- name: scenario_ev
+  label: 情景EV（2027E归母151/96.5/53亿 × 16/15/15x TTM，确收115/95/90GWh，概率25/50/25；EV 73.7+分红1.5=75.2）；敏感性：base改锚前瞻15.7x→EV 81.2(+4.4%,年化4.1%压线)
+  bull_fair_value:
+  - 110
+  - 120
+  base_fair_value:
+  - 65
+  - 78
+  bear_fair_value:
+  - 26
+  - 42
+- name: reverse_pe_dcf
+  label: Reverse PE-DCF（2026E EPS 4.25，r=10%，2030终值PE 14x；隐含EPS CAGR约15.7%）
+  bull_fair_value:
+  - 86
+  - 101
+  base_fair_value:
+  - 72
+  - 80
+  bear_fair_value:
+  - 56
+  - 64
+- name: normalized_pe
+  label: Normalized PE（正常化净利率14/12/10% × 2027E营收 × 15/14/12x）
+  bull_fair_value:
+  - 90
+  - 100
+  base_fair_value:
+  - 70
+  - 76
+  bear_fair_value:
+  - 44
+  - 50
+- name: peer_cross_section
+  label: 同业横截面（A股光储TTM中位19.7x，折价10%→17.7x × TTM EPS 3.95，同分母）
+  bull_fair_value:
+  - 84
+  - 90
+  base_fair_value:
+  - 67
+  - 73
+  bear_fair_value:
+  - 56
+  - 62
+kill_criteria:
+- id: storage_gm_le20
+  description: 2026Q4与2027Q1储能毛利收入加权均值≤20%或任一单季≤18% → 转空，合理价约38元，清仓封阶梯
+  status: pending
+  check_at: 2027-04
+- id: inventory_impairment
+  description: 2026年报存货减值>15亿(2025为12.2亿常态)，或2027Q1存货>400亿且营收同比≤0 → Bear≥40%，封加仓
+  status: pending
+  check_at: 2027-04
+- id: ocf_inventory
+  description: 2026全年经营现金流<30亿且年末存货>400亿 → Bear≥40%，可建仓上限降至约62元
+  status: pending
+  check_at: 2027-04
+- id: recognition_shortfall
+  description: 2027H1储能收入<180亿(≈33GWh×0.55，低于熊情景H1约194亿) → base确收下调至85GWh、Bear≥40%，封加仓
+  status: pending
+  check_at: 2027-08
+- id: us_eo_existing_removal
+  description: 美国能源部14420号令细则覆盖34.5kV升压接入或要求存量拆除 → 美国收入按归零建模
+  status: pending
+  check_at: '2026-12-24'
+- id: eu_ban_spread
+  description: 欧盟高风险供应商限制扩展至德/英/意/西任一大储市场的商业融资或准入 → Bear概率≥40%
+  status: pending
+  check_at: 2027-06
+- id: cell_price_high
+  description: 314Ah储能电芯2027Q1仍≥0.40元/Wh → 可建仓上限下调至约65元
+  status: pending
+  check_at: 2027-03
+signposts:
+- date: '2026-12-24'
+  event: 美国能源部14420号行政令实施细则
+  bull_signal: 严格按69kV界定、给出预合格清单豁免
+  bear_signal: 覆盖升压接入项目或要求存量设备拆除
+  triggered: null
+- date: 2027-01
+  event: 2026年业绩预告（只作否决，不作买入依据）
+  bull_signal: 全年归母≥92亿（Q4≥26亿）
+  bear_signal: 全年归母≤85亿（Q4≤19亿）→ 暂停成交
+  triggered: null
+- date: 2027-03
+  event: 314Ah储能电芯价格
+  bull_signal: ≤0.35元/Wh
+  bear_signal: ≥0.40元/Wh
+  triggered: null
+- date: 2027-04
+  event: 2026年报+2027Q1季报（储能单季毛利、存货）
+  bull_signal: 两季储能毛利均值≥25%(K1)；存货下降、收入回升
+  bear_signal: 均值≤20%或单季≤18%；存货减值>15亿；经营现金流<30亿
+  triggered: null
+- date: 2027-08
+  event: 2027半年报（储能发货与订单）
+  bull_signal: H1发货≥45GWh、储能收入≥250亿、H1储能毛利≥23%
+  bear_signal: 储能收入<180亿或发货<35GWh
+  triggered: null
+cluster_tags:
+- energy-storage
+- solar-inverter
+- china-export-tariff
+- lithium-cycle
+- aidc-power
+chain_links:
+  rings_present:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  r4_anchors_r2: true
+  r6_takes_r4_ev: true
+  r5_has_kill_signpost: true
+honest_gaps:
+- ring: 1
+  kind: data-missing
+  note: 储能分区域毛利、大储/工商储/户储收入拆分未披露
+- ring: 3
+  kind: data-missing
+  note: 储能在手订单GWh与新签单报价、电芯采购锁价均价、存货中储能成本构成未披露
+- ring: 2
+  kind: data-missing
+  note: 卖方仅取得盈利预测表，未读到完整估值模型
+- ring: 4
+  kind: training-estimate
+  note: Q3储能毛利归因瀑布(电芯/退税/汇率/运费/消费税/结构)为估算，公司仅披露汇率1-2点
+- ring: 5
+  kind: training-estimate
+  note: SolarEdge/Enphase峰值与阳光2018跌幅为训练知识估算
+- ring: 6
+  kind: residual-risk
+  note: 成交闸门23%与熊情景中枢20%差3pct，小于单季最大噪声(10pct+)；熊情景约10-15%概率过闸，靠K1前仓位≤3%兜底
+market_implied:
+  metric: storage_gm_2027
+  value: 26.3
+  note: 15x TTM、确收95GWh；14x→28.0%，16x→24.9%；100GWh时15x→25.0%
+my_vs_market_delta:
+  metric: storage_gm_2027
+  my_value: 24.0
+  delta: -2.3pct（对倍数/确收敏感：16x+100GWh时我反而不比市场悲观）
+  direction: short

@@ -1,0 +1,624 @@
+slug: cn-catl-300750
+display_name: 宁德时代 CATL (SZSE_300750 / HKEX_03750)
+type: company
+created: '2026-11-30T17:09:29.145900+00:00'
+status: active
+stage: 05-critic-review
+canonical: true
+parent_topic: null
+monitoring_tier: dormant
+concepts: []
+scope:
+  geo: CN
+  question: 宁德时代(300750/03750)是全球动力+储能电池绝对龙头——赌买/卖/持有？先验赌注偏「持有→回调买」：核心命门是储能放量+海外(欧洲工厂/授权模式)能否在产能过剩与价格战下守住~25%毛利率与35%+全球份额，还是LFP同质化、比亚迪/中创新航挤压、欧美地缘(FEOC/军工清单)压缩溢价；钠电/凝聚态/固态是期权不是本体。给目标价区间与介入纪律。
+  depth: deep
+  terminal: 买/卖/持有 + 期望收益(EV) + 目标价/介入纪律
+  ticker: SZSE_300750
+  market: SZSE
+  extra_tickers:
+  - HKEX_03750
+  extra_markets:
+  - HKEX
+  short_name: 宁德时代
+  search_terms:
+  - 宁德时代 毛利率 储能
+  - 宁德时代 海外工厂 授权
+  - 宁德时代 市场份额 2026
+  - 宁德时代 一致预期 目标价
+outputs_state:
+  00_primer:
+    version: 1
+    last_updated: '2026-12-01T02:33:10.396374+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-049764
+    - mat-08cb7c
+    - mat-098a1d
+    - mat-1132c0
+    - mat-160166
+    - mat-200a2b
+    - mat-235364
+    - mat-2493ac
+    - mat-2638e1
+    - mat-2abeae
+    - mat-334db4
+    - mat-3a30b8
+    - mat-4018ab
+    - mat-415e08
+    - mat-509848
+    - mat-5b5457
+    - mat-5ff2e0
+    - mat-653d9f
+    - mat-668897
+    - mat-717673
+    - mat-73bfd5
+    - mat-74b98c
+    - mat-789670
+    - mat-78fa40
+    - mat-7c8f2b
+    - mat-7d4263
+    - mat-856c8a
+    - mat-920543
+    - mat-97abeb
+    - mat-9b468b
+    - mat-a51a22
+    - mat-a526e4
+    - mat-aed42d
+    - mat-c59045
+    - mat-c99bff
+    - mat-c9c063
+    - mat-cd41d9
+    - mat-cf0ff0
+    - mat-e41406
+    - mat-e68286
+    - mat-ebc8da
+    - mat-f3d573
+    - mat-f4c4c1
+    - mat-f9ce43
+    - mat-fa2b3c
+    - mat-feaaae
+    last_error: null
+    critic_passed: true
+  c_investment_case:
+    version: 3
+    last_updated: '2026-12-01T08:53:13.928564+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-028160
+    - mat-08cb7c
+    - mat-1132c0
+    - mat-160166
+    - mat-16eee1
+    - mat-200a2b
+    - mat-2493ac
+    - mat-2abeae
+    - mat-334db4
+    - mat-3a30b8
+    - mat-4018ab
+    - mat-415e08
+    - mat-509848
+    - mat-5b5457
+    - mat-668897
+    - mat-717673
+    - mat-72112a
+    - mat-73bfd5
+    - mat-78fa40
+    - mat-7d4263
+    - mat-856c8a
+    - mat-919fc9
+    - mat-920543
+    - mat-9aec05
+    - mat-a526e4
+    - mat-aed42d
+    - mat-c99bff
+    - mat-e41406
+    - mat-e68286
+    - mat-f3d573
+    - mat-f4c4c1
+    - mat-f9ce43
+    - mat-fa2b3c
+    - mat-feaaae
+    last_error: null
+  07_decision_kit:
+    version: 3
+    last_updated: '2026-12-01T08:53:13.959756+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-028160
+    - mat-08cb7c
+    - mat-1132c0
+    - mat-160166
+    - mat-16eee1
+    - mat-200a2b
+    - mat-2493ac
+    - mat-2abeae
+    - mat-334db4
+    - mat-3a30b8
+    - mat-4018ab
+    - mat-415e08
+    - mat-509848
+    - mat-5b5457
+    - mat-668897
+    - mat-717673
+    - mat-72112a
+    - mat-73bfd5
+    - mat-78fa40
+    - mat-7d4263
+    - mat-856c8a
+    - mat-919fc9
+    - mat-920543
+    - mat-9aec05
+    - mat-a526e4
+    - mat-aed42d
+    - mat-c99bff
+    - mat-e41406
+    - mat-e68286
+    - mat-f3d573
+    - mat-f4c4c1
+    - mat-f9ce43
+    - mat-fa2b3c
+    - mat-feaaae
+    last_error: null
+  08_living_feed:
+    version: 4
+    last_updated: '2026-12-01T08:53:13.984738+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids: null
+    last_error: null
+parent_materials: []
+next_actions:
+- 说「评审 cn-catl-300750」对 v3 做 05 第 3 轮复评（或接受 v3 收口）
+- 2026-12 中：联盟11月装车份额；2027-01：长协税费条款/业绩预告；2027-04：Q1季报(E-1≥186亿 / K-a' 169-185亿 /
+  K-a≤168亿)；价格≤200元可建2%
+user_todos:
+- task: 下载宁德时代 2025 年报 + 2026 中报 + 2026 三季报（A股 SZSE_300750）：分部毛利、存货结构与跌价准备、有息负债
+  priority: P0
+  info_tier: public
+  addresses:
+  - K1
+  - K4
+  - K6
+  source_hint: fetch_report_prism SZSE_300750
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-717673
+  - mat-78fa40
+  - mat-e41406
+  coverage_note: 一手 PDF：2025 年报 232 页 + 2026 中报 + 2026 三季报
+  last_fetch_note: 一手 PDF：2025 年报 232 页 + 2026 中报 + 2026 三季报
+- task: A股公告：三季报业绩说明会/投资者关系活动记录、回购进展、股东询价转让/减持公告
+  priority: P0
+  info_tier: public
+  addresses:
+  - K1
+  - K2
+  - K6
+  source_hint: list_announcements_cn + category_gqbd_szsh
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-028160
+  - mat-16eee1
+  - mat-5b4586
+  - mat-653d9f
+  - mat-72112a
+  - mat-74b822
+  - mat-ad07f0
+  - mat-c99bff
+  - mat-f9ce43
+  coverage_note: 回购方案/进展、询价转让三件套、董事会决议、H股月报表一手；业绩说明会以澎湃报道代（互动易投资者关系记录表 cninfo 关键词未命中）
+  last_fetch_note: 回购方案/进展、询价转让三件套、董事会决议、H股月报表一手；业绩说明会以澎湃报道代（互动易投资者关系记录表 cninfo 关键词未命中）
+- task: 三季报后卖方研报（东吴/华创/国信/中信等）：2026-28 盈利预测、分部毛利、目标价模型（一致预期/估值锚）
+  priority: P0
+  info_tier: half_public
+  addresses:
+  - K6
+  - K1
+  source_hint: pdf.dfcfw.com / 同花顺F10 / 刺猬投研
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 2
+  disposition: undecided
+  covered_by:
+  - mat-02a9a2
+  - mat-1e3cf8
+  - mat-2493ac
+  - mat-334db4
+  - mat-509848
+  - mat-5b5457
+  - mat-856c8a
+  - mat-9330d8
+  - mat-aab3fe
+  - mat-b06b88
+  - mat-c2d099
+  - mat-e68286
+  - mat-e8db7e
+  coverage_note: 交银国际Q3更新全文PDF+东吴中报点评全文PDF+华创Q3点评摘要版；摩根大通/大摩为二手转述
+  last_fetch_note: 交银国际Q3更新全文PDF+东吴中报点评全文PDF+华创Q3点评摘要版；摩根大通/大摩为二手转述
+- task: 中国动力电池联盟 2026 年 10-11 月装机份额 + SNE 2026 1-10 月全球份额（宁德/比亚迪/中创新航）
+  priority: P0
+  info_tier: public
+  addresses:
+  - K3
+  source_hint: 动力电池联盟月报 / SNE Research
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 2
+  disposition: undecided
+  covered_by:
+  - mat-11ae7d
+  - mat-2abeae
+  - mat-73bfd5
+  - mat-7c8f2b
+  - mat-a775f4
+  - mat-b916cd
+  - mat-fa2b3c
+  coverage_note: 联盟10月+1-10月分企业全文、SNE 1-9月全文；11月联盟数据12月中旬发布，交06监控
+  last_fetch_note: 联盟10月+1-10月分企业全文、SNE 1-9月全文；11月联盟数据12月中旬发布，交06监控
+- task: 储能：宁德时代储能出货与毛利率口径、2026Q4-2027 储能招标/中标价格、低价长协交付情况
+  priority: P1
+  info_tier: half_public
+  addresses:
+  - K5
+  - K1
+  source_hint: 储能与电力市场 / CNESA / SMM
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 2
+  disposition: undecided
+  covered_by:
+  - mat-200a2b
+  - mat-2493ac
+  - mat-707d1d
+  - mat-74f56f
+  - mat-7d4263
+  - mat-856c8a
+  - mat-920543
+  - mat-c02b0e
+  - mat-d7adff
+  - mat-e68286
+  coverage_note: 储能Q3约65GWh(华创)、H1储能收入532.6亿；央企招标0.380元/Wh；系统价0.50-0.58；储能分部毛利率官方口径待年报
+  last_fetch_note: 储能Q3约65GWh(华创)、H1储能收入532.6亿；央企招标0.380元/Wh；系统价0.50-0.58；储能分部毛利率官方口径待年报
+- task: 电池消费税（2026年第20号公告）与出口退税取消政策原文 + 车企/电池厂成本分担报道
+  priority: P1
+  info_tier: public
+  addresses:
+  - K2
+  source_hint: 财政部/税务总局公告
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 2
+  disposition: undecided
+  covered_by:
+  - mat-049764
+  - mat-4018ab
+  - mat-704cfa
+  - mat-7d4263
+  - mat-b4358c
+  - mat-cd41d9
+  - mat-ebc8da
+  coverage_note: 政策原文+征管解读全文；亿纬2%直接加价转嫁先例
+  last_fetch_note: 政策原文+征管解读全文；亿纬2%直接加价转嫁先例
+- task: 碳酸锂价格走势与电池厂存货减值敏感性（2026 年 5 月高点→11 月 <9 万）及宁德锂价联动条款
+  priority: P1
+  info_tier: half_public
+  addresses:
+  - K4
+  source_hint: SMM / 上海钢联 / 卖方锂电周报
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 2
+  disposition: undecided
+  covered_by:
+  - mat-2493ac
+  - mat-269530
+  - mat-334db4
+  - mat-74b98c
+  - mat-78ad77
+  - mat-9b468b
+  - mat-e41406
+  - mat-e55077
+  - mat-f3d573
+  coverage_note: Q3减值环比+12亿(华创)；管理层：存货增量主要为发出商品；锂价路径全文
+  last_fetch_note: Q3减值环比+12亿(华创)；管理层：存货增量主要为发出商品；锂价路径全文
+- task: 地缘：EU 中国动力电池反补贴调查进展 + 美国 1260H 采购限制对福特授权/LRS 模式的影响 + 匈牙利工厂投产爬坡
+  priority: P1
+  info_tier: public
+  addresses:
+  - K7
+  source_hint: EU Official Journal / Reuters / Ford IR
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 2
+  disposition: undecided
+  covered_by:
+  - mat-08cb7c
+  - mat-77a281
+  - mat-789670
+  - mat-bb9038
+  - mat-c59045
+  coverage_note: 匈牙利试产全文；EU无单独电池反补贴立案(WebSearch核)；1260H采购限制2026-06-30生效
+  last_fetch_note: 匈牙利试产全文；EU无单独电池反补贴立案(WebSearch核)；1260H采购限制2026-06-30生效
+- task: 管理层与资本配置史：上市以来分红/回购/定增/H股募资使用、创始股东（黄世霖/裴振华/李平）减持史、海外资本开支回报
+  priority: P1
+  info_tier: half_public
+  addresses:
+  - K6
+  source_hint: 年报 + 公告 + 财经媒体
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-50967d
+  - mat-72112a
+  - mat-737bda
+  - mat-78fa40
+  - mat-8cc9da
+  - mat-919fc9
+  - mat-c99bff
+  coverage_note: 年报分红史 + 询价转让/回购一手 + 黄世霖 2025-11 减持 172 亿报道
+  last_fetch_note: 年报分红史 + 询价转让/回购一手 + 黄世霖 2025-11 减持 172 亿报道
+- task: 历史镜鉴：2022Q4-2024 锂价下行周期宁德毛利率与估值底部路径；韩系电池 2023-25 利润率崩塌；隆基"份额第一失定价权"剧本
+  priority: P1
+  info_tier: public
+  addresses:
+  - K1
+  - K6
+  source_hint: 历史季报 + 卖方复盘
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 2
+  disposition: undecided
+  covered_by:
+  - mat-415e08
+  - mat-433634
+  - mat-8783d9
+  - mat-9b468b
+  - mat-a526e4
+  - mat-aac651
+  - mat-cf0ff0
+  coverage_note: 2023/2024年报一手+上轮下行周期复盘+21世纪本轮周期复盘；韩系LGES/SK On仅WebSearch叙述(未入库全文)，隆基镜鉴靠训练知识
+  last_fetch_note: 2023/2024年报一手+上轮下行周期复盘+21世纪本轮周期复盘；韩系LGES/SK On仅WebSearch叙述(未入库全文)，隆基镜鉴靠训练知识
+- task: 草根：理想/小米/问界/小鹏/特斯拉中国的电芯供应商份额变化（去宁化实际幅度）
+  priority: P2
+  info_tier: hard
+  addresses:
+  - K3
+  source_hint: 工信部申报目录 / 动力电池联盟配套数据 / 草根纪要
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 2
+  disposition: undecided
+  covered_by:
+  - mat-11ae7d
+  - mat-160166
+  - mat-200a2b
+  - mat-2638e1
+  - mat-5ff2e0
+  - mat-97abeb
+  coverage_note: 理想/小米切换已覆盖；问界/特斯拉中国份额公开源无精确数据，诚实缺口留 case
+  last_fetch_note: 理想/小米分车型切换细节全文；问界/特斯拉中国配套份额公开无完整数据
+- task: 背景：宁德钠电 Naxtra、固态、凝聚态、巧克力换电的公司口径进展（primer 用，非命门）
+  priority: P2
+  info_tier: public
+  addresses:
+  - K3
+  source_hint: 公司官网/发布会
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 2
+  disposition: undecided
+  covered_by:
+  - mat-30c351
+  - mat-4018ab
+  - mat-97abeb
+  - mat-c56563
+  coverage_note: primer背景足够；钠电免征消费税至2028底
+  last_fetch_note: primer背景足够；钠电免征消费税至2028底
+- task: 宁德时代 2026 Q1 季报 + 2023/2024 年报（单季毛利率序列起点 + 上轮周期镜鉴）
+  priority: P1
+  info_tier: public
+  addresses:
+  - K1
+  - K4
+  - K6
+  source_hint: ''
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 0
+  disposition: undecided
+  covered_by:
+  - mat-aed42d
+  - mat-a526e4
+  - mat-415e08
+- task: 资料提取中：55/57 份 actionable 已处理（2 份待 MinerU）
+  priority: P1
+  info_tier: public
+  addresses: []
+  source_hint: ''
+  status: done
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+- task: 更新 .env MINERU_TOKEN（MinerU 返回 401），以转换交银/东吴研报 PDF
+  priority: P1
+  info_tier: public
+  addresses:
+  - K1
+  - K6
+  source_hint: ''
+  status: done
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+  covered_by:
+  - mat-5b5457
+  - mat-856c8a
+  coverage_note: sk- token 已配置，两份研报已转换抽取
+- task: 资料提取完成：57 份 actionable 全部处理完毕
+  priority: P1
+  info_tier: public
+  addresses: []
+  source_hint: ''
+  status: done
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+- task: MINERU_TOKEN 已更新（sk- API token），交银/东吴研报已转换
+  priority: P1
+  info_tier: public
+  addresses: []
+  source_hint: ''
+  status: done
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+- task: 04 合成完成：00_primer v1 + c_investment_case v1 + 07_decision_kit + thesis_v1(5/10)
+    + decomposition_v1(open)
+  priority: P1
+  info_tier: public
+  addresses: []
+  source_hint: ''
+  status: done
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+suggested_drilldowns:
+- question: 2027 单 Wh 扣非逐项桥：折旧/利用率、储能与动力让价、锂价成本重置各贡献多少
+  rationale: 05 致命一击：基准0.068隐含零让价零折旧，case无桥
+  source: critic_weak_k
+  related:
+  - K1
+  priority: P0
+  status: open
+  suggested_at: '2026-12-01T03:14:07.304639+00:00'
+monitoring:
+  enabled: false
+  cadence: daily
+critic:
+  verdict: request-rewrite
+  summary: 第2轮：v2单Wh桥只记减项(漏费用摊薄+0.002-0.003、汇兑+0.001)，减值重复惩罚，E-1转嫁条件不可观测；补齐后EV≈+0.4%仍观望但贴近门槛，规则线≈211/条件成交≈200
+  at: '2026-12-01T08:28:59.415748+00:00'
+  thesis_version: 2
+  next_stage: 04-synthesizing
+decomposition:
+  current_version: 3
+  last_updated: '2026-12-01T08:53:13.894964+00:00'
+  history:
+  - version: 0
+    stage_set_at: 00-research-pending
+    set_at: '2026-11-30T17:21:10.548700+00:00'
+    summary: 命门1=Q3毛利率20.7%是阶段性叠加还是定价权让渡(低); 命门2=1448亿存货遇锂价崩跌的减值敞口(低); 命门3=份额升但去宁化是否量换质(中)
+    convergence_status: open
+  - version: 1
+    stage_set_at: 04-synthesizing
+    set_at: '2026-12-01T02:39:32.571944+00:00'
+    summary: 主命门=单Wh扣非净利能否止跌于0.065-0.075(税负转嫁/锂价成本重置/结构)；命门2存货减值(低置信)；份额降权并入命门1；新增估值锚W5倍数(正EV全靠倍数修复)
+    convergence_status: open
+    changelog: 命门1升主命门(低→中，凭mat-415e08/78fa40/856c8a单Wh毛利2025起降)并改口径毛利率%→单Wh扣非；命门2保留(新增冲突证据mat-856c8a
+      vs mat-f3d573)；命门3降权并入命门1结构驱动(mat-160166量影响2-3%)；新增W5倍数锚(一手PE序列2024Q1底14.5x)；primer新增2目标(单Wh读法+会计重述、A/H价差)；无复活无震荡
+  - version: 2
+    stage_set_at: 04-synthesizing
+    set_at: '2026-12-01T08:00:21.944652+00:00'
+    summary: 命门1改写为2027年单Wh落点(六项桥)，主判据前移2027Q1；W5倍数降权；命门2存货不变
+    convergence_status: open
+    changelog: 05 request-rewrite：命门1拆为单Wh桥①-⑥(凭三季报一手固定资产/在建+mat-2493ac/mat-9aec05)，观测点前移2027Q1；W5降权(Q3扣非run-rate
+      13.4x)；primer目标不变；无复活无震荡
+  - version: 3
+    stage_set_at: 04-synthesizing
+    set_at: '2026-12-01T08:53:13.894977+00:00'
+    summary: 命门1桥补⑦费用摊薄⑧汇兑(双向)，落点基0.0705/慢磨0.0635/熊0.057；命门2减值去重仅作存货结构信号
+    convergence_status: open
+    changelog: 05第2轮：命门1桥新增⑦⑧(凭2025年报/2026三季报一手费用率8.9%→7.1%、Q3汇兑损失≈8亿)；命门2减值去重；阈值上移；⑤⑥与概率未动，无震荡
+thesis:
+  current_version: 3
+  last_updated: '2026-12-01T08:53:13.862707+00:00'
+  history:
+  - version: 0
+    stage_set_at: 01-roadmap-pending
+    set_at: '2026-11-30T17:20:12.451710+00:00'
+    summary: 逆向分批买A股(不买H)：腰斩后~11-12x 2027E、份额仍升；命门=单季毛利率能否2027H1止跌于~20%；粗框熊183/基274/牛411，加权+分红≈+36%，买入线~265
+    prescan_status: full
+  - version: 1
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-12-01T02:39:32.588787+00:00'
+    summary: 小仓试探A股(不买H)：218.8元=11.5x TTM为五年最低PE，E[价值]235/EV+7.6%(年化7%)、买入线226；但正EV全靠倍数修复(全情景11.5x退出≈0)，单Wh利润未止跌；加仓等2026Q4/27Q1扣非(熊达不到的门槛)。强度5/10
+  - version: 2
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-12-01T08:00:21.913007+00:00'
+    summary: 观望(中性偏空)：单Wh桥推2027年均值基0.0665/慢磨0.060/熊0.054元，五档E[价值]209元，13个月EV-4.5%<4%门槛；规则线≈200、条件成交线≈180；优先等2027Q1扣非≥0.066元/Wh+转嫁≥50%(E-1)再建仓
+  - version: 3
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-12-01T08:53:13.862837+00:00'
+    summary: 边界观望(中性)：单Wh双向桥(补费用摊薄/汇兑)推2027年均值基0.0705/慢磨0.0635/熊0.057元，E[价值]≈220≈现价，13个月EV≈+0.4%<4%门槛；规则线≈211、条件成交线≈200；E-1(2027Q1扣非≥186亿)后规则线≈246
+stage_history:
+- stage: 01-roadmap-pending
+  entered_at: '2026-11-30T17:21:10.561577+00:00'
+  exited_at: '2026-11-30T17:56:48.743632+00:00'
+  gap_snapshot:
+    uncovered_ks:
+    - K1
+    - K2
+    - K3
+    - K4
+    - K5
+    - K6
+    - K7
+    uncovered_ring_inputs:
+    - biz-moat-unit-econ
+    - mgmt-capital-alloc
+    - consensus
+    - bull-bear
+    - historical-mirror
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 03-extracting
+  entered_at: '2026-11-30T17:56:48.743632+00:00'
+  exited_at: '2026-12-01T02:04:29.573807+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 04-synthesizing
+  entered_at: '2026-12-01T02:04:29.573807+00:00'
+  exited_at: '2026-12-01T02:41:38.048750+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 2
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-12-01T02:41:38.048750+00:00'
+  exited_at: '2026-12-01T08:00:42.414335+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-12-01T08:00:42.414335+00:00'
+  exited_at: '2026-12-01T08:53:14.000619+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-12-01T08:53:14.000619+00:00'
+  exited_at: null
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0

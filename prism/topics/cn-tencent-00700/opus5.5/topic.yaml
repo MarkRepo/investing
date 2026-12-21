@@ -1,0 +1,527 @@
+slug: cn-tencent-00700
+display_name: 腾讯控股 Tencent (HKEX_00700 / TCEHY)
+type: company
+created: '2026-11-30T17:54:08.173882+00:00'
+status: active
+stage: done
+canonical: true
+parent_topic: null
+monitoring_tier: dormant
+concepts: []
+scope:
+  geo: CN
+  question: 腾讯控股(00700.HK)是中国互联网现金流最厚的平台(微信+游戏+广告+金融科技+云)——赌买/卖/持有？先验赌注偏「持有→回调买」：核心命门是AI(混元/元宝+微信Agent)能否转化为广告eCPM与云收入增量、并消化资本开支抬升对自由现金流与回购的稀释，还是游戏周期见顶、监管(游戏/金融科技)与地缘(美国1260H清单/ADR)压估值；海外游戏与视频号电商是期权。给目标价区间与介入纪律。
+  depth: deep
+  terminal: 买/卖/持有 + 期望收益(EV) + 目标价/介入纪律
+  ticker: HKEX_00700
+  market: HKEX
+  extra_tickers:
+  - US_TCEHY
+  extra_markets:
+  - US
+  short_name: 腾讯控股
+  search_terms:
+  - 腾讯 业绩 2026
+  - 腾讯 资本开支 AI
+  - 腾讯 回购 2026
+  - 腾讯 一致预期 目标价
+outputs_state:
+  00_primer:
+    version: 1
+    last_updated: '2026-12-01T03:23:37.978053+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-0ffd24
+    - mat-1da41f
+    - mat-27381f
+    - mat-371b30
+    - mat-3a1c07
+    - mat-3b1a22
+    - mat-565cb9
+    - mat-68b8fd
+    - mat-8c4136
+    - mat-9e89b9
+    - mat-a773d4
+    - mat-b5a2c7
+    - mat-b5c3c5
+    - mat-b6d025
+    - mat-be4b42
+    - mat-bff9ca
+    - mat-c1e669
+    - mat-c26ca9
+    - mat-cf2568
+    - mat-d571ec
+    - mat-dd7db1
+    - mat-e1c761
+    - mat-e5b50f
+    - mat-f12e6e
+    last_error: null
+    critic_passed: true
+  c_investment_case:
+    version: 1
+    last_updated: '2026-12-01T11:24:40.853592+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-0ffd24
+    - mat-27381f
+    - mat-3b1a22
+    - mat-46e9b9
+    - mat-565cb9
+    - mat-68b8fd
+    - mat-8c4136
+    - mat-9e89b9
+    - mat-b5a2c7
+    - mat-bff9ca
+    - mat-c1e669
+    - mat-c26ca9
+    - mat-cf2568
+    - mat-d571ec
+    - mat-e1c761
+    - mat-e5b50f
+    - mat-f12e6e
+    last_error: null
+  07_decision_kit:
+    version: 1
+    last_updated: '2026-12-01T11:24:40.872558+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids:
+    - mat-0ffd24
+    - mat-27381f
+    - mat-3b1a22
+    - mat-46e9b9
+    - mat-565cb9
+    - mat-68b8fd
+    - mat-8c4136
+    - mat-9e89b9
+    - mat-b5a2c7
+    - mat-bff9ca
+    - mat-c1e669
+    - mat-c26ca9
+    - mat-cf2568
+    - mat-d571ec
+    - mat-e1c761
+    - mat-e5b50f
+    - mat-f12e6e
+    last_error: null
+  08_living_feed:
+    version: 3
+    last_updated: '2026-12-01T11:42:49.225881+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids: null
+    last_error: null
+parent_materials: []
+next_actions:
+- 研究主题已闭环，下一步「监控 cn-tencent-00700」启动 06-daily-monitor
+- thesis_v3 已通过 critic-review
+- critic 评审：用户接受 v3 终稿并标记完成（未跑 05 第 3 轮）：A′加回组合、公式对称(熊5.5x/基14x与11.5x/牛17x)、地缘10%进均值，EV约HK$363≈现价，观望，≤348分笔建首批1/3，>405分批减
+user_todos:
+- task: 下载腾讯 2025 年报 + 2026 中报（HKEX_00700）：分部毛利、PP&E/在建工程/预付款、折旧政策、投资组合公允价值、回购与股息
+  priority: P0
+  info_tier: public
+  addresses:
+  - K1
+  - K2
+  - K4
+  source_hint: HKEXnews / tencent.com IR
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-0ffd24
+  - mat-8c4136
+  coverage_note: HKEXnews 年报+中报 PDF
+  last_fetch_note: HKEXnews 年报+中报 PDF
+- task: 腾讯 2026Q3 业绩公告全文 + 电话会完整纪要（AI 拖累口径、现金 capex vs 预付款、长约、美国新规影响、WorkBuddy/小微数据）
+  priority: P0
+  info_tier: public
+  addresses:
+  - K1
+  - K2
+  - K7
+  source_hint: tencent.com 3Q26 PDF；investing.com transcript
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-565cb9
+  - mat-865874
+  - mat-e1c761
+  coverage_note: 官方公告全文 + investing.com 电话会全文
+  last_fetch_note: 官方公告全文 + investing.com 电话会全文
+- task: Q3 后卖方一致预期与目标价汇总（2026-28E Non-IFRS 净利、capex 预测、估值方法：中金/高盛/美银/瑞银/摩根士丹利/小摩/交银/汇丰/巴克莱）
+  priority: P0
+  info_tier: half_public
+  addresses:
+  - K6
+  source_hint: aastocks/格隆汇/hk01 大行报道；FactSet/LSEG 一致预期
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-3d7380
+  - mat-46e9b9
+  - mat-53a172
+  - mat-b5a2c7
+  - mat-e5b50f
+  - mat-ece2ca
+  - mat-f12e6e
+  coverage_note: 8 家卖方目标价/预测
+  last_fetch_note: 8 家卖方目标价/预测
+- task: 腾讯 PE 历史分位（2018 以来 Non-IFRS 前瞻 PE 区间、2022-10 低点估值）+ 同业估值对比（阿里/美团/网易/快手/Meta/Alphabet）
+  priority: P0
+  info_tier: public
+  addresses:
+  - K6
+  source_hint: market_data + 卖方估值带
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 2
+  disposition: undecided
+  covered_by:
+  - mat-2b3b47
+  - mat-371a3f
+  - mat-ba80c5
+  - mat-bff9ca
+  coverage_note: 部分：板块估值/同业市值+现价11x；腾讯自身 2018 以来 PE 带须 01 用 market_data 补
+  last_fetch_note: 01 补自算 PE 带 mat-c26ca9
+- task: 新 AI 产品净拖累季度序列（2025Q4-2026Q3）与 2027 AI 投入预测（瑞银 ~1,100 亿等）；WorkBuddy 付费率/ARPU/留存
+  priority: P0
+  info_tier: half_public
+  addresses:
+  - K1
+  source_hint: 电话会纪要、瑞银/小摩/交银报告转述
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-b0d53a
+  - mat-ece2ca
+  - mat-f12e6e
+  - mat-ff768a
+  coverage_note: Q1 88/Q2 105/Q3 152 亿；瑞银 2026 550/2027 1100 亿；WorkBuddy 留存>80%
+  last_fetch_note: Q1 88/Q2 105/Q3 152 亿；瑞银 2026 550/2027 1100 亿；WorkBuddy 留存>80%
+- task: 腾讯资本配置史：2022-2026 回购金额/股数、股息、capex、投资组合减持（京东/美团实物分派）；2026 回购削减的管理层表述
+  priority: P1
+  info_tier: public
+  addresses:
+  - K4
+  source_hint: 年报 + 回购公告 + 电话会
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-0ffd24
+  - mat-219fec
+  - mat-376811
+  - mat-8c4136
+  - mat-e6bed8
+  coverage_note: 年报+中报+回购统计
+  last_fetch_note: 年报+中报+回购统计
+- task: 本土游戏 2027 产品管线与流水跟踪（三角洲行动/无畏契约/王者荣耀 DAU、版号、新品档期）+ 国际游戏放缓原因
+  priority: P1
+  info_tier: half_public
+  addresses:
+  - K3
+  source_hint: 游戏工委/点点数据/伽马数据/电话会
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-3e62b0
+  - mat-698d5c
+  - mat-7d3e22
+  - mat-8812f8
+  coverage_note: 储备 29 款版号、异人之下 12 月、隐秘的前线
+  last_fetch_note: 储备 29 款版号、异人之下 12 月、隐秘的前线
+- task: 视频号广告 ad load、eCPM、短剧变现与营销服务毛利率变化（52% vs 57%）的卖方/调研拆解
+  priority: P1
+  info_tier: half_public
+  addresses:
+  - K3
+  source_hint: 海豚君/卖方纪要
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-1da41f
+  - mat-b0d53a
+  - mat-ece2ca
+  coverage_note: ad load 4-5%、电商广告>52%、广告毛利率52.4%
+  last_fetch_note: ad load 4-5%、电商广告>52%、广告毛利率52.4%
+- task: 美国 1260H / NS-CMIC / 对外投资规则（NDAA COINS）对腾讯的适用性与 2026-27 时间表
+  priority: P1
+  info_tier: public
+  addresses:
+  - K5
+  source_hint: DoD/Treasury 官网、律所解读
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-27381f
+  - mat-3a1c07
+  - mat-68b8fd
+  - mat-b5c3c5
+  - mat-b6d025
+  - mat-cf2568
+  coverage_note: COINS 2 年内评估 1260H→NS-CMIC；Treasury 拟禁 1260H 实体对外投资
+  last_fetch_note: COINS 2 年内评估 1260H→NS-CMIC；Treasury 拟禁 1260H 实体对外投资
+- task: 2026-11-16 美国算力新规（远程访问/东南亚）对腾讯训练与推理的影响、国产芯片（昇腾/寒武纪/自研）采购情况
+  priority: P1
+  info_tier: half_public
+  addresses:
+  - K1
+  - K2
+  source_hint: Fortune/Reuters/电话会
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-565cb9
+  - mat-747143
+  - mat-be4b42
+  coverage_note: 训练受限/推理国产芯片
+  last_fetch_note: 训练受限/推理国产芯片
+- task: 微信小微全量上线时间表、DAU、商业化路径（广告/交易/Agent 撮合）及字节/阿里 AI 助手在交易场景的竞争
+  priority: P1
+  info_tier: half_public
+  addresses:
+  - K7
+  source_hint: 电话会、36氪、晚点
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-747143
+  - mat-98ce3c
+  - mat-b0d53a
+  - mat-bff9ca
+  coverage_note: 小微 DAU 3000万；中信建投 2030 基准 716 亿；抖音时长份额超微信
+  last_fetch_note: 小微 DAU 3000万；中信建投 2030 基准 716 亿；抖音时长份额超微信
+- task: 历史镜鉴：Meta 2022 capex 恐慌→2023 效率年的股价/FCF 路径；腾讯 2018 版号暂停与 2022 低点；百度 All in
+    AI 未兑现
+  priority: P1
+  info_tier: public
+  addresses:
+  - K2
+  - K6
+  source_hint: 训练知识 + web 数据核实
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 2
+  disposition: undecided
+  covered_by:
+  - mat-3b1a22
+  coverage_note: Meta 2022-23 路径；腾讯 2018/2022、百度镜鉴 01 补
+  last_fetch_note: 01 补腾讯2018/2022+百度镜鉴 mat-d571ec,mat-c1e669
+- task: 腾讯投资组合构成与估值（上市持股清单、非上市账面价值、SOTP 折价惯例）
+  priority: P2
+  info_tier: public
+  addresses:
+  - K6
+  source_hint: 中报投资附注 + 卖方 SOTP
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 1
+  disposition: undecided
+  covered_by:
+  - mat-371a3f
+  - mat-8c4136
+  - mat-ff768a
+  coverage_note: 中报投资附注 + 上市 5054/非上市 3972 亿
+  last_fetch_note: 中报投资附注 + 上市 5054/非上市 3972 亿
+- task: 南向资金持股腾讯比例与 2026 流向、Prosus 减持节奏
+  priority: P2
+  info_tier: public
+  addresses:
+  - K4
+  source_hint: 港交所 CCASS / Prosus 公告
+  status: done
+  fetch_status: fetched
+  fetch_attempts: 2
+  disposition: undecided
+  covered_by:
+  - mat-0bc653
+  - mat-352277
+  - mat-e6bed8
+  - mat-ef1940
+  coverage_note: 南向流向+Prosus 减持；存量占比未取到
+  last_fetch_note: 01 补存量占比 12.04%（11-20，sohu/数据宝）
+- task: 资料提取完成：67 份（12 已处理）
+  priority: P1
+  info_tier: public
+  addresses: []
+  source_hint: ''
+  status: done
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+- task: 全部产出完成（3 份：00_primer / c_investment_case / 07_decision_kit），待 05 评审
+  priority: P1
+  info_tier: public
+  addresses: []
+  source_hint: ''
+  status: done
+  fetch_status: unattempted
+  fetch_attempts: 0
+  disposition: undecided
+suggested_drilldowns:
+- question: 2028 年腾讯现金 capex 下降幅度与长约规模/期限、可回流预付款金额
+  rationale: 命门2是正EV的第一杠杆，但2028年前无法用capex数据区分熊/基；2027-03年报会是第一个信息点
+  source: critic_weak_k
+  related:
+  - K2
+  - K6
+  priority: P0
+  status: open
+  suggested_at: '2026-12-01T03:32:52.390688+00:00'
+- question: 腾讯新AI产品收入绝对值（WorkBuddy/MaaS/GPU租赁）与WorkBuddy收入币种核实
+  rationale: 命门1证据薄：只有拖累没有收入，无法判断收入增速是否跑赢拖累
+  source: critic_weak_k
+  related:
+  - K1
+  - K7
+  priority: P0
+  status: open
+  suggested_at: '2026-12-01T03:32:52.390688+00:00'
+- question: 卖方一致预期全表（2027-28E Non-IFRS净利、AI拖累与capex假设）
+  rationale: 基准利润锚目前只有prescan快照级媒体转述
+  source: critic_weak_k
+  related:
+  - K6
+  priority: P1
+  status: open
+  suggested_at: '2026-12-01T03:32:52.390688+00:00'
+monitoring:
+  enabled: false
+  cadence: daily
+critic:
+  verdict: approve
+  summary: 用户接受 v3 终稿并标记完成（未跑 05 第 3 轮）：A′加回组合、公式对称(熊5.5x/基14x与11.5x/牛17x)、地缘10%进均值，EV约HK$363≈现价，观望，≤348分笔建首批1/3，>405分批减
+  at: '2026-12-01T11:42:49.195580+00:00'
+  thesis_version: 3
+  next_stage: done
+decomposition:
+  current_version: 3
+  last_updated: '2026-12-01T11:24:40.922340+00:00'
+  history:
+  - version: 0
+    stage_set_at: 00-research-pending
+    set_at: '2026-11-30T18:04:31.513953+00:00'
+    summary: 命门1=AI投入是可复用工厂还是入场费(低); 命门2=资本强度是否永久上移、2028 capex能否回落(低); 命门3=剔AI核心利润能否维持高个位数增长(中)
+    convergence_status: open
+  - version: 1
+    stage_set_at: 04-synthesizing
+    set_at: '2026-12-01T03:32:39.316016+00:00'
+    summary: 命门2(2028 capex回落)升为第一杠杆、置信度中但2028前不可区分熊/基；命门1(AI工厂vs竞争税)仍低；命门3核心盘中
+    convergence_status: open
+    changelog: 命门无增删；命门2置信度低→中并重排第一(凭mat-565cb9管理层"2027围绕峰值、之后下降")，标注2028前不可区分；primer入门目标+1"读懂历史PE带"(凭mat-c26ca9)；对照v0无震荡
+  - version: 2
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-12-01T08:35:15.161462+00:00'
+    summary: 命门2扩展到熊情景倍数；命门3降为中-低(折旧)；命门1区分点改为上半年合计+全年指引；地缘尾部进均值
+    convergence_status: open
+    changelog: 05-critic request-rewrite + chain-critic 修订
+  - version: 3
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-12-01T11:24:40.922349+00:00'
+    summary: 加组合定价/公式对称/A4时间性条目；熊情景按公式加深到5.5x
+    convergence_status: open
+    changelog: 05 第2轮 request-rewrite + chain-critic 两轮（第2轮判v3草稿贴现价嫌疑，已改对称）
+thesis:
+  current_version: 3
+  last_updated: '2026-12-01T11:24:40.887139+00:00'
+  history:
+  - version: 0
+    stage_set_at: 01-roadmap-pending
+    set_at: '2026-11-30T18:03:27.840137+00:00'
+    summary: 逆向分批买H股(6/10)：HK$352≈11x 2026E，核心业务剔AI后利润+8%；命门=AI净拖累(152亿/季)与现金capex能否2027见顶。13个月加权约HK$390(+11%)，买入线≈HK$374，熊值≈273。
+    prescan_status: full
+  - version: 1
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-12-01T03:32:39.286253+00:00'
+    summary: 逆向分批买（5.5/10，信心中等偏低）：核心盘剔除AI仍+8%，但处算力建厂期被按资本密集公司定价(10.4x TTM，隐含g约2.8%)；2028
+      capex回落则倍数修复到13x，13个月EV约HK$399(+11%)，买入线HK$382；正EV薄且全靠倍数，地缘尾部单列清仓
+  - version: 2
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-12-01T08:35:15.130861+00:00'
+    summary: 4/10中性(方向偏多)：核心未坏、估值史低，但熊8x+地缘10%进均值+折旧200亿后EV约HK$354≈现价，年化约−1%；现价不买不加，HK$340以下分批建仓，>390分批减；第二批须上半年拖累≤430亿且全年指引≤900亿
+  - version: 3
+    stage_set_at: 04-post-synthesis
+    set_at: '2026-12-01T11:24:40.887149+00:00'
+    summary: 4/10中性偏多：A′加回9,026亿组合、同一公式对称用于各档(熊5.5x/基按时14x与时间错11.5x/牛17x)、地缘10%进均值，EV约HK$363≈现价(年化~1%)；观望，HK$348以下分笔建首批1/3，>405分批减；kill触发冻结含首批
+stage_history:
+- stage: 01-roadmap-pending
+  entered_at: '2026-11-30T18:04:31.523124+00:00'
+  exited_at: '2026-12-01T02:20:38.411867+00:00'
+  gap_snapshot:
+    uncovered_ks:
+    - K1
+    - K2
+    - K3
+    - K4
+    - K5
+    - K6
+    - K7
+    uncovered_ring_inputs:
+    - biz-moat-unit-econ
+    - mgmt-capital-alloc
+    - consensus
+    - bull-bear
+    - historical-mirror
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 03-extracting
+  entered_at: '2026-12-01T02:20:38.411867+00:00'
+  exited_at: '2026-12-01T02:40:08.358895+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 04-synthesizing
+  entered_at: '2026-12-01T02:40:08.358895+00:00'
+  exited_at: '2026-12-01T03:32:52.464489+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-12-01T03:32:52.464489+00:00'
+  exited_at: '2026-12-01T08:35:25.615100+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-12-01T08:35:25.615100+00:00'
+  exited_at: '2026-12-01T11:24:40.938034+00:00'
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0
+- stage: 05-critic-review
+  entered_at: '2026-12-01T11:24:40.938034+00:00'
+  exited_at: null
+  gap_snapshot:
+    uncovered_ks: []
+    uncovered_ring_inputs: []
+    autofetch_debt: 0
+    empty_pending_decision: 0

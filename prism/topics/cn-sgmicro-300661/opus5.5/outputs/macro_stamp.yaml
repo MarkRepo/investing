@@ -1,0 +1,21 @@
+as_of_regime_version: 5
+regime_composite: 中美背离:美再紧缩(加息+零降息)、中国宽货币×紧信用×制造业收缩(PMI49.3);A股成长靠国内流动性托底,工业需求端逆风
+depends_on_states:
+- conclusion: quadrant
+  state: 中国收缩+输入型通胀(PMI 49.3)
+  role: load_bearing
+- conclusion: liquidity_cn
+  state: 宽货币×紧信用
+  role: load_bearing
+- conclusion: fx_cny
+  state: 人民币强 6.67
+  role: confirming
+- conclusion: rates_us
+  state: 重启加息 3.75-4.00%(压H股)
+  role: confirming
+discount_rate: null
+slug: cn-sgmicro-300661
+variant: opus5.5
+stamped_at: '2026-12-01T12:12:09.182072+00:00'
+stale: false
+stale_reason: null

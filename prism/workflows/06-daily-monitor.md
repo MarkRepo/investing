@@ -9,6 +9,7 @@
 > - **只翻牌，不写 thesis 草案**。kill 触发 / 重大 signpost 翻 bear → 标
 >   `requires_thesis_review=True`，把重评留给用户在对话里发起交互式 05-critic-review。
 > - **绝不 confirm**。proposal 一律 `awaiting_confirm`，确认永远是用户在 web 端点头。
+> - **价格破位 ≠ 买入信号**。买入框是某 `data_freshness` 时点的估值产物，可能已过期；破位后必须先走 04 用冻结输入复算框（`_case_chain.md` §1.5），再决定旧阶梯是否执行。
 > - 成本闸是 watchlist：本 workflow 只处理 `scan` 吐出的到期项，不全量扫 topic。
 
 > **Web 搜索路径**：见 [[_web_search_routing]]。本步默认走 adapter；事实校验单查走 WebSearch tool。
@@ -27,7 +28,7 @@ python3 -m prism.scripts.monitor scan 14
 |---|---|---|
 | `due_signposts` | 到期/逾期且未翻牌的 signpost | → Step 2 判读 |
 | `due_kills` | 到期且 status=pending 的 kill | → Step 2 判读 |
-| `price_breach` | 现价跌入买入框 | **跳过**——已由 web 进程零 LLM 直接 propose |
+| `price_breach` | 现价跌入买入框 | **跳过**——已由 web 进程零 LLM 直接 propose。⚠️ 破位是**重评信号、不是买入信号**：文案要求走 04 重评（先冻结输入复算框，再判旧阶梯是否仍有效），proposal `requires_thesis_review=True` 盖「待重评」戳，**不得直接按旧框建仓**（正是价格锚定的反面） |
 | `recurring_review` | industry/arena 周期重扫 | → Step 3 |
 | `unparseable` | 日期写错的 event（永不触发）| **贴对话上报**，建议人工修 sidecar 日期 |
 | `price_unavailable` | 停牌/缺数/币种错配 | 记一笔，不误报 |

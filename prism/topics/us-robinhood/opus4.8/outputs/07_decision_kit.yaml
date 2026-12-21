@@ -3,85 +3,101 @@ variant: opus4.8
 topic_type: company
 display_name: Robinhood (HOOD, NASDAQ)
 ticker: US_HOOD
-generated: '2026-11-25 00:00:00+00:00'
-data_freshness: 2026-10
-data_freshness_basis: mat-889378 (HOOD Q3 2026 财报 2026-10-27) + 2026-11-12 十月运营数据 + yfinance 收盘 2026-11-24
+version: 10
+generated: '2026-12-16 00:00:00+00:00'
+data_freshness: 2026-11
+data_freshness_basis: mat-889378 (HOOD Q3 2026 财报 2026-10-27 + 10-Q NII 逐项) + 2026-12-10 十一月运营数据 + 2026-12-09 FOMC
+  + 2026-12 共识与目标价修正 + yfinance 收盘 2026-12-15
 buy_box:
-  strong_buy_max: 60.6
-  accumulate_min: 60.6
-  accumulate_max: 65.3
-  hold_min: 65.3
-  hold_max: 81.2
-  basis: 限价单成交条件口径（扣 1.2pp 逆向选择）。三档 TTM 倍数（2028-10 时点）：压缩20x 35%/维持24x 45%/扩张28x 20%，混合E=$72.3、24个月EV+10.3%、市价无条件年化5.0%。市价买入看无条件5.0%（高于4%门槛1pp）；挂限价单门槛4%对应上沿$65.3
+  strong_buy_max: 59.2
+  accumulate_min: 59.2
+  accumulate_max: 63.8
+  hold_min: 63.8
+  hold_max: 79.3
+  basis: 限价单成交条件口径（扣 1.2pp 逆向选择）。三档 TTM 倍数（2028-10 时点）概率维持 v9 的 压缩20x 35%/维持24x
+    45%/扩张28x 20%；2028E 加权 EPS 由 $3.01 降至 $2.95，三档 E 相应降至 $60.6/$72.4/$84.2，混合 E=$70.6、
+    24个月EV+10.5%、市价无条件年化5.1%。市价买入看无条件5.1%（高于4%门槛1.1pp）；挂限价单门槛4%对应上沿$63.8
   rule: 标准档=年化>=4%(跑赢现金)，2026-11-01 用户确认采纳
   rejected_alt_box_ev_ge_0:
-    note: 未采纳。"EV>=0即买"口径下 EV=0 价约 $72.3，现价 $65.5 深在买入区；仅备查
-    strong_buy_max: 66.2
-    accumulate_max: 68.8
-  current_price: 65.5
-  price_as_of: '2026-11-24'
-  current_zone: accumulate
-  zone_note: 市价口径已在标准买入区（无条件年化5.0%）；限价单口径略高于上沿0.3%
+    note: 未采纳。"EV>=0即买"口径下 EV=0 价约 $70.6，现价 $63.93 深在买入区；仅备查
+    strong_buy_max: 64.7
+    accumulate_max: 67.3
+  current_price: 63.93
+  price_as_of: '2026-12-15'
+  current_zone: hold
+  zone_note: 限价单口径略高于标准上沿 0.1%（$63.93 vs $63.8）＝边界；市价口径 5.1% 仍过 4% 门槛，可建 2% 首仓。
+    两口径的差异来自成交条件 1.2pp，不是结论冲突
 position_framework:
   position_tier: 试探
-  sizing_rationale: 市价 $65.5 无条件年化 5.0%，仅高出门槛 4% 约 1pp；压缩概率从 35% 提到 45% 就掉到 3.3%。主承重是"倍数不再压缩"这一 regime 判断，无独立外部锚，故首仓只给 2%、档位试探。第一年预期回报约 +1.6%（12个月交叉验证），钱主要在第二年 EPS 增长。信心中偏低。
+  sizing_rationale: 市价 $63.93 无条件年化 5.1%，仅高出门槛 4% 约 1.1pp；若按 Q4 三档（25/45/30）加权则降至 4.0%，
+    正好压在门槛上。主承重仍是"倍数不再压缩"这一 regime 判断，无独立外部锚；且事件合约 take rate 不透明，故首仓只给
+    2%。第一年预期约 +0.6%（v9 为 +1.6%），钱主要在第二年 EPS 增长。信心中偏低。
   initial_max_pct: 2
   full_max_pct: 7
   add_ladder_prices:
-  - 60.6
-  - 57
+  - 59.2
+  - 55
   max_cluster_pct: 10
+  discipline_note: 不因"已跌 25%"而加码——这不是价格问题，是按三档加权后收益压在门槛上的问题
 valuation_models:
 - name: segment_eps_exit_pe
   label: 分业务线EPS×三档TTM退出倍数(24个月,2028E,七档情景)
   bull_fair_value:
-  - 79
-  - 144
+  - 78
+  - 142
   base_fair_value:
-  - 66
-  - 92
-  bear_fair_value:
-  - 16
-  - 52
-  probability_weighted: 72.3
-  probability_weighted_compression_20x: 62.0
-  probability_weighted_maintain_24x: 74.1
-  probability_weighted_expand_28x: 86.1
-  note: '时点对齐：2028-10的TTM=2028E，故"今日前瞻21.5x不变"≈24x TTM。压缩20x≈今日前瞻17.9x、维持24x≈21.5x、扩张28x≈25.1x。概率加权2028E EPS $3.01。现价要求2028E $3.05（21.5x），与加权值差1%，无edge'
-- name: peer_relative_comps
-  label: 同业相对(IBKR前瞻23.1x×2027E;作者口径$2.60→$60，共识口径$3.04→$70)
-  bull_fair_value:
-  - 70
-  - 80
-  base_fair_value:
-  - 56
   - 64
+  - 91
   bear_fair_value:
-  - 37
-  - 42
+  - 15
+  - 50
+  probability_weighted: 70.6
+  probability_weighted_compression_20x: 60.6
+  probability_weighted_maintain_24x: 72.4
+  probability_weighted_expand_28x: 84.2
+  note: '时点对齐：2028-10的TTM=2028E，故"今日前瞻21.8x不变"≈24x TTM。压缩20x≈今日前瞻18.0x、维持24x≈21.8x、扩张28x≈25.4x。
+    概率加权2028E EPS $2.95。现价要求2028E $2.93（21.8x），与加权值差0.7%，无edge。关键读数：股价三周跌2.4%、共识EPS跌3.6%，
+    前瞻倍数几乎没动（21.5x→21.8x）——便宜是砍出来的，不是跌出来的'
+- name: peer_relative_comps
+  label: 同业相对(IBKR前瞻23.1x×2027E;作者口径$2.60→$60，共识口径$2.93→$68)
+  bull_fair_value:
+  - 68
+  - 78
+  base_fair_value:
+  - 54
+  - 62
+  bear_fair_value:
+  - 36
+  - 41
+  note: IBKR 倍数沿用 2026-11-24 读数（本轮 yfinance 限流未取到）；HOOD 前瞻 21.8x 仍低于 IBKR 23.1x，PEG 0.55
 kill_criteria:
 - id: multiple_regime_compression
-  description: '头号。前瞻PE连续两季<=18x（换算TTM约20x）且EPS仍增长→锁定压缩档，E=$62.0、年化-2.7%，框降到强买$52以下。当前前瞻21.5x未触发'
+  description: '头号。前瞻PE连续两季<=18x（换算TTM约20x）且EPS仍增长→锁定压缩档，E=$60.6、年化-2.6%，框降到强买$52以下。
+    当前前瞻21.8x未触发；三周里股价跌2.4%而EPS砍3.6%，倍数被顶住'
   status: pending
   check_at: 每季
 - id: consensus_lagging_cut
-  description: Q4营收<$1.45B且街口2027E下修>=10%→复合熊兑现(概率10%→20%)，框下移至强买$50.1/标准上沿$54.0/减持$67.2
+  description: Q4营收<$1.45B且街口2027E下修>=10%→复合熊兑现(概率10%→20%)，框下移至强买$49.1/标准上沿$52.9/减持$65.8。
+    前半条件接近（作者拼算$1.44B），后半远未到（仅下修3.6%）
   status: pending
   check_at: '2027-02-10'
 - id: crypto_drag_unmasked
-  description: 加密大跌且总营收同比转负或个位数→平滑论证伪。Q3加密-55%、总营收+12%未触发；十月加密成交-48% YoY，Q4风险升高
+  description: 加密大跌且总营收同比转负或个位数→平滑论证伪。十一/十二月加密成交-48%/-50%+，但交易三条腿在涨，Q4总营收仍约+12%，未触发
   status: pending
   check_at: 2026-Q4
 - id: prediction_market_regulatory_hit
-  description: 最高法院判州胜/联邦立法禁体育/累计停售州人口>=40%/事件合约连续两季环比-20%/诉讼或税务单项计提>=$500M。第六巡回9/25、第九巡回11/4拒绝全席重审；NJ cert No.26-299待决，最快2027-01进会。下行尾厚于上行尾
+  description: 最高法院判州胜/联邦立法禁体育/累计停售州人口>=40%/事件合约连续两季环比-20%/诉讼或税务单项计提>=$500M。
+    已停售NV/MI/OH/MD/NY约15%人口；CFTC Reg 40.11 终稿2027-02-08生效（合同级公益审查，非一刀切）；截至12-12 cert未排会，
+    Kalshi 12-07反请求不予受理，最可能拖到2028
   status: pending
   check_at: 2027-Q1
 - id: nii_two_q_negative
-  description: NII连续两季同比负。Q3 -9%(证券出借拖累)为第一季；融资余额$22.9B(+39%)、加息顺风
+  description: NII连续两季同比负。Q3 -9%（$415M）为第一季；Q4估算$415M vs Q4'25 $411M约+1%，大概率不触发——只因Q4'25
+    本身是证券出借谷底。真正测试是Q1'27（对Q1'26 $389M）。FY2026 NII约$1.58B、+4.6%（FY2025 +37%）：减速已确认，转负未确认
   status: pending
-  check_at: 2026-Q4
+  check_at: 2027-Q1
 - id: adjusted_eps_miss_streak
-  description: Adjusted EPS连续两季<$0.45→增长叙事受损。Q3 $0.60未触发；Q4共识$0.60
+  description: Adjusted EPS连续两季<$0.45→增长叙事受损。Q3 $0.60未触发；Q4共识$0.58-0.60
   status: pending
   check_at: 2027-Q1
 - id: pfof_rule_revival
@@ -89,11 +105,17 @@ kill_criteria:
   status: pending
   check_at: 2027-Q2
 - id: credit_loss_spike
-  description: 季度拨备占营收>8%或单季融资融券重大损失→信用盲点兑现。Q3 5%；信用卡余额环比+26%；融资+39%系VIX 29环境下加杠杆
+  description: 季度拨备占营收>8%或单季融资融券重大损失→信用盲点兑现。Q3 5%；十一月融资余额单月-15%至$19.5B
   status: pending
   check_at: 2026-Q4
+- id: event_contract_take_rate_compression
+  description: '[v10 新增] 事件合约隐含take rate（季度收入÷季度张数，Q3约$10.5M/十亿张）同比降幅>=25%→收入引擎质变。
+    月度数据完全看不出来，只能靠季度披露；CEO自认体育合约会"rapidly commoditized"'
+  status: pending
+  check_at: 每季
 - id: revenue_upside_edge_failed
-  description: '[对称kill] Q4营收>=$1.55B(=街口共识$1.546B)→街口兑现档升至32%、压缩档降至25%，E=$80.5、现价年化10.8%，框上移至强买$67.5/标准上沿$72.7/减持$90.4'
+  description: '[对称kill] Q4营收>=$1.55B→街口兑现档升至32%、压缩档降至25%，E=$78.9、现价年化11.1%，框上移至
+    强买$66.2/标准上沿$71.3/减持$88.6'
   status: pending
   check_at: '2027-02-10'
 - id: sports_ban_nationwide
@@ -101,38 +123,40 @@ kill_criteria:
   status: pending
   check_at: 2027-Q2
 signposts:
-- date: 2026-11
-  event: 十月运营数据（已出，2026-11-12）：净入金$15.1B（含Dell捐赠$6.5B）、加密成交$17.0B(-48% YoY)、事件合约5.9B张(+136%)、融资$22.9B(+39%)、平台资产$383B(+12%)
-  bull_signal: 事件合约成为第二引擎
-  bear_signal: 加密跌势未止、净入金剔除Trump后约$8.6B/月
-  triggered: mixed
 - date: 2026-12
-  event: 十一月运营数据（~12-11）
+  event: 十一月运营数据（已出，2026-12-10）
   bull_signal: 事件合约ADV>=190M & Margin Book>=$23B
   bear_signal: 加密成交<$14B 或 净入金剔除Trump后<$5B
-  triggered: null
+  triggered: mixed
+  detail: 事件合约6.5B张/ADV 217M(+14% MoM)✓；融资余额$19.5B(-15% MoM)✗；加密$14.9B擦边未破$14B；
+    净入金$9.0B（10月剔除Dell后约$8.6B，实为持平微升）；客户28.8M环比-7万；证券出借毛收入$21M(-38% YoY)连续第二月
 - date: '2026-12-09'
   event: FOMC
   bull_signal: 停止加息且实际利率回落→压缩档概率下调
-  bear_signal: Waller式50bp落地→压缩档概率上调
-  triggered: null
+  bear_signal: 50bp落地→压缩档概率上调
+  triggered: bear_but_priced
+  detail: +25bp至4.00-4.25%（12-0）；2027点数中值4.6%（9月4.1%），隐含2027还有两次。但会前期货已隐含2027年末4.61%，
+    属已定价信息，故不调整倍数概率
 - date: 2027-01
-  event: 最高法院会议——是否受理新泽西 cert（No.26-299）
+  event: 最高法院——NJ cert（No.26-299）与 HOOD 自家 petition（No.26-338）
   bull_signal: 受理并排期
   bear_signal: 拒绝受理，第九/第六巡回不利判决长期有效
   triggered: null
+  detail: 截至12-12 docket 无 conference 排期；Kalshi 12-07 请求不予受理并等CFTC规则。若1月中前不受理，判决大概率滑到2028
 - date: 2027-01
-  event: 街口Q4前瞻修正（共识是否开始下修）
+  event: 街口Q4前瞻修正（共识是否继续下修）
   bull_signal: 2027E维持>=$3.0
   bear_signal: 2027E下修至<$2.85
+  triggered: partial
+  detail: 已从$3.04降至$2.93（-3.6%），目标价均值从$126-133砍到约$97-122（-20%），但评级几乎全维持Buy
+- date: '2027-02-08'
+  event: Q4财报+2027费用计划（预计02-08盘后）
+  bull_signal: 营收>=$1.55B→框上移至$66.2/$71.3
+  bear_signal: 营收<$1.45B→框下移至$49.1/$52.9
   triggered: null
-- date: '2027-02-10'
-  event: Q4财报+2027费用计划（决定性，预计02-08/02-16）
-  bull_signal: 营收>=$1.55B→框上移至$67.5/$72.7
-  bear_signal: 营收<$1.45B→框下移至$50.1/$54.0
-  triggered: null
+  detail: 共识区间$1.44-1.62B、中值$1.52B（19家）；作者拼算$1.44B=区间下沿，非区间外异见。最可能落在中间不动
 - date: 2027-04
-  event: Q1 2027财报（低基数季）
+  event: Q1 2027财报（低基数季，且是NII的真正测试）
   bull_signal: 营收同比>=+25%
   bear_signal: 营收同比<+15%
   triggered: null
@@ -155,27 +179,33 @@ chain_links:
 honest_gaps:
 - ring: 4
   kind: judgement
-  note: 三档倍数概率(35/45/20)是判断非测算，且压缩概率+10pp就跌破门槛(45%→3.3%，50%→2.8%)
+  note: 三档倍数概率(35/45/20)是判断非测算；压缩概率+10pp即跌破门槛（45%→3.3%，50%→约2.9%）。v10 未调整，因新信息净值为零
+- ring: 4
+  kind: judgement
+  note: Q4 三档加权(25/45/30)年化仅4.0%，与主模型5.1%的差额全部来自这组权重——这是 v10 最脆的一处
 - ring: 2
   kind: training-estimate
-  note: 作者2027E $2.60是旧模型内插值无外部校验，它决定21.5x vs 25.2x的读法
+  note: 作者2027E $2.60是旧模型内插值无外部校验，它仍决定21.8x与25.2x的读法
 - ring: 2
   kind: data-missing
-  note: 2028无可靠共识，街口档$3.55按+17%外推
+  note: 2028无独立EPS共识（街口档$3.44按2027E+17%外推）；FY2028营收共识$8.20B有，但EPS无
 - ring: 4
   kind: data-missing
-  note: Q4单季拼算约$1.40B vs 街口$1.546B差9%，可能漏项(Rothera/Bitstamp机构/资管费用归属不明)
+  note: Q4单季拼算$1.44B vs 共识中值$1.52B差5%，可能漏项（Rothera/Bitstamp机构/资管费用归属不明）
 - ring: 1
   kind: data-missing
-  note: 事件合约单位经济、Gold ARPU/留存无数据
-- ring: 5
+  note: 事件合约单位经济（每张收入、做市分账、Kalshi份额）仍完全无数据，而已成第一大交易腿——v10 把它升为独立kill
+- ring: 1
   kind: data-missing
-  note: 诉讼与税务敞口未量化；分州收入未披露
+  note: Gold ARPU/留存；分州收入；诉讼与税务敞口未量化
+- ring: 2
+  kind: data-stale
+  note: 本轮 yfinance 限流，IBKR/SOFI/QQQ 未取到 12-15 报价，同业相对模型沿用 11-24 读数
 market_implied:
-  metric: eps_2028_breakeven_at_21.5x_forward
-  value: 3.05
+  metric: eps_2028_breakeven_at_21.8x_forward
+  value: 2.93
 my_vs_market_delta:
-  metric: eps_2028_breakeven_at_21.5x_forward
-  my_value: 3.01
-  delta: -1.3%
+  metric: eps_2028_breakeven_at_21.8x_forward
+  my_value: 2.95
+  delta: 0.7%
   direction: neutral

@@ -3,7 +3,7 @@ display_name: Circle Internet Group（CRCL, NYSE）
 type: company
 created: '2026-11-25T15:27:03.653810+00:00'
 status: active
-stage: 04-post-synthesis
+stage: done
 canonical: true
 parent_topic: null
 monitoring_tier: dormant
@@ -148,12 +148,19 @@ outputs_state:
     - mat-f6dba0
     - mat-fb1d4f
     last_error: null
+  08_living_feed:
+    version: 2
+    last_updated: '2026-11-30T01:35:24.500196+00:00'
+    status: fresh
+    data_freshness: null
+    referenced_mat_ids: null
+    last_error: null
 parent_materials: []
 next_actions:
-- 'critic 标 stale: c_investment_case, 07_decision_kit'
-- 主 agent 即将在本对话续跑 04（见 workflow 05 Step 7.5）
-- critic 评审：第2轮独立多头反方打中"利率情景在模型里整体缺席"（环⑤把加息列为头号风险、环④收益率却全部≤3.8%）；已新增第4情景"高利率"(USDC
-  $80B×4.3%→$52, 权重15%)、补镜鉴修复面、base 微调至$43；加权价值$46.9不变，规则线$43
+- 研究主题已闭环，下一步「监控 us-circle」启动 06-daily-monitor
+- thesis_v3 已通过 critic-review
+- critic 评审：终审 approve（用户指示，2 轮 rewrite 后不开第 3 轮）：v3 观望结论成立，四情景加权 $46.9 vs $48.28，年化
+  −1.4% 输 4% 现金；残留牛市概率 15%/25% 之争转 P0 深挖
 user_todos:
 - task: 抓 Circle（CRCL）2025 年报 10-K + 2026 Q3 10-Q（含 MD&A、分部与关联交易披露）
   priority: P0
@@ -387,61 +394,62 @@ user_todos:
   fetch_attempts: 0
   disposition: undecided
 suggested_drilldowns:
-- question: USDC 流通量停滞的周期 vs 结构归因：分链供给、交易所余额、竞争币(USDT/USAT/TMMF/银行币)增量拆解
-  rationale: 命门1决定牛市概率(EV敏感性每5pp≈8pp)，现只能用份额与期末数间接判断
-  source: critic_weak_k
+- question: 牛市概率该给 15% 还是 25%：USDC 从约 $69B 回到 $130B（2028）的条件拆解——Ethereum→Tron 迁移会否停止、GENIUS
+    后机构铸币节奏、历史触底修复的可比性
+  rationale: 决定买不买的 10pp；当前仅链分布迁移一条依据支持 15%，与镜鉴"触底后均翻倍"矛盾
+  source: capped_decomposition
   related:
   - K1
   - K2
   priority: P0
   status: open
-  suggested_at: '2026-11-26T01:43:45.374105+00:00'
-- question: Coinbase issuer portion 比例与平台持有份额、币安激励条款：交叉 Coinbase 财报推算 Circle 净留存率路径
-  rationale: 命门2 分成刚性的量化缺口
-  source: critic_weak_k
-  related:
-  - K4
-  priority: P1
-  status: open
-  suggested_at: '2026-11-26T01:43:45.374105+00:00'
-- question: USDC 存量份额用「全球稳定币」还是「合规美元市场」作分母？两种口径下 2024-2026 的份额曲线各是什么形状？
-  rationale: 05-critic 第1条强质疑：若全球份额是错的分母，W1 支持度应从「低」上调，牛市概率 20% 需重估；已入库分链料可作起点，但缺历史口径对照
-  source: critic_weak_k
+  suggested_at: '2026-11-30T01:35:24.443485+00:00'
+- question: USDC 存量份额的分母之争：全球稳定币 vs 合规美元市场，两口径下 2024–2026 份额曲线
+  rationale: 05 第1轮强质疑；决定 W1 支持度
+  source: capped_decomposition
   related:
   - K1
   priority: P0
   status: open
-  suggested_at: '2026-11-26T02:03:13.133285+00:00'
-- question: 卖方模型假设还原（$89-105 均值背后的 USDC 增速、收益率、退出倍数三参数）
-  rationale: 05-critic 第6条：case 自评承认只有目标价没有模型，环④ 给零权重；这是唯一的独立第三方锚
-  source: critic_weak_k
+  suggested_at: '2026-11-30T01:35:24.443485+00:00'
+- question: 卖方模型假设还原（共识 $89–105 背后的 USDC 增速、收益率、退出倍数）
+  rationale: 共识是 base 的两倍多，最大证伪方向；只有目标价无模型
+  source: capped_decomposition
   related:
   - K1
   - K3
   priority: P1
   status: open
-  suggested_at: '2026-11-26T02:03:13.133285+00:00'
-- question: Coinbase 2027 分成续约的实际谈判筹码与可能区间（含商标转让条款被触发的门槛）
-  rationale: 05-critic 第4条半成立：62% 是混合滞后值，续约是唯一可能显著改变 RLDC 的事件，目前全靠推断
-  source: critic_weak_k
+  suggested_at: '2026-11-30T01:35:24.443485+00:00'
+- question: Coinbase issuer portion、平台持有份额、币安激励条款；2027 续约筹码与商标转让触发门槛
+  rationale: 命门2残留；唯一可能显著改变 RLDC 的事件
+  source: capped_decomposition
   related:
   - K4
   priority: P1
   status: open
-  suggested_at: '2026-11-26T02:03:13.133285+00:00'
+  suggested_at: '2026-11-30T01:35:24.443485+00:00'
+- question: 镜鉴修复幅度一手核验（USDC 2023→2025、Schwab 2023→2025、COIN 2022→2026）
+  rationale: v3 新增修复面为训练知识口径
+  source: capped_decomposition
+  related:
+  - K1
+  priority: P2
+  status: open
+  suggested_at: '2026-11-30T01:35:24.443485+00:00'
 monitoring:
   enabled: false
   cadence: daily
 critic:
-  verdict: request-rewrite
-  summary: 第2轮独立多头反方打中"利率情景在模型里整体缺席"（环⑤把加息列为头号风险、环④收益率却全部≤3.8%）；已新增第4情景"高利率"(USDC
-    $80B×4.3%→$52, 权重15%)、补镜鉴修复面、base 微调至$43；加权价值$46.9不变，规则线$43
-  at: '2026-11-26T03:35:27.749528+00:00'
-  thesis_version: 2
-  next_stage: 04-synthesizing
+  verdict: approve
+  summary: 终审 approve（用户指示，2 轮 rewrite 后不开第 3 轮）：v3 观望结论成立，四情景加权 $46.9 vs $48.28，年化
+    −1.4% 输 4% 现金；残留牛市概率 15%/25% 之争转 P0 深挖
+  at: '2026-11-30T01:35:24.484718+00:00'
+  thesis_version: 3
+  next_stage: done
 decomposition:
-  current_version: 1
-  last_updated: '2026-11-26T01:43:45.369250+00:00'
+  current_version: 2
+  last_updated: '2026-11-30T01:35:24.432898+00:00'
   history:
   - version: 0
     stage_set_at: 00-research-pending
@@ -455,6 +463,12 @@ decomposition:
     convergence_status: open
     changelog: 命门2由「降息+分成」改写为「分成刚性+渠道成本股权化」(凭Fed 9-17加息/mat-4958e2/mat-454ad0)；命门1低→中低(mat-f033b2,mat-1aafa6)；命门3低→中；ARC盈利质量并入命门3；primer目标新增#5利率双刃、#9剔除一次性；无复活项；待05
       critic定稿
+  - version: 2
+    stage_set_at: 05-critic-review
+    set_at: '2026-11-30T01:35:24.433064+00:00'
+    summary: 命门1(USDC周期vs结构)定性为总盘子缩+Ethereum失血+相对份额改善，但"会不会回来"(牛市概率15% vs 25%)未解；命门2/3不变；利率作第4情景入模
+    convergence_status: capped
+    changelog: 命门1置信度中低→中(凭mat-94c1d4/mat-22df0e)，内涵改写；命门2反方"机械利好"质疑被驳回；利率不升命门、作情景入模；无删除无复活；05两轮触顶→capped
 thesis:
   current_version: 3
   last_updated: '2026-11-26T03:35:27.795419+00:00'

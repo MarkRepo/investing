@@ -3,34 +3,32 @@ variant: opus4.8
 topic_type: company
 display_name: Structure Therapeutics (GPCR)
 ticker: GPCR
-generated: 2026-11-16T09:00:00Z
-data_freshness: 2026-11
-data_freshness_basis: market_data 价截至 2026-11-13 收盘 $20.00（11-14/15 周末；11-16 为周一，盘中未取）；Q3 10-Q + 8-K（2026-11-09）一手数已入 [mat-582960, mat-8eeef0]；amylin 竞争补料 [mat-f56aa4, mat-a00e81, mat-7cfd86, mat-4b4fb2]
+generated: 2026-12-16T10:00:00Z
+data_freshness: 2026-12
+data_freshness_basis: market_data 价截至 2026-12-15 收盘 $20.47（市值 $1.4655B，PB 1.19，52 周低 $16.06）；财报仍为 Q3 10-Q + 8-K（2026-11-09，[mat-582960, mat-8eeef0]），无新财报；Q4'26 三项读数截至 12-16 未发布（公司指引 Q4，Q4 只剩两周）；竞品 FDA 12/11 批准 Foundayo T2D；利率取 FRED 12/14-15（DGS10 4.86%、DFII10 2.78%、DFF 4.14%）
 
-# ── company type 字段（v5：小仓建仓 0.5%）─────────────
+# ── company type 字段（v6：维持小仓 0.5%）─────────────
 buy_box:
-  strong_buy_max: 19.9
-  accumulate_min: 19.9
-  accumulate_max: 22.7
-  hold_min: 22.7
+  strong_buy_max: 20.07
+  accumulate_min: 20.07
+  accumulate_max: 22.68
+  hold_min: 22.68
   hold_max: 24.4
-  current_price: 20.0
-  price_as_of: 2026-11-13
+  current_price: 20.47
+  price_as_of: 2026-12-15
   current_zone: accumulate
 
 position_framework:
   position_tier: 试探
   sizing_rationale: >-
-    v5（05-critic v2 request-rewrite 后重写）：顶线(2H2028)五档概率加权每 ADS $24.4
-    （并购 8%/$65.1、Bull 自售 11%/$51.3、Base 38%/$27.5、Bear 23%/$8.3、Disaster 20%/$5.9；
-    需融资分支 $6亿@$18 → 110.2M 稀释股、顶线现金 $690M；并购分支不摊薄 → 76.9M 股；股权成本 11.5%），
-    相对 11-13 收盘 $20.00 总回报 +22%、年化 +11.1%，在标准买入区 $19.9-22.7 内且距强买线 $19.88 仅 0.6%。
-    v4→v5 的 +$6.7 拆解：并购独立成支(8%/$5.0B，框架修正) +3.0、bull 概率 10→11% +2.0、
-    base 峰值 $1.2→$1.45B($179 非稳态) +1.4、bull 峰值 $2.5→$2.70B(货架区分) +0.4、bear 峰值 +0.0。
-    关键诚实点：翻转主要来自"并购该不该独立成支"这一方法论判断，不是新硬数据；
-    即使回到 v4 峰值与概率、只留并购分支，年化仍 ~+8%。43% 概率亏 50%+。
-    翻转需两条件同时成立：并购权重归 0 且 base 峰值回 $1.2B。
-    不做空：并购+bull 合计 19% 不可择时、13.7% 空头在新低附近有轧空风险、悲观来自判断项。
+    v6（2026-12-16 定期复评）：E 与五档概率不变（并购 8%/$65.1、Bull 11%/$51.3、Base 38%/$27.5、
+    Bear 23%/$8.3、Disaster 20%/$5.9；需融资分支 110.2M 稀释股、顶线现金 $690M；并购分支 76.9M 不摊薄；股权成本 11.5%），
+    顶线时每 ADS $24.4。现价 $20.47、持有 1.795 年年化 +10.3%（v5 在 $20.00 为 +11.1%）：
+    价格 +2.35% 扣 1.0 点、时间缩短补 0.4 点。现金门槛因 Fed 12/10 加息升至 4.15%（目标 4.00-4.25%）。
+    买框上移：强买 ≤$20.07、标准买入 $20.07-22.68（标准线几乎不动：门槛升被时间缩短抵掉）。
+    现价在标准买入区、高出强买线 1.9%。维持 0.5%，Q4 三项读数前不加仓（读数两周内、12/09-10 已涨 10% 含预期）。
+    K-kill-3 改分级：T2D 一项清仓、瘦体重/SWITCH 减半；三面干净加到 0.75%（v5 的"加到 1%"下调）。
+    43% 概率亏 50%+；翻转需并购归 0 且 base 回 $1.2B 两条件同时成立（E $19.5，年化 −2.7%）。
   initial_max_pct: 0.5
   full_max_pct: 1.5
   add_ladder_prices: []
@@ -43,7 +41,7 @@ valuation_models:
     base_fair_value: [23, 33]
     bear_fair_value: [6, 11]
   - name: market_implied_peak
-    label: 现价反推——按烧钱+融资+11.5%股权成本调整后，市场隐含风险前峰值约 $1.25B（v5 修正 v4 的 $0.16B 算术错误）；我的 base $1.45B 高出市场 16%
+    label: 现价反推(v6 重算)——按 1.795 年、11.5% 股权成本、烧钱+融资调整后，市场隐含风险前峰值约 $1.16B（v5 为 $1.25B，差在股价与时间两个输入，不是判断变了）；我的 base $1.45B 高出市场 25%
     bull_fair_value: [null, null]
     base_fair_value: [null, null]
     bear_fair_value: [null, null]
@@ -53,9 +51,9 @@ valuation_models:
     base_fair_value: [null, null]
     bear_fair_value: [null, null]
   - name: sell_side_reference
-    label: 卖方参照——最低目标价 HCW $70、共识 ~$105（17 家）/MS $117（OW），隐含峰值 $5.8-6.3B、PoS 65-75%，本 case 不采信，仅作上沿对照
+    label: 卖方参照——HCW $70；共识约 $102（17 家）；BMO 12/04 由 $145 下调至 $105（Outperform）；DBM 12/09 由 $35 上调至 $40（Buy）。隐含峰值远高于本 case，不采信，仅作上沿对照
     bull_fair_value: [null, null]
-    base_fair_value: [70, 117]
+    base_fair_value: [40, 105]
     bear_fair_value: [null, null]
 
 kill_criteria:
@@ -67,33 +65,41 @@ kill_criteria:
     description: 三期出现肝毒/心血管等 material 安全信号或临床暂停 → 清仓
     status: pending
     check_at: 2028-12-31
-  - id: q4_readouts_bidirectional
+  - id: q4_readout_t2d_only_real_kill
     description: >-
-      Q4'26 三项读数，v5 改为双向计分：负面（任一）——T2D 180mg 显著落后竞品 / 瘦体重丢失 >25% /
-      SWITCH 12 周反弹 >3% → 清仓；正面（三项均干净）→ bull 概率 11%→15%、并购权重 8%→9%、重估买入框
+      v6 改分级（v5 的"任一负面即清仓"作废）：①T2D 30 周首用 180mg——安慰剂调整减重 <8%
+      或 A1c 明显落后 orforglipron ACHIEVE → 清仓（唯一真读穿 ACCOMPLISH-2 的一项）；
+      ②身体成分 44 周瘦体重丢失 >25% → 减半至 0.25%、base 峰值 $1.45B→$1.3B；
+      ③SWITCH 12 周反弹 >3% → 减半、砍"维持"叙事（不清仓）；
+      ④三面均干净 → bull 11%→13%、并购 8%→9%、bear 23%→20%，E $25.8，加至 0.75%
     status: pending
-    check_at: 2027-01-31
+    check_at: 2026-12-31
   - id: dilution_distress
-    description: 顶线前在 <$15 增发 >$4亿（ATM 上限已于 2026-05 取消，无额度约束）或连续两季 opex >$1.8亿 → 重算股本（每多10M股 E 约−$1.8）
+    description: 顶线前在 <$15 增发 >$4亿 或连续两季 opex >$1.8亿 → 重算股本（每多10M股 E 约−$1.8）。注：ATM 剩余额度仅 $341.5M（11/09），一次打满 $4 亿需先发新补充说明书
     status: pending
     check_at: 2028-06-30
   - id: oral_realized_price_decline
     description: >-
-      v5 改为相对指标：连续两季"已实现每张处方收入"同比降幅 >10% → base 峰值 $1.45B→$1.1B、
-      并购价 $5.0B→$4.0B，年化跌破 4% → 清仓。（v4 的"跌破 $150 绝对价位"作废——离促销价仅 16%，会假触发）
+      相对指标：连续两季"已实现每张处方收入"同比降幅 >10% → base 峰值 $1.45B→$1.1B、
+      并购价 $5.0B→$4.0B，年化跌破 4.15% → 清仓
     status: pending
     check_at: 2027-12-31
 
 signposts:
   - date: 2026-11-17
-    event: Jefferies 全球医疗大会（伦敦）fireside chat + 1x1 —— 近期唯一管理层窗口
-    bull_signal: 管理层强化 commercial readiness / 维持定位表述
-    bear_signal: 回避商业化路径问题
-    triggered: null
+    event: Jefferies 全球医疗大会 fireside chat（已完成）——口径把身体成分定为"只定子研究样本量、不改三期设计"，SWITCH 定为维持定位
+    bull_signal: 强化 commercial readiness / 维持定位
+    bear_signal: 回避商业化路径
+    triggered: neutral
+  - date: 2026-12-11
+    event: FDA 批准 Foundayo(orforglipron) 用于 T2D（已完成）
+    bull_signal: null
+    bear_signal: 先手方补齐 T2D 标签 + PBM + $25 共付，压 ACCOMPLISH-2 的商业空间
+    triggered: bear
   - date: 2026-12-31
-    event: Q4 三项读数——身体成分(44周)、T2D(首用180mg)、SWITCH(注射换口服，12周)；K-kill-3 双向触发点
-    bull_signal: 三项均干净 → 机械触发 bull 15%、加仓至 1%
-    bear_signal: 任一负面 → K-kill-3，清仓
+    event: Q4 三项读数——身体成分(44周)、T2D(首用180mg)、SWITCH(12周)；K-kill-3 分级触发点
+    bull_signal: 三面均干净 → bull 13%、并购 9%、bear 20%，加至 0.75%
+    bear_signal: T2D 失守 → 清仓；瘦体重 >25% 或 SWITCH 反弹 >3% → 减半
     triggered: null
   - date: 2027-06-30
     event: ACCG-2671 amylin 12 周 MAD 数据 + 三期入组进度
@@ -103,7 +109,7 @@ signposts:
   - date: 2027-12-31
     event: 三期入组完成 + 口服 GLP-1 实现单价/份额年度追踪 + AZ/Roche/Viking 口服竞品数据
     bull_signal: 入组按期；实现单价企稳或上升；竞品三期疗效 <13%
-    bear_signal: 入组延迟/顶线推迟；实现单价连续两季同比降 >10%；下一代口服双靶点提前上市
+    bear_signal: 入组延迟/顶线推迟；实现单价连续两季同比降 >10%；口服双靶点提前上市
     triggered: null
   - date: 2028-09-30
     event: 三期 ACCOMPLISH-1/-2 顶线（终端二元事件；76 周主要终点）
@@ -122,27 +128,29 @@ honest_gaps:
   - ring: 2
     kind: training-estimate
     note: >-
-      v5 最大新增不确定——并购权重 8% 与 $5.0B 价格是纯先例外推（Roche-Carmot 单资产早期锚 $0.9-1.0B × 3-5x），
-      无任何接触实证；管理口径是"自己上市"、已补齐 CCO/COO。首个体现实证可能 2 年后才出现，也可能永不出现。
+      并购权重 8% 与 $5.0B 是纯先例外推（Roche-Carmot 单资产早期锚 $0.9-1.0B × 3-5x），无任何接触实证；
+      管理口径是"自己上市"、已补齐 CCO/COO。首个体现实证可能 2 年后才出现，也可能永不出现。
   - ring: 2
     kind: training-estimate
     note: 峰值份额(5/8/15%)、2034-35 口服市场与净价、资产倍数(0.5/2.0/2.25x)为区间估算；E 的 85% 压在这些判断项上
   - ring: 1
     kind: data-missing
-    note: Q4'26 三项读数（身体成分/T2D/SWITCH）未公布，为近端最大未知；期权/RSU/PSU 实际股数为估算
-  - ring: 4
-    kind: data-thin
     note: >-
-      结论翻转需两条件同时成立（并购权重归 0 且 base 峰值回 $1.2B）；任一单独成立仍为正。
-      但若只保留并购分支、其余回 v4 口径，年化仍 ~+8% → 翻转主要来自方法论判断而非硬数据
+      Q4'26 三项读数未公布（Q4 只剩两周）——近端最大未知；且公司自己在 11/17 Jefferies 已把身体成分与 SWITCH
+      定位为"不改三期设计"的辅助数据，只有 T2D 一项有真读穿。期权/RSU/PSU 实际股数为估算。
+  - ring: 1
+    kind: data-fresh
+    note: >-
+      v6 更正两处 v5 事实：ATM 剩余额度 $341.5M（非"无额度约束"）、PB 1.19（非 0.93，按 9/30 权益 $1.23B）。
+      另新增 CTO Yingli Ma 11/13 离任（10-Q subsequent event）。
 market_implied:
   metric: implied_risk_unadjusted_peak_sales_usd_b
-  value: 1.25
+  value: 1.16
 my_vs_market_delta:
   metric: implied_risk_unadjusted_peak_sales_usd_b
   value: 1.45
   note: >-
-    我的 base $1.45B 比市场隐含 $1.25B 高 16%（v4 是 $1.2B 略低于隐含）。但真正的分歧不在 base——
-    而在"市场几乎没给并购退出付钱"：现价对应 EV $1.9亿 / PB 0.93 / 净现金覆盖市值 87%，
-    这个结构本身就在指向资产出售。按 v5 结构，E=$20 只需 base 峰值 $0.65B。
-    不采信卖方 $5.8-6.3B（隐含 20%+ 份额 + 高于实测的净价）。
+    我的 base $1.45B 比市场隐含 $1.16B 高 25%（v5 为 +16%）——差异扩大来自股价 +$0.47 与时间缩短 1.88→1.795 年，
+    不是判断变化。真正的分歧仍在"市场几乎没给并购退出付钱"：现价 EV $2.3 亿（时点调整后约 $0.31B）、
+    PB 1.19、净现金覆盖市值 85%。按 v6 结构，E=$20.47 只需 base 峰值约 $0.67B。不采信卖方 $5.8-6.3B。
+
